@@ -1,0 +1,3304 @@
+{
+  "glossary": [
+    {
+      "id": "hadath",
+      "term": {
+        "ar": "حَدَث",
+        "en": "Hadath",
+        "ru": "Хадас",
+        "es": "Ḥadaz",
+        "uk": "Хадас"
+      },
+      "definition": {
+        "ar": "حالة معنوية تمنع من الصلاة ونحوها، وترتفع بالوضوء أو الغسل. الأصغر يرتفع بالوضوء، والأكبر بالغسل.",
+        "en": "A state of ritual impurity that prevents prayer until removed. The minor state is lifted by ablution (wudu), the major by a full bath (ghusl).",
+        "ru": "Состояние ритуальной нечистоты, мешающее молитве. Малый хадас снимается омовением (вуду), большой — полным омовением (гусль).",
+        "es": "Un estado de impureza ritual que impide la oración hasta que se elimina. El estado menor se levanta con la ablución menor (wuḍūʾ), y el mayor con el baño completo (gusl).",
+        "uk": "Стан ритуальної нечистоти, що перешкоджає молитві тощо і знімається омиванням або повним обмиванням. Малий хадас знімається омиванням (вуду), великий — повним обмиванням (ґусль)."
+      }
+    },
+    {
+      "id": "niyyah",
+      "term": {
+        "ar": "نِيَّة",
+        "en": "Niyyah",
+        "ru": "Нийя",
+        "es": "Niyyah",
+        "uk": "Нійя"
+      },
+      "definition": {
+        "ar": "قصد القلب للعبادة تقرباً إلى الله، وهي شرط لصحة أغلب العبادات كالصلاة والصيام والوضوء.",
+        "en": "The heart's intention to perform an act of worship for God's sake — a condition for the validity of most acts such as prayer, fasting, and ablution.",
+        "ru": "Намерение сердца совершить поклонение ради Аллаха — условие действительности большинства обрядов: молитвы, поста, омовения.",
+        "es": "La intención del corazón de realizar un acto de adoración buscando la cercanía de Dios; es condición para la validez de la mayoría de los actos de adoración, como la oración, el ayuno y la ablución.",
+        "uk": "Намір серця здійснити поклоніння задля наближення до Аллаха; є умовою дійсності більшості обрядів, як-от молитви, посту та омивання."
+      }
+    },
+    {
+      "id": "tawatur",
+      "term": {
+        "ar": "تَوَاتُر",
+        "en": "Tawatur",
+        "ru": "Таватур",
+        "es": "Tawátur",
+        "uk": "Таватур"
+      },
+      "definition": {
+        "ar": "نقل الخبر عن جمع كثير يستحيل تواطؤهم على الكذب، مما يفيد العلم اليقيني. والقرآن منقول بالتواتر.",
+        "en": "Transmission of a report by so many independent narrators that their collusion on a lie is impossible, yielding certain knowledge. The Qurʾān is transmitted this way.",
+        "ru": "Передача сообщения множеством независимых передатчиков, сговор которых о лжи невозможен, что даёт достоверное знание. Так передан Коран.",
+        "es": "La transmisión de una noticia por tantos narradores independientes que resulta imposible que se hayan puesto de acuerdo en una mentira, lo cual produce un conocimiento cierto. El Corán se transmite de esta manera.",
+        "uk": "Передача повідомлення такою кількістю незалежних передавачів, що їхня змова про брехню неможлива, і це дає достовірне знання. Коран переданий саме так."
+      }
+    },
+    {
+      "id": "wudu",
+      "term": {
+        "ar": "وُضُوء",
+        "en": "Wudu",
+        "ru": "Вуду",
+        "es": "Wuḍūʾ",
+        "uk": "Вуду"
+      },
+      "definition": {
+        "ar": "طهارة بالماء تشمل غسل الوجه واليدين ومسح الرأس وغسل الرجلين، تُشترط لصحة الصلاة.",
+        "en": "Ritual ablution with water — washing the face, arms, wiping the head, and washing the feet — required for the validity of prayer.",
+        "ru": "Ритуальное омовение водой: лицо, руки, протирание головы и мытьё ног — необходимо для действительности молитвы.",
+        "es": "Purificación con agua que incluye lavar el rostro y los brazos, pasar la mano húmeda por la cabeza y lavar los pies; es condición para la validez de la oración.",
+        "uk": "Очищення водою, що включає миття обличчя й рук, протирання голови та миття ніг; є умовою дійсності молитви."
+      }
+    },
+    {
+      "id": "najasah",
+      "term": {
+        "ar": "نَجَاسَة",
+        "en": "Najasah",
+        "ru": "Наджаса",
+        "es": "Naÿasah",
+        "uk": "Наджаса"
+      },
+      "definition": {
+        "ar": "قذارة حسية حكم الشرع بنجاستها كالبول والدم المسفوح، يجب إزالتها عن البدن والثوب والمكان للصلاة.",
+        "en": "A physical impurity ruled unclean by the Sharia (e.g., urine, flowing blood) that must be removed from body, clothes, and place before prayer.",
+        "ru": "Материальная нечистота, признанная Шариатом (моча, пролитая кровь), которую нужно удалить с тела, одежды и места перед молитвой.",
+        "es": "Una impureza física que la Ley islámica ha declarado sucia, como la orina o la sangre derramada, y que debe eliminarse del cuerpo, la ropa y el lugar antes de la oración.",
+        "uk": "Матеріальна нечистота, яку шаріат визнав нечистою, як-от сеча чи пролита кров; її належить усунути з тіла, одягу та місця перед молитвою."
+      }
+    },
+    {
+      "id": "tayammum",
+      "term": {
+        "ar": "تَيَمُّم",
+        "en": "Tayammum",
+        "ru": "Таяммум",
+        "es": "Tayammum",
+        "uk": "Таяммум"
+      },
+      "definition": {
+        "ar": "طهارة بالتراب الطاهر بدلاً من الماء عند فقده أو العجز عن استعماله لمرض أو نحوه.",
+        "en": "Dry purification using clean earth instead of water when water is unavailable or cannot be used due to illness or similar cause.",
+        "ru": "Сухое очищение чистой землёй вместо воды при её отсутствии или невозможности использования из-за болезни и т. п.",
+        "es": "Purificación con tierra limpia en lugar de agua, cuando esta falta o no puede usarse por enfermedad o causa similar.",
+        "uk": "Очищення чистою землею замість води за її відсутності або неможливості використати через хворобу тощо."
+      }
+    },
+    {
+      "id": "ijma",
+      "term": {
+        "ar": "إِجْمَاع",
+        "en": "Ijma",
+        "ru": "Иджма",
+        "es": "Iÿmāʿ",
+        "uk": "Іджма"
+      },
+      "definition": {
+        "ar": "اتفاق مجتهدي الأمة في عصر من العصور على حكم شرعي، وهو أحد أصول التشريع بعد القرآن والسنة.",
+        "en": "The consensus of the qualified scholars of an era on a legal ruling — a source of law after the Qurʾān and sunnah.",
+        "ru": "Единогласное мнение авторитетных учёных эпохи по правовому вопросу — источник права после Корана и Сунны.",
+        "es": "El acuerdo de los sabios cualificados de una época sobre una norma legal; es una de las fuentes de la legislación después del Corán y la Sunna.",
+        "uk": "Одностайна згода вчених-муджтагідів громади певної епохи щодо шаріатської постанови; одне з джерел законодавства після Корану та Сунни."
+      }
+    },
+    {
+      "id": "qiyas",
+      "term": {
+        "ar": "قِيَاس",
+        "en": "Qiyas",
+        "ru": "Кияс",
+        "es": "Qiyās",
+        "uk": "Кияс"
+      },
+      "definition": {
+        "ar": "إلحاق مسألة لا نص فيها بمسألة منصوصة لاشتراكهما في العلة، وهو من أصول الاستنباط.",
+        "en": "Analogical reasoning: extending a ruling from a textually addressed case to a new case sharing the same effective cause.",
+        "ru": "Аналогия: перенос заключения с прямо оговорённого случая на новый, имеющий ту же причину.",
+        "es": "El razonamiento analógico: extender la norma de un caso mencionado en los textos a un caso nuevo que comparte la misma causa (ʿillah); es uno de los fundamentos de la deducción jurídica.",
+        "uk": "Аналогія: поширення постанови з прямо обумовленого в текстах випадку на новий, що має ту саму причину; одне з джерел правового виведення."
+      }
+    },
+    {
+      "id": "sunnah-muakkadah",
+      "term": {
+        "ar": "سُنَّةٌ مُؤَكَّدَةٌ",
+        "en": "sunnah Muʾakkadah",
+        "ru": "Сунна Муаккада",
+        "es": "sunnah Muʾakkadah",
+        "uk": "Сунна Муаккада"
+      },
+      "briefDefinition": {
+        "ar": "ما داوم عليه النبي ﷺ ولم يتركه إلا نادراً، وثبت الحث عليه دون فرضية جازمة.",
+        "en": "What the Prophet ﷺ performed consistently, leaving it rarely, with encouragement without strict obligation.",
+        "ru": "То, что Пророк ﷺ совершал регулярно и редко оставлял, с побуждением без обязательности.",
+        "es": "Lo que el Profeta ﷺ realizó de manera constante, dejándolo rara vez, con exhortación sin obligación estricta.",
+        "uk": "Те, що Пророк ﷺ чинив регулярно і рідко залишав, із заохоченням без суворої обов'язковості."
+      },
+      "linguistic": {
+        "ar": "الطريقة المتبعة والسيرة المستمرة محمودة كانت أو مذمومة.",
+        "en": "The followed path and continuous practice, whether praiseworthy or blameworthy.",
+        "ru": "Следуемый путь и постоянная практика, будь она похвальной или нежелательной.",
+        "es": "El camino seguido y la práctica continua, ya sea elogiable o censurable.",
+        "uk": "Шлях, за яким слідують, і постійна практика, будь вона схвальною чи осудливою."
+      },
+      "legal": {
+        "ar": "ما أُثيب فاعله امتثالاً ولم يُعاقب تاركه، مع المواظبة النبوية عليها.",
+        "en": "That for which the actor is rewarded out of obedience and the abandoner is not punished, with Prophetic consistency.",
+        "ru": "То, за совершение чего с повиновением дается награда, а за оставление нет наказания, при регулярности Пророка.",
+        "es": "Aquello por lo cual se recompensa al ejecutante por obediencia y no se castiga a quien lo abandona, con constancia profética.",
+        "uk": "Те, за вчинення чого з покорою дається нагорода, а за залишення немає покарання, при регулярності Пророка."
+      },
+      "technical": {
+        "hanafi": {
+          "text": {
+            "ar": "ما واظب عليه النبي ﷺ مع الترك أحياناً لبيان عدم الوجوب، ويُلام تاركها بلا عذر ولا يُعاقب.",
+            "en": "What the Prophet ﷺ maintained consistently while leaving it occasionally to clarify non-obligatoriness, where its abandoner is blamed without excuse but not punished.",
+            "ru": "То, совершение чего Пророк ﷺ совершал регулярно, иногда оставляя для разъяснения необязательности, за оставление чего без уважительной причины порицают, но не наказывают.",
+            "es": "Lo que el Profeta ﷺ mantuvo constantemente, dejándolo ocasionalmente para aclarar la no obligatoriedad, reprochando a quien lo abandona sin excusa pero sin castigarlo.",
+            "uk": "Те, чого Пророк ﷺ дотримувався регулярно, іноді залишаючи для роз'яснення необов'язковості, за залишення чого без поважної причини докоряють, але не карають."
+          },
+          "sources": [
+            {
+              "ar": "الهداية",
+              "en": "Al-Hidāyah",
+              "ru": "«Аль-Хидая»",
+              "es": "Al-Hidāyah",
+              "uk": "«Аль-Хідая»"
+            },
+            {
+              "ar": "رد المحتار",
+              "en": "Radd al-Muḥtār",
+              "ru": "«Радд аль-Мухтар»",
+              "es": "Radd al-Muḥtār",
+              "uk": "«Радд аль-Мухтар»"
+            },
+            {
+              "ar": "تبيين الحقائق",
+              "en": "Tabyīn al-Ḥaqāʾiq",
+              "ru": "«Табйин аль-Хакаик»",
+              "es": "Tabyīn al-Ḥaqāʾiq",
+              "uk": "«Табйін аль-Хакаїк»"
+            }
+          ]
+        },
+        "maliki": {
+          "text": {
+            "ar": "ما أظهرها النبي ﷺ وداوم عليها في جماعة ولم تدل القرائن على فرضيتها.",
+            "en": "What the Prophet ﷺ made public and persisted in doing in congregation, where context did not indicate obligation.",
+            "ru": "То, что Пророк ﷺ совершал открыто и регулярно в джамаате, и контекст не указывал на обязательность.",
+            "es": "Lo que el Profeta ﷺ hizo público y persistió en hacer en congregación, sin que los indicios indicaran obligatoriedad.",
+            "uk": "Те, що Пророк ﷺ чинив прилюдно і регулярно в громаді, і контекст не вказував на обов'язковість."
+          },
+          "sources": [
+            {
+              "ar": "المدونة",
+              "en": "Al-Mudawwanah",
+              "ru": "«Аль-Мудаввана»",
+              "es": "Al-Mudawwanah",
+              "uk": "«Аль-Мудаввана»"
+            },
+            {
+              "ar": "الشرح الكبير",
+              "en": "Al-Sharḥ al-Kabīr",
+              "ru": "«Аш-Шарх аль-Кабир»",
+              "es": "Al-Sharḥ al-Kabīr",
+              "uk": "«Аш-Шарх аль-Кабір»"
+            },
+            {
+              "ar": "مواهب الجليل",
+              "en": "Mawāhib al-Jalīl",
+              "ru": "«Мавахиб аль-Джалиль»",
+              "es": "Mawāhib al-Jalīl",
+              "uk": "«Мавагіб аль-Джаліль»"
+            }
+          ]
+        },
+        "shafii": {
+          "text": {
+            "ar": "ما طُلب فعله طلباً غير جازم مع تأكد أمره والمواظبة على إظهاره في العبادات.",
+            "en": "What was requested without decisive obligation, with emphasised importance and consistent public performance in acts of worship.",
+            "ru": "То, совершение чего предписано нестрогим образом, с подчеркиванием важности и регулярным совершением в поклонении.",
+            "es": "Lo solicitado de manera no imperativa, con énfasis en su importancia y constancia en su práctica en los actos de culto.",
+            "uk": "Те, вчинення чого приписано несуворим чином, із підкресленням важливості та регулярним чиненням у поклонінні."
+          },
+          "sources": [
+            {
+              "ar": "الأم",
+              "en": "Al-Umm",
+              "ru": "«Аль-Умм»",
+              "es": "Al-Umm",
+              "uk": "«Аль-Умм»"
+            },
+            {
+              "ar": "منهاج الطالبين",
+              "en": "Minhāj al-Ṭālibīn",
+              "ru": "«Минхадж ат-Талибин»",
+              "es": "Minhāj al-Ṭālibīn",
+              "uk": "«Мінхадж ат-Талібін»"
+            },
+            {
+              "ar": "المجموع",
+              "en": "Al-Majmūʿ",
+              "ru": "«Аль-Маджму»",
+              "es": "Al-Majmūʿ",
+              "uk": "«Аль-Маджму»"
+            }
+          ]
+        },
+        "hanbali": {
+          "text": {
+            "ar": "ما أُمر به أمراً غير جازم مع مداومة النبي ﷺ على فعله وترتيب الثواب عليه.",
+            "en": "What was commanded non-decisively, alongside the Prophet's ﷺ constant performance and the promise of reward.",
+            "ru": "То, что было предписано без строгой обязательности, при постоянстве Пророка ﷺ в его совершении и обещании награды.",
+            "es": "Lo ordenado de forma no imperativa, junto con la práctica constante del Profeta ﷺ y la promesa de recompensa.",
+            "uk": "Те, що було наказано без суворої обов'язковості, при постійності Пророка ﷺ у його чиненні та обіцянці нагороди."
+          },
+          "sources": [
+            {
+              "ar": "المغني",
+              "en": "Al-Mughnī",
+              "ru": "«Аль-Мугни»",
+              "es": "Al-Mughnī",
+              "uk": "«Аль-Мугні»"
+            },
+            {
+              "ar": "الكافي",
+              "en": "Al-Kāfī",
+              "ru": "«Аль-Кафи»",
+              "es": "Al-Kāfī",
+              "uk": "«Аль-Кафі»"
+            },
+            {
+              "ar": "كشاف القناع",
+              "en": "Kashshāf al-Qināʿ",
+              "ru": "«Кашшаф аль-Кина»",
+              "es": "Kashshāf al-Qināʿ",
+              "uk": "«Кашшаф аль-Кіна»"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "fard-ayn",
+      "term": {
+        "ar": "فَرْضُ عَيْنٍ",
+        "en": "Farḍ ʿAyn",
+        "ru": "Фард айн",
+        "es": "Farḍ ʿAyn",
+        "uk": "Фард айн"
+      },
+      "briefDefinition": {
+        "ar": "ما أوجبه الشارع على كل مكلف بعينه ولا يسقط بفعل غيره عنه.",
+        "en": "What the Lawgiver has obligated upon every legally accountable individual personally, not waived by another's performance.",
+        "ru": "То, что Законодатель предписал каждому мукалляфу лично, и не снимается исполнением другого человека.",
+        "es": "Lo que el Legislador ha impuesto a cada persona responsable individualmente, sin eximirse por la acción de otro.",
+        "uk": "Те, що Законодавець шаріату приписав кожному мукалляфу особисто, і що не знімається виконанням іншої особи."
+      },
+      "linguistic": {
+        "ar": "الفرض التقدير والقطع والوجوب، والعين ذات الشيء وشخصه، والمراد الواجب المنسوب لعين المكلف بذاته.",
+        "en": "Farḍ means estimation and obligation, while ʿayn means the essence or individual, signifying obligation linked specifically to the person.",
+        "ru": "Фард означает предписание и обязательность, а айн — сущность или личность, что означает обязанность, возложенную лично на человека.",
+        "es": "Farḍ significa estimación u obligación, y ʿayn la esencia o persona, refiriéndose a la obligación vinculada a la persona misma.",
+        "uk": "Фард означає припис і обов'язковість, а айн — сутність чи особу, що означає фард, покладений особисто на людину."
+      },
+      "legal": {
+        "ar": "ما طلب الشارع المكلف بفعله طلباً جازماً على سبيل الحتم واللزام بحيث يأثم تاركه مطلقاً.",
+        "en": "What the Lawgiver decisively demands every accountable individual to perform, making its abandonment unconditionally sinful.",
+        "ru": "То, исполнение чего Законодатель категорически потребовал от мукалляфа, так что за его оставление налагается грех.",
+        "es": "Lo que el Legislador exige de manera decisiva que cada persona responsable realice, haciendo que su omisión sea un pecado.",
+        "uk": "Те, виконання чого Законодавець шаріату категорично зажадав від мукалляфа, так що за його залишення накладається гріх."
+      },
+      "technical": {
+        "hanafi": {
+          "text": {
+            "ar": "ما ثبت بدليل قطعي لا شبهة فيه وكان مطلوباً من كل فرد بذاته كالصلاة والصوم.",
+            "en": "What is established by definitive evidence without ambiguity, required from every individual personally, such as prayer and fasting.",
+            "ru": "То, что установлено категорическим доказательством без сомнений и требуется от каждого человека лично, как молитва и пост.",
+            "es": "Lo establecido por evidencia definitiva sin duda, exigido a cada individuo personalmente, como la oración y el ayuno.",
+            "uk": "Те, що встановлено категоричним доказом без сумнівів і вимагається від кожної людини особисто, як молитва та піст."
+          },
+          "sources": [
+            {
+              "ar": "الهداية",
+              "en": "Al-Hidāyah",
+              "ru": "«Аль-Хидая»",
+              "es": "Al-Hidāyah",
+              "uk": "«Аль-Хідая»"
+            },
+            {
+              "ar": "رد المحتار",
+              "en": "Radd al-Muḥtār",
+              "ru": "«Радд аль-Мухтар»",
+              "es": "Radd al-Muḥtār",
+              "uk": "«Радд аль-Мухтар»"
+            }
+          ]
+        },
+        "maliki": {
+          "text": {
+            "ar": "الواجب المتوجه خطابه إلى عين كل مكلف بفعله ولا يتأدى بفعل غيره عنه.",
+            "en": "The obligation whose address is directed to the person of every accountable individual, not fulfilled by another's action.",
+            "ru": "Обязанность, предписание которой направлено к личности каждого мукалляфа, и не исполняется действием другого.",
+            "es": "La obligación cuya prescripción está dirigida a la persona de cada responsable, sin cumplirse por la acción de otro.",
+            "uk": "Обов'язок, припис якого спрямований до особи кожного мукалляфа, і не виконується дією іншого."
+          },
+          "sources": [
+            {
+              "ar": "المدونة",
+              "en": "Al-Mudawwanah",
+              "ru": "«Аль-Мудаввана»",
+              "es": "Al-Mudawwanah",
+              "uk": "«Аль-Мудаввана»"
+            },
+            {
+              "ar": "الشرح الكبير",
+              "en": "Al-Sharḥ al-Kabīr",
+              "ru": "«Аш-Шарх аль-Кабир»",
+              "es": "Al-Sharḥ al-Kabīr",
+              "uk": "«Аш-Шарх аль-Кабір»"
+            },
+            {
+              "ar": "مواهب الجليل",
+              "en": "Mawāhib al-Jalīl",
+              "ru": "«Мавахиб аль-Джалиль»",
+              "es": "Mawāhib al-Jalīl",
+              "uk": "«Мавагіб аль-Джаліль»"
+            }
+          ]
+        },
+        "shafii": {
+          "text": {
+            "ar": "ما حتم الشارع فعله على كل مكلف بعينه من غير أن يسقط بفعل أحد عن أحد.",
+            "en": "What the Lawgiver made strictly mandatory upon every individual person without being waived by one for another.",
+            "ru": "То, что Законодатель сделал строго обязательным для каждого человека лично, без снятия обязанности одним за другого.",
+            "es": "Lo que el Legislador hizo estrictamente obligatorio para cada persona individualmente, sin eximirse por la actuación de otra.",
+            "uk": "Те, що Законодавець шаріату зробив суворо обов'язковим для кожної людини особисто, без знімання обов'язку одним за іншого."
+          },
+          "sources": [
+            {
+              "ar": "الأم",
+              "en": "Al-Umm",
+              "ru": "«Аль-Умм»",
+              "es": "Al-Umm",
+              "uk": "«Аль-Умм»"
+            },
+            {
+              "ar": "منهاج الطالبين",
+              "en": "Minhāj al-Ṭālibīn",
+              "ru": "«Минхадж ат-Талибин»",
+              "es": "Minhāj al-Ṭālibīn",
+              "uk": "«Мінхадж ат-Талібін»"
+            },
+            {
+              "ar": "المجموع",
+              "en": "Al-Majmūʿ",
+              "ru": "«Аль-Маджму»",
+              "es": "Al-Majmūʿ",
+              "uk": "«Аль-Маджму»"
+            }
+          ]
+        },
+        "hanbali": {
+          "text": {
+            "ar": "الواجب الذي يلزم كل مكلف في نفسه لزوماً جازماً ولا يجزئ فيه فعل غيره عنه.",
+            "en": "The obligation binding upon every accountable individual personally in a decisive manner, where another's act does not suffice.",
+            "ru": "Обязанность, связывающая каждого мукалляфа лично категорическим образом, при которой действие другого человека не заменяет её.",
+            "es": "La obligación que vincula a cada persona responsable de manera decisiva, donde la acción de otro no la sustituye.",
+            "uk": "Обов'язок, що зв'язує кожного мукалляфа особисто категоричним чином, при якому дія іншої людини її не замінює."
+          },
+          "sources": [
+            {
+              "ar": "المغني",
+              "en": "Al-Mughnī",
+              "ru": "«Аль-Мугни»",
+              "es": "Al-Mughnī",
+              "uk": "«Аль-Мугні»"
+            },
+            {
+              "ar": "الكافي",
+              "en": "Al-Kāfī",
+              "ru": "«Аль-Кафи»",
+              "es": "Al-Kāfī",
+              "uk": "«Аль-Кафі»"
+            },
+            {
+              "ar": "كشاف القناع",
+              "en": "Kashshāf al-Qināʿ",
+              "ru": "«Кашшаф аль-Кина»",
+              "es": "Kashshāf al-Qināʿ",
+              "uk": "«Кашшаф аль-Кіна»"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "muqim",
+      "term": {
+        "ar": "مُقِيمٌ",
+        "en": "Muqim",
+        "ru": "Муким",
+        "es": "Muqim",
+        "uk": "Мукім"
+      },
+      "briefDefinition": {
+        "ar": "من اتّخذ موضعاً وطناً وثبت فيه ولا ينوي السفر، فتترتّب عليه أحكام الإقامة في العبادات.",
+        "en": "One who takes a place as a home and settles there without intending travel, so the rulings of residence in worship apply to them.",
+        "ru": "Тот, кто избрал место жительством и обосновался в нём, не намереваясь путешествовать, так что к нему применяются постановления оседлости в поклонении.",
+        "es": "Quien toma un lugar como hogar y se establece en él sin intención de viajar, de modo que se le aplican las normas de residencia en el culto.",
+        "uk": "Той, хто обрав місце домівкою й осів у ньому, не маючи наміру подорожувати, тож до нього застосовуються постанови осілості в поклонінні."
+      },
+      "linguistic": {
+        "ar": "اسم فاعل من أقام، والأصل فيه الثبات والدوام والاستقرار في المكان وترك الظعن عنه.",
+        "en": "An active participle from aqama, whose root sense is stability, permanence, settling in a place, and refraining from departure.",
+        "ru": "Причастие от акама, коренной смысл которого — устойчивость, постоянство, обоснование на месте и отказ от отъезда.",
+        "es": "Participio activo de aqama, cuyo sentido raíz es la estabilidad, la permanencia, el asentamiento en un lugar y la abstención de partir.",
+        "uk": "Дієприкметник від акама, корінне значення якого — стійкість, постійність, обґрунтування на місці та відмова від від'їзду."
+      },
+      "legal": {
+        "ar": "الشخص المتواجد بمحلّ تكليفه غير المسافر، فتلزمه الأحكام الكاملة للعبادات كإتمام الصلاة ووجوب الصيام.",
+        "en": "The person present at their place of obligation who is not travelling, so the full rulings of worship bind them, such as completing the prayer and the obligation of fasting.",
+        "ru": "Человек, находящийся в месте своей обязанности и не являющийся путником, так что его связывают полные постановления поклонения, как совершение молитвы полностью и обязательность поста.",
+        "es": "La persona presente en su lugar de obligación que no viaja, de modo que le vinculan las normas completas del culto, como completar la oración y la obligatoriedad del ayuno.",
+        "uk": "Людина, присутня в місці свого обов'язку, яка не є подорожнім, тож її зв'язують повні постанови поклоніння, як-от повне виконання молитви та обов'язковість посту."
+      },
+      "technical": {
+        "hanafi": {
+          "text": {
+            "ar": "من نوى الإقامة في موضع واحد صالح لها خمسة عشر يوماً فصاعداً، فيتمّ له حكم الوطن.",
+            "en": "One who intends to reside in a single suitable place for fifteen days or more, thereby taking the ruling of a homeland.",
+            "ru": "Тот, кто намеревается пробыть в одном пригодном для этого месте пятнадцать дней и более, получая тем самым постановление родного края.",
+            "es": "Quien tiene la intención de residir en un solo lugar apto durante quince días o más, adquiriendo así la norma del terruño.",
+            "uk": "Той, хто має намір перебувати в одному придатному для цього місці п'ятнадцять днів і більше, набуваючи тим самим постанови рідного краю."
+          },
+          "sources": [
+            {
+              "ar": "الهداية",
+              "en": "Al-Hidāyah",
+              "ru": "«Аль-Хидая»",
+              "es": "Al-Hidāyah",
+              "uk": "«Аль-Хідая»"
+            },
+            {
+              "ar": "رد المحتار",
+              "en": "Radd al-Muḥtār",
+              "ru": "«Радд аль-Мухтар»",
+              "es": "Radd al-Muḥtār",
+              "uk": "«Радд аль-Мухтар»"
+            },
+            {
+              "ar": "بدائع الصنائع",
+              "en": "Badāʾiʿ al-Ṣanāʾiʿ",
+              "ru": "«Бадаи ас-Санаи»",
+              "es": "Badāʾiʿ al-Ṣanāʾiʿ",
+              "uk": "«Бадаї ас-Санаї»"
+            }
+          ]
+        },
+        "maliki": {
+          "text": {
+            "ar": "من نوى الإقامة بمكان أربعة أيام صحاح، أي عشرين صلاة، فيلزمه الإتمام.",
+            "en": "One who intends to reside in a place for four full days, that is, twenty prayers, must pray in full.",
+            "ru": "Тот, кто намеревается пробыть в месте четыре полных дня, то есть двадцать молитв, обязан совершать молитву полностью.",
+            "es": "Quien tiene la intención de residir en un lugar durante cuatro días completos, es decir, veinte oraciones, debe rezar de forma completa.",
+            "uk": "Той, хто має намір перебувати в місці чотири повні дні, тобто двадцять молитов, зобов'язаний молитися повністю."
+          },
+          "sources": [
+            {
+              "ar": "الشرح الكبير",
+              "en": "Al-Sharḥ al-Kabīr",
+              "ru": "«Аш-Шарх аль-Кабир»",
+              "es": "Al-Sharḥ al-Kabīr",
+              "uk": "«Аш-Шарх аль-Кабір»"
+            },
+            {
+              "ar": "حاشية الدسوقي",
+              "en": "Ḥāshiyat al-Dasūqī",
+              "ru": "«Хашият ад-Дасуки»",
+              "es": "Ḥāshiyat al-Dasūqī",
+              "uk": "«Хашіят ад-Дасукі»"
+            },
+            {
+              "ar": "التاج والإكليل",
+              "en": "Al-Tāj wa-al-Iklīl",
+              "ru": "«Ат-Тадж ва-ль-Иклиль»",
+              "es": "Al-Tāj wa-al-Iklīl",
+              "uk": "«Ат-Тадж ва-ль-Іклиль»"
+            }
+          ]
+        },
+        "shafii": {
+          "text": {
+            "ar": "المكوث بمكان يقصده صالح للإقامة أربعة أيام صحاح غير يومي الدخول والخروج.",
+            "en": "Staying in an intended, suitable place for four full days, not counting the days of arrival and departure.",
+            "ru": "Пребывание в намеченном пригодном для оседлости месте четыре полных дня, не считая дней прибытия и отбытия.",
+            "es": "Permanecer en un lugar previsto y apto para la residencia durante cuatro días completos, sin contar los días de llegada y salida.",
+            "uk": "Перебування в наміченому придатному для осілості місці чотири повні дні, не рахуючи днів прибуття та відбуття."
+          },
+          "sources": [
+            {
+              "ar": "المجموع",
+              "en": "Al-Majmūʿ",
+              "ru": "«Аль-Маджму»",
+              "es": "Al-Majmūʿ",
+              "uk": "«Аль-Маджму»"
+            },
+            {
+              "ar": "منهاج الطالبين",
+              "en": "Minhāj al-Ṭālibīn",
+              "ru": "«Минхадж ат-Талибин»",
+              "es": "Minhāj al-Ṭālibīn",
+              "uk": "«Мінхадж ат-Талібін»"
+            },
+            {
+              "ar": "مغني المحتاج",
+              "en": "Mughnī al-Muḥtāj",
+              "ru": "«Мугни аль-Мухтадж»",
+              "es": "Mughnī al-Muḥtāj",
+              "uk": "«Мугні аль-Мухтадж»"
+            }
+          ]
+        },
+        "hanbali": {
+          "text": {
+            "ar": "من نوى الإقامة بمكان أكثر من أربعة أيام، أو إقامة مطلقة غير مقيّدة بزمن.",
+            "en": "One who intends to reside in a place for more than four days, or an unrestricted residence not bound by a time limit.",
+            "ru": "Тот, кто намеревается пробыть в месте более четырёх дней, либо оседлость без ограничения сроком.",
+            "es": "Quien tiene la intención de residir en un lugar por más de cuatro días, o una residencia absoluta no limitada por un plazo.",
+            "uk": "Той, хто має намір перебувати в місці більше чотирьох днів, або необмежене строком проживання."
+          },
+          "sources": [
+            {
+              "ar": "زاد المستقنع",
+              "en": "Zād al-Mustaqniʿ",
+              "ru": "«Зад аль-Мустакни»",
+              "es": "Zād al-Mustaqniʿ",
+              "uk": "«Зад аль-Мустакні»"
+            },
+            {
+              "ar": "كشاف القناع",
+              "en": "Kashshāf al-Qināʿ",
+              "ru": "«Кашшаф аль-Кина»",
+              "es": "Kashshāf al-Qināʿ",
+              "uk": "«Кашшаф аль-Кіна»"
+            },
+            {
+              "ar": "الإنصاف",
+              "en": "Al-Inṣāf",
+              "ru": "«Аль-Инсаф»",
+              "es": "Al-Inṣāf",
+              "uk": "«Аль-Інсаф»"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "baligh",
+      "term": {
+        "ar": "بَالِغٌ",
+        "en": "Baligh (Pubescent / Adult)",
+        "ru": "Балиг (Совершеннолетний)",
+        "es": "Bálig (Adulto / Púber)",
+        "uk": "Баліг (Повнолітній / Статевозрілий)"
+      },
+      "briefDefinition": {
+        "ar": "من وصل إلى سنّ التكليف الشرعي بظهور علامات البلوغ أو ببلوغ السنّ المعتبرة شرعاً، فتترتّب عليه الأحكام الشرعية.",
+        "en": "One who has reached the age of legal responsibility through the appearance of the signs of puberty or by attaining the legally recognized age, so the Sharia rulings apply to them.",
+        "ru": "Тот, кто достиг возраста шариатской ответственности появлением признаков совершеннолетия либо достижением установленного шариатом возраста, так что к нему применяются шариатские постановления.",
+        "es": "Quien ha alcanzado la edad de responsabilidad legal mediante la aparición de los signos de la pubertad o al alcanzar la edad legalmente reconocida, de modo que se le aplican las normas de la Sharía.",
+        "uk": "Той, хто досяг віку шаріатської відповідальності появою ознак статевої зрілості або досягненням установленого шаріатом віку, тож до нього застосовуються шаріатські постанови."
+      },
+      "linguistic": {
+        "ar": "اسم فاعل من بلغ، والأصل فيه الوصول والانتهاء إلى الشيء، يقال: بلغ الصبيّ إذا وصل إلى حدّ التكليف.",
+        "en": "An active participle from balagha, whose root sense is reaching and arriving at a thing; one says balagha al-sabi when the boy reaches the threshold of legal responsibility.",
+        "ru": "Причастие от балага, коренной смысл которого — достижение и дохождение до предела; говорят «балага ас-саби», когда мальчик достигает порога ответственности.",
+        "es": "Participio activo de balagha, cuyo sentido raíz es llegar y alcanzar un límite; se dice «balagha al-sabi» cuando el niño alcanza el umbral de la responsabilidad.",
+        "uk": "Дієприкметник від балага, корінне значення якого — досягнення та доходження до межі; кажуть «балага ас-сабі», коли хлопчик досягає порога відповідальності."
+      },
+      "legal": {
+        "ar": "الشخص الذي تحوّل من مرحلة الصبا إلى مرحلة التكليف الشرعي، وجرت عليه أقلام المؤاخذة بالأحكام والواجبات الشرعية.",
+        "en": "The individual who has passed from childhood to the stage of legal responsibility, becoming subject to accountability under the Sharia rulings and obligations.",
+        "ru": "Человек, перешедший из детства в стадию шариатской ответственности и ставший подотчётным по шариатским постановлениям и обязанностям.",
+        "es": "La persona que ha pasado de la niñez a la etapa de responsabilidad legal, quedando sujeta a rendición de cuentas bajo las normas y obligaciones de la Sharía.",
+        "uk": "Людина, яка перейшла з дитинства до стадії шаріатської відповідальності й стала підзвітною за шаріатськими постановами та обов'язками."
+      },
+      "technical": {
+        "hanafi": {
+          "text": {
+            "ar": "من احتلم أو أنزل أو أنبت، أو أتمّ خمس عشرة سنة في الذكر والأنثى، فتجب عليه العبادات.",
+            "en": "One who has a wet dream, emits semen, or grows coarse pubic hair, or completes fifteen years for male and female alike, upon whom the acts of worship then become obligatory.",
+            "ru": "Тот, у кого произошла поллюция, извержение семени или выросли жёсткие волосы, либо исполнилось пятнадцать лет — как у мужчины, так и у женщины, — на кого затем возлагаются обряды поклонения.",
+            "es": "Quien tiene una polución nocturna, eyacula o le crece vello púbico áspero, o completa quince años, tanto varón como mujer, sobre quien recaen entonces los actos de culto.",
+            "uk": "Той, у кого сталася полюція, виверження сімені або виросло жорстке волосся, або виповнилося п'ятнадцять років — як у чоловіка, так і в жінки, — на кого потім покладаються обряди поклоніння."
+          },
+          "sources": [
+            {
+              "ar": "الهداية",
+              "en": "Al-Hidāyah",
+              "ru": "«Аль-Хидая»",
+              "es": "Al-Hidāyah",
+              "uk": "«Аль-Хідая»"
+            },
+            {
+              "ar": "رد المحتار",
+              "en": "Radd al-Muḥtār",
+              "ru": "«Радд аль-Мухтар»",
+              "es": "Radd al-Muḥtār",
+              "uk": "«Радд аль-Мухтар»"
+            },
+            {
+              "ar": "بدائع الصنائع",
+              "en": "Badāʾiʿ al-Ṣanāʾiʿ",
+              "ru": "«Бадаи ас-Санаи»",
+              "es": "Badāʾiʿ al-Ṣanāʾiʿ",
+              "uk": "«Бадаї ас-Санаї»"
+            }
+          ]
+        },
+        "maliki": {
+          "text": {
+            "ar": "من ظهرت فيه إحدى علامات البلوغ (كالاحتلام أو إنبات الشعر الخشن)، أو أتمّ ثماني عشرة سنة هلاليّة.",
+            "en": "One in whom one of the signs of puberty appears (such as a wet dream or the growth of coarse hair), or who completes eighteen lunar years.",
+            "ru": "Тот, у кого проявился один из признаков совершеннолетия (как поллюция или рост жёстких волос), либо исполнилось восемнадцать лунных лет.",
+            "es": "Aquel en quien aparece uno de los signos de la pubertad (como la polución o el crecimiento de vello áspero), o que completa dieciocho años lunares.",
+            "uk": "Той, у кого проявилася одна з ознак статевої зрілості (як полюція чи ріст жорсткого волосся), або виповнилося вісімнадцять місячних років."
+          },
+          "sources": [
+            {
+              "ar": "الشرح الكبير",
+              "en": "Al-Sharḥ al-Kabīr",
+              "ru": "«Аш-Шарх аль-Кабир»",
+              "es": "Al-Sharḥ al-Kabīr",
+              "uk": "«Аш-Шарх аль-Кабір»"
+            },
+            {
+              "ar": "حاشية الدسوقي",
+              "en": "Ḥāshiyat al-Dasūqī",
+              "ru": "«Хашият ад-Дасуки»",
+              "es": "Ḥāshiyat al-Dasūqī",
+              "uk": "«Хашіят ад-Дасукі»"
+            },
+            {
+              "ar": "مواهب الجليل",
+              "en": "Mawāhib al-Jalīl",
+              "ru": "«Мавахиб аль-Джалиль»",
+              "es": "Mawāhib al-Jalīl",
+              "uk": "«Мавагіб аль-Джаліль»"
+            }
+          ]
+        },
+        "shafii": {
+          "text": {
+            "ar": "من استكمل خمس عشرة سنة قمريّة تحديداً في الذكر والأنثى، أو احتلم لمن بلغ تسع سنين.",
+            "en": "One who completes exactly fifteen lunar years for male and female, or has a wet dream for one who has reached nine years.",
+            "ru": "Тот, кому исполнилось ровно пятнадцать лунных лет — у мужчины и женщины, — либо у кого произошла поллюция по достижении девяти лет.",
+            "es": "Quien completa exactamente quince años lunares, tanto varón como mujer, o tiene una polución si ha alcanzado los nueve años.",
+            "uk": "Той, кому виповнилося рівно п'ятнадцять місячних років — у чоловіка й жінки, — або в кого сталася полюція по досягненні дев'яти років."
+          },
+          "sources": [
+            {
+              "ar": "المجموع",
+              "en": "Al-Majmūʿ",
+              "ru": "«Аль-Маджму»",
+              "es": "Al-Majmūʿ",
+              "uk": "«Аль-Маджму»"
+            },
+            {
+              "ar": "منهاج الطالبين",
+              "en": "Minhāj al-Ṭālibīn",
+              "ru": "«Минхадж ат-Талибин»",
+              "es": "Minhāj al-Ṭālibīn",
+              "uk": "«Мінхадж ат-Талібін»"
+            },
+            {
+              "ar": "مغني المحتاج",
+              "en": "Mughnī al-Muḥtāj",
+              "ru": "«Мугни аль-Мухтадж»",
+              "es": "Mughnī al-Muḥtāj",
+              "uk": "«Мугні аль-Мухтадж»"
+            }
+          ]
+        },
+        "hanbali": {
+          "text": {
+            "ar": "من حصل له أحد أمور ثلاثة: بلوغ خمس عشرة سنة، أو الاحتلام، أو إنبات الشعر الخشن حول القُبُل (وتزيد الأنثى بالحيض).",
+            "en": "One in whom one of three things occurs: reaching fifteen years, a wet dream, or the growth of coarse hair around the private parts (with menstruation added for the female).",
+            "ru": "Тот, у кого происходит одно из трёх: достижение пятнадцати лет, поллюция или рост жёстких волос вокруг половых органов (а у женщины добавляется менструация).",
+            "es": "Aquel en quien ocurre una de tres cosas: cumplir quince años, una polución, o el crecimiento de vello áspero alrededor de las partes íntimas (añadiéndose la menstruación en la mujer).",
+            "uk": "Той, у кого відбувається одне з трьох: досягнення п'ятнадцяти років, полюція або ріст жорсткого волосся навколо статевих органів (а в жінки додається менструація)."
+          },
+          "sources": [
+            {
+              "ar": "زاد المستقنع",
+              "en": "Zād al-Mustaqniʿ",
+              "ru": "«Зад аль-Мустакни»",
+              "es": "Zād al-Mustaqniʿ",
+              "uk": "«Зад аль-Мустакні»"
+            },
+            {
+              "ar": "كشاف القناع",
+              "en": "Kashshāf al-Qināʿ",
+              "ru": "«Кашшаф аль-Кина»",
+              "es": "Kashshāf al-Qināʿ",
+              "uk": "«Кашшаф аль-Кіна»"
+            },
+            {
+              "ar": "الإنصاف",
+              "en": "Al-Inṣāf",
+              "ru": "«Аль-Инсаф»",
+              "es": "Al-Inṣāf",
+              "uk": "«Аль-Інсаф»"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "fard",
+      "term": {
+        "ar": "فَرْضٌ",
+        "en": "Farḍ",
+        "ru": "Фард",
+        "es": "Farḍ",
+        "uk": "Фард"
+      },
+      "briefDefinition": {
+        "ar": "ما طلب الشارع فعله طلباً جازماً، فيُثاب فاعله ويأثم تاركه.",
+        "en": "What the Lawgiver requires decisively: its doer is rewarded and the one who omits it sins.",
+        "ru": "То, что Законодатель требует решительно: совершающий вознаграждается, а оставляющий грешит.",
+        "es": "Lo que el Legislador exige de forma tajante: quien lo hace es recompensado y quien lo omite peca.",
+        "uk": "Те, чого Законодавець вимагає рішуче: хто виконує — винагороджується, хто залишає — грішить."
+      },
+      "linguistic": {
+        "ar": "التقدير والقطع؛ من فَرَضَ الشيءَ إذا قدّره، وفَرَضَ القوسَ إذا قطع فيها حزّاً.",
+        "en": "Determining and cutting: from faraḍa, to fix a measure, and to notch a bow.",
+        "ru": "Определение и надрез: от «фарада» — установить меру, и сделать зарубку на луке.",
+        "es": "Determinar y cortar: de faraḍa, fijar una medida, y hacer una muesca en un arco.",
+        "uk": "Визначення та надріз: від «фарада» — встановити міру, і зробити карб на луці."
+      },
+      "legal": {
+        "ar": "ما طلب الشارع فعله طلباً جازماً بدليل قاطع، فيُثاب فاعله ويأثم تاركه.",
+        "en": "What the Lawgiver decisively requires by a conclusive proof: its doer is rewarded and its omitter sins.",
+        "ru": "То, что Законодатель решительно требует категорическим доказательством: совершающий вознаграждается, оставляющий грешит.",
+        "es": "Lo que el Legislador exige de forma tajante mediante una prueba concluyente: quien lo hace es recompensado y quien lo omite peca.",
+        "uk": "Те, чого Законодавець рішуче вимагає категоричним доказом: хто виконує — винагороджується, хто залишає — грішить."
+      },
+      "technical": {
+        "hanafi": {
+          "text": {
+            "ar": "ما ثبت بدليل قطعيّ لا شبهة فيه؛ يكفر جاحده، ويأثم تاركه، ولا تصحّ العبادة بتركه.",
+            "en": "Established by a decisive proof admitting no doubt: its denier disbelieves, its omitter sins, and the act of worship is invalid without it.",
+            "ru": "Установленное категорическим доказательством, не допускающим сомнения: отрицающий его впадает в неверие, оставляющий грешит, и поклонение без него недействительно.",
+            "es": "Establecido por una prueba categórica sin lugar a duda: quien lo niega incurre en incredulidad, quien lo omite peca, y el acto de culto es inválido sin él.",
+            "uk": "Установлене категоричним доказом, що не допускає сумніву: хто його заперечує — впадає в невір'я, хто залишає — грішить, і поклоніння без нього недійсне."
+          },
+          "sources": [
+            {
+              "ar": "رد المحتار",
+              "en": "Radd al-Muḥtār",
+              "ru": "«Радд аль-Мухтар»",
+              "es": "Radd al-Muḥtār",
+              "uk": "«Радд аль-Мухтар»"
+            },
+            {
+              "ar": "تبيين الحقائق",
+              "en": "Tabyīn al-Ḥaqāʾiq",
+              "ru": "«Табйин аль-Хакаик»",
+              "es": "Tabyīn al-Ḥaqāʾiq",
+              "uk": "«Табйін аль-Хакаїк»"
+            }
+          ]
+        },
+        "maliki": {
+          "text": {
+            "ar": "مرادف للواجب؛ ما طُلب فعله طلباً جازماً، يأثم تاركه ويُثاب فاعله.",
+            "en": "A synonym of wājib: what is decisively required, whose omitter sins and whose doer is rewarded.",
+            "ru": "Синоним ваджиба: то, что требуется решительно; оставляющий грешит, совершающий вознаграждается.",
+            "es": "Sinónimo de wājib: lo exigido de forma tajante, cuyo omitente peca y cuyo ejecutor es recompensado.",
+            "uk": "Синонім ваджіба: те, що вимагається рішуче; хто залишає — грішить, хто виконує — винагороджується."
+          },
+          "sources": [
+            {
+              "ar": "الشرح الكبير",
+              "en": "Al-Sharḥ al-Kabīr",
+              "ru": "«Аш-Шарх аль-Кабир»",
+              "es": "Al-Sharḥ al-Kabīr",
+              "uk": "«Аш-Шарх аль-Кабір»"
+            },
+            {
+              "ar": "حاشية الدسوقي",
+              "en": "Ḥāshiyat al-Dasūqī",
+              "ru": "«Хашият ад-Дасуки»",
+              "es": "Ḥāshiyat al-Dasūqī",
+              "uk": "«Хашіят ад-Дасукі»"
+            }
+          ]
+        },
+        "shafii": {
+          "text": {
+            "ar": "مرادف للواجب واللازم والحتم؛ ما يُثاب على فعله ويُعاقَب على تركه.",
+            "en": "A synonym of wājib, lāzim and ḥatm: one is rewarded for doing it and punished for omitting it.",
+            "ru": "Синоним ваджиба, лязима и хатма: за совершение вознаграждают, за оставление наказывают.",
+            "es": "Sinónimo de wājib, lāzim y ḥatm: se recompensa por hacerlo y se castiga por omitirlo.",
+            "uk": "Синонім ваджіба, лязіма й хатма: за виконання винагороджують, за залишення карають."
+          },
+          "sources": [
+            {
+              "ar": "المجموع",
+              "en": "Al-Majmūʿ",
+              "ru": "«Аль-Маджму»",
+              "es": "Al-Majmūʿ",
+              "uk": "«Аль-Маджму»"
+            },
+            {
+              "ar": "مغني المحتاج",
+              "en": "Mughnī al-Muḥtāj",
+              "ru": "«Мугни аль-Мухтадж»",
+              "es": "Mughnī al-Muḥtāj",
+              "uk": "«Мугні аль-Мухтадж»"
+            }
+          ]
+        },
+        "hanbali": {
+          "text": {
+            "ar": "مرادف للواجب في الأصل؛ ما طُلب فعله طلباً جازماً، ويأثم تاركه.",
+            "en": "In principle a synonym of wājib: what is decisively required, whose omitter sins.",
+            "ru": "В основе синоним ваджиба: то, что требуется решительно; оставляющий грешит.",
+            "es": "En principio sinónimo de wājib: lo exigido de forma tajante, cuyo omitente peca.",
+            "uk": "В основі синонім ваджіба: те, що вимагається рішуче; хто залишає — грішить."
+          },
+          "sources": [
+            {
+              "ar": "كشاف القناع",
+              "en": "Kashshāf al-Qināʿ",
+              "ru": "«Кашшаф аль-Кина»",
+              "es": "Kashshāf al-Qināʿ",
+              "uk": "«Кашшаф аль-Кіна»"
+            },
+            {
+              "ar": "شرح منتهى الإرادات",
+              "en": "Sharḥ Muntahā al-Irādāt",
+              "ru": "«Шарх Мунтаха аль-Ирадат»",
+              "es": "Sharḥ Muntahā al-Irādāt",
+              "uk": "«Шарх Мунтаха аль-Ірадат»"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "wajib",
+      "term": {
+        "ar": "وَاجِبٌ",
+        "en": "Wājib",
+        "ru": "Ваджиб",
+        "es": "Wājib",
+        "uk": "Ваджіб"
+      },
+      "briefDefinition": {
+        "ar": "ما طُلب فعله طلباً جازماً؛ وهو عند الحنفية درجة دون الفرض.",
+        "en": "What is decisively required; for the Ḥanafīs, a rank below farḍ.",
+        "ru": "То, что требуется решительно; у ханафитов — степень ниже фарда.",
+        "es": "Lo exigido de forma tajante; para los ḥanafíes, un rango inferior al farḍ.",
+        "uk": "Те, що вимагається рішуче; у ганафітів — ступінь нижче фарда."
+      },
+      "linguistic": {
+        "ar": "السقوط واللزوم والثبوت؛ من وَجَبَ الحائطُ إذا سقط، ووَجَبَتِ الشمسُ إذا غابت.",
+        "en": "Falling, binding and being established: from wajaba, said of a wall that falls and of the sun that sets.",
+        "ru": "Падение, обязательность и утверждение: от «ваджаба» — о стене, которая падает, и о заходящем солнце.",
+        "es": "Caer, obligar y establecerse: de wajaba, dicho del muro que cae y del sol que se pone.",
+        "uk": "Падіння, обов'язковість та утвердження: від «ваджаба» — про стіну, що падає, і про сонце, що заходить."
+      },
+      "legal": {
+        "ar": "ما طلب الشارع فعله طلباً جازماً، فيأثم تاركه ويُثاب فاعله.",
+        "en": "What the Lawgiver decisively requires: its omitter sins and its doer is rewarded.",
+        "ru": "То, что Законодатель решительно требует: оставляющий грешит, совершающий вознаграждается.",
+        "es": "Lo que el Legislador exige de forma tajante: su omitente peca y su ejecutor es recompensado.",
+        "uk": "Те, чого Законодавець рішуче вимагає: хто залишає — грішить, хто виконує — винагороджується."
+      },
+      "technical": {
+        "hanafi": {
+          "text": {
+            "ar": "درجة مستقلّة دون الفرض؛ ثبت بدليل ظنّي، يأثم تاركه ولا يكفر جاحده، وتُجبر العبادة بتركه سهواً بسجود السهو.",
+            "en": "A rank of its own below farḍ, established by a probable proof: its omitter sins but its denier does not disbelieve, and omitting it forgetfully is made good by the prostration of forgetfulness.",
+            "ru": "Самостоятельная степень ниже фарда, установленная предположительным доказательством: оставляющий грешит, но отрицающий не впадает в неверие, а оставление по забывчивости восполняется земным поклоном.",
+            "es": "Un rango propio por debajo del farḍ, establecido por prueba probable: su omitente peca pero quien lo niega no incurre en incredulidad, y omitirlo por olvido se subsana con la postración del olvido.",
+            "uk": "Самостійний ступінь нижче фарда, установлений імовірним доказом: хто залишає — грішить, але хто заперечує — не впадає в невір'я, а залишення через забудькуватість відшкодовується земним уклоном."
+          },
+          "sources": [
+            {
+              "ar": "رد المحتار",
+              "en": "Radd al-Muḥtār",
+              "ru": "«Радд аль-Мухтар»",
+              "es": "Radd al-Muḥtār",
+              "uk": "«Радд аль-Мухтар»"
+            },
+            {
+              "ar": "تبيين الحقائق",
+              "en": "Tabyīn al-Ḥaqāʾiq",
+              "ru": "«Табйин аль-Хакаик»",
+              "es": "Tabyīn al-Ḥaqāʾiq",
+              "uk": "«Табйін аль-Хакаїк»"
+            }
+          ]
+        },
+        "maliki": {
+          "text": {
+            "ar": "مرادف للفرض، لا فرق بينهما.",
+            "en": "A synonym of farḍ; there is no difference between them.",
+            "ru": "Синоним фарда; между ними нет разницы.",
+            "es": "Sinónimo de farḍ; no hay diferencia entre ambos.",
+            "uk": "Синонім фарда; між ними немає різниці."
+          },
+          "sources": [
+            {
+              "ar": "الشرح الكبير",
+              "en": "Al-Sharḥ al-Kabīr",
+              "ru": "«Аш-Шарх аль-Кабир»",
+              "es": "Al-Sharḥ al-Kabīr",
+              "uk": "«Аш-Шарх аль-Кабір»"
+            },
+            {
+              "ar": "حاشية الدسوقي",
+              "en": "Ḥāshiyat al-Dasūqī",
+              "ru": "«Хашият ад-Дасуки»",
+              "es": "Ḥāshiyat al-Dasūqī",
+              "uk": "«Хашіят ад-Дасукі»"
+            }
+          ]
+        },
+        "shafii": {
+          "text": {
+            "ar": "مرادف للفرض، لا فرق بينهما.",
+            "en": "A synonym of farḍ; there is no difference between them.",
+            "ru": "Синоним фарда; между ними нет разницы.",
+            "es": "Sinónimo de farḍ; no hay diferencia entre ambos.",
+            "uk": "Синонім фарда; між ними немає різниці."
+          },
+          "sources": [
+            {
+              "ar": "المجموع",
+              "en": "Al-Majmūʿ",
+              "ru": "«Аль-Маджму»",
+              "es": "Al-Majmūʿ",
+              "uk": "«Аль-Маджму»"
+            },
+            {
+              "ar": "مغني المحتاج",
+              "en": "Mughnī al-Muḥtāj",
+              "ru": "«Мугни аль-Мухтадж»",
+              "es": "Mughnī al-Muḥtāj",
+              "uk": "«Мугні аль-Мухтадж»"
+            }
+          ]
+        },
+        "hanbali": {
+          "text": {
+            "ar": "مرادف للفرض في الأصل، لكنهم فرّقوا في الفروع: فواجبات الصلاة والوضوء تسقط بالسهو ويجبرها السجود، بخلاف الأركان.",
+            "en": "In principle a synonym of farḍ, yet distinguished from it in particular cases: the wājibāt of the prayer and the ablution lapse through forgetfulness and are made good by the prostration, unlike the arkān.",
+            "ru": "В основе синоним фарда, однако они различают их в частных вопросах: ваджибы молитвы и омовения отпадают по забывчивости и восполняются земным поклоном, в отличие от рукнов.",
+            "es": "En principio sinónimo de farḍ, pero distinguido de él en casos concretos: los wājibāt de la oración y la ablución decaen por olvido y se subsanan con la postración, a diferencia de los arkān.",
+            "uk": "В основі синонім фарда, проте відрізнений від нього в окремих випадках: ваджіби молитви та омивання відпадають через забудькуватість і відшкодовуються земним уклоном, на відміну від рукнів."
+          },
+          "sources": [
+            {
+              "ar": "كشاف القناع",
+              "en": "Kashshāf al-Qināʿ",
+              "ru": "«Кашшаф аль-Кина»",
+              "es": "Kashshāf al-Qināʿ",
+              "uk": "«Кашшаф аль-Кіна»"
+            },
+            {
+              "ar": "شرح منتهى الإرادات",
+              "en": "Sharḥ Muntahā al-Irādāt",
+              "ru": "«Шарх Мунтаха аль-Ирадат»",
+              "es": "Sharḥ Muntahā al-Irādāt",
+              "uk": "«Шарх Мунтаха аль-Ірадат»"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "sunnah-grade",
+      "term": {
+        "ar": "سُنَّةٌ",
+        "en": "sunnah",
+        "ru": "Сунна",
+        "es": "sunnah",
+        "uk": "Сунна"
+      },
+      "briefDefinition": {
+        "ar": "ما واظب عليه النبي ﷺ من غير افتراض، فيُثاب فاعله ولا يُعاقب تاركه.",
+        "en": "What the Prophet ﷺ kept to without its being obligatory: its doer is rewarded and its omitter is not punished.",
+        "ru": "То, чего Пророк ﷺ придерживался без вменения в обязанность: совершающий вознаграждается, оставляющий не наказывается.",
+        "es": "Aquello a lo que el Profeta ﷺ se atuvo sin ser obligatorio: quien lo hace es recompensado y quien lo omite no es castigado.",
+        "uk": "Те, чого Пророк ﷺ дотримувався без обов'язковості: хто виконує — винагороджується, хто залишає — не карається."
+      },
+      "linguistic": {
+        "ar": "الطريقة والسيرة المتّبعة، حسنةً كانت أو سيّئة؛ ومنه «سَنَّ سُنّة» أي جرى عليها.",
+        "en": "A way or course followed, whether good or bad; hence sanna sunnah, to set a course and follow it.",
+        "ru": "Путь и обыкновение, которому следуют, доброе оно или дурное; отсюда «санна сунна» — установить путь и держаться его.",
+        "es": "Un camino o proceder seguido, sea bueno o malo; de ahí sanna sunnah, establecer un curso y seguirlo.",
+        "uk": "Шлях і звичай, якого дотримуються, добрий він чи поганий; звідси «санна сунна» — встановити шлях і триматися його."
+      },
+      "legal": {
+        "ar": "ما واظب عليه النبي ﷺ من غير افتراض، فيُثاب فاعله ولا يُعاقب تاركه.",
+        "en": "What the Prophet ﷺ kept to without its being obligatory: its doer is rewarded and its omitter is not punished.",
+        "ru": "То, чего Пророк ﷺ придерживался без вменения в обязанность: совершающий вознаграждается, оставляющий не наказывается.",
+        "es": "Aquello a lo que el Profeta ﷺ se atuvo sin ser obligatorio: quien lo hace es recompensado y quien lo omite no es castigado.",
+        "uk": "Те, чого Пророк ﷺ дотримувався без обов'язковості: хто виконує — винагороджується, хто залишає — не карається."
+      },
+      "technical": {
+        "hanafi": {
+          "text": {
+            "ar": "ما واظب عليه النبي ﷺ مع تركه أحياناً لبيان الجواز؛ والمؤكّدة قريبة من الواجب، تاركها بلا عذر مسيء يستحقّ اللوم لا العقاب.",
+            "en": "What the Prophet ﷺ kept to while omitting it at times to show it was permitted; the emphasised sunnah stands close to the wājib, and one who omits it without excuse does wrong and deserves blame, not punishment.",
+            "ru": "То, чего Пророк ﷺ придерживался, иногда оставляя, дабы показать дозволенность; подтверждённая сунна близка к ваджибу, и оставляющий её без причины поступает дурно и заслуживает порицания, но не наказания.",
+            "es": "Aquello a lo que el Profeta ﷺ se atuvo, omitiéndolo a veces para mostrar su licitud; la sunnah enfatizada se acerca al wājib, y quien la omite sin excusa obra mal y merece reproche, no castigo.",
+            "uk": "Те, чого Пророк ﷺ дотримувався, іноді залишаючи, аби показати дозволеність; підтверджена сунна близька до ваджіба, і хто залишає її без причини — чинить погано й заслуговує на осуд, але не покарання."
+          },
+          "sources": [
+            {
+              "ar": "رد المحتار",
+              "en": "Radd al-Muḥtār",
+              "ru": "«Радд аль-Мухтар»",
+              "es": "Radd al-Muḥtār",
+              "uk": "«Радд аль-Мухтар»"
+            },
+            {
+              "ar": "تبيين الحقائق",
+              "en": "Tabyīn al-Ḥaqāʾiq",
+              "ru": "«Табйин аль-Хакаик»",
+              "es": "Tabyīn al-Ḥaqāʾiq",
+              "uk": "«Табйін аль-Хакаїк»"
+            }
+          ]
+        },
+        "maliki": {
+          "text": {
+            "ar": "ما أظهره النبي ﷺ وواظب عليه؛ فوق المندوب ودون الواجب، وتُسمّى السنّة المؤكّدة.",
+            "en": "What the Prophet ﷺ made manifest and kept to: above the mandūb and below the wājib, and it is called the emphasised sunnah.",
+            "ru": "То, что Пророк ﷺ явил и чего придерживался: выше мандуба и ниже ваджиба, и называется подтверждённой сунной.",
+            "es": "Lo que el Profeta ﷺ manifestó y mantuvo: por encima del mandūb y por debajo del wājib, y se llama sunnah enfatizada.",
+            "uk": "Те, що Пророк ﷺ виявив і чого дотримувався: вище мандуба й нижче ваджіба, і зветься підтвердженою сунною."
+          },
+          "sources": [
+            {
+              "ar": "الشرح الكبير",
+              "en": "Al-Sharḥ al-Kabīr",
+              "ru": "«Аш-Шарх аль-Кабир»",
+              "es": "Al-Sharḥ al-Kabīr",
+              "uk": "«Аш-Шарх аль-Кабір»"
+            },
+            {
+              "ar": "حاشية الدسوقي",
+              "en": "Ḥāshiyat al-Dasūqī",
+              "ru": "«Хашият ад-Дасуки»",
+              "es": "Ḥāshiyat al-Dasūqī",
+              "uk": "«Хашіят ад-Дасукі»"
+            }
+          ]
+        },
+        "shafii": {
+          "text": {
+            "ar": "مرادف للمندوب والمستحبّ والتطوّع؛ يُثاب فاعله ولا يُعاقب تاركه، ويتفاوت بالتأكيد وعدمه.",
+            "en": "A synonym of mandūb, mustaḥabb and taṭawwuʿ: its doer is rewarded and its omitter is not punished, and it varies in how emphasised it is.",
+            "ru": "Синоним мандуба, мустахабба и татаввуа: совершающий вознаграждается, оставляющий не наказывается, и степень подтверждённости различна.",
+            "es": "Sinónimo de mandūb, mustaḥabb y taṭawwuʿ: quien lo hace es recompensado y quien lo omite no es castigado, y varía en su grado de énfasis.",
+            "uk": "Синонім мандуба, мустахабба й татаввуа: хто виконує — винагороджується, хто залишає — не карається, і ступінь підтвердженості різний."
+          },
+          "sources": [
+            {
+              "ar": "المجموع",
+              "en": "Al-Majmūʿ",
+              "ru": "«Аль-Маджму»",
+              "es": "Al-Majmūʿ",
+              "uk": "«Аль-Маджму»"
+            },
+            {
+              "ar": "مغني المحتاج",
+              "en": "Mughnī al-Muḥtāj",
+              "ru": "«Мугни аль-Мухтадж»",
+              "es": "Mughnī al-Muḥtāj",
+              "uk": "«Мугні аль-Мухтадж»"
+            }
+          ]
+        },
+        "hanbali": {
+          "text": {
+            "ar": "مرادف للمندوب والمستحبّ؛ يُثاب فاعله ولا يأثم تاركه، ويتفاوت بالتأكيد.",
+            "en": "A synonym of mandūb and mustaḥabb: its doer is rewarded and its omitter does not sin, and it varies in emphasis.",
+            "ru": "Синоним мандуба и мустахабба: совершающий вознаграждается, оставляющий не грешит, и степень подтверждённости различна.",
+            "es": "Sinónimo de mandūb y mustaḥabb: quien lo hace es recompensado y quien lo omite no peca, y varía en énfasis.",
+            "uk": "Синонім мандуба й мустахабба: хто виконує — винагороджується, хто залишає — не грішить, і ступінь підтвердженості різний."
+          },
+          "sources": [
+            {
+              "ar": "كشاف القناع",
+              "en": "Kashshāf al-Qināʿ",
+              "ru": "«Кашшаф аль-Кина»",
+              "es": "Kashshāf al-Qināʿ",
+              "uk": "«Кашшаф аль-Кіна»"
+            },
+            {
+              "ar": "شرح منتهى الإرادات",
+              "en": "Sharḥ Muntahā al-Irādāt",
+              "ru": "«Шарх Мунтаха аль-Ирадат»",
+              "es": "Sharḥ Muntahā al-Irādāt",
+              "uk": "«Шарх Мунтаха аль-Ірадат»"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "mandub",
+      "term": {
+        "ar": "مَنْدُوبٌ",
+        "en": "Mandūb",
+        "ru": "Мандуб",
+        "es": "Mandūb",
+        "uk": "Мандуб"
+      },
+      "briefDefinition": {
+        "ar": "ما طلب الشارع فعله طلباً غير جازم، فيُثاب فاعله ولا يأثم تاركه.",
+        "en": "What the Lawgiver requires without insistence: its doer is rewarded and its omitter does not sin.",
+        "ru": "То, что Законодатель требует без настойчивости: совершающий вознаграждается, оставляющий не грешит.",
+        "es": "Lo que el Legislador pide sin insistencia: quien lo hace es recompensado y quien lo omite no peca.",
+        "uk": "Те, чого Законодавець вимагає без наполягання: хто виконує — винагороджується, хто залишає — не грішить."
+      },
+      "linguistic": {
+        "ar": "المدعوّ إليه؛ من نَدَبَه للأمر إذا دعاه إليه.",
+        "en": "That which one is called to: from nadabahu, to summon someone to a matter.",
+        "ru": "То, к чему призывают: от «надабаху» — призвать кого-либо к делу.",
+        "es": "Aquello a lo que se llama: de nadabahu, convocar a alguien a un asunto.",
+        "uk": "Те, до чого закликають: від «надабаху» — закликати когось до справи."
+      },
+      "legal": {
+        "ar": "ما طلب الشارع فعله طلباً غير جازم، فيُثاب فاعله ولا يأثم تاركه.",
+        "en": "What the Lawgiver requires without insistence: its doer is rewarded and its omitter does not sin.",
+        "ru": "То, что Законодатель требует без настойчивости: совершающий вознаграждается, оставляющий не грешит.",
+        "es": "Lo que el Legislador pide sin insistencia: quien lo hace es recompensado y quien lo omite no peca.",
+        "uk": "Те, чого Законодавець вимагає без наполягання: хто виконує — винагороджується, хто залишає — не грішить."
+      },
+      "technical": {
+        "hanafi": {
+          "text": {
+            "ar": "دون السنّة؛ ما فعله النبي ﷺ مرّة أو مرّتين ولم يواظب عليه، ويُسمّى النفل والأدب.",
+            "en": "Below the sunnah: what the Prophet ﷺ did once or twice without keeping to it, also called nafl and adab.",
+            "ru": "Ниже сунны: то, что Пророк ﷺ совершил раз или два, не придерживаясь постоянно; называется также нафль и адаб.",
+            "es": "Por debajo de la sunnah: lo que el Profeta ﷺ hizo una o dos veces sin mantenerlo, llamado también nafl y adab.",
+            "uk": "Нижче сунни: те, що Пророк ﷺ зробив раз чи двічі, не дотримуючись постійно; зветься також нафль і адаб."
+          },
+          "sources": [
+            {
+              "ar": "رد المحتار",
+              "en": "Radd al-Muḥtār",
+              "ru": "«Радд аль-Мухтар»",
+              "es": "Radd al-Muḥtār",
+              "uk": "«Радд аль-Мухтар»"
+            },
+            {
+              "ar": "تبيين الحقائق",
+              "en": "Tabyīn al-Ḥaqāʾiq",
+              "ru": "«Табйин аль-Хакаик»",
+              "es": "Tabyīn al-Ḥaqāʾiq",
+              "uk": "«Табйін аль-Хакаїк»"
+            }
+          ]
+        },
+        "maliki": {
+          "text": {
+            "ar": "مرادف للمستحبّ والنافلة؛ دون السنّة في التأكيد.",
+            "en": "A synonym of mustaḥabb and nāfilah: below the sunnah in emphasis.",
+            "ru": "Синоним мустахабба и нафили: ниже сунны по подтверждённости.",
+            "es": "Sinónimo de mustaḥabb y nāfilah: por debajo de la sunnah en énfasis.",
+            "uk": "Синонім мустахабба й нафілі: нижче сунни за підтвердженістю."
+          },
+          "sources": [
+            {
+              "ar": "الشرح الكبير",
+              "en": "Al-Sharḥ al-Kabīr",
+              "ru": "«Аш-Шарх аль-Кабир»",
+              "es": "Al-Sharḥ al-Kabīr",
+              "uk": "«Аш-Шарх аль-Кабір»"
+            },
+            {
+              "ar": "حاشية الدسوقي",
+              "en": "Ḥāshiyat al-Dasūqī",
+              "ru": "«Хашият ад-Дасуки»",
+              "es": "Ḥāshiyat al-Dasūqī",
+              "uk": "«Хашіят ад-Дасукі»"
+            }
+          ]
+        },
+        "shafii": {
+          "text": {
+            "ar": "مرادف للسنّة والمستحبّ والتطوّع، لا فرق بينها.",
+            "en": "A synonym of sunnah, mustaḥabb and taṭawwuʿ; there is no difference between them.",
+            "ru": "Синоним сунны, мустахабба и татаввуа; между ними нет разницы.",
+            "es": "Sinónimo de sunnah, mustaḥabb y taṭawwuʿ; no hay diferencia entre ellos.",
+            "uk": "Синонім сунни, мустахабба й татаввуа; між ними немає різниці."
+          },
+          "sources": [
+            {
+              "ar": "المجموع",
+              "en": "Al-Majmūʿ",
+              "ru": "«Аль-Маджму»",
+              "es": "Al-Majmūʿ",
+              "uk": "«Аль-Маджму»"
+            },
+            {
+              "ar": "مغني المحتاج",
+              "en": "Mughnī al-Muḥtāj",
+              "ru": "«Мугни аль-Мухтадж»",
+              "es": "Mughnī al-Muḥtāj",
+              "uk": "«Мугні аль-Мухтадж»"
+            }
+          ]
+        },
+        "hanbali": {
+          "text": {
+            "ar": "مرادف للسنّة والمستحبّ والتطوّع.",
+            "en": "A synonym of sunnah, mustaḥabb and taṭawwuʿ.",
+            "ru": "Синоним сунны, мустахабба и татаввуа.",
+            "es": "Sinónimo de sunnah, mustaḥabb y taṭawwuʿ.",
+            "uk": "Синонім сунни, мустахабба й татаввуа."
+          },
+          "sources": [
+            {
+              "ar": "كشاف القناع",
+              "en": "Kashshāf al-Qināʿ",
+              "ru": "«Кашшаф аль-Кина»",
+              "es": "Kashshāf al-Qināʿ",
+              "uk": "«Кашшаф аль-Кіна»"
+            },
+            {
+              "ar": "شرح منتهى الإرادات",
+              "en": "Sharḥ Muntahā al-Irādāt",
+              "ru": "«Шарх Мунтаха аль-Ирадат»",
+              "es": "Sharḥ Muntahā al-Irādāt",
+              "uk": "«Шарх Мунтаха аль-Ірадат»"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "makruh",
+      "term": {
+        "ar": "مَكْرُوهٌ",
+        "en": "Makrūh",
+        "ru": "Макрух",
+        "es": "Makrūh",
+        "uk": "Макрух"
+      },
+      "briefDefinition": {
+        "ar": "ما طلب الشارع تركه طلباً غير جازم، فيُثاب تاركه امتثالاً ولا يأثم فاعله.",
+        "en": "What the Lawgiver asks to be left without insistence: one who leaves it in obedience is rewarded, and one who does it does not sin.",
+        "ru": "То, оставление чего Законодатель требует без настойчивости: оставляющий из повиновения вознаграждается, а совершающий не грешит.",
+        "es": "Lo que el Legislador pide dejar sin insistencia: quien lo deja por obediencia es recompensado y quien lo hace no peca.",
+        "uk": "Те, залишення чого Законодавець вимагає без наполягання: хто залишає з покори — винагороджується, а хто робить — не грішить."
+      },
+      "linguistic": {
+        "ar": "المبغَض المستثقَل؛ ضدّ المحبوب، من الكراهة وهي ضدّ الرضا.",
+        "en": "The disliked and burdensome: the opposite of the beloved, from karāhah, the opposite of contentment.",
+        "ru": "Нелюбимое и тягостное: противоположность любимому, от «караха» — противоположности довольства.",
+        "es": "Lo aborrecido y pesado: lo contrario de lo amado, de karāhah, opuesto a la complacencia.",
+        "uk": "Нелюбе й обтяжливе: протилежність любому, від «караха» — протилежності вдоволення."
+      },
+      "legal": {
+        "ar": "ما طلب الشارع تركه طلباً غير جازم، فيُثاب تاركه امتثالاً ولا يأثم فاعله.",
+        "en": "What the Lawgiver asks to be left without insistence: one who leaves it in obedience is rewarded, and one who does it does not sin.",
+        "ru": "То, оставление чего Законодатель требует без настойчивости: оставляющий из повиновения вознаграждается, а совершающий не грешит.",
+        "es": "Lo que el Legislador pide dejar sin insistencia: quien lo deja por obediencia es recompensado y quien lo hace no peca.",
+        "uk": "Те, залишення чого Законодавець вимагає без наполягання: хто залишає з покори — винагороджується, а хто робить — не грішить."
+      },
+      "technical": {
+        "hanafi": {
+          "text": {
+            "ar": "قسمان: مكروه تحريماً — إلى الحرام أقرب، ثبت طلب تركه بدليل ظنّي، يأثم فاعله؛ ومكروه تنزيهاً — إلى الحلّ أقرب، لا يأثم فاعله.",
+            "en": "Two kinds: prohibitively disliked — nearer to the forbidden, its avoidance established by a probable proof, and its doer sins; and mildly disliked — nearer to the permitted, and its doer does not sin.",
+            "ru": "Два вида: макрух тахриман — ближе к запретному, оставление его установлено предположительным доказательством, и совершающий грешит; и макрух танзихан — ближе к дозволенному, и совершающий не грешит.",
+            "es": "Dos clases: reprobable con carácter prohibitivo — más cerca de lo prohibido, su abandono establecido por prueba probable, y quien lo hace peca; y reprobable leve — más cerca de lo lícito, y quien lo hace no peca.",
+            "uk": "Два види: макрух тахріман — ближче до забороненого, залишення його встановлене ймовірним доказом, і хто робить — грішить; і макрух танзіган — ближче до дозволеного, і хто робить — не грішить."
+          },
+          "sources": [
+            {
+              "ar": "رد المحتار",
+              "en": "Radd al-Muḥtār",
+              "ru": "«Радд аль-Мухтар»",
+              "es": "Radd al-Muḥtār",
+              "uk": "«Радд аль-Мухтар»"
+            },
+            {
+              "ar": "تبيين الحقائق",
+              "en": "Tabyīn al-Ḥaqāʾiq",
+              "ru": "«Табйин аль-Хакаик»",
+              "es": "Tabyīn al-Ḥaqāʾiq",
+              "uk": "«Табйін аль-Хакаїк»"
+            }
+          ]
+        },
+        "maliki": {
+          "text": {
+            "ar": "درجة واحدة: ما طُلب تركه طلباً غير جازم، لا يأثم فاعله ويُثاب تاركه امتثالاً.",
+            "en": "A single rank: what is asked to be left without insistence; its doer does not sin and one who leaves it in obedience is rewarded.",
+            "ru": "Одна степень: то, оставление чего требуется без настойчивости; совершающий не грешит, а оставляющий из повиновения вознаграждается.",
+            "es": "Un único rango: lo que se pide dejar sin insistencia; quien lo hace no peca y quien lo deja por obediencia es recompensado.",
+            "uk": "Один ступінь: те, залишення чого вимагається без наполягання; хто робить — не грішить, а хто залишає з покори — винагороджується."
+          },
+          "sources": [
+            {
+              "ar": "الشرح الكبير",
+              "en": "Al-Sharḥ al-Kabīr",
+              "ru": "«Аш-Шарх аль-Кабир»",
+              "es": "Al-Sharḥ al-Kabīr",
+              "uk": "«Аш-Шарх аль-Кабір»"
+            },
+            {
+              "ar": "حاشية الدسوقي",
+              "en": "Ḥāshiyat al-Dasūqī",
+              "ru": "«Хашият ад-Дасуки»",
+              "es": "Ḥāshiyat al-Dasūqī",
+              "uk": "«Хашіят ад-Дасукі»"
+            }
+          ]
+        },
+        "shafii": {
+          "text": {
+            "ar": "درجة واحدة: ما يُثاب على تركه ولا يُعاقب على فعله.",
+            "en": "A single rank: one is rewarded for leaving it and not punished for doing it.",
+            "ru": "Одна степень: за оставление вознаграждают, за совершение не наказывают.",
+            "es": "Un único rango: se recompensa por dejarlo y no se castiga por hacerlo.",
+            "uk": "Один ступінь: за залишення винагороджують, за виконання не карають."
+          },
+          "sources": [
+            {
+              "ar": "المجموع",
+              "en": "Al-Majmūʿ",
+              "ru": "«Аль-Маджму»",
+              "es": "Al-Majmūʿ",
+              "uk": "«Аль-Маджму»"
+            },
+            {
+              "ar": "مغني المحتاج",
+              "en": "Mughnī al-Muḥtāj",
+              "ru": "«Мугни аль-Мухтадж»",
+              "es": "Mughnī al-Muḥtāj",
+              "uk": "«Мугні аль-Мухтадж»"
+            }
+          ]
+        },
+        "hanbali": {
+          "text": {
+            "ar": "درجة واحدة: ما نُهي عنه نهياً غير جازم، يُثاب تاركه ولا يأثم فاعله.",
+            "en": "A single rank: what is forbidden without insistence; one who leaves it is rewarded and one who does it does not sin.",
+            "ru": "Одна степень: то, что запрещено без настойчивости; оставляющий вознаграждается, совершающий не грешит.",
+            "es": "Un único rango: lo prohibido sin insistencia; quien lo deja es recompensado y quien lo hace no peca.",
+            "uk": "Один ступінь: те, що заборонено без наполягання; хто залишає — винагороджується, хто робить — не грішить."
+          },
+          "sources": [
+            {
+              "ar": "كشاف القناع",
+              "en": "Kashshāf al-Qināʿ",
+              "ru": "«Кашшаф аль-Кина»",
+              "es": "Kashshāf al-Qināʿ",
+              "uk": "«Кашшаф аль-Кіна»"
+            },
+            {
+              "ar": "شرح منتهى الإرادات",
+              "en": "Sharḥ Muntahā al-Irādāt",
+              "ru": "«Шарх Мунтаха аль-Ирадат»",
+              "es": "Sharḥ Muntahā al-Irādāt",
+              "uk": "«Шарх Мунтаха аль-Ірадат»"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "haram",
+      "term": {
+        "ar": "حَرَامٌ",
+        "en": "Ḥarām",
+        "ru": "Харам",
+        "es": "Ḥarām",
+        "uk": "Харам"
+      },
+      "briefDefinition": {
+        "ar": "ما طلب الشارع تركه طلباً جازماً، فيأثم فاعله ويُثاب تاركه امتثالاً.",
+        "en": "What the Lawgiver decisively forbids: its doer sins and one who leaves it in obedience is rewarded.",
+        "ru": "То, оставление чего Законодатель требует решительно: совершающий грешит, а оставляющий из повиновения вознаграждается.",
+        "es": "Lo que el Legislador prohíbe de forma tajante: quien lo hace peca y quien lo deja por obediencia es recompensado.",
+        "uk": "Те, залишення чого Законодавець вимагає рішуче: хто робить — грішить, а хто залишає з покори — винагороджується."
+      },
+      "linguistic": {
+        "ar": "الممنوع؛ من الحَرَم لامتناع انتهاكه، ومنه الإحرام لامتناع المحرم من المحظورات.",
+        "en": "The forbidden: from ḥaram, the sanctuary that may not be violated, and from it iḥrām, the pilgrim's abstention from what is barred.",
+        "ru": "Запретное: от «харам» — заповедной территории, которую нельзя нарушать, и отсюда ихрам — воздержание паломника от запретного.",
+        "es": "Lo vedado: de ḥaram, el recinto sagrado que no puede violarse, y de ahí iḥrām, la abstención del peregrino de lo vedado.",
+        "uk": "Заборонене: від «харам» — заповідної території, яку не можна порушувати, і звідси іхрам — утримання паломника від забороненого."
+      },
+      "legal": {
+        "ar": "ما طلب الشارع تركه طلباً جازماً، فيأثم فاعله ويُثاب تاركه امتثالاً.",
+        "en": "What the Lawgiver decisively forbids: its doer sins and one who leaves it in obedience is rewarded.",
+        "ru": "То, оставление чего Законодатель требует решительно: совершающий грешит, а оставляющий из повиновения вознаграждается.",
+        "es": "Lo que el Legislador prohíbe de forma tajante: quien lo hace peca y quien lo deja por obediencia es recompensado.",
+        "uk": "Те, залишення чого Законодавець вимагає рішуче: хто робить — грішить, а хто залишає з покори — винагороджується."
+      },
+      "technical": {
+        "hanafi": {
+          "text": {
+            "ar": "ما ثبت طلب تركه بدليل قطعيّ؛ يكفر جاحده، ويأثم فاعله — ودونه المكروه تحريماً.",
+            "en": "Whose avoidance is established by a decisive proof: its denier disbelieves and its doer sins — and below it stands the prohibitively disliked.",
+            "ru": "То, оставление чего установлено категорическим доказательством: отрицающий впадает в неверие, совершающий грешит — а ниже него стоит макрух тахриман.",
+            "es": "Cuyo abandono está establecido por prueba categórica: quien lo niega incurre en incredulidad y quien lo hace peca — y por debajo queda lo reprobable con carácter prohibitivo.",
+            "uk": "Те, залишення чого встановлене категоричним доказом: хто заперечує — впадає в невір'я, хто робить — грішить, а нижче стоїть макрух тахріман."
+          },
+          "sources": [
+            {
+              "ar": "رد المحتار",
+              "en": "Radd al-Muḥtār",
+              "ru": "«Радд аль-Мухтар»",
+              "es": "Radd al-Muḥtār",
+              "uk": "«Радд аль-Мухтар»"
+            },
+            {
+              "ar": "تبيين الحقائق",
+              "en": "Tabyīn al-Ḥaqāʾiq",
+              "ru": "«Табйин аль-Хакаик»",
+              "es": "Tabyīn al-Ḥaqāʾiq",
+              "uk": "«Табйін аль-Хакаїк»"
+            }
+          ]
+        },
+        "maliki": {
+          "text": {
+            "ar": "ما طُلب تركه طلباً جازماً؛ يأثم فاعله ويُثاب تاركه.",
+            "en": "What is decisively to be left: its doer sins and its leaver is rewarded.",
+            "ru": "То, что решительно требуется оставить: совершающий грешит, оставляющий вознаграждается.",
+            "es": "Lo que debe dejarse de forma tajante: quien lo hace peca y quien lo deja es recompensado.",
+            "uk": "Те, що рішуче належить залишити: хто робить — грішить, хто залишає — винагороджується."
+          },
+          "sources": [
+            {
+              "ar": "الشرح الكبير",
+              "en": "Al-Sharḥ al-Kabīr",
+              "ru": "«Аш-Шарх аль-Кабир»",
+              "es": "Al-Sharḥ al-Kabīr",
+              "uk": "«Аш-Шарх аль-Кабір»"
+            },
+            {
+              "ar": "حاشية الدسوقي",
+              "en": "Ḥāshiyat al-Dasūqī",
+              "ru": "«Хашият ад-Дасуки»",
+              "es": "Ḥāshiyat al-Dasūqī",
+              "uk": "«Хашіят ад-Дасукі»"
+            }
+          ]
+        },
+        "shafii": {
+          "text": {
+            "ar": "ما طُلب تركه طلباً جازماً؛ يُعاقب فاعله ويُثاب تاركه.",
+            "en": "What is decisively to be left: its doer is punished and its leaver is rewarded.",
+            "ru": "То, что решительно требуется оставить: совершающий наказывается, оставляющий вознаграждается.",
+            "es": "Lo que debe dejarse de forma tajante: quien lo hace es castigado y quien lo deja es recompensado.",
+            "uk": "Те, що рішуче належить залишити: хто робить — карається, хто залишає — винагороджується."
+          },
+          "sources": [
+            {
+              "ar": "المجموع",
+              "en": "Al-Majmūʿ",
+              "ru": "«Аль-Маджму»",
+              "es": "Al-Majmūʿ",
+              "uk": "«Аль-Маджму»"
+            },
+            {
+              "ar": "مغني المحتاج",
+              "en": "Mughnī al-Muḥtāj",
+              "ru": "«Мугни аль-Мухтадж»",
+              "es": "Mughnī al-Muḥtāj",
+              "uk": "«Мугні аль-Мухтадж»"
+            }
+          ]
+        },
+        "hanbali": {
+          "text": {
+            "ar": "ما طُلب تركه طلباً جازماً؛ يأثم فاعله ويُثاب تاركه امتثالاً.",
+            "en": "What is decisively to be left: its doer sins and one who leaves it in obedience is rewarded.",
+            "ru": "То, что решительно требуется оставить: совершающий грешит, а оставляющий из повиновения вознаграждается.",
+            "es": "Lo que debe dejarse de forma tajante: quien lo hace peca y quien lo deja por obediencia es recompensado.",
+            "uk": "Те, що рішуче належить залишити: хто робить — грішить, а хто залишає з покори — винагороджується."
+          },
+          "sources": [
+            {
+              "ar": "كشاف القناع",
+              "en": "Kashshāf al-Qināʿ",
+              "ru": "«Кашшаф аль-Кина»",
+              "es": "Kashshāf al-Qināʿ",
+              "uk": "«Кашшаф аль-Кіна»"
+            },
+            {
+              "ar": "شرح منتهى الإرادات",
+              "en": "Sharḥ Muntahā al-Irādāt",
+              "ru": "«Шарх Мунтаха аль-Ирадат»",
+              "es": "Sharḥ Muntahā al-Irādāt",
+              "uk": "«Шарх Мунтаха аль-Ірадат»"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "mubah",
+      "term": {
+        "ar": "مُبَاحٌ",
+        "en": "Mubāḥ",
+        "ru": "Мубах",
+        "es": "Mubāḥ",
+        "uk": "Мубах"
+      },
+      "briefDefinition": {
+        "ar": "ما خيّر الشارع المكلَّف بين فعله وتركه، فلا ثواب فيه ولا عقاب لذاته.",
+        "en": "What the Lawgiver leaves to the person's choice: in itself it carries neither reward nor punishment.",
+        "ru": "То, в чём Законодатель предоставил выбор: само по себе оно не влечёт ни награды, ни наказания.",
+        "es": "Aquello en lo que el Legislador deja la elección: en sí mismo no acarrea recompensa ni castigo.",
+        "uk": "Те, у чому Законодавець надав вибір: саме по собі воно не тягне ні нагороди, ні покарання."
+      },
+      "linguistic": {
+        "ar": "المعلَن المأذون فيه؛ من باح بالشيء إذا أظهره، وأباحه إذا أذن فيه.",
+        "en": "The declared and permitted: from bāḥa, to make a thing known, and abāḥa, to allow it.",
+        "ru": "Объявленное и дозволенное: от «баха» — обнаружить нечто, и «абаха» — разрешить.",
+        "es": "Lo declarado y permitido: de bāḥa, dar a conocer algo, y abāḥa, autorizarlo.",
+        "uk": "Оголошене й дозволене: від «баха» — виявити щось, і «абаха» — дозволити."
+      },
+      "legal": {
+        "ar": "ما خيّر الشارع المكلَّف بين فعله وتركه، فلا ثواب فيه ولا عقاب لذاته.",
+        "en": "What the Lawgiver leaves to the person's choice: in itself it carries neither reward nor punishment.",
+        "ru": "То, в чём Законодатель предоставил выбор: само по себе оно не влечёт ни награды, ни наказания.",
+        "es": "Aquello en lo que el Legislador deja la elección: en sí mismo no acarrea recompensa ni castigo.",
+        "uk": "Те, у чому Законодавець надав вибір: саме по собі воно не тягне ні нагороди, ні покарання."
+      },
+      "technical": {
+        "hanafi": {
+          "text": {
+            "ar": "ما خُيّر المكلَّف بين فعله وتركه، لا ثواب فيه ولا عقاب، ويُسمّى الحلال والجائز.",
+            "en": "What one is free to do or leave, carrying neither reward nor punishment; also called ḥalāl and jāʾiz.",
+            "ru": "То, что человек волен совершить или оставить, без награды и наказания; называется также халяль и джаиз.",
+            "es": "Lo que uno es libre de hacer o dejar, sin recompensa ni castigo; llamado también ḥalāl y jāʾiz.",
+            "uk": "Те, що людина вільна зробити чи залишити, без нагороди й покарання; зветься також халяль і джаїз."
+          },
+          "sources": [
+            {
+              "ar": "رد المحتار",
+              "en": "Radd al-Muḥtār",
+              "ru": "«Радд аль-Мухтар»",
+              "es": "Radd al-Muḥtār",
+              "uk": "«Радд аль-Мухтар»"
+            },
+            {
+              "ar": "تبيين الحقائق",
+              "en": "Tabyīn al-Ḥaqāʾiq",
+              "ru": "«Табйин аль-Хакаик»",
+              "es": "Tabyīn al-Ḥaqāʾiq",
+              "uk": "«Табйін аль-Хакаїк»"
+            }
+          ]
+        },
+        "maliki": {
+          "text": {
+            "ar": "ما استوى طرفاه شرعاً، لا يُثاب على فعله ولا يأثم بتركه.",
+            "en": "Whose two sides are equal in the Law: no reward for doing it and no sin in leaving it.",
+            "ru": "То, обе стороны чего равны в шариате: ни награды за совершение, ни греха за оставление.",
+            "es": "Cuyos dos lados son iguales ante la Ley: ni recompensa por hacerlo ni pecado por dejarlo.",
+            "uk": "Те, обидві сторони чого рівні в шаріаті: ні нагороди за виконання, ні гріха за залишення."
+          },
+          "sources": [
+            {
+              "ar": "الشرح الكبير",
+              "en": "Al-Sharḥ al-Kabīr",
+              "ru": "«Аш-Шарх аль-Кабир»",
+              "es": "Al-Sharḥ al-Kabīr",
+              "uk": "«Аш-Шарх аль-Кабір»"
+            },
+            {
+              "ar": "حاشية الدسوقي",
+              "en": "Ḥāshiyat al-Dasūqī",
+              "ru": "«Хашият ад-Дасуки»",
+              "es": "Ḥāshiyat al-Dasūqī",
+              "uk": "«Хашіят ад-Дасукі»"
+            }
+          ]
+        },
+        "shafii": {
+          "text": {
+            "ar": "ما لا يتعلّق به مدح ولا ذمّ لذاته، وقد يُثاب عليه بالنيّة.",
+            "en": "That which in itself draws neither praise nor blame, though one may be rewarded for it through intention.",
+            "ru": "То, что само по себе не влечёт ни похвалы, ни порицания, хотя за него можно быть вознаграждённым по намерению.",
+            "es": "Aquello que en sí no atrae elogio ni reproche, aunque puede recompensarse por la intención.",
+            "uk": "Те, що саме по собі не викликає ні похвали, ні осуду, хоча за нього можна бути винагородженим за наміром."
+          },
+          "sources": [
+            {
+              "ar": "المجموع",
+              "en": "Al-Majmūʿ",
+              "ru": "«Аль-Маджму»",
+              "es": "Al-Majmūʿ",
+              "uk": "«Аль-Маджму»"
+            },
+            {
+              "ar": "مغني المحتاج",
+              "en": "Mughnī al-Muḥtāj",
+              "ru": "«Мугни аль-Мухтадж»",
+              "es": "Mughnī al-Muḥtāj",
+              "uk": "«Мугні аль-Мухтадж»"
+            }
+          ]
+        },
+        "hanbali": {
+          "text": {
+            "ar": "ما لا يُمدح فاعله ولا يُذمّ، وهو الجائز والحلال.",
+            "en": "Whose doer is neither praised nor blamed; it is the permitted and the lawful.",
+            "ru": "Тот, кто это совершает, не хвалим и не порицаем; это дозволенное и разрешённое.",
+            "es": "Cuyo ejecutor no es alabado ni censurado; es lo permitido y lo lícito.",
+            "uk": "Той, хто це робить, не хвалиться й не гудиться; це дозволене й законне."
+          },
+          "sources": [
+            {
+              "ar": "كشاف القناع",
+              "en": "Kashshāf al-Qināʿ",
+              "ru": "«Кашшаф аль-Кина»",
+              "es": "Kashshāf al-Qināʿ",
+              "uk": "«Кашшаф аль-Кіна»"
+            },
+            {
+              "ar": "شرح منتهى الإرادات",
+              "en": "Sharḥ Muntahā al-Irādāt",
+              "ru": "«Шарх Мунтаха аль-Ирадат»",
+              "es": "Sharḥ Muntahā al-Irādāt",
+              "uk": "«Шарх Мунтаха аль-Ірадат»"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "rukn",
+      "term": {
+        "ar": "رُكْنٌ",
+        "en": "Rukn",
+        "ru": "Рукн",
+        "es": "Rukn",
+        "uk": "Рукн"
+      },
+      "briefDefinition": {
+        "ar": "ما كان جزءاً من ماهية العبادة داخلاً في حقيقتها، فلا تتحقّق بدونه.",
+        "en": "What forms part of the very substance of an act of worship, so that the act does not come about without it.",
+        "ru": "То, что составляет часть самой сути поклонения, так что оно не осуществляется без него.",
+        "es": "Lo que forma parte de la sustancia misma del acto de culto, de modo que este no se realiza sin ello.",
+        "uk": "Те, що становить частину самої суті поклоніння, тож воно не здійснюється без нього."
+      },
+      "linguistic": {
+        "ar": "الجانب الأقوى من الشيء الذي يُستند إليه؛ ومنه ﴿أو آوي إلى ركن شديد﴾.",
+        "en": "The strongest side of a thing, the side one leans on; hence the Qurʾānic phrase about taking refuge in a strong support.",
+        "ru": "Самая крепкая сторона вещи, на которую опираются; отсюда коранический оборот о прибежище у крепкой опоры.",
+        "es": "El lado más fuerte de algo, aquel en el que uno se apoya; de ahí la expresión coránica sobre refugiarse en un sostén firme.",
+        "uk": "Найміцніший бік речі, на який спираються; звідси коранічний зворот про притулок біля міцної опори."
+      },
+      "legal": {
+        "ar": "ما كان جزءاً من ماهية العبادة داخلاً في حقيقتها، فلا تتحقّق بدونه.",
+        "en": "What forms part of the very substance of an act of worship, so that the act does not come about without it.",
+        "ru": "То, что составляет часть самой сути поклонения, так что оно не осуществляется без него.",
+        "es": "Lo que forma parte de la sustancia misma del acto de culto, de modo que este no se realiza sin ello.",
+        "uk": "Те, що становить частину самої суті поклоніння, тож воно не здійснюється без нього."
+      },
+      "technical": {
+        "hanafi": {
+          "text": {
+            "ar": "جزء الماهية الداخل في حقيقة العبادة، لا يسقط بحال، ويقابله الشرط الخارج عنها.",
+            "en": "Part of the substance, entering into the reality of the act of worship; it never lapses, and it stands opposite the condition, which lies outside it.",
+            "ru": "Часть сути, входящая в реальность поклонения; он не отпадает ни при каких обстоятельствах и противопоставляется условию, лежащему вне её.",
+            "es": "Parte de la sustancia, que entra en la realidad del acto de culto; no decae en ningún caso, y se opone a la condición, que queda fuera de ella.",
+            "uk": "Частина суті, що входить у реальність поклоніння; він не відпадає за жодних обставин і протиставляється умові, що лежить поза нею."
+          },
+          "sources": [
+            {
+              "ar": "رد المحتار",
+              "en": "Radd al-Muḥtār",
+              "ru": "«Радд аль-Мухтар»",
+              "es": "Radd al-Muḥtār",
+              "uk": "«Радд аль-Мухтар»"
+            },
+            {
+              "ar": "تبيين الحقائق",
+              "en": "Tabyīn al-Ḥaqāʾiq",
+              "ru": "«Табйин аль-Хакаик»",
+              "es": "Tabyīn al-Ḥaqāʾiq",
+              "uk": "«Табйін аль-Хакаїк»"
+            }
+          ]
+        },
+        "maliki": {
+          "text": {
+            "ar": "جزء الحقيقة، ويسمّونه فرضاً أيضاً؛ لا يسقط سهواً ولا عمداً.",
+            "en": "Part of the reality, which they also call a farḍ; it lapses neither through forgetfulness nor deliberately.",
+            "ru": "Часть сути, которую они называют также фардом; он не отпадает ни по забывчивости, ни намеренно.",
+            "es": "Parte de la realidad, que también llaman farḍ; no decae ni por olvido ni deliberadamente.",
+            "uk": "Частина суті, яку вони називають також фардом; він не відпадає ні через забудькуватість, ні навмисно."
+          },
+          "sources": [
+            {
+              "ar": "الشرح الكبير",
+              "en": "Al-Sharḥ al-Kabīr",
+              "ru": "«Аш-Шарх аль-Кабир»",
+              "es": "Al-Sharḥ al-Kabīr",
+              "uk": "«Аш-Шарх аль-Кабір»"
+            },
+            {
+              "ar": "حاشية الدسوقي",
+              "en": "Ḥāshiyat al-Dasūqī",
+              "ru": "«Хашият ад-Дасуки»",
+              "es": "Ḥāshiyat al-Dasūqī",
+              "uk": "«Хашіят ад-Дасукі»"
+            }
+          ]
+        },
+        "shafii": {
+          "text": {
+            "ar": "جزء الماهية؛ لا يسقط بسهو ولا عمد، ولا يجبره سجود السهو.",
+            "en": "Part of the substance; it lapses neither through forgetfulness nor deliberately, and the prostration of forgetfulness does not make it good.",
+            "ru": "Часть сути; он не отпадает ни по забывчивости, ни намеренно, и земной поклон забывчивости его не восполняет.",
+            "es": "Parte de la sustancia; no decae ni por olvido ni deliberadamente, y la postración del olvido no lo subsana.",
+            "uk": "Частина суті; він не відпадає ні через забудькуватість, ні навмисно, і земний уклін забудькуватості його не відшкодовує."
+          },
+          "sources": [
+            {
+              "ar": "المجموع",
+              "en": "Al-Majmūʿ",
+              "ru": "«Аль-Маджму»",
+              "es": "Al-Majmūʿ",
+              "uk": "«Аль-Маджму»"
+            },
+            {
+              "ar": "مغني المحتاج",
+              "en": "Mughnī al-Muḥtāj",
+              "ru": "«Мугни аль-Мухтадж»",
+              "es": "Mughnī al-Muḥtāj",
+              "uk": "«Мугні аль-Мухтадж»"
+            }
+          ]
+        },
+        "hanbali": {
+          "text": {
+            "ar": "جزء الماهية؛ لا يسقط بالسهو — وهو موضع تفريقهم بينه وبين الواجب.",
+            "en": "Part of the substance; it does not lapse through forgetfulness — and this is where they distinguish it from the wājib.",
+            "ru": "Часть сути; он не отпадает по забывчивости — и в этом их различие между ним и ваджибом.",
+            "es": "Parte de la sustancia; no decae por olvido — y ahí está su distinción respecto del wājib.",
+            "uk": "Частина суті; він не відпадає через забудькуватість — і в цьому їхня різниця між ним і ваджібом."
+          },
+          "sources": [
+            {
+              "ar": "كشاف القناع",
+              "en": "Kashshāf al-Qināʿ",
+              "ru": "«Кашшаф аль-Кина»",
+              "es": "Kashshāf al-Qināʿ",
+              "uk": "«Кашшаф аль-Кіна»"
+            },
+            {
+              "ar": "شرح منتهى الإرادات",
+              "en": "Sharḥ Muntahā al-Irādāt",
+              "ru": "«Шарх Мунтаха аль-Ирадат»",
+              "es": "Sharḥ Muntahā al-Irādāt",
+              "uk": "«Шарх Мунтаха аль-Ірадат»"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "shart",
+      "term": {
+        "ar": "شَرْطٌ",
+        "en": "Sharṭ",
+        "ru": "Шарт",
+        "es": "Sharṭ",
+        "uk": "Шарт"
+      },
+      "briefDefinition": {
+        "ar": "ما يلزم من عدمه العدم، ولا يلزم من وجوده وجودٌ ولا عدم، وهو خارج عن الماهية.",
+        "en": "That whose absence entails absence, while its presence entails neither presence nor absence; and it lies outside the substance.",
+        "ru": "То, отсутствие чего влечёт отсутствие, а наличие не влечёт ни наличия, ни отсутствия; и оно лежит вне сути.",
+        "es": "Aquello cuya ausencia implica ausencia, mientras que su presencia no implica ni presencia ni ausencia; y queda fuera de la sustancia.",
+        "uk": "Те, відсутність чого тягне відсутність, а наявність не тягне ні наявності, ні відсутності; і воно лежить поза суттю."
+      },
+      "linguistic": {
+        "ar": "العلامة اللازمة؛ ومنه أشراط الساعة، أي علاماتها.",
+        "en": "A necessary sign; hence the ashrāṭ of the Hour, meaning its signs.",
+        "ru": "Необходимый признак; отсюда «ашрат ас-саа» — признаки Часа.",
+        "es": "Una señal necesaria; de ahí los ashrāṭ de la Hora, es decir, sus señales.",
+        "uk": "Необхідна ознака; звідси «ашрат ас-саа» — ознаки Часу."
+      },
+      "legal": {
+        "ar": "ما يلزم من عدمه العدم، ولا يلزم من وجوده وجودٌ ولا عدم، وهو خارج عن الماهية.",
+        "en": "That whose absence entails absence, while its presence entails neither presence nor absence; and it lies outside the substance.",
+        "ru": "То, отсутствие чего влечёт отсутствие, а наличие не влечёт ни наличия, ни отсутствия; и оно лежит вне сути.",
+        "es": "Aquello cuya ausencia implica ausencia, mientras que su presencia no implica ni presencia ni ausencia; y queda fuera de la sustancia.",
+        "uk": "Те, відсутність чого тягне відсутність, а наявність не тягне ні наявності, ні відсутності; і воно лежить поза суттю."
+      },
+      "technical": {
+        "hanafi": {
+          "text": {
+            "ar": "ما يتوقّف عليه صحّة العبادة وهو خارج عن ماهيتها، يلزم تقدّمه واستمراره كالطهارة والستر.",
+            "en": "That on which the validity of the worship depends while lying outside its substance; it must precede the act and continue through it, such as purity and covering.",
+            "ru": "То, от чего зависит действительность поклонения, будучи вне его сути; оно должно предшествовать ему и сохраняться при нём, как чистота и покрытие.",
+            "es": "Aquello de lo que depende la validez del culto estando fuera de su sustancia; debe precederlo y mantenerse durante él, como la pureza y la cobertura.",
+            "uk": "Те, від чого залежить дійсність поклоніння, будучи поза його суттю; воно має передувати йому й зберігатися при ньому, як чистота та покриття."
+          },
+          "sources": [
+            {
+              "ar": "رد المحتار",
+              "en": "Radd al-Muḥtār",
+              "ru": "«Радд аль-Мухтар»",
+              "es": "Radd al-Muḥtār",
+              "uk": "«Радд аль-Мухтар»"
+            },
+            {
+              "ar": "تبيين الحقائق",
+              "en": "Tabyīn al-Ḥaqāʾiq",
+              "ru": "«Табйин аль-Хакаик»",
+              "es": "Tabyīn al-Ḥaqāʾiq",
+              "uk": "«Табйін аль-Хакаїк»"
+            }
+          ]
+        },
+        "maliki": {
+          "text": {
+            "ar": "ما يلزم من عدمه العدم ولا يلزم من وجوده وجود، وهو خارج عن الماهية.",
+            "en": "That whose absence entails absence while its presence entails no presence; and it lies outside the substance.",
+            "ru": "То, отсутствие чего влечёт отсутствие, а наличие не влечёт наличия; и оно лежит вне сути.",
+            "es": "Aquello cuya ausencia implica ausencia mientras su presencia no implica presencia; y queda fuera de la sustancia.",
+            "uk": "Те, відсутність чого тягне відсутність, а наявність не тягне наявності; і воно лежить поза суттю."
+          },
+          "sources": [
+            {
+              "ar": "الشرح الكبير",
+              "en": "Al-Sharḥ al-Kabīr",
+              "ru": "«Аш-Шарх аль-Кабир»",
+              "es": "Al-Sharḥ al-Kabīr",
+              "uk": "«Аш-Шарх аль-Кабір»"
+            },
+            {
+              "ar": "حاشية الدسوقي",
+              "en": "Ḥāshiyat al-Dasūqī",
+              "ru": "«Хашият ад-Дасуки»",
+              "es": "Ḥāshiyat al-Dasūqī",
+              "uk": "«Хашіят ад-Дасукі»"
+            }
+          ]
+        },
+        "shafii": {
+          "text": {
+            "ar": "ما تتوقّف عليه الصحّة وهو خارج عن الماهية، ويجب استصحابه إلى الفراغ.",
+            "en": "That on which validity depends while lying outside the substance, and it must be maintained until the act is complete.",
+            "ru": "То, от чего зависит действительность, будучи вне сути, и его надлежит сохранять до завершения обряда.",
+            "es": "Aquello de lo que depende la validez estando fuera de la sustancia, y debe mantenerse hasta concluir el acto.",
+            "uk": "Те, від чого залежить дійсність, будучи поза суттю, і його належить зберігати до завершення обряду."
+          },
+          "sources": [
+            {
+              "ar": "المجموع",
+              "en": "Al-Majmūʿ",
+              "ru": "«Аль-Маджму»",
+              "es": "Al-Majmūʿ",
+              "uk": "«Аль-Маджму»"
+            },
+            {
+              "ar": "مغني المحتاج",
+              "en": "Mughnī al-Muḥtāj",
+              "ru": "«Мугни аль-Мухтадж»",
+              "es": "Mughnī al-Muḥtāj",
+              "uk": "«Мугні аль-Мухтадж»"
+            }
+          ]
+        },
+        "hanbali": {
+          "text": {
+            "ar": "ما لا تصحّ العبادة بدونه وهو خارج عنها، ويفارق الركن بأنه سابقٌ عليها مستمرّ معها.",
+            "en": "That without which the worship is not valid while lying outside it; it differs from the rukn in that it precedes the act and continues alongside it.",
+            "ru": "То, без чего поклонение недействительно, будучи вне него; от рукна отличается тем, что предшествует обряду и сопровождает его.",
+            "es": "Aquello sin lo cual el culto no es válido estando fuera de él; se distingue del rukn en que lo precede y lo acompaña.",
+            "uk": "Те, без чого поклоніння недійсне, будучи поза ним; від рукна відрізняється тим, що передує обряду й супроводжує його."
+          },
+          "sources": [
+            {
+              "ar": "كشاف القناع",
+              "en": "Kashshāf al-Qināʿ",
+              "ru": "«Кашшаф аль-Кина»",
+              "es": "Kashshāf al-Qināʿ",
+              "uk": "«Кашшаф аль-Кіна»"
+            },
+            {
+              "ar": "شرح منتهى الإرادات",
+              "en": "Sharḥ Muntahā al-Irādāt",
+              "ru": "«Шарх Мунтаха аль-Ирадат»",
+              "es": "Sharḥ Muntahā al-Irādāt",
+              "uk": "«Шарх Мунтаха аль-Ірадат»"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "tathlith",
+      "term": {
+        "ar": "التَّثْلِيث",
+        "en": "The Trinity",
+        "ru": "Троица",
+        "es": "La Trinidad",
+        "uk": "Трійця"
+      },
+      "briefDefinition": {
+        "ar": "عقيدةٌ نصرانية تجعل الإله ثلاثةَ أقانيم في ذاتٍ واحدة: الأب والابن والروح القدس. وقد نفاها القرآن ودعا إلى توحيدٍ خالص.",
+        "en": "A Christian doctrine holding God to be three hypostases in one essence — Father, Son and Holy Spirit. The Qurʾān denies it and calls to a pure monotheism.",
+        "ru": "Христианское учение, полагающее Бога тремя ипостасями в одной сущности — Отец, Сын и Святой Дух. Коран отрицает его и призывает к чистому единобожию.",
+        "es": "Doctrina cristiana que sostiene que Dios es tres hipóstasis en una sola esencia — Padre, Hijo y Espíritu Santo. El Corán la niega y llama a un monoteísmo puro.",
+        "uk": "Християнське вчення, що вважає Бога трьома іпостасями в одній сутності — Отець, Син і Святий Дух. Коран заперечує його і закликає до чистого єдинобожжя."
+      },
+      "linguistic": {
+        "ar": "جعل الشيء ثلاثة، من الثلاثة.",
+        "en": "Making a thing threefold, from “three”.",
+        "ru": "Утроение чего-либо, от слова «три».",
+        "es": "Hacer algo triple, de «tres».",
+        "uk": "Потроєння чогось, від слова «три»."
+      },
+      "sources": [
+        {
+          "ar": "الجواب الصحيح",
+          "en": "Al-Jawāb al-Ṣaḥīḥ",
+          "ru": "«Аль-Джаваб ас-Сахих»",
+          "es": "Al-Jawāb al-Ṣaḥīḥ",
+          "uk": "«Аль-Джаваб ас-Сахіх»"
+        },
+        {
+          "ar": "إظهار الحق",
+          "en": "Iẓhār al-Ḥaqq",
+          "ru": "«Изхар аль-Хакк»",
+          "es": "Iẓhār al-Ḥaqq",
+          "uk": "«Ізхар аль-Хакк»"
+        }
+      ]
+    },
+    {
+      "id": "aqanim",
+      "term": {
+        "ar": "الأقَانِيم",
+        "en": "Hypostases",
+        "ru": "Ипостаси",
+        "es": "Hipóstasis",
+        "uk": "Іпостасі"
+      },
+      "briefDefinition": {
+        "ar": "مفردها أُقنوم، وهو في اصطلاح النصارى الوجهُ أو الشخص من الأقانيم الثلاثة التي يقولون إن الذات الإلهية واحدة فيها.",
+        "en": "Singular hypostasis: in Christian usage, one of the three persons in which they hold the one divine essence to subsist.",
+        "ru": "Единственное число — ипостась: в христианском словоупотреблении одно из трёх лиц, в которых, по их учению, пребывает единая божественная сущность.",
+        "es": "En singular, hipóstasis: en el uso cristiano, una de las tres personas en las que sostienen que subsiste la única esencia divina.",
+        "uk": "Однина — іпостась: у християнському вжитку одна з трьох осіб, у яких, за їхнім ученням, перебуває єдина божественна сутність."
+      },
+      "sources": [
+        {
+          "ar": "الجواب الصحيح",
+          "en": "Al-Jawāb al-Ṣaḥīḥ",
+          "ru": "«Аль-Джаваб ас-Сахих»",
+          "es": "Al-Jawāb al-Ṣaḥīḥ",
+          "uk": "«Аль-Джаваб ас-Сахіх»"
+        }
+      ]
+    },
+    {
+      "id": "church-councils",
+      "term": {
+        "ar": "المَجَامِع الكَنَسِيَّة",
+        "en": "The Church Councils",
+        "ru": "Церковные соборы",
+        "es": "Los concilios eclesiásticos",
+        "uk": "Церковні собори"
+      },
+      "briefDefinition": {
+        "ar": "اجتماعات لرجال الكنيسة تُقرَّر فيها العقيدة بالتصويت. وأشهرها نيقية سنة ٣٢٥ وقرّرت ألوهية المسيح، والقسطنطينية سنة ٣٨١ وقرّرت ألوهية الروح القدس، وخلقيدونية سنة ٤٥١ وقرّرت الطبيعتين.",
+        "en": "Assemblies of churchmen at which doctrine was settled by vote. The best known are Nicaea in 325, which decided the divinity of the Messiah; Constantinople in 381, the divinity of the Holy Spirit; and Chalcedon in 451, the two natures.",
+        "ru": "Собрания церковных деятелей, на которых вероучение устанавливалось голосованием. Известнейшие из них: Никейский 325 года, постановивший божественность Мессии; Константинопольский 381 года — божественность Святого Духа; Халкидонский 451 года — две природы.",
+        "es": "Asambleas de eclesiásticos en las que la doctrina se fijaba por votación. Los más conocidos son Nicea en 325, que decidió la divinidad del Mesías; Constantinopla en 381, la del Espíritu Santo; y Calcedonia en 451, las dos naturalezas.",
+        "uk": "Зібрання церковних діячів, на яких віровчення встановлювалося голосуванням. Найвідоміші з них: Нікейський 325 року, що постановив божественність Месії; Константинопольський 381 року — божественність Святого Духа; Халкідонський 451 року — дві природи."
+      },
+      "sources": [
+        {
+          "ar": "إظهار الحق",
+          "en": "Iẓhār al-Ḥaqq",
+          "ru": "«Изхар аль-Хакк»",
+          "es": "Iẓhār al-Ḥaqq",
+          "uk": "«Ізхар аль-Хакк»"
+        },
+        {
+          "ar": "الجواب الصحيح",
+          "en": "Al-Jawāb al-Ṣaḥīḥ",
+          "ru": "«Аль-Джаваб ас-Сахих»",
+          "es": "Al-Jawāb al-Ṣaḥīḥ",
+          "uk": "«Аль-Джаваб ас-Сахіх»"
+        }
+      ]
+    },
+    {
+      "id": "church",
+      "term": {
+        "ar": "الكَنِيسَة",
+        "en": "The Church",
+        "ru": "Церковь",
+        "es": "La Iglesia",
+        "uk": "Церква"
+      },
+      "briefDefinition": {
+        "ar": "تُطلق على معبد النصارى، وعلى المؤسّسة الدينية التي تتولّى تقرير العقيدة وتفسير النصّ — وهذا المعنى الثاني هو المقصود في مباحث نقد الأديان.",
+        "en": "Used both of the Christian place of worship and of the religious institution that settles doctrine and interprets the text — the second sense is what is meant in the critique of religions.",
+        "ru": "Употребляется и о христианском храме, и о религиозном учреждении, которое устанавливает вероучение и толкует текст, — второе значение и имеется в виду в разборе религий.",
+        "es": "Se usa tanto para el templo cristiano como para la institución religiosa que fija la doctrina e interpreta el texto — este segundo sentido es el que se entiende en la crítica de las religiones.",
+        "uk": "Уживається і про християнський храм, і про релігійну установу, що встановлює віровчення й тлумачить текст, — саме друге значення мається на увазі в розборі релігій."
+      },
+      "sources": [
+        {
+          "ar": "إظهار الحق",
+          "en": "Iẓhār al-Ḥaqq",
+          "ru": "«Изхар аль-Хакк»",
+          "es": "Iẓhār al-Ḥaqq",
+          "uk": "«Ізхар аль-Хакк»"
+        }
+      ]
+    },
+    {
+      "id": "christian-denominations",
+      "term": {
+        "ar": "الأُرْثُوذُكْس والكَاثُولِيك والبُرُوتِسْتَانْت",
+        "en": "Orthodox, Catholic and Protestant",
+        "ru": "Православные, католики и протестанты",
+        "es": "Ortodoxos, católicos y protestantes",
+        "uk": "Православні, католики та протестанти"
+      },
+      "briefDefinition": {
+        "ar": "الطوائف النصرانية الكبرى الثلاث. انفصلت الشرقية عن الغربية سنة ١٠٥٤، ثم خرجت البروتستانتية على الكاثوليكية سنة ١٥١٧ — وسبب الانفصالين سلطةُ البابا ومصدرُ التشريع، لا طبيعةُ المسيح، فالثلاث متّفقة على قرارات المجامع الأولى.",
+        "en": "The three major Christian communions. The Eastern parted from the Western in 1054, and Protestantism broke from Catholicism in 1517 — both splits over the authority of the pope and the source of law, not the nature of the Messiah, for the three agree on the rulings of the early councils.",
+        "ru": "Три крупнейшие христианские конфессии. Восточная отделилась от Западной в 1054 году, а протестантизм отделился от католичества в 1517 году — оба раскола из-за власти папы и источника закона, а не природы Мессии, ибо три конфессии согласны в решениях ранних соборов.",
+        "es": "Las tres grandes confesiones cristianas. La oriental se separó de la occidental en 1054, y el protestantismo se separó del catolicismo en 1517 — ambas rupturas por la autoridad del papa y la fuente de la ley, no por la naturaleza del Mesías, pues las tres coinciden en las decisiones de los primeros concilios.",
+        "uk": "Три найбільші християнські конфесії. Східна відділилася від Західної 1054 року, а протестантизм відділився від католицтва 1517 року — обидва розколи через владу папи та джерело закону, а не природу Месії, бо три конфесії згодні в рішеннях ранніх соборів."
+      },
+      "sources": [
+        {
+          "ar": "إظهار الحق",
+          "en": "Iẓhār al-Ḥaqq",
+          "ru": "«Изхар аль-Хакк»",
+          "es": "Iẓhār al-Ḥaqq",
+          "uk": "«Ізхар аль-Хакк»"
+        }
+      ]
+    },
+    {
+      "id": "tawrat-injil",
+      "term": {
+        "ar": "التَّوْرَاة والإنْجِيل",
+        "en": "The Torah and the Gospel",
+        "ru": "Тора и Евангелие",
+        "es": "La Torá y el Evangelio",
+        "uk": "Тора та Євангеліє"
+      },
+      "briefDefinition": {
+        "ar": "التوراة ما أُنزل على موسى عليه السلام، والإنجيل ما أُنزل على عيسى عليه السلام. والمسلمون يؤمنون بأصلهما المنزَّل، ويرون أن ما بأيدي الناس اليوم دخله التبديل.",
+        "en": "The Torah is what was sent down to Moses, and the Gospel what was sent down to Jesus, peace be upon them. Muslims believe in what was revealed of each, and hold that what people have today has been altered.",
+        "ru": "Тора — то, что было ниспослано Моисею, а Евангелие — то, что было ниспослано Иисусу, мир им. Мусульмане веруют в ниспосланное из них и считают, что то, что имеется у людей ныне, подверглось изменению.",
+        "es": "La Torá es lo que fue revelado a Moisés, y el Evangelio lo que fue revelado a Jesús, la paz sea con ellos. Los musulmanes creen en lo revelado de ambos y sostienen que lo que la gente posee hoy ha sido alterado.",
+        "uk": "Тора — те, що було зіслане Мойсею, а Євангеліє — те, що було зіслане Ісусу, мир їм. Мусульмани вірують у зіслане з них і вважають, що те, що люди мають нині, зазнало зміни."
+      },
+      "sources": [
+        {
+          "ar": "إظهار الحق",
+          "en": "Iẓhār al-Ḥaqq",
+          "ru": "«Изхар аль-Хакк»",
+          "es": "Iẓhār al-Ḥaqq",
+          "uk": "«Ізхар аль-Хакк»"
+        },
+        {
+          "ar": "تفسير ابن كثير",
+          "en": "Tafsīr Ibn Kathīr",
+          "ru": "«Тафсир Ибн Касира»",
+          "es": "Tafsīr Ibn Kathīr",
+          "uk": "«Тафсір Ібн Касіра»"
+        }
+      ]
+    },
+    {
+      "id": "two-testaments",
+      "term": {
+        "ar": "العَهْد القَدِيم والعَهْد الجَدِيد",
+        "en": "The Old and the New Testament",
+        "ru": "Ветхий и Новый Завет",
+        "es": "El Antiguo y el Nuevo Testamento",
+        "uk": "Старий і Новий Заповіт"
+      },
+      "briefDefinition": {
+        "ar": "قسما الكتاب المقدّس عند النصارى: القديم يضمّ أسفار اليهود، والجديد يضمّ الأناجيل الأربعة وما معها من رسائل.",
+        "en": "The two parts of the Christian Bible: the Old contains the books of the Jews, and the New the four Gospels and the letters that accompany them.",
+        "ru": "Две части христианской Библии: Ветхий содержит книги иудеев, а Новый — четыре Евангелия и сопутствующие им послания.",
+        "es": "Las dos partes de la Biblia cristiana: el Antiguo contiene los libros de los judíos, y el Nuevo los cuatro Evangelios y las cartas que los acompañan.",
+        "uk": "Дві частини християнської Біблії: Старий містить книги юдеїв, а Новий — чотири Євангелія та супровідні послання."
+      },
+      "sources": [
+        {
+          "ar": "إظهار الحق",
+          "en": "Iẓhār al-Ḥaqq",
+          "ru": "«Изхар аль-Хакк»",
+          "es": "Iẓhār al-Ḥaqq",
+          "uk": "«Ізхар аль-Хакк»"
+        }
+      ]
+    },
+    {
+      "id": "tahrif",
+      "term": {
+        "ar": "التَّحْرِيف",
+        "en": "Alteration of Scripture",
+        "ru": "Искажение Писания",
+        "es": "La alteración de la Escritura",
+        "uk": "Перекручування Писання"
+      },
+      "briefDefinition": {
+        "ar": "تغييرُ نصّ الكتاب المنزَّل بالزيادة أو النقص أو تبديل المعنى. وهو ما يقرّره المسلمون في الكتب السابقة، ويشهد له اختلاف المخطوطات نفسها.",
+        "en": "Changing the text of a revealed book by addition, omission or a shift of meaning. Muslims hold this of the earlier scriptures, and the divergence of the manuscripts themselves bears it out.",
+        "ru": "Изменение текста ниспосланной книги добавлением, убавлением или сдвигом смысла. Мусульмане утверждают это о прежних Писаниях, и расхождение самих рукописей свидетельствует о том.",
+        "es": "Cambiar el texto de un libro revelado por adición, omisión o desplazamiento del sentido. Los musulmanes lo sostienen de las escrituras anteriores, y la divergencia de los propios manuscritos lo corrobora.",
+        "uk": "Зміна тексту зісланої книги додаванням, відніманням чи зсувом значення. Мусульмани стверджують це про попередні Писання, і розбіжність самих рукописів це підтверджує."
+      },
+      "linguistic": {
+        "ar": "الإمالة والعدول عن الوجه؛ من حَرَفَ الشيءَ إذا أماله.",
+        "en": "Bending and turning aside; from ḥarafa, to incline a thing.",
+        "ru": "Отклонение и уклонение в сторону; от «харафа» — наклонить нечто.",
+        "es": "Desviar y torcer; de ḥarafa, inclinar algo.",
+        "uk": "Відхилення та ухилення вбік; від «харафа» — нахилити щось."
+      },
+      "sources": [
+        {
+          "ar": "إظهار الحق",
+          "en": "Iẓhār al-Ḥaqq",
+          "ru": "«Изхар аль-Хакк»",
+          "es": "Iẓhār al-Ḥaqq",
+          "uk": "«Ізхар аль-Хакк»"
+        },
+        {
+          "ar": "الجواب الصحيح",
+          "en": "Al-Jawāb al-Ṣaḥīḥ",
+          "ru": "«Аль-Джаваб ас-Сахих»",
+          "es": "Al-Jawāb al-Ṣaḥīḥ",
+          "uk": "«Аль-Джаваб ас-Сахіх»"
+        }
+      ]
+    },
+    {
+      "id": "manuscripts",
+      "term": {
+        "ar": "المَخْطُوطَات",
+        "en": "The Manuscripts",
+        "ru": "Рукописи",
+        "es": "Los manuscritos",
+        "uk": "Рукописи"
+      },
+      "briefDefinition": {
+        "ar": "النسخ المكتوبة باليد التي وصلت من الكتب القديمة. ولمّا لم يكن للنصارى سندٌ متّصل، صار اختلاف المخطوطات بينها هو الدليل على ما دخل النصّ.",
+        "en": "The hand-written copies that have come down of the ancient books. Since the Christians had no unbroken chain of transmission, the divergence among the manuscripts is itself the evidence of what entered the text.",
+        "ru": "Рукописные копии, дошедшие от древних книг. Поскольку у христиан не было непрерывной цепи передачи, расхождение между рукописями само служит доказательством того, что вошло в текст.",
+        "es": "Las copias manuscritas que han llegado de los libros antiguos. Como los cristianos no tenían una cadena de transmisión ininterrumpida, la divergencia entre los manuscritos es en sí la prueba de lo que entró en el texto.",
+        "uk": "Рукописні копії, що дійшли від давніх книг. Оскільки в християн не було безперервного ланцюга передачі, розбіжність між рукописами сама є доказом того, що ввійшло в текст."
+      },
+      "sources": [
+        {
+          "ar": "إظهار الحق",
+          "en": "Iẓhār al-Ḥaqq",
+          "ru": "«Изхар аль-Хакк»",
+          "es": "Iẓhār al-Ḥaqq",
+          "uk": "«Ізхар аль-Хакк»"
+        }
+      ]
+    },
+    {
+      "id": "aramaic",
+      "term": {
+        "ar": "الآرَامِيَّة",
+        "en": "Aramaic",
+        "ru": "Арамейский язык",
+        "es": "El arameo",
+        "uk": "Арамейська мова"
+      },
+      "briefDefinition": {
+        "ar": "اللغة التي تكلّم بها المسيح عليه السلام وأهل الشام في زمنه. ولم يُدوَّن بها شيء من الأناجيل، وإنما كُتبت باليونانية بعد رفعه بعقود.",
+        "en": "The language the Messiah, peace be upon him, and the people of Syria spoke in his time. None of the Gospels was written down in it; they were written in Greek decades after him.",
+        "ru": "Язык, на котором говорил Мессия, мир ему, и жители Шама в его время. Ни одно из Евангелий не было записано на нём; они были написаны по-гречески спустя десятилетия после него.",
+        "es": "La lengua que hablaba el Mesías, la paz sea con él, y la gente de Siria en su tiempo. Ninguno de los Evangelios se escribió en ella; se escribieron en griego décadas después de él.",
+        "uk": "Мова, якою говорив Месія, мир йому, і мешканці Шаму в його час. Жодне з Євангелій не було записане нею; вони були написані грецькою через десятиліття після нього."
+      },
+      "sources": [
+        {
+          "ar": "إظهار الحق",
+          "en": "Iẓhār al-Ḥaqq",
+          "ru": "«Изхар аль-Хакк»",
+          "es": "Iẓhār al-Ḥaqq",
+          "uk": "«Ізхар аль-Хакк»"
+        }
+      ]
+    },
+    {
+      "id": "sanad",
+      "term": {
+        "ar": "السَّنَد والتَّوَاتُر",
+        "en": "Chain of Transmission and Mass Transmission",
+        "ru": "Цепь передачи и массовая передача",
+        "es": "La cadena de transmisión y la transmisión masiva",
+        "uk": "Ланцюг передачі та масова передача"
+      },
+      "briefDefinition": {
+        "ar": "السند سلسلة الرواة الذين نقلوا النصّ واحداً عن واحد بأسمائهم. والتواتر أن ينقله في كل طبقة جمعٌ يستحيل تواطؤهم على الكذب — وبه حُفظ القرآن، وبفقده دخل التبديل على غيره.",
+        "en": "The chain is the named line of transmitters who passed the text on one from another. Mass transmission is its being carried in every generation by a body too large to have agreed upon a lie — by it the Qurʾān was preserved, and by its absence alteration entered other scriptures.",
+        "ru": "Цепь — это поимённый ряд передатчиков, донёсших текст один от другого. Массовая передача — это когда его несёт в каждом поколении число людей, слишком большое, чтобы сговориться на лжи; ею был сохранён Коран, а её отсутствием вошло изменение в иные Писания.",
+        "es": "La cadena es la línea nominal de transmisores que pasaron el texto uno de otro. La transmisión masiva es que lo lleve en cada generación un conjunto demasiado numeroso para haberse concertado en una mentira; por ella se preservó el Corán, y por su ausencia entró la alteración en otras escrituras.",
+        "uk": "Ланцюг — це поіменний ряд передавачів, які донесли текст один від одного. Масова передача — це коли його несе в кожному поколінні число людей, надто велике, щоб змовитися на брехні; нею був збережений Коран, а її відсутністю ввійшла зміна в інші Писання."
+      },
+      "sources": [
+        {
+          "ar": "البداية والنهاية",
+          "en": "Al-Bidāyah wa-al-Nihāyah",
+          "ru": "«Аль-Бидая ва-н-Нихая»",
+          "es": "Al-Bidāyah wa-al-Nihāyah",
+          "uk": "«Аль-Бідая ва-н-Ніхая»"
+        },
+        {
+          "ar": "تفسير ابن كثير",
+          "en": "Tafsīr Ibn Kathīr",
+          "ru": "«Тафсир Ибн Касира»",
+          "es": "Tafsīr Ibn Kathīr",
+          "uk": "«Тафсір Ібн Касіра»"
+        }
+      ]
+    },
+    {
+      "id": "fitrah",
+      "term": {
+        "ar": "الفِطْرَة",
+        "en": "Innate Disposition",
+        "ru": "Врождённое естество",
+        "es": "La disposición innata",
+        "uk": "Вроджене єство"
+      },
+      "briefDefinition": {
+        "ar": "الخِلقة الأولى التي فُطر عليها الناس، وفيها ميلٌ إلى معرفة الخالق وتوحيده قبل أن يعلّمهم أحد.",
+        "en": "The original constitution people are created upon, carrying a leaning toward knowing the Creator and holding Him one, before anyone teaches them.",
+        "ru": "Изначальное устроение, на котором сотворены люди, несущее склонность к познанию Творца и признанию Его единственности прежде всякого научения.",
+        "es": "La constitución originaria sobre la que son creadas las personas, que lleva una inclinación a conocer al Creador y afirmar Su unicidad antes de que nadie las enseñe.",
+        "uk": "Первісний устрій, на якому створені люди, що несе схильність до пізнання Творця й визнання Його єдиності перш за будь-яке навчання."
+      },
+      "linguistic": {
+        "ar": "الشقّ والابتداء؛ من فَطَرَ الشيءَ إذا شقّه وابتدأ خلقه.",
+        "en": "Splitting and beginning; from faṭara, to cleave a thing and originate it.",
+        "ru": "Раскалывание и начинание; от «фатара» — расколоть нечто и положить ему начало.",
+        "es": "Hendir y comenzar; de faṭara, hender algo y originarlo.",
+        "uk": "Розколювання та започаткування; від «фатара» — розколоти щось і покласти йому початок."
+      },
+      "sources": [
+        {
+          "ar": "تفسير ابن كثير",
+          "en": "Tafsīr Ibn Kathīr",
+          "ru": "«Тафсир Ибн Касира»",
+          "es": "Tafsīr Ibn Kathīr",
+          "uk": "«Тафсір Ібн Касіра»"
+        }
+      ]
+    },
+    {
+      "id": "hanifiyyah",
+      "term": {
+        "ar": "الحَنِيفِيَّة",
+        "en": "The Ḥanīfiyyah",
+        "ru": "Ханифия",
+        "es": "La ḥanīfiyya",
+        "uk": "Ганіфія"
+      },
+      "briefDefinition": {
+        "ar": "ملّة إبراهيم عليه السلام: إفراد الله بالعبادة والإعراض عن كل ما سواه. وبها وُصف المسلمون في القرآن.",
+        "en": "The way of Abraham, peace be upon him: devoting worship to God alone and turning away from all besides Him. The Qurʾān describes the Muslims by it.",
+        "ru": "Путь Авраама, мир ему: посвящение поклонения одному Богу и отвращение от всего, кроме Него. Им Коран описывает мусульман.",
+        "es": "La vía de Abraham, la paz sea con él: consagrar el culto solo a Dios y apartarse de todo lo demás. El Corán describe con ella a los musulmanes.",
+        "uk": "Шлях Авраама, мир йому: присвячення поклоніння одному Богу і відвернення від усього іншого. Ним Коран описує мусульман."
+      },
+      "linguistic": {
+        "ar": "من الحَنَف، وهو الميل عن الباطل إلى الحقّ.",
+        "en": "From ḥanaf: inclining away from falsehood toward the truth.",
+        "ru": "От «ханаф» — склонение от лжи к истине.",
+        "es": "De ḥanaf: inclinarse de la falsedad hacia la verdad.",
+        "uk": "Від «ханаф» — схиляння від неправди до істини."
+      },
+      "sources": [
+        {
+          "ar": "تفسير ابن كثير",
+          "en": "Tafsīr Ibn Kathīr",
+          "ru": "«Тафсир Ибн Касира»",
+          "es": "Tafsīr Ibn Kathīr",
+          "uk": "«Тафсір Ібн Касіра»"
+        }
+      ]
+    },
+    {
+      "id": "wahy",
+      "term": {
+        "ar": "الوَحْي",
+        "en": "Revelation",
+        "ru": "Откровение",
+        "es": "La revelación",
+        "uk": "Одкровення"
+      },
+      "briefDefinition": {
+        "ar": "إعلامُ الله نبيَّه بما يريد تبليغه، إمّا بواسطة المَلَك وإمّا من غير واسطة. وهو مصدر الشرائع كلّها.",
+        "en": "God's making known to His prophet what He wills to convey, whether through an angel or without an intermediary. It is the source of every revealed law.",
+        "ru": "Сообщение Богом Своему пророку того, что Он желает донести, — через ангела или без посредника. Оно есть источник всех ниспосланных законов.",
+        "es": "El dar a conocer Dios a Su profeta lo que desea transmitir, sea por medio de un ángel o sin intermediario. Es la fuente de toda ley revelada.",
+        "uk": "Сповіщення Богом Своєму пророкові того, що Він бажає донести, — через ангела чи без посередника. Воно є джерелом усіх зісланих законів."
+      },
+      "linguistic": {
+        "ar": "الإعلام في خفاء وسرعة.",
+        "en": "Making known swiftly and in secret.",
+        "ru": "Быстрое и тайное извещение.",
+        "es": "Dar a conocer con rapidez y en secreto.",
+        "uk": "Швидке й таємне сповіщення."
+      },
+      "sources": [
+        {
+          "ar": "تفسير ابن كثير",
+          "en": "Tafsīr Ibn Kathīr",
+          "ru": "«Тафсир Ибн Касира»",
+          "es": "Tafsīr Ibn Kathīr",
+          "uk": "«Тафсір Ібн Касіра»"
+        }
+      ]
+    },
+    {
+      "id": "malaikah",
+      "term": {
+        "ar": "المَلَائِكَة",
+        "en": "The Angels",
+        "ru": "Ангелы",
+        "es": "Los ángeles",
+        "uk": "Ангели"
+      },
+      "briefDefinition": {
+        "ar": "خلقٌ من نور، لا يوصفون بذكورة ولا أنوثة، ولا يعصون الله ما أمرهم. ولهم وظائف موكَّلة: منهم حامل الوحي، ومنهم الموكَّل بالقطر والنبات.",
+        "en": "A creation made of light, described neither as male nor female, who do not disobey God in what He commands them. Each has a charge: one bears the revelation, another is charged with rain and growth.",
+        "ru": "Творения из света, не описываемые ни мужским, ни женским полом, не ослушивающиеся Бога в том, что Он им повелевает. У каждого своё поручение: один несёт откровение, другой поставлен над дождём и растениями.",
+        "es": "Una creación hecha de luz, no descrita como masculina ni femenina, que no desobedece a Dios en lo que les ordena. Cada uno tiene un cargo: uno porta la revelación, otro está encargado de la lluvia y la vegetación.",
+        "uk": "Створіння зі світла, не описувані ні чоловічою, ні жіночою статтю, що не непокоряться Богові в тому, що Він їм наказує. У кожного своє доручення: один несе одкровення, інший поставлений над дощем і рослинами."
+      },
+      "sources": [
+        {
+          "ar": "تفسير ابن كثير",
+          "en": "Tafsīr Ibn Kathīr",
+          "ru": "«Тафсир Ибн Касира»",
+          "es": "Tafsīr Ibn Kathīr",
+          "uk": "«Тафсір Ібн Касіра»"
+        },
+        {
+          "ar": "البداية والنهاية",
+          "en": "Al-Bidāyah wa-al-Nihāyah",
+          "ru": "«Аль-Бидая ва-н-Нихая»",
+          "es": "Al-Bidāyah wa-al-Nihāyah",
+          "uk": "«Аль-Бідая ва-н-Ніхая»"
+        }
+      ]
+    },
+    {
+      "id": "jinn",
+      "term": {
+        "ar": "الجَانّ",
+        "en": "The Jinn",
+        "ru": "Джинны",
+        "es": "Los yinn",
+        "uk": "Джини"
+      },
+      "briefDefinition": {
+        "ar": "خلقٌ من نار، مكلَّفون كالإنس، منهم المؤمن ومنهم الكافر، وهم غائبون عن الأبصار. خُلقوا قبل آدم عليه السلام.",
+        "en": "A creation made of fire, held responsible as humans are, some believing and some not, hidden from sight. They were created before Adam, peace be upon him.",
+        "ru": "Творения из огня, обязанные перед Богом, как и люди: среди них есть верующие и неверующие; они сокрыты от взоров. Сотворены прежде Адама, мир ему.",
+        "es": "Una creación hecha de fuego, responsable como los humanos, entre ellos hay creyentes e incrédulos, ocultos a la vista. Fueron creados antes de Adán, la paz sea con él.",
+        "uk": "Створіння з вогню, відповідальні, як і люди: серед них є віруючі й невіруючі; вони приховані від очей. Створені раніше за Адама, мир йому."
+      },
+      "linguistic": {
+        "ar": "من الجنّ وهو السَّتر؛ سُمّوا به لاستتارهم عن العيون.",
+        "en": "From janna, to cover; so named because they are veiled from sight.",
+        "ru": "От «джанна» — покрывать; названы так за сокрытость от глаз.",
+        "es": "De janna, cubrir; llamados así por estar velados a la vista.",
+        "uk": "Від «джанна» — покривати; названі так за прихованість від очей."
+      },
+      "sources": [
+        {
+          "ar": "تفسير ابن كثير",
+          "en": "Tafsīr Ibn Kathīr",
+          "ru": "«Тафсир Ибн Касира»",
+          "es": "Tafsīr Ibn Kathīr",
+          "uk": "«Тафсір Ібн Касіра»"
+        },
+        {
+          "ar": "البداية والنهاية",
+          "en": "Al-Bidāyah wa-al-Nihāyah",
+          "ru": "«Аль-Бидая ва-н-Нихая»",
+          "es": "Al-Bidāyah wa-al-Nihāyah",
+          "uk": "«Аль-Бідая ва-н-Ніхая»"
+        }
+      ]
+    },
+    {
+      "id": "marij",
+      "term": {
+        "ar": "مَارِج مِن نَار",
+        "en": "A Smokeless Flame",
+        "ru": "Чистое пламя без дыма",
+        "es": "Una llama sin humo",
+        "uk": "Чисте полум'я без диму"
+      },
+      "briefDefinition": {
+        "ar": "طرف اللهب الصافي الذي لا دخان فيه، وهو ما خُلق منه الجانّ.",
+        "en": "The pure tip of a flame with no smoke in it, from which the jinn were created.",
+        "ru": "Чистый край пламени без дыма, из которого были сотворены джинны.",
+        "es": "El extremo puro de la llama sin humo alguno, del que fueron creados los yinn.",
+        "uk": "Чистий край полум'я без диму, з якого були створені джини."
+      },
+      "sources": [
+        {
+          "ar": "تفسير ابن كثير",
+          "en": "Tafsīr Ibn Kathīr",
+          "ru": "«Тафсир Ибн Касира»",
+          "es": "Tafsīr Ibn Kathīr",
+          "uk": "«Тафсір Ібн Касіра»"
+        }
+      ]
+    },
+    {
+      "id": "arsh",
+      "term": {
+        "ar": "العَرْش",
+        "en": "The Throne",
+        "ru": "Трон",
+        "es": "El Trono",
+        "uk": "Трон"
+      },
+      "briefDefinition": {
+        "ar": "أعظم المخلوقات وأعلاها، خلقه الله قبل السماوات والأرض وكان على الماء. ولا يُعلم كيفيته.",
+        "en": "The greatest and highest of created things, which God made before the heavens and the earth, and which was upon the water. Its manner is not known.",
+        "ru": "Величайшее и высочайшее из творений, которое Бог сотворил прежде небес и земли и которое было над водой. Образ его неизвестен.",
+        "es": "La mayor y más alta de las cosas creadas, que Dios hizo antes de los cielos y la tierra, y que estaba sobre el agua. Su modo no se conoce.",
+        "uk": "Найбільше й найвище з творінь, яке Бог створив раніше за небеса й землю і яке було над водою. Спосіб його невідомий."
+      },
+      "sources": [
+        {
+          "ar": "تفسير ابن كثير",
+          "en": "Tafsīr Ibn Kathīr",
+          "ru": "«Тафсир Ибн Касира»",
+          "es": "Tafsīr Ibn Kathīr",
+          "uk": "«Тафсір Ібн Касіра»"
+        },
+        {
+          "ar": "البداية والنهاية",
+          "en": "Al-Bidāyah wa-al-Nihāyah",
+          "ru": "«Аль-Бидая ва-н-Нихая»",
+          "es": "Al-Bidāyah wa-al-Nihāyah",
+          "uk": "«Аль-Бідая ва-н-Ніхая»"
+        }
+      ]
+    },
+    {
+      "id": "lawh-mahfuz",
+      "term": {
+        "ar": "اللَّوْح المَحْفُوظ",
+        "en": "The Preserved Tablet",
+        "ru": "Хранимая скрижаль",
+        "es": "La Tabla Preservada",
+        "uk": "Збережена скрижаль"
+      },
+      "briefDefinition": {
+        "ar": "كتابٌ عند الله كُتبت فيه مقادير الخلق قبل أن يخلق السماوات والأرض بخمسين ألف سنة.",
+        "en": "A book with God in which the decrees of creation were written fifty thousand years before He created the heavens and the earth.",
+        "ru": "Книга у Бога, в которой были записаны предопределения творения за пятьдесят тысяч лет до сотворения небес и земли.",
+        "es": "Un libro junto a Dios en el que se escribieron los decretos de la creación cincuenta mil años antes de que creara los cielos y la tierra.",
+        "uk": "Книга в Бога, у якій були записані визначення творіння за п'ятдесят тисяч років до створення небес і землі."
+      },
+      "sources": [
+        {
+          "ar": "تفسير ابن كثير",
+          "en": "Tafsīr Ibn Kathīr",
+          "ru": "«Тафсир Ибн Касира»",
+          "es": "Tafsīr Ibn Kathīr",
+          "uk": "«Тафсір Ібн Касіра»"
+        },
+        {
+          "ar": "البداية والنهاية",
+          "en": "Al-Bidāyah wa-al-Nihāyah",
+          "ru": "«Аль-Бидая ва-н-Нихая»",
+          "es": "Al-Bidāyah wa-al-Nihāyah",
+          "uk": "«Аль-Бідая ва-н-Ніхая»"
+        }
+      ]
+    },
+    {
+      "id": "azal",
+      "term": {
+        "ar": "الأَزَل",
+        "en": "Beginninglessness",
+        "ru": "Безначальность",
+        "es": "La eternidad sin principio",
+        "uk": "Безпочатковість"
+      },
+      "briefDefinition": {
+        "ar": "ألّا يكون للشيء أوّل. وهي صفة لله وحده؛ وكلّ ما سواه محدَثٌ مسبوقٌ بالعدم.",
+        "en": "That a thing has no beginning. It belongs to God alone; everything besides Him is originated and preceded by non-existence.",
+        "ru": "То, что у вещи нет начала. Это свойство одного лишь Бога; всё, кроме Него, возникло и было предварено небытием.",
+        "es": "Que algo no tenga principio. Es propio de Dios solo; todo lo demás es originado y precedido por la inexistencia.",
+        "uk": "Те, що річ не має початку. Це властивість лише Бога; усе, крім Нього, виникло й було передоване небуттям."
+      },
+      "sources": [
+        {
+          "ar": "تفسير ابن كثير",
+          "en": "Tafsīr Ibn Kathīr",
+          "ru": "«Тафсир Ибн Касира»",
+          "es": "Tafsīr Ibn Kathīr",
+          "uk": "«Тафсір Ібн Касіра»"
+        }
+      ]
+    },
+    {
+      "id": "muhaymin",
+      "term": {
+        "ar": "المُهَيْمِن",
+        "en": "Guardian over Scripture",
+        "ru": "Хранитель Писания",
+        "es": "Guardián de la Escritura",
+        "uk": "Охоронець Писання"
+      },
+      "briefDefinition": {
+        "ar": "وصفٌ للقرآن: أنه الشاهد على الكتب قبله، الحاكم عليها، يُصدّق ما بقي منها على أصله ويكشف ما دخله من تبديل.",
+        "en": "A description of the Qurʾān: that it is witness over the books before it and judge upon them, confirming what remains of them as revealed and disclosing what alteration has entered them.",
+        "ru": "Описание Корана: что он свидетель над книгами до него и судья над ними, подтверждающий то, что осталось от них в первоначальном виде, и раскрывающий вошедшее в них изменение.",
+        "es": "Una descripción del Corán: que es testigo sobre los libros anteriores y juez sobre ellos, confirmando lo que de ellos permanece como fue revelado y revelando la alteración que en ellos entró.",
+        "uk": "Опис Корана: що він свідок над книгами до нього і суддя над ними, підтверджуючи те, що лишилося від них у первісному вигляді, і розкриваючи зміну, що в них увійшла."
+      },
+      "linguistic": {
+        "ar": "من الهيمنة، وهي الرقابة والحفظ والشهادة على الشيء.",
+        "en": "From haymanah: watching over, guarding and bearing witness upon a thing.",
+        "ru": "От «хаймана» — надзор, охрана и свидетельствование о чём-либо.",
+        "es": "De haymana: vigilar, guardar y dar testimonio sobre algo.",
+        "uk": "Від «хаймана» — нагляд, охорона та свідчення про щось."
+      },
+      "sources": [
+        {
+          "ar": "تفسير ابن كثير",
+          "en": "Tafsīr Ibn Kathīr",
+          "ru": "«Тафсир Ибн Касира»",
+          "es": "Tafsīr Ibn Kathīr",
+          "uk": "«Тафсір Ібн Касіра»"
+        },
+        {
+          "ar": "إظهار الحق",
+          "en": "Iẓhār al-Ḥaqq",
+          "ru": "«Изхар аль-Хакк»",
+          "es": "Iẓhār al-Ḥaqq",
+          "uk": "«Ізхар аль-Хакк»"
+        }
+      ]
+    },
+    {
+      "id": "tahur",
+      "term": {
+        "ar": "الطَّهُور",
+        "en": "Ṭahūr",
+        "ru": "Тахур",
+        "es": "Ṭahūr",
+        "uk": "Тагур"
+      },
+      "briefDefinition": {
+        "ar": "الماء الطاهر في نفسه المطهِّر لغيره، وهو الذي يصحّ به رفع الحدث وإزالة النجاسة.",
+        "en": "Water that is pure in itself and purifying of other things: the water with which ritual impurity may be lifted and filth removed.",
+        "ru": "Вода, чистая сама по себе и очищающая другое: та вода, которой снимается ритуальное осквернение и устраняется нечистота.",
+        "es": "El agua pura en sí misma y purificadora de otras cosas: aquella con la que se levanta la impureza ritual y se elimina la suciedad.",
+        "uk": "Вода, чиста сама по собі й очищувальна для іншого: та вода, якою знімається ритуальне осквернення й усувається нечистота."
+      },
+      "linguistic": {
+        "ar": "صيغة مبالغة من الطهارة، تدلّ على ما يتكرّر منه التطهير، كالصَّبور لمن يتكرّر منه الصبر.",
+        "en": "An intensive form from ṭahārah, denoting that from which purification repeatedly proceeds — as ṣabūr denotes one from whom patience repeatedly proceeds.",
+        "ru": "Усилительная форма от «тахара», означающая то, от чего очищение исходит многократно, — как «сабур» означает того, от кого многократно исходит терпение.",
+        "es": "Forma intensiva de ṭahāra, que designa aquello de lo que la purificación procede repetidamente, como ṣabūr designa a quien la paciencia procede repetidamente.",
+        "uk": "Підсилювальна форма від «тагара», що означає те, від чого очищення походить багаторазово, — як «сабур» означає того, від кого багаторазово походить терпіння."
+      },
+      "legal": {
+        "ar": "الماء الباقي على أصل خلقته، لم يتغيّر بما يسلبه اسم الماء المطلق، فيرفع الحدث ويزيل النجس.",
+        "en": "Water remaining in its original created state, unaltered by anything that would strip it of the name of unrestricted water; it lifts ritual impurity and removes filth.",
+        "ru": "Вода, оставшаяся в своём первоначальном сотворённом состоянии, не изменённая тем, что лишило бы её названия абсолютной воды; она снимает осквернение и устраняет нечистоту.",
+        "es": "El agua que permanece en su estado original de creación, no alterada por nada que le quite el nombre de agua absoluta; levanta la impureza ritual y elimina la suciedad.",
+        "uk": "Вода, що залишилася у своєму первісному створеному стані, не змінена тим, що позбавило б її назви абсолютної води; вона знімає осквернення й усуває нечистоту."
+      },
+      "technical": {
+        "hanafi": {
+          "text": {
+            "ar": "الماء المطلق الذي لم يُستعمل في رفع حدث ولم يخالطه ما يغلب عليه؛ فالمستعمل طاهر غير طهور، والماء الكثير لا ينجّسه شيء ما لم يتغيّر.",
+            "en": "Unrestricted water not yet used to lift ritual impurity and not mixed with anything that overpowers it; used water is pure but not purifying, and a large body of water is not made impure by anything unless it changes.",
+            "ru": "Абсолютная вода, ещё не использованная для снятия осквернения и не смешанная с тем, что её пересиливает; использованная вода чиста, но не очищает, а большое количество воды ничем не оскверняется, пока не изменится.",
+            "es": "El agua absoluta aún no usada para levantar la impureza ritual ni mezclada con algo que la domine; el agua usada es pura pero no purificadora, y una gran cantidad de agua no se vuelve impura por nada mientras no cambie.",
+            "uk": "Абсолютна вода, ще не використана для зняття осквернення й не змішана з тим, що її пересилює; використана вода чиста, але не очищувальна, а велика кількість води нічим не оскверняється, доки не зміниться."
+          },
+          "sources": [
+            {
+              "ar": "الهداية",
+              "en": "Al-Hidāyah",
+              "ru": "«Аль-Хидая»",
+              "es": "Al-Hidāyah",
+              "uk": "«Аль-Хідая»"
+            },
+            {
+              "ar": "رد المحتار",
+              "en": "Radd al-Muḥtār",
+              "ru": "«Радд аль-Мухтар»",
+              "es": "Radd al-Muḥtār",
+              "uk": "«Радд аль-Мухтар»"
+            }
+          ]
+        },
+        "maliki": {
+          "text": {
+            "ar": "الماء الباقي على أوصاف خلقته، لا يخرجه عن الطهورية إلا تغيّر أحد أوصافه — لونه أو طعمه أو ريحه — بما يخالطه من طاهر أو نجس، ولا فرق في ذلك بين القليل والكثير.",
+            "en": "Water remaining in the qualities of its creation; nothing takes it out of purifying status except a change in one of its qualities — colour, taste or odour — by something pure or impure mixed into it, with no distinction between a small and a large quantity.",
+            "ru": "Вода, сохраняющая свойства своего сотворения; ничто не выводит её из состояния очищающей, кроме изменения одного из её свойств — цвета, вкуса или запаха — примесью чистого или нечистого, без различия между малым и большим количеством.",
+            "es": "El agua que conserva las cualidades de su creación; nada la saca del estado purificador salvo el cambio de una de sus cualidades — color, sabor u olor — por algo puro o impuro mezclado en ella, sin distinción entre poca y mucha cantidad.",
+            "uk": "Вода, що зберігає властивості свого створення; ніщо не виводить її зі стану очищувальної, крім зміни однієї з її властивостей — кольору, смаку чи запаху — домішкою чистого або нечистого, без різниці між малою та великою кількістю."
+          },
+          "sources": [
+            {
+              "ar": "الشرح الكبير",
+              "en": "Al-Sharḥ al-Kabīr",
+              "ru": "«Аш-Шарх аль-Кабир»",
+              "es": "Al-Sharḥ al-Kabīr",
+              "uk": "«Аш-Шарх аль-Кабір»"
+            },
+            {
+              "ar": "مواهب الجليل",
+              "en": "Mawāhib al-Jalīl",
+              "ru": "«Мавахиб аль-Джалиль»",
+              "es": "Mawāhib al-Jalīl",
+              "uk": "«Мавагіб аль-Джаліль»"
+            }
+          ]
+        },
+        "shafii": {
+          "text": {
+            "ar": "الماء المطلق الذي يقع عليه اسم الماء بلا قيد، ما لم يُستعمل في رفع حدث أو يتغيّر تغيّراً فاحشاً بمخالط طاهر أو يبلغ دون القلّتين وقد لاقى نجاسة.",
+            "en": "Unrestricted water on which the name of water falls without qualification, so long as it has not been used to lift ritual impurity, nor changed markedly by a pure admixture, nor been of less than two qullahs and met with filth.",
+            "ru": "Абсолютная вода, к которой прилагается название воды без оговорки, пока она не использована для снятия осквернения, не изменилась заметно от чистой примеси и не была менее двух кулл при соприкосновении с нечистотой.",
+            "es": "El agua absoluta a la que corresponde el nombre de agua sin restricción, mientras no se haya usado para levantar la impureza ritual, ni cambiado notablemente por una mezcla pura, ni sea menor de dos qullas y haya tocado suciedad.",
+            "uk": "Абсолютна вода, до якої прикладається назва води без застереження, доки вона не використана для зняття осквернення, не змінилася помітно від чистої домішки й не була менша за дві кулли при дотику до нечистоти."
+          },
+          "sources": [
+            {
+              "ar": "منهاج الطالبين",
+              "en": "Minhāj al-Ṭālibīn",
+              "ru": "«Минхадж ат-Талибин»",
+              "es": "Minhāj al-Ṭālibīn",
+              "uk": "«Мінхадж ат-Талібін»"
+            },
+            {
+              "ar": "مغني المحتاج",
+              "en": "Mughnī al-Muḥtāj",
+              "ru": "«Мугни аль-Мухтадж»",
+              "es": "Mughnī al-Muḥtāj",
+              "uk": "«Мугні аль-Мухтадж»"
+            }
+          ]
+        },
+        "hanbali": {
+          "text": {
+            "ar": "الماء الباقي على خلقته حقيقةً أو حكماً، لم يتغيّر بطاهر يخالطه، ولم يُستعمل في رفع حدث أو إزالة نجس، ولم يبلغ دون القلّتين مع ملاقاة نجاسة.",
+            "en": "Water remaining in its created state in reality or in effect, not changed by a pure admixture, not used to lift ritual impurity or remove filth, and not of less than two qullahs while meeting with filth.",
+            "ru": "Вода, сохраняющая своё сотворённое состояние в действительности или по правовому положению, не изменённая чистой примесью, не использованная для снятия осквернения или устранения нечистоты и не бывшая менее двух кулл при соприкосновении с нечистотой.",
+            "es": "El agua que conserva su estado de creación en realidad o en efecto, no cambiada por una mezcla pura, no usada para levantar la impureza ritual ni eliminar suciedad, y no menor de dos qullas mientras toca suciedad.",
+            "uk": "Вода, що зберігає свій створений стан насправді або за правовим станом, не змінена чистою домішкою, не використана для зняття осквернення чи усунення нечистоти й не була менша за дві кулли при дотику до нечистоти."
+          },
+          "sources": [
+            {
+              "ar": "زاد المستقنع",
+              "en": "Zād al-Mustaqniʿ",
+              "ru": "«Зад аль-Мустакни»",
+              "es": "Zād al-Mustaqniʿ",
+              "uk": "«Зад аль-Мустакні»"
+            },
+            {
+              "ar": "كشاف القناع",
+              "en": "Kashshāf al-Qināʿ",
+              "ru": "«Кашшаф аль-Кина»",
+              "es": "Kashshāf al-Qināʿ",
+              "uk": "«Кашшаф аль-Кіна»"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "tahir",
+      "term": {
+        "ar": "الطَّاهِر",
+        "en": "Ṭāhir",
+        "ru": "Тахир",
+        "es": "Ṭāhir",
+        "uk": "Тагір"
+      },
+      "briefDefinition": {
+        "ar": "ما كان نظيفاً في ذاته من النجاسة، ويجوز استعماله في الأكل والشرب واللباس، لكنه لا يصلح لرفع الحدث.",
+        "en": "That which is clean in itself of filth, and may be used for food, drink and clothing, yet does not serve to lift ritual impurity.",
+        "ru": "То, что само по себе чисто от нечистоты и может использоваться для еды, питья и одежды, но не годится для снятия ритуального осквернения.",
+        "es": "Lo que es limpio en sí mismo de suciedad y puede usarse para comer, beber y vestir, pero no sirve para levantar la impureza ritual.",
+        "uk": "Те, що саме по собі чисте від нечистоти й може використовуватися для їжі, пиття та одягу, але не годиться для зняття ритуального осквернення."
+      },
+      "linguistic": {
+        "ar": "النقيّ من الدنس؛ اسم فاعل من طَهُرَ إذا نقي وسلم من الوسخ.",
+        "en": "That which is free of defilement; the active participle of ṭahura, to be clean and free of dirt.",
+        "ru": "Свободное от скверны; причастие от «тахура» — быть чистым и свободным от грязи.",
+        "es": "Lo que está libre de mancilla; participio activo de ṭahura, estar limpio y libre de suciedad.",
+        "uk": "Вільне від скверни; дієприкметник від «тагура» — бути чистим і вільним від бруду."
+      },
+      "legal": {
+        "ar": "قسيم النجس، وهو كلّ ما لم تُحكم بنجاسته شرعاً؛ وإن كان ماءً فهو الطاهر غير الطهور: يُشرب ويُطبخ به ولا يُتوضّأ به.",
+        "en": "The counterpart of the impure: everything not ruled impure by the Law; and if it is water, it is the pure-but-not-purifying — drunk and cooked with, but not used for ablution.",
+        "ru": "Противоположность нечистого: всё, что не признано нечистым по шариату; а если это вода, то она чистая, но не очищающая — её пьют и на ней готовят, но ею не совершают омовения.",
+        "es": "La contraparte de lo impuro: todo lo que la Ley no ha declarado impuro; y si es agua, es la pura-pero-no-purificadora: se bebe y se cocina con ella, pero no se hace la ablución.",
+        "uk": "Протилежність нечистого: усе, що не визнане нечистим за шаріатом; а якщо це вода, то вона чиста, але не очищувальна — її п'ють і на ній готують, але нею не здійснюють омивання."
+      },
+      "technical": {
+        "hanafi": {
+          "text": {
+            "ar": "الماء المستعمل في رفع الحدث أو في قربة، أو الذي خالطه طاهر فغلب عليه وأخرجه عن طبعه، أو ما عُصر من نبات؛ فهو طاهر لا يرفع الحدث.",
+            "en": "Water used to lift ritual impurity or in an act of devotion, or mixed with something pure that overpowered it and took it out of its nature, or pressed from a plant: pure, yet it does not lift ritual impurity.",
+            "ru": "Вода, использованная для снятия осквернения или в акте поклонения, либо смешанная с чистым, что пересилило её и вывело из её природы, либо выжатая из растения: она чиста, но не снимает осквернения.",
+            "es": "El agua usada para levantar la impureza ritual o en un acto de devoción, o mezclada con algo puro que la dominó y la sacó de su naturaleza, o exprimida de una planta: es pura, pero no levanta la impureza ritual.",
+            "uk": "Вода, використана для зняття осквернення або в акті поклоніння, або змішана з чистим, що пересилило її й вивело з її природи, або вичавлена з рослини: вона чиста, але не знімає осквернення."
+          },
+          "sources": [
+            {
+              "ar": "الهداية",
+              "en": "Al-Hidāyah",
+              "ru": "«Аль-Хидая»",
+              "es": "Al-Hidāyah",
+              "uk": "«Аль-Хідая»"
+            },
+            {
+              "ar": "رد المحتار",
+              "en": "Radd al-Muḥtār",
+              "ru": "«Радд аль-Мухтар»",
+              "es": "Radd al-Muḥtār",
+              "uk": "«Радд аль-Мухтар»"
+            }
+          ]
+        },
+        "maliki": {
+          "text": {
+            "ar": "الماء الذي تغيّر بطاهر ملازم له غالباً كالزعفران والصابون؛ يُستعمل في العادات ولا يُتطهّر به.",
+            "en": "Water changed by something pure that usually adheres to it, such as saffron or soap; used for ordinary purposes, but not for purification.",
+            "ru": "Вода, изменённая чистым, обычно прилипающим к ней, как шафран или мыло; используется в обиходе, но не для очищения.",
+            "es": "El agua cambiada por algo puro que habitualmente se le adhiere, como azafrán o jabón; se usa para fines ordinarios, pero no para purificarse.",
+            "uk": "Вода, змінена чистим, що зазвичай прилипає до неї, як шафран чи мило; використовується в побуті, але не для очищення."
+          },
+          "sources": [
+            {
+              "ar": "الشرح الكبير",
+              "en": "Al-Sharḥ al-Kabīr",
+              "ru": "«Аш-Шарх аль-Кабир»",
+              "es": "Al-Sharḥ al-Kabīr",
+              "uk": "«Аш-Шарх аль-Кабір»"
+            },
+            {
+              "ar": "حاشية الدسوقي",
+              "en": "Ḥāshiyat al-Dasūqī",
+              "ru": "«Хашият ад-Дасуки»",
+              "es": "Ḥāshiyat al-Dasūqī",
+              "uk": "«Хашіят ад-Дасукі»"
+            }
+          ]
+        },
+        "shafii": {
+          "text": {
+            "ar": "الماء المستعمل في فرض الطهارة، أو المتغيّر بمخالط طاهر تغيّراً يمنع إطلاق اسم الماء عليه؛ فهو طاهر في نفسه غير مطهِّر لغيره.",
+            "en": "Water used in an obligatory purification, or changed by a pure admixture so that the name of water no longer applies to it unqualified: pure in itself, not purifying of other things.",
+            "ru": "Вода, использованная в обязательном очищении или изменённая чистой примесью так, что название воды к ней уже не прилагается без оговорки: чистая сама по себе, не очищающая другое.",
+            "es": "El agua usada en una purificación obligatoria, o cambiada por una mezcla pura de modo que el nombre de agua ya no se le aplica sin restricción: pura en sí misma, no purificadora de otras cosas.",
+            "uk": "Вода, використана в обов'язковому очищенні або змінена чистою домішкою так, що назва води до неї вже не прикладається без застереження: чиста сама по собі, не очищувальна для іншого."
+          },
+          "sources": [
+            {
+              "ar": "منهاج الطالبين",
+              "en": "Minhāj al-Ṭālibīn",
+              "ru": "«Минхадж ат-Талибин»",
+              "es": "Minhāj al-Ṭālibīn",
+              "uk": "«Мінхадж ат-Талібін»"
+            },
+            {
+              "ar": "مغني المحتاج",
+              "en": "Mughnī al-Muḥtāj",
+              "ru": "«Мугни аль-Мухтадж»",
+              "es": "Mughnī al-Muḥtāj",
+              "uk": "«Мугні аль-Мухтадж»"
+            }
+          ]
+        },
+        "hanbali": {
+          "text": {
+            "ar": "الماء المتغيّر بمخالط طاهر، أو المستعمل في رفع حدث أو غسل مستحبّ، أو ما انغمست فيه يدُ قائمٍ من نوم الليل قبل غسلها؛ طاهر لا يرفع حدثاً ولا يزيل نجساً.",
+            "en": "Water changed by a pure admixture, or used to lift ritual impurity or in a recommended bath, or into which a person newly woken from the night's sleep dipped his hand before washing it: pure, lifting no ritual impurity and removing no filth.",
+            "ru": "Вода, изменённая чистой примесью, или использованная для снятия осквернения либо в желательном омовении, или в которую проснувшийся от ночного сна погрузил руку до её мытья: чистая, не снимающая осквернения и не устраняющая нечистоты.",
+            "es": "El agua cambiada por una mezcla pura, o usada para levantar la impureza ritual o en un baño recomendable, o en la que quien despierta del sueño nocturno sumergió la mano antes de lavarla: pura, sin levantar impureza ritual ni eliminar suciedad.",
+            "uk": "Вода, змінена чистою домішкою, або використана для зняття осквернення чи в бажаному обмиванні, або в яку той, хто прокинувся від нічного сну, занурив руку до її миття: чиста, що не знімає осквернення й не усуває нечистоти."
+          },
+          "sources": [
+            {
+              "ar": "زاد المستقنع",
+              "en": "Zād al-Mustaqniʿ",
+              "ru": "«Зад аль-Мустакни»",
+              "es": "Zād al-Mustaqniʿ",
+              "uk": "«Зад аль-Мустакні»"
+            },
+            {
+              "ar": "الإنصاف",
+              "en": "Al-Inṣāf",
+              "ru": "«Аль-Инсаф»",
+              "es": "Al-Inṣāf",
+              "uk": "«Аль-Інсаф»"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "taharri",
+      "term": {
+        "ar": "التَّحَرِّي",
+        "en": "Taḥarrī",
+        "ru": "Тахарри",
+        "es": "Taḥarrī",
+        "uk": "Тахаррі"
+      },
+      "briefDefinition": {
+        "ar": "بذل الجهد في طلب الصواب عند اشتباه الأمور، بالنظر في الأمارات والقرائن حتى يغلب الظنّ بأحدها.",
+        "en": "Striving to reach what is right when matters are indistinguishable, by examining the signs and indications until one of them becomes the more probable.",
+        "ru": "Усилие в поиске верного, когда вещи неразличимы, через рассмотрение признаков и указаний, пока одно из них не станет более вероятным.",
+        "es": "Esforzarse por alcanzar lo correcto cuando las cosas son indistinguibles, examinando las señales e indicios hasta que uno de ellos resulte más probable.",
+        "uk": "Зусилля в пошуку правильного, коли речі нерозрізнювані, через розгляд ознак і вказівок, доки одна з них не стане ймовірнішою."
+      },
+      "linguistic": {
+        "ar": "طلب الأحرى والأليق؛ من تحرّى الأمرَ إذا توخّاه وقصد أولاه بالصواب.",
+        "en": "Seeking the more fitting and the more suitable; from taḥarrā, to aim carefully at a matter and pursue what is nearest to right in it.",
+        "ru": "Поиск более подобающего и более подходящего; от «тахарра» — тщательно стремиться к делу и добиваться в нём наиболее верного.",
+        "es": "Buscar lo más adecuado y conveniente; de taḥarrā, apuntar con cuidado a un asunto y perseguir lo más cercano a lo correcto en él.",
+        "uk": "Пошук належнішого й доречнішого; від «тахарра» — ретельно прагнути до справи й домагатися в ній найвірнішого."
+      },
+      "legal": {
+        "ar": "الاجتهاد في تعيين الحقّ من المشتبهات بغلبة الظنّ، كتحرّي القبلة والطاهر من الثياب والآنية، وهو مشروع عند العجز عن اليقين.",
+        "en": "Exercising judgement to identify the right one among indistinguishable options by predominant supposition — as in seeking the qibla, or the pure among garments and vessels; legitimate when certainty cannot be had.",
+        "ru": "Приложение усилия для определения верного среди неразличимого по преобладающему предположению — как при поиске киблы или чистого среди одежд и сосудов; дозволено при невозможности достичь уверенности.",
+        "es": "Ejercer el juicio para determinar lo correcto entre lo indistinguible por suposición predominante, como al buscar la alquibla o lo puro entre las prendas y los recipientes; legítimo cuando no cabe la certeza.",
+        "uk": "Докладання зусиль для визначення правильного серед нерозрізнюваного за переважним припущенням — як при пошуку кибли або чистого серед одягу та посудин; дозволене за неможливості досягти впевненості."
+      },
+      "technical": {
+        "hanafi": {
+          "text": {
+            "ar": "يُعمل به في القبلة عند فقد الأمارات، وفي الثياب المشتبهة، وفي الأواني إن كان الطاهر أكثر؛ فإن تساوى الطاهر والنجس أو غلب النجس لم يتحرَّ وتيمّم.",
+            "en": "Applied to the qibla when signs are lacking, to indistinguishable garments, and to vessels when the pure outnumber the impure; but if pure and impure are equal, or the impure outnumber, he does not use it and performs dry ablution instead.",
+            "ru": "Применяется к кибле при отсутствии признаков, к неразличимым одеждам и к сосудам, если чистых больше; если же чистых и нечистых поровну или нечистых больше, он не прибегает к тахарри, а совершает таяммум.",
+            "es": "Se aplica a la alquibla cuando faltan señales, a las prendas indistinguibles y a los recipientes cuando los puros son más; pero si puros e impuros son iguales o los impuros son más, no lo usa y hace tayammum.",
+            "uk": "Застосовується до кибли за відсутності ознак, до нерозрізнюваного одягу та до посудин, якщо чистих більше; якщо ж чистих і нечистих порівну або нечистих більше, він не вдається до тахаррі, а здійснює таяммум."
+          },
+          "sources": [
+            {
+              "ar": "الهداية",
+              "en": "Al-Hidāyah",
+              "ru": "«Аль-Хидая»",
+              "es": "Al-Hidāyah",
+              "uk": "«Аль-Хідая»"
+            },
+            {
+              "ar": "رد المحتار",
+              "en": "Radd al-Muḥtār",
+              "ru": "«Радд аль-Мухтар»",
+              "es": "Radd al-Muḥtār",
+              "uk": "«Радд аль-Мухтар»"
+            }
+          ]
+        },
+        "maliki": {
+          "text": {
+            "ar": "يُعمل به في القبلة والثياب، أما الآنية المشتبهة فلا يتحرّى، بل يتوضّأ من كل إناء ويصلّي، فيصلّي بعدد الأواني وزيادة.",
+            "en": "Applied to the qibla and to garments; but with indistinguishable vessels he does not use it, rather performing ablution from each vessel and praying, so that he prays as many times as there are vessels, and one more.",
+            "ru": "Применяется к кибле и одеждам; при неразличимых же сосудах он не прибегает к тахарри, а совершает омовение из каждого сосуда и молится — столько раз, сколько сосудов, и ещё один.",
+            "es": "Se aplica a la alquibla y a las prendas; pero con los recipientes indistinguibles no lo usa, sino que hace la ablución de cada uno y reza, tantas veces como recipientes hay, y una más.",
+            "uk": "Застосовується до кибли та одягу; при нерозрізнюваних же посудинах він не вдається до тахаррі, а здійснює омивання з кожної посудини й молиться — стільки разів, скільки посудин, і ще один."
+          },
+          "sources": [
+            {
+              "ar": "الشرح الكبير",
+              "en": "Al-Sharḥ al-Kabīr",
+              "ru": "«Аш-Шарх аль-Кабир»",
+              "es": "Al-Sharḥ al-Kabīr",
+              "uk": "«Аш-Шарх аль-Кабір»"
+            },
+            {
+              "ar": "التاج والإكليل",
+              "en": "Al-Tāj wa-al-Iklīl",
+              "ru": "«Ат-Тадж ва-ль-Иклиль»",
+              "es": "Al-Tāj wa-al-Iklīl",
+              "uk": "«Ат-Тадж ва-ль-Іклиль»"
+            }
+          ]
+        },
+        "shafii": {
+          "text": {
+            "ar": "يُسمّى الاجتهاد بالعلامات، ويُعمل به في القبلة والثياب والآنية إذا كان لكلٍّ أصلٌ في الطهارة، لا فيما أصله النجاسة كالبول والماء.",
+            "en": "Called exercising judgement by signs; applied to the qibla, to garments and to vessels when each option has a presumption of purity — not to what is impure by origin, such as urine and water together.",
+            "ru": "Называется иджтихадом по признакам; применяется к кибле, одеждам и сосудам, когда за каждым из них есть презумпция чистоты, — но не к тому, что нечисто по происхождению, как моча и вода.",
+            "es": "Llamado ejercicio del juicio por señales; se aplica a la alquibla, a las prendas y a los recipientes cuando cada opción tiene presunción de pureza, no a lo que es impuro de origen, como la orina y el agua.",
+            "uk": "Зветься іджтихадом за ознаками; застосовується до кибли, одягу та посудин, коли за кожним із них є презумпція чистоти, — але не до того, що нечисте за походженням, як сеча та вода."
+          },
+          "sources": [
+            {
+              "ar": "منهاج الطالبين",
+              "en": "Minhāj al-Ṭālibīn",
+              "ru": "«Минхадж ат-Талибин»",
+              "es": "Minhāj al-Ṭālibīn",
+              "uk": "«Мінхадж ат-Талібін»"
+            },
+            {
+              "ar": "المجموع",
+              "en": "Al-Majmūʿ",
+              "ru": "«Аль-Маджму»",
+              "es": "Al-Majmūʿ",
+              "uk": "«Аль-Маджму»"
+            }
+          ]
+        },
+        "hanbali": {
+          "text": {
+            "ar": "يُعمل به في القبلة عند فقد الأمارات، ولا يُعمل به في الأواني والثياب المشتبهة؛ بل يجتنب الأواني ويتيمّم، ويصلّي في الثياب بعدد النجس وزيادة.",
+            "en": "Applied to the qibla when signs are lacking, but not to indistinguishable vessels and garments: he avoids the vessels and performs dry ablution, and prays in the garments as many times as the impure ones number, and one more.",
+            "ru": "Применяется к кибле при отсутствии признаков, но не к неразличимым сосудам и одеждам: сосудов он избегает и совершает таяммум, а в одеждах молится столько раз, сколько нечистых, и ещё один.",
+            "es": "Se aplica a la alquibla cuando faltan señales, pero no a los recipientes y prendas indistinguibles: evita los recipientes y hace tayammum, y reza con las prendas tantas veces como impuras hay, y una más.",
+            "uk": "Застосовується до кибли за відсутності ознак, але не до нерозрізнюваних посудин і одягу: посудин він уникає й здійснює таяммум, а в одязі молиться стільки разів, скільки нечистого, і ще один."
+          },
+          "sources": [
+            {
+              "ar": "زاد المستقنع",
+              "en": "Zād al-Mustaqniʿ",
+              "ru": "«Зад аль-Мустакни»",
+              "es": "Zād al-Mustaqniʿ",
+              "uk": "«Зад аль-Мустакні»"
+            },
+            {
+              "ar": "كشاف القناع",
+              "en": "Kashshāf al-Qināʿ",
+              "ru": "«Кашшаф аль-Кина»",
+              "es": "Kashshāf al-Qināʿ",
+              "uk": "«Кашшаф аль-Кіна»"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "faridah-nafilah",
+      "term": {
+        "ar": "الفَرِيضَة والنَّافِلَة",
+        "en": "Farīḍah and Nāfilah",
+        "ru": "Фарида и нафиля",
+        "es": "Farīḍah y nāfilah",
+        "uk": "Фаріда та нафіля"
+      },
+      "briefDefinition": {
+        "ar": "الفريضة ما ألزم الله به إلزاماً، والنافلة ما زاد على الفريضة ممّا يُتقرّب به ولا إثم في تركه.",
+        "en": "The farīḍah is what God has made binding; the nāfilah is what exceeds the farīḍah of acts by which one draws near to Him, with no sin in leaving it.",
+        "ru": "Фарида — то, что Бог сделал обязательным; нафиля — то, что сверх фариды из дел приближения к Нему, и в оставлении которого нет греха.",
+        "es": "La farīḍah es lo que Dios ha hecho obligatorio; la nāfilah es lo que excede a la farīḍah entre los actos con que uno se acerca a Él, sin pecado en dejarla.",
+        "uk": "Фаріда — те, що Бог зробив обов'язковим; нафіля — те, що понад фаріду з діл наближення до Нього, і в залишенні якого немає гріха."
+      },
+      "linguistic": {
+        "ar": "الفريضة من الفَرْض وهو القطع والتقدير، والنافلة من النَّفْل وهو الزيادة والغنيمة.",
+        "en": "Farīḍah is from farḍ, cutting and apportioning; nāfilah is from nafl, increase and spoil.",
+        "ru": "«Фарида» — от «фард», отсечение и установление меры; «нафиля» — от «нафль», прибавка и добыча.",
+        "es": "Farīḍah viene de farḍ, cortar y asignar; nāfilah de nafl, aumento y botín.",
+        "uk": "«Фаріда» — від «фард», відсікання та встановлення міри; «нафіля» — від «нафль», приріст і здобич."
+      },
+      "legal": {
+        "ar": "الفريضة ما تعلّق به الطلب الجازم بدليل، كالصلوات الخمس، والنافلة ما طُلب طلباً غير جازم زيادةً على الفرض، كالسنن الرواتب وقيام الليل.",
+        "en": "The farīḍah is what a decisive demand attaches to by proof, such as the five daily prayers; the nāfilah is what is asked for without insistence, beyond the obligatory, such as the regular sunnah prayers and the night vigil.",
+        "ru": "Фарида — то, к чему привязано решительное требование по доказательству, как пять ежедневных молитв; нафиля — то, что испрашивается без настойчивости сверх обязательного, как регулярные сунны и ночная молитва.",
+        "es": "La farīḍah es aquello a lo que se vincula una exigencia tajante por prueba, como las cinco oraciones diarias; la nāfilah es lo que se pide sin insistencia, más allá de lo obligatorio, como las sunnas regulares y la vigilia nocturna.",
+        "uk": "Фаріда — те, до чого прив'язана рішуча вимога за доказом, як п'ять щоденних молитов; нафіля — те, що вимагається без наполягання понад обов'язкове, як регулярні сунни та нічна молитва."
+      },
+      "technical": {
+        "hanafi": {
+          "text": {
+            "ar": "يُفرّق بين الفرض بدليل قطعي، والواجب بدليل ظنّي كالوتر، والنافلة تشمل السنن المؤكّدة وغير المؤكّدة والمندوبات.",
+            "en": "A distinction is drawn between the farḍ, by decisive proof, and the wājib, by probable proof — such as the witr prayer; the nāfilah includes the emphasised and non-emphasised sunnahs and the recommended acts.",
+            "ru": "Различается фард — по категорическому доказательству, и ваджиб — по предположительному, как витр; нафиля же включает подтверждённые и неподтверждённые сунны и желательные действия.",
+            "es": "Se distingue entre el farḍ, por prueba categórica, y el wājib, por prueba probable, como el witr; la nāfilah incluye las sunnas enfatizadas y no enfatizadas y los actos recomendables.",
+            "uk": "Розрізняється фард — за категоричним доказом, і ваджіб — за ймовірним, як вітр; нафіля ж включає підтверджені та непідтверджені сунни й бажані дії."
+          },
+          "sources": [
+            {
+              "ar": "الهداية",
+              "en": "Al-Hidāyah",
+              "ru": "«Аль-Хидая»",
+              "es": "Al-Hidāyah",
+              "uk": "«Аль-Хідая»"
+            },
+            {
+              "ar": "مراقي الفلاح",
+              "en": "Marāqī al-Falāḥ",
+              "ru": "«Мараки аль-Фалях»",
+              "es": "Marāqī al-Falāḥ",
+              "uk": "«Маракі аль-Фалях»"
+            }
+          ]
+        },
+        "maliki": {
+          "text": {
+            "ar": "الفريضة والواجب سواء، والنافلة ثلاث مراتب: السنّة كالوتر، والفضيلة، والنافلة المطلقة.",
+            "en": "The farīḍah and the wājib are one; the nāfilah is of three ranks — the sunnah, such as the witr; the faḍīlah; and the unrestricted nāfilah.",
+            "ru": "Фарида и ваджиб — одно; нафиля же трёх ступеней: сунна, как витр; фадыля; и безусловная нафиля.",
+            "es": "La farīḍah y el wājib son lo mismo; la nāfilah tiene tres rangos: la sunnah, como el witr; la faḍīlah; y la nāfilah absoluta.",
+            "uk": "Фаріда й ваджіб — одне; нафіля ж трьох ступенів: сунна, як вітр; фадиля; і безумовна нафіля."
+          },
+          "sources": [
+            {
+              "ar": "الشرح الكبير",
+              "en": "Al-Sharḥ al-Kabīr",
+              "ru": "«Аш-Шарх аль-Кабир»",
+              "es": "Al-Sharḥ al-Kabīr",
+              "uk": "«Аш-Шарх аль-Кабір»"
+            },
+            {
+              "ar": "مواهب الجليل",
+              "en": "Mawāhib al-Jalīl",
+              "ru": "«Мавахиб аль-Джалиль»",
+              "es": "Mawāhib al-Jalīl",
+              "uk": "«Мавагіб аль-Джаліль»"
+            }
+          ]
+        },
+        "shafii": {
+          "text": {
+            "ar": "الفريضة والواجب مترادفان، والنافلة تُطلق على كل ما عدا الفرض من السنن الراتبة وغيرها، وهي مرادفة للسنّة والمندوب.",
+            "en": "The farīḍah and the wājib are synonyms; the nāfilah covers everything other than the obligatory, whether regular sunnahs or otherwise, and is synonymous with sunnah and mandūb.",
+            "ru": "Фарида и ваджиб — синонимы; нафиля охватывает всё, кроме обязательного, — регулярные сунны и прочее, — и синонимична сунне и мандубу.",
+            "es": "La farīḍah y el wājib son sinónimos; la nāfilah abarca todo lo que no es obligatorio, sean sunnas regulares u otras, y es sinónima de sunnah y mandūb.",
+            "uk": "Фаріда й ваджіб — синоніми; нафіля охоплює все, крім обов'язкового, — регулярні сунни та інше, — і синонімічна сунні й мандубу."
+          },
+          "sources": [
+            {
+              "ar": "منهاج الطالبين",
+              "en": "Minhāj al-Ṭālibīn",
+              "ru": "«Минхадж ат-Талибин»",
+              "es": "Minhāj al-Ṭālibīn",
+              "uk": "«Мінхадж ат-Талібін»"
+            },
+            {
+              "ar": "مغني المحتاج",
+              "en": "Mughnī al-Muḥtāj",
+              "ru": "«Мугни аль-Мухтадж»",
+              "es": "Mughnī al-Muḥtāj",
+              "uk": "«Мугні аль-Мухтадж»"
+            }
+          ]
+        },
+        "hanbali": {
+          "text": {
+            "ar": "الفريضة والواجب سواء في الأصل، والنافلة ما عدا الفرض من الرواتب والوتر والتراويح، وآكدها الوتر.",
+            "en": "The farīḍah and the wājib are one in principle; the nāfilah is what is other than the obligatory — the regular sunnahs, the witr and the tarāwīḥ — the most emphasised being the witr.",
+            "ru": "Фарида и ваджиб в основе одно; нафиля — всё, кроме обязательного: регулярные сунны, витр и таравих, — и наиболее подтверждённая из них витр.",
+            "es": "La farīḍah y el wājib son en principio lo mismo; la nāfilah es lo distinto de lo obligatorio: las sunnas regulares, el witr y el tarāwīḥ, siendo el witr el más enfatizado.",
+            "uk": "Фаріда й ваджіб в основі одне; нафіля — усе, крім обов'язкового: регулярні сунни, вітр і таравіх, — і найбільш підтверджений із них вітр."
+          },
+          "sources": [
+            {
+              "ar": "زاد المستقنع",
+              "en": "Zād al-Mustaqniʿ",
+              "ru": "«Зад аль-Мустакни»",
+              "es": "Zād al-Mustaqniʿ",
+              "uk": "«Зад аль-Мустакні»"
+            },
+            {
+              "ar": "الإنصاف",
+              "en": "Al-Inṣāf",
+              "ru": "«Аль-Инсаф»",
+              "es": "Al-Inṣāf",
+              "uk": "«Аль-Інсаф»"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "qada",
+      "term": {
+        "ar": "القَضَاء",
+        "en": "Qaḍāʾ",
+        "ru": "Када",
+        "es": "Qaḍāʾ",
+        "uk": "Када"
+      },
+      "briefDefinition": {
+        "ar": "فعل العبادة بعد خروج وقتها المحدَّد لها شرعاً، ويقابله الأداء وهو فعلها في وقتها.",
+        "en": "Performing an act of worship after the time appointed for it by the Law has passed; its counterpart is adāʾ, performing it within its time.",
+        "ru": "Совершение поклонения после выхода времени, установленного для него шариатом; его противоположность — ада, совершение в отведённое время.",
+        "es": "Realizar un acto de culto una vez pasado el tiempo que la Ley le asigna; su contraparte es el adāʾ, realizarlo dentro de su tiempo.",
+        "uk": "Здійснення поклоніння після виходу часу, встановленого для нього шаріатом; його протилежність — ада, здійснення у відведений час."
+      },
+      "linguistic": {
+        "ar": "الإتمام والإكمال والفراغ من الشيء؛ ومنه ﴿فَإِذَا قَضَيْتُمُ الصَّلَاةَ﴾ سورة النساء: ١٠٣.",
+        "en": "Completing, finishing and being done with a thing; hence the Qurʾānic usage in Sūrat al-Nisāʾ, verse 103.",
+        "ru": "Завершение, окончание и исполнение дела; отсюда коранический оборот в суре «ан-Ниса», аят 103.",
+        "es": "Completar, terminar y concluir algo; de ahí el uso coránico en la sura al-Nisāʾ, aleya 103.",
+        "uk": "Завершення, закінчення та виконання справи; звідси коранічний зворот у сурі «ан-Ніса», аят 103."
+      },
+      "legal": {
+        "ar": "إيقاع العبادة الموقّتة بعد خروج وقتها لعذر أو لغيره، كصلاة فاتت وصيام رمضان لمن أفطر.",
+        "en": "Performing a time-bound act of worship after its time has passed, whether for an excuse or otherwise — such as a missed prayer, or the fast of Ramadan for one who broke it.",
+        "ru": "Совершение ограниченного временем поклонения после выхода его времени, по уважительной причине или без неё, — как пропущенная молитва или пост Рамадана для того, кто его нарушил.",
+        "es": "Realizar un acto de culto sujeto a tiempo una vez pasado este, por excusa o sin ella, como una oración omitida o el ayuno de Ramadán para quien lo rompió.",
+        "uk": "Здійснення обмеженого часом поклоніння після виходу його часу, з поважної причини чи без неї, — як пропущена молитва або піст Рамадану для того, хто його порушив."
+      },
+      "technical": {
+        "hanafi": {
+          "text": {
+            "ar": "تسليم مثل الواجب بعد خروج الوقت؛ ويجب ترتيب الفوائت إن كانت دون ستّ، فلا يصلّي الوقتية قبلها ما لم يضق الوقت.",
+            "en": "Delivering the like of what was due after the time has passed; the missed prayers must be made up in order if they are fewer than six, so the current prayer is not performed before them unless the time is short.",
+            "ru": "Возмещение подобного обязательному после выхода времени; пропущенные молитвы должны восполняться по порядку, если их менее шести, так что своевременная молитва не совершается раньше них, если время не стеснено.",
+            "es": "Entregar el equivalente de lo debido después de que pase el tiempo; las oraciones omitidas deben recuperarse en orden si son menos de seis, de modo que la del momento no se reza antes que ellas salvo que el tiempo apremie.",
+            "uk": "Відшкодування подібного обов'язковому після виходу часу; пропущені молитви мають відшкодовуватися по порядку, якщо їх менше шести, тож своєчасна молитва не здійснюється раніше за них, якщо час не стиснутий."
+          },
+          "sources": [
+            {
+              "ar": "الهداية",
+              "en": "Al-Hidāyah",
+              "ru": "«Аль-Хидая»",
+              "es": "Al-Hidāyah",
+              "uk": "«Аль-Хідая»"
+            },
+            {
+              "ar": "تبيين الحقائق",
+              "en": "Tabyīn al-Ḥaqāʾiq",
+              "ru": "«Табйин аль-Хакаик»",
+              "es": "Tabyīn al-Ḥaqāʾiq",
+              "uk": "«Табйін аль-Хакаїк»"
+            }
+          ]
+        },
+        "maliki": {
+          "text": {
+            "ar": "فعل العبادة بعد وقتها، ويجب ترتيب اليسير من الفوائت — وهو أربع صلوات فأقلّ — مع الحاضرة، ويجب الفور في قضاء الفوائت.",
+            "en": "Performing the act after its time; the few missed prayers — four or fewer — must be ordered with the current one, and missed prayers must be made up promptly.",
+            "ru": "Совершение поклонения после его времени; немногие пропущенные молитвы — четыре и менее — должны быть упорядочены с текущей, и пропущенные молитвы должны восполняться безотлагательно.",
+            "es": "Realizar el acto después de su tiempo; las pocas omitidas — cuatro o menos — deben ordenarse con la del momento, y las omitidas deben recuperarse sin demora.",
+            "uk": "Здійснення поклоніння після його часу; нечисленні пропущені молитви — чотири й менше — мають бути впорядковані з поточною, і пропущені молитви мають відшкодовуватися невідкладно."
+          },
+          "sources": [
+            {
+              "ar": "الشرح الكبير",
+              "en": "Al-Sharḥ al-Kabīr",
+              "ru": "«Аш-Шарх аль-Кабир»",
+              "es": "Al-Sharḥ al-Kabīr",
+              "uk": "«Аш-Шарх аль-Кабір»"
+            },
+            {
+              "ar": "حاشية الدسوقي",
+              "en": "Ḥāshiyat al-Dasūqī",
+              "ru": "«Хашият ад-Дасуки»",
+              "es": "Ḥāshiyat al-Dasūqī",
+              "uk": "«Хашіят ад-Дасукі»"
+            }
+          ]
+        },
+        "shafii": {
+          "text": {
+            "ar": "فعل العبادة كلّها أو بعضها بعد وقتها، ويجب الفور فيما فات بغير عذر، ويُندب الترتيب بين الفوائت وتقديمها على الحاضرة إن اتّسع وقتها.",
+            "en": "Performing all or part of the act after its time; what was missed without excuse must be made up promptly, and ordering the missed prayers and placing them before the current one is recommended if its time is ample.",
+            "ru": "Совершение всего поклонения или его части после его времени; пропущенное без уважительной причины должно восполняться безотлагательно, а упорядочение пропущенных и их совершение до текущей желательно, если её время позволяет.",
+            "es": "Realizar todo el acto o parte de él después de su tiempo; lo omitido sin excusa debe recuperarse sin demora, y ordenar las omitidas y anteponerlas a la del momento es recomendable si su tiempo es amplio.",
+            "uk": "Здійснення всього поклоніння або його частини після його часу; пропущене без поважної причини має відшкодовуватися невідкладно, а впорядкування пропущених і здійснення їх до поточної бажане, якщо її час дозволяє."
+          },
+          "sources": [
+            {
+              "ar": "منهاج الطالبين",
+              "en": "Minhāj al-Ṭālibīn",
+              "ru": "«Минхадж ат-Талибин»",
+              "es": "Minhāj al-Ṭālibīn",
+              "uk": "«Мінхадж ат-Талібін»"
+            },
+            {
+              "ar": "المجموع",
+              "en": "Al-Majmūʿ",
+              "ru": "«Аль-Маджму»",
+              "es": "Al-Majmūʿ",
+              "uk": "«Аль-Маджму»"
+            }
+          ]
+        },
+        "hanbali": {
+          "text": {
+            "ar": "فعل العبادة بعد وقتها، ويجب قضاء الفوائت فوراً ومرتَّبةً، ولو كثُرت، ما لم يخف فوات الحاضرة أو يلحقه بذلك ضرر.",
+            "en": "Performing the act after its time; missed prayers must be made up promptly and in order, however many, unless he fears missing the current prayer or would be harmed by it.",
+            "ru": "Совершение поклонения после его времени; пропущенные молитвы должны восполняться безотлагательно и по порядку, сколько бы их ни было, если только он не опасается пропустить текущую или не понесёт от этого вреда.",
+            "es": "Realizar el acto después de su tiempo; las omitidas deben recuperarse sin demora y en orden, por muchas que sean, salvo que tema perder la del momento o sufra daño por ello.",
+            "uk": "Здійснення поклоніння після його часу; пропущені молитви мають відшкодовуватися невідкладно й по порядку, хоч би скільки їх було, якщо тільки він не боїться пропустити поточну або не зазнає від цього шкоди."
+          },
+          "sources": [
+            {
+              "ar": "زاد المستقنع",
+              "en": "Zād al-Mustaqniʿ",
+              "ru": "«Зад аль-Мустакни»",
+              "es": "Zād al-Mustaqniʿ",
+              "uk": "«Зад аль-Мустакні»"
+            },
+            {
+              "ar": "الإنصاف",
+              "en": "Al-Inṣāf",
+              "ru": "«Аль-Инсаф»",
+              "es": "Al-Inṣāf",
+              "uk": "«Аль-Інсаф»"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
