@@ -1,6 +1,7 @@
 "use client"
 
-import { createContext, useContext, useEffect, useState, type ReactNode } from "react"
+import { createContext, useCallback, useContext, useEffect, useState, type ReactNode } from "react"
+import type { SchoolKey } from "@/lib/fiqh-data"
 import type { SchoolFilter } from "@/components/school-selector-modal"
 import type { ViewMode } from "@/components/issue-card"
 import type { ScopeFilter } from "@/components/filter-bar"
@@ -78,7 +79,20 @@ export function AppStateProvider({ children }: { children: ReactNode }) {
   const [activeCategory, setActiveCategory] = useState("taharah")
   const [activeChapter, setActiveChapter] = useState("")
   const [searchScope, setSearchScope] = useState<"all" | "book" | "chapter">("all")
-  const [filter, setFilter] = useState<SchoolFilter>({ mode: "all" })
+  const [filter, setFilterState] = useState<SchoolFilter>({ mode: "all" })
+  // The school view is a preference, not a moment's choice. It lived only in
+  // memory, and the only path that wrote it to storage was the country
+  // picker — so a reader who chose «الحنبلي» directly got all four schools
+  // back on the next reload. Every choice is saved now, by whichever control
+  // made it, and read back once after hydration.
+  useEffect(() => {
+    const saved = readFilter()
+    if (saved) setFilterState(saved)
+  }, [])
+  const setFilter = useCallback((f: SchoolFilter) => {
+    setFilterState(f)
+    writeFilter(f)
+  }, [])
   const [query, setQuery] = useState("")
   const [scope, setScope] = useState<ScopeFilter>("all")
   const [viewMode, setViewMode] = useState<ViewMode>("academic")
@@ -105,6 +119,47 @@ export function AppStateProvider({ children }: { children: ReactNode }) {
       {children}
     </Ctx.Provider>
   )
+}
+
+const FILTER_KEY = "fiqh:filter"
+const PREF_KEY = "fiqh:preference"
+const SCHOOL_KEYS: SchoolKey[] = ["hanafi", "maliki", "shafii", "hanbali"]
+
+/** The saved view, or the school of the older preference record. Storage is
+ *  user-editable, so anything not of a shape we write is ignored. */
+function readFilter(): SchoolFilter | null {
+  try {
+    const v = JSON.parse(localStorage.getItem(FILTER_KEY) ?? "null")
+    if (v?.mode === "all") return { mode: "all" }
+    if (v?.mode === "single" && SCHOOL_KEYS.includes(v.school)) return { mode: "single", school: v.school }
+    if (
+      v?.mode === "dual" &&
+      Array.isArray(v.schools) &&
+      v.schools.length === 2 &&
+      v.schools.every((s: unknown) => SCHOOL_KEYS.includes(s as SchoolKey))
+    ) {
+      return { mode: "dual", schools: [v.schools[0], v.schools[1]] }
+    }
+    const pref = JSON.parse(localStorage.getItem(PREF_KEY) ?? "null")
+    if (SCHOOL_KEYS.includes(pref?.school)) return { mode: "single", school: pref.school }
+  } catch {
+    /* private browsing, or a value we did not write */
+  }
+  return null
+}
+
+/** Saves the view, and keeps `fiqh:preference.school` in step with it: the
+ *  quiz and the PDF builder read the reader's school from there. */
+function writeFilter(f: SchoolFilter) {
+  try {
+    localStorage.setItem(FILTER_KEY, JSON.stringify(f))
+    const pref = JSON.parse(localStorage.getItem(PREF_KEY) ?? "null") ?? { country: null, school: null }
+    pref.school = f.mode === "single" ? f.school : null
+    localStorage.setItem(PREF_KEY, JSON.stringify(pref))
+    window.dispatchEvent(new Event("fiqh:preference-changed"))
+  } catch {
+    /* the choice still holds for this visit */
+  }
 }
 
 export function useAppState(): AppState {

@@ -101,11 +101,11 @@
       "uk": "Статті"
     },
     "articlesSectionDesc": {
-      "ar": "قراءات موسّعة في العقيدة وتاريخ الرسالات",
-      "en": "Long-form readings on creed and the history of revelation",
-      "ru": "Развёрнутые чтения о вероучении и истории откровения",
-      "es": "Lecturas extensas sobre el credo y la historia de las revelaciones",
-      "uk": "Розгорнуті читання про віровчення та історію послань"
+      "ar": "مقالات مطوّلة في الإيمان وتاريخ الأديان وحِكَم التشريع والمرأة في الإسلام",
+      "en": "Long-form articles on faith, the history of religions, the wisdom of the law and women in Islam",
+      "ru": "Развёрнутые статьи о вере, истории религий, мудрости шариата и женщине в исламе",
+      "es": "Artículos extensos sobre la fe, la historia de las religiones, la sabiduría de la ley y la mujer en el islam",
+      "uk": "Розгорнуті статті про віру, історію релігій, мудрість шаріату та жінку в ісламі"
     },
     "back": {
       "ar": "رجوع",
@@ -2108,6 +2108,48 @@
       "ru": "Вопросы с выбором ответа по вашему мазхабу из статей энциклопедии и итоговый результат.",
       "es": "Preguntas de opción múltiple sobre tu escuela, tomadas de las cuestiones de la enciclopedia, con tu resultado al final.",
       "uk": "Питання з вибором відповіді за вашим мазгабом зі статей енциклопедії та підсумковий результат."
+    },
+    "homeContentsTitle": {
+      "ar": "ماذا تجد هنا",
+      "en": "What you will find here",
+      "ru": "Что вы найдёте здесь",
+      "es": "Qué encontrarás aquí",
+      "uk": "Що ви знайдете тут"
+    },
+    "homeContentsDesc": {
+      "ar": "أقسام الموقع وما في كلٍّ منها، باللغات الخمس.",
+      "en": "The sections of the site and what each holds, in all five languages.",
+      "ru": "Разделы сайта и что в каждом из них — на всех пяти языках.",
+      "es": "Las secciones del sitio y lo que contiene cada una, en los cinco idiomas.",
+      "uk": "Розділи сайту та що в кожному з них — усіма п'ятьма мовами."
+    },
+    "homeArticlesDesc": {
+      "ar": "مقالات مطوّلة موثّقة بمصادرها، مرتّبة في أبواب.",
+      "en": "Long-form articles with their sources, arranged in chapters.",
+      "ru": "Развёрнутые статьи с источниками, разложенные по разделам.",
+      "es": "Artículos extensos con sus fuentes, ordenados por capítulos.",
+      "uk": "Розгорнуті статті з джерелами, розкладені за розділами."
+    },
+    "homeAllArticles": {
+      "ar": "كل المقالات",
+      "en": "All articles",
+      "ru": "Все статьи",
+      "es": "Todos los artículos",
+      "uk": "Усі статті"
+    },
+    "schoolLabel": {
+      "ar": "المذهب",
+      "en": "School",
+      "ru": "Мазхаб",
+      "es": "Escuela",
+      "uk": "Мазхаб"
+    },
+    "allSchoolsShort": {
+      "ar": "كل المذاهب",
+      "en": "All schools",
+      "ru": "Все мазхабы",
+      "es": "Todas",
+      "uk": "Усі мазхаби"
     }
   },
   "books": [

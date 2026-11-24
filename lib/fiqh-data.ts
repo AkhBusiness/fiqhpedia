@@ -985,3 +985,11 @@ export function langParts(fields: (Localized | undefined)[]): string[] {
   return fields.flatMap((f) => (f ? LANGS.map((l) => f[l] ?? "") : []))
 }
 
+
+/** Section sizes the home page cannot count without loading them: the
+ *  proofs and the glossary live in their own files. Written by build_data.py. */
+export const siteCounts: { proofs: number; terms: number } = {
+  proofs: 0,
+  terms: 0,
+  ...((data as unknown as { counts?: { proofs: number; terms: number } }).counts ?? {}),
+}

@@ -1,7 +1,7 @@
 "use client"
 
 import { useEffect, useRef, useState } from "react"
-import { BookOpen, Check, Globe, LayoutGrid, Moon, Search, Sun } from "lucide-react"
+import { BookOpen, Check, ChevronDown, Globe, Moon, Scale, Search, Sun } from "lucide-react"
 import { Flag } from "@/components/flag"
 import { type Lang, langLabels, ui } from "@/lib/fiqh-data"
 
@@ -10,7 +10,9 @@ interface SiteHeaderProps {
   onLangChange: (lang: Lang) => void
   theme: "dark" | "light"
   onThemeToggle: () => void
-  onOpenOnboarding: () => void
+  /** The school view in force, named: «الحنبلي», «كل المذاهب». */
+  schoolLabel: string
+  onOpenSchool: () => void
   /** Opens the site-wide search. Distinct from the fiqh tab's own filter. */
   onOpenSearch: () => void
 }
@@ -20,12 +22,13 @@ export function SiteHeader({
   onLangChange,
   theme,
   onThemeToggle,
-  onOpenOnboarding,
+  schoolLabel,
+  onOpenSchool,
   onOpenSearch,
 }: SiteHeaderProps) {
   return (
     <header className="sticky top-0 z-30 border-y border-white/10 bg-background/70 backdrop-blur-xl">
-      <div className="mx-auto flex max-w-6xl items-center justify-between gap-2 px-4 py-3.5 sm:gap-3 sm:px-6 lg:py-5">
+      <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-x-2 gap-y-2.5 px-4 py-3 sm:flex-nowrap sm:gap-3 sm:px-6 sm:py-3.5 lg:py-5">
         <div className="flex min-w-0 items-center gap-3">
           <span className="flex size-10 shrink-0 items-center justify-center rounded-xl border border-white/10 bg-white/5 text-foreground">
             <BookOpen className="size-5" aria-hidden="true" />
@@ -46,20 +49,7 @@ export function SiteHeader({
           </div>
         </div>
 
-        <div className="flex items-center gap-2">
-          <button
-            type="button"
-            onClick={onOpenOnboarding}
-            aria-haspopup="dialog"
-            aria-label={ui.browseMode[lang]}
-            title={ui.browseMode[lang]}
-            className="flex size-11 shrink-0 items-center justify-center rounded-full border border-white/10 bg-white/5 text-zinc-400 transition-all duration-200 hover:border-white/25 hover:text-white"
-          >
-            <LayoutGrid className="size-4.5" aria-hidden="true" />
-          </button>
-
-          <LanguageMenu lang={lang} onLangChange={onLangChange} />
-
+        <div className="flex shrink-0 items-center gap-2 sm:order-3">
           <button
             type="button"
             onClick={onOpenSearch}
@@ -83,6 +73,28 @@ export function SiteHeader({
               <Moon className="size-4.5" aria-hidden="true" />
             )}
           </button>
+        </div>
+
+        {/* Language and school are the two choices every reader makes, so
+            both are in the header with their current value written out, not
+            behind an unlabeled icon. On phones they take a row of their own,
+            full width, rather than squeeze the name of the site out. */}
+        <div className="order-3 flex w-full items-center gap-2 sm:order-2 sm:ms-auto sm:w-auto">
+          <LanguageMenu lang={lang} onLangChange={onLangChange} />
+
+          <button
+            type="button"
+            onClick={onOpenSchool}
+            aria-haspopup="dialog"
+            aria-label={`${ui.schoolLabel[lang]}: ${schoolLabel}`}
+            title={ui.chooseSchool[lang]}
+            className="flex h-11 min-w-0 flex-1 items-center justify-center gap-1.5 rounded-full border border-white/10 bg-white/5 px-3 text-foreground transition-all duration-200 hover:border-white/25 sm:flex-none"
+          >
+            <Scale className="size-4 shrink-0 text-muted-foreground" aria-hidden="true" />
+            <span className="truncate text-[13px] font-semibold">{schoolLabel}</span>
+            <ChevronDown className="size-3.5 shrink-0 text-muted-foreground" aria-hidden="true" />
+          </button>
+
         </div>
       </div>
     </header>
@@ -112,6 +124,7 @@ function LanguageMenu({
   const [open, setOpen] = useState(false)
   const rootRef = useRef<HTMLDivElement>(null)
   const buttonRef = useRef<HTMLButtonElement>(null)
+  const current = langLabels.find((l) => l.key === lang)
 
   useEffect(() => {
     if (!open) return
@@ -133,21 +146,22 @@ function LanguageMenu({
   }, [open])
 
   return (
-    <div ref={rootRef} className="relative shrink-0">
+    <div ref={rootRef} className="relative min-w-0 flex-1 sm:flex-none">
       <button
         ref={buttonRef}
         type="button"
         onClick={() => setOpen((v) => !v)}
         aria-haspopup="menu"
         aria-expanded={open}
-        aria-label={ui.language[lang]}
+        aria-label={`${ui.language[lang]}: ${current?.label ?? lang}`}
         title={ui.language[lang]}
-        className={`flex h-11 min-w-11 items-center justify-center gap-1.5 rounded-full border bg-white/5 text-zinc-400 transition-all duration-200 hover:border-white/25 hover:text-white sm:px-3 ${
+        className={`flex h-11 w-full items-center justify-center gap-1.5 rounded-full border bg-white/5 px-3 text-foreground transition-all duration-200 hover:border-white/25 ${
           open ? "border-white/25 text-foreground" : "border-white/10"
         }`}
       >
-        <Globe className="size-4.5" aria-hidden="true" />
-        <span className="hidden text-xs font-semibold sm:inline">{ui.language[lang]}</span>
+        <Globe className="size-4 shrink-0 text-muted-foreground" aria-hidden="true" />
+        <span className="text-[13px] font-semibold">{current?.label ?? lang}</span>
+        <ChevronDown className="size-3.5 shrink-0 text-muted-foreground" aria-hidden="true" />
       </button>
 
       {open ? (
@@ -156,7 +170,7 @@ function LanguageMenu({
           aria-label={ui.language[lang]}
           /* end-0, not right-0: in Arabic the button sits on the left of the
              header and the menu must open inward from it, not off-screen. */
-          className="absolute end-0 top-full z-40 mt-2 w-52 overflow-hidden rounded-2xl border border-white/10 bg-popover p-1.5 text-popover-foreground shadow-xl"
+          className="absolute inset-x-0 top-full z-40 mt-2 overflow-hidden sm:inset-x-auto sm:end-0 sm:w-52 rounded-2xl border border-white/10 bg-popover p-1.5 text-popover-foreground shadow-xl"
         >
           {langLabels.map((l) => {
             const active = l.key === lang

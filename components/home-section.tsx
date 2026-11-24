@@ -2,7 +2,7 @@
 
 import { useState } from "react"
 import Link from "next/link"
-import { ArrowLeft, ArrowRight, GraduationCap, Search } from "lucide-react"
+import { ArrowLeft, ArrowRight, BookMarked, BookOpen, FileText, GraduationCap, ListChecks, Search, Sparkles } from "lucide-react"
 import featuredJson from "@/data/featured.json"
 import type { Section } from "@/components/nav-modal"
 import {
@@ -15,9 +15,10 @@ import {
   rtlLangs,
   type SchoolKey,
   schools,
+  siteCounts,
   ui,
 } from "@/lib/fiqh-data"
-import { bookCounts, recentlyAdded } from "@/lib/fiqh-index"
+import { articles, bookCounts, recentlyAdded } from "@/lib/fiqh-index"
 import { entryPath } from "@/lib/site"
 
 interface HomeSectionProps {
@@ -58,6 +59,21 @@ export function HomeSection({ lang, onGo, onSearch }: HomeSectionProps) {
   const recent = recentlyAdded(5)
   const books = categories.filter((c) => (counts[c.id] ?? 0) > 0)
   const empty = categories.filter((c) => (counts[c.id] ?? 0) === 0)
+  const issueTotal = Object.values(counts).reduce((a, b) => a + b, 0)
+  // One article to open each chapter: the first in reading order. Six links
+  // show the range of the articles better than the six newest, which today
+  // would all be from one chapter.
+  const articleStarts = articles.filter(
+    (a, i) => articles.findIndex((b) => (b.chapter?.ar ?? "") === (a.chapter?.ar ?? "")) === i,
+  )
+  const contents: { key: Section; icon: typeof BookOpen; label: string; desc: string; count?: number }[] = [
+    { key: "fiqh", icon: BookOpen, label: ui.fiqhSection[lang], desc: ui.fiqhSectionDesc[lang], count: issueTotal },
+    { key: "articles", icon: FileText, label: ui.articlesSection[lang], desc: ui.articlesSectionDesc[lang], count: articles.length },
+    { key: "aqidah", icon: Sparkles, label: ui.aqidahSection[lang], desc: ui.aqidahSectionDesc[lang], count: siteCounts.proofs },
+    { key: "glossary", icon: BookMarked, label: ui.glossarySection[lang], desc: ui.glossarySectionDesc[lang], count: siteCounts.terms },
+    { key: "learn", icon: GraduationCap, label: ui.learnSection[lang], desc: ui.learnSectionDesc[lang] },
+    { key: "quiz", icon: ListChecks, label: ui.quizSection[lang], desc: ui.quizSectionDesc[lang] },
+  ]
 
   return (
     <div className="flex flex-col gap-12">
@@ -93,6 +109,42 @@ export function HomeSection({ lang, onGo, onSearch }: HomeSectionProps) {
           </label>
           <p className="mt-2 text-[13px] text-muted-foreground">{ui.homeSearchHint[lang]}</p>
         </form>
+      </section>
+
+      {/* ── What is here: every section, named, counted, one line each ──── */}
+      {/* A first visitor saw a search box and one fiqh issue, and nothing to
+          say the site also has articles, proofs, a glossary and a quiz.
+          NN/g's homepage guidelines: say what the site offers, and give a
+          clear starting point for each main task. */}
+      <section aria-labelledby="home-contents">
+        <h2 id="home-contents" className="text-lg font-bold text-foreground sm:text-xl">{ui.homeContentsTitle[lang]}</h2>
+        <p className="mt-1 text-sm text-muted-foreground">{ui.homeContentsDesc[lang]}</p>
+        <ul className="mt-4 grid list-none grid-cols-1 gap-2 p-0 sm:grid-cols-2 lg:grid-cols-3">
+          {contents.map((c) => {
+            const Icon = c.icon
+            return (
+              <li key={c.key}>
+                <Link
+                  href={`/${lang}/${c.key}`}
+                  className="group flex h-full items-start gap-3 rounded-2xl border border-white/10 bg-white/[0.03] p-4 transition-colors hover:border-white/25 hover:bg-white/[0.06]"
+                >
+                  <span className="flex size-10 shrink-0 items-center justify-center rounded-xl bg-white/[0.06] text-foreground">
+                    <Icon className="size-5" aria-hidden="true" />
+                  </span>
+                  <span className="flex min-w-0 flex-1 flex-col gap-0.5">
+                    <span className="flex items-center justify-between gap-2">
+                      <span className="text-base font-bold text-foreground group-hover:underline">{c.label}</span>
+                      {c.count ? (
+                        <span className="shrink-0 tabular-nums text-sm text-muted-foreground">{c.count}</span>
+                      ) : null}
+                    </span>
+                    <span className="text-pretty text-[13px] leading-relaxed text-muted-foreground">{c.desc}</span>
+                  </span>
+                </Link>
+              </li>
+            )
+          })}
+        </ul>
       </section>
 
       {/* ── One real issue, the four schools side by side ──────────────── */}
@@ -182,6 +234,34 @@ export function HomeSection({ lang, onGo, onSearch }: HomeSectionProps) {
         </ul>
       </section>
 
+      {/* ── Articles: a first one from each chapter ────────────────────── */}
+      {articleStarts.length > 0 ? (
+        <section aria-labelledby="home-articles">
+          <h2 id="home-articles" className="text-lg font-bold text-foreground sm:text-xl">{ui.articlesSection[lang]}</h2>
+          <p className="mt-1 text-sm text-muted-foreground">{ui.homeArticlesDesc[lang]}</p>
+          <ul className="mt-4 grid list-none grid-cols-1 gap-2 p-0 sm:grid-cols-2">
+            {articleStarts.map((a) => (
+              <li key={a.ref}>
+                <Link
+                  href={entryPath(lang, a.ref)}
+                  className="flex h-full min-h-14 flex-col justify-center gap-0.5 rounded-xl border border-white/10 bg-white/[0.02] px-4 py-3 text-start transition-colors hover:border-white/25 hover:bg-white/[0.06]"
+                >
+                  {a.chapter ? <span className="text-[13px] text-muted-foreground">{a.chapter[lang]}</span> : null}
+                  <span className="text-pretty text-sm font-semibold leading-snug text-foreground">{a.title[lang]}</span>
+                </Link>
+              </li>
+            ))}
+          </ul>
+          <Link
+            href={`/${lang}/articles`}
+            className="mt-3 inline-flex min-h-11 items-center gap-1.5 text-sm font-semibold text-foreground hover:underline"
+          >
+            {ui.homeAllArticles[lang]} ({articles.length})
+            <Arrow className="size-4" aria-hidden="true" />
+          </Link>
+        </section>
+      ) : null}
+
       {/* ── The way in for a newcomer ──────────────────────────────────── */}
       <section>
         <button
@@ -244,10 +324,6 @@ export function HomeSection({ lang, onGo, onSearch }: HomeSectionProps) {
         <div className="mt-3 flex flex-wrap gap-2">
           {(
             [
-              ["aqidah", ui.homeIntentAqidah[lang]],
-              ["articles", ui.homeIntentArticles[lang]],
-              ["glossary", ui.glossarySection[lang]],
-              ["quiz", ui.quizSection[lang]],
               ["about", ui.aboutSection[lang]],
               ["sources", ui.sourcesSection[lang]],
             ] as [Section, string][]
