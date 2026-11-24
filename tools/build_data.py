@@ -316,6 +316,12 @@ def main() -> int:
         if 0 <= (today - d).days < 7:
             fresh += 1
     ui_part["newShare"] = round(fresh / len(ordered), 3) if ordered else 0
+    # أعداد الأقسام لبطاقات «ماذا تجد هنا» في الرئيسية: الأدلة والمفردات لا
+    # تُحمَّل في الرئيسية، فعددها يُكتب هنا بدل جلب ملفّاتها لعدّها.
+    ui_part["counts"] = {
+        "proofs": len(core_src.get("theology", [])),
+        "terms": len(core_src.get("glossary", [])),
+    }
     for name, part in (
         ("ui.json", ui_part),
         ("glossary.json", {"glossary": core_src.get("glossary", [])}),

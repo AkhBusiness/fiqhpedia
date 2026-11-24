@@ -257,7 +257,8 @@ export function AppShell({ lang, section, entry }: AppShellProps) {
         onOpenSearch={() => setGlobalSearchOpen(true)}
         theme={theme}
         onThemeToggle={() => setTheme(theme === "dark" ? "light" : "dark")}
-        onOpenOnboarding={() => setOnboardingOpen(true)}
+        schoolLabel={filter.mode === "all" ? ui.allSchoolsShort[lang] : filterLabel}
+        onOpenSchool={() => setSchoolModalOpen(true)}
       />
 
       <SectionTabs lang={lang} active={section} onSelect={go} />

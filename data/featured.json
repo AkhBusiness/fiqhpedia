@@ -1,68 +1,68 @@
 {
   "featured": {
-    "ref": "F56",
-    "id": "salah-19",
+    "ref": "F73",
+    "id": "salah-27",
     "bookId": "salah",
     "chapter": {
-      "ar": "باب شروط الصلاة",
-      "en": "Chapter on the Conditions of the Prayer",
-      "ru": "Раздел об условиях молитвы",
-      "es": "Capítulo sobre las condiciones de la oración",
-      "uk": "Розділ про умови молитви"
+      "ar": "باب صفة الصلاة",
+      "en": "Chapter on the Description of the Prayer",
+      "ru": "Раздел об описании молитвы",
+      "es": "Capítulo sobre la descripción de la oración",
+      "uk": "Розділ про опис молитви"
     },
     "title": {
-      "ar": "حكم الصلوات الخمس المفروضة وأصل مشروعيتها",
-      "en": "Ruling on the Five Obligatory Prayers and Their Legal Basis",
-      "ru": "Постановление о пяти обязательных молитвах и их правовой основе",
-      "es": "Norma sobre las cinco oraciones obligatorias y su fundamento legal",
-      "uk": "Постанова про п'ять обов'язкових молитов та їхню правову основу"
+      "ar": "حكم البسملة في الفاتحة والجهر بها",
+      "en": "Whether the Basmalah Is Part of al-Fātiḥah, and the Ruling on Saying It Aloud",
+      "ru": "Является ли басмала частью аль-Фатихи и постановление о её произнесении вслух",
+      "es": "Si la basmalah forma parte de al-Fātiḥah y la norma sobre decirla en voz alta",
+      "uk": "Чи є басмала частиною аль-Фатіхи та постанова про її виголошення вголос"
     },
     "summary": {
-      "ar": "ما حكم الصلوات الخمس، وبِمَ ثبتت فرضيتها على المكلَّف؟",
-      "en": "What is the ruling on the five daily prayers, and by what is their obligation upon the accountable individual established?",
-      "ru": "Каково постановление о пяти ежедневных молитвах, и чем установлена их обязательность для мукалляфа?",
-      "es": "¿Cuál es la norma de las cinco oraciones diarias, y con qué se establece su obligatoriedad para la persona responsable?",
-      "uk": "Яка постанова про п'ять щоденних молитов, і чим встановлена їхня обов'язковість для мукалляфа?"
+      "ar": "هل البسملة آية من الفاتحة، وما حكم الجهر بها أو الإسرار في الصلاة؟",
+      "en": "Is the basmalah a verse of al-Fātiḥah, and is it said aloud or silently in the prayer?",
+      "ru": "Является ли басмала аятом аль-Фатихи, и произносится ли она вслух или про себя в молитве?",
+      "es": "¿Es la basmalah una aleya de al-Fātiḥah, y se dice en voz alta o en voz baja en la oración?",
+      "uk": "Чи є басмала аятом аль-Фатіхи, і чи виголошується вона вголос чи про себе в молитві?"
     },
     "rulings": {
       "hanafi": {
-        "grade": "fard",
+        "grade": "sunnah",
         "lead": {
-          "ar": "الصلوات الخمس فرض عين على كل مسلم بالغ عاقل",
-          "en": "The five prayers are a personal obligation upon every sane",
-          "ru": "Пять молитв — личная обязанность каждого разумного совершеннолетнего мусульманина",
-          "es": "Las cinco oraciones son una obligación personal de todo musulmán adulto en su sano juicio",
-          "uk": "П'ять молитов — особистий обов'язок кожного розумного повнолітнього мусульманина"
+          "ar": "البسملة ليست آية من الفاتحة",
+          "en": "The basmalah is not a verse of al-Fātiḥah",
+          "ru": "Басмала не является аятом аль-Фатихи",
+          "es": "La basmalah no es una aleya de al-Fātiḥah",
+          "uk": "Басмала не є аятом аль-Фатіхи"
         }
       },
       "maliki": {
-        "grade": "fard",
+        "grade": "makruh",
         "lead": {
-          "ar": "الصلوات الخمس فرض عين على كل مكلَّف",
-          "en": "The five prayers are a personal obligation upon every accountable individual",
-          "ru": "Пять молитв — личная обязанность каждого мукалляфа",
-          "es": "Las cinco oraciones son una obligación personal de toda persona responsable",
-          "uk": "П'ять молитов — особистий обов'язок кожного мукалляфа"
+          "ar": "تُكره قراءة البسملة والتعوّذ قبل الفاتحة أو السورة في الفريضة سرّاً وجهراً للإمام والمأموم والمنفرد",
+          "en": "Reciting the basmalah and the taʿawwudh before al-Fātiḥah or the sūrah in the obligatory prayer is disliked",
+          "ru": "Чтение басмалы и истиазы перед аль-Фатихой или сурой в обязательной молитве нежелательно — и про себя",
+          "es": "Recitar la basmalah y la taʿawwudh antes de al-Fātiḥah o de la sūrah en la oración obligatoria es reprobable",
+          "uk": "Читання басмали та істіази перед аль-Фатіхою або сурою в обов'язковій молитві небажане — і про себе"
         }
       },
       "shafii": {
         "grade": "fard",
         "lead": {
-          "ar": "الصلوات الخمس من أركان الإسلام",
-          "en": "The five prayers are among the pillars of Islam",
-          "ru": "Пять молитв — один из столпов ислама",
-          "es": "Las cinco oraciones son uno de los pilares del Islam",
-          "uk": "П'ять молитов — один зі стовпів ісламу"
+          "ar": "البسملة آية كاملة من الفاتحة",
+          "en": "The basmalah is a full verse of al-Fātiḥah, so reciting it with the sūrah is obligatory for the prayer's validity",
+          "ru": "Басмала — полный аят аль-Фатихи, поэтому её чтение вместе с сурой обязательно для действительности молитвы",
+          "es": "La basmalah es una aleya completa de al-Fātiḥah, por lo que recitarla con la sūrah es obligatorio para la validez de la oración",
+          "uk": "Басмала — повний аят аль-Фатіхи, тож її читання разом із сурою обов'язкове для дійсності молитви"
         }
       },
       "hanbali": {
-        "grade": "fard",
+        "grade": "sunnah",
         "lead": {
-          "ar": "الصلوات الخمس فرض عين بنصّ الكتاب والسنة وإجماع المسلمين",
-          "en": "The five prayers are a personal obligation established by the text of the Qurʾān",
-          "ru": "Пять молитв — личная обязанность",
-          "es": "Las cinco oraciones son una obligación personal establecida por el texto del Corán",
-          "uk": "П'ять молитов — особистий обов'язок"
+          "ar": "البسملة ليست من الفاتحة",
+          "en": "The basmalah is not part of al-Fātiḥah",
+          "ru": "Басмала не является частью аль-Фатихи",
+          "es": "La basmalah no forma parte de al-Fātiḥah",
+          "uk": "Басмала не є частиною аль-Фатіхи"
         }
       }
     }
