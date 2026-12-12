@@ -3497,11 +3497,11 @@
       "bookId": "salah",
       "number": 30,
       "chapter": {
-        "ar": "باب صلاة المسافر",
-        "en": "Chapter of the Traveler's Prayer",
-        "ru": "Раздел о молитве путника",
-        "es": "Capítulo de la oración del viajero",
-        "uk": "Розділ про молитву подорожнього"
+        "ar": "باب صلاة أهل الأعذار",
+        "en": "Chapter of the Prayer of Those with Excuses",
+        "ru": "Раздел о молитве людей с уважительными причинами",
+        "es": "Capítulo de la oración de quienes tienen excusa",
+        "uk": "Розділ про молитву людей з поважними причинами"
       },
       "title": {
         "ar": "حكم قصر الصلاة الرباعية للمسافر",
@@ -3534,10 +3534,190 @@
       }
     },
     {
+      "id": "salah-32",
+      "ref": "F129",
+      "bookId": "salah",
+      "number": 31,
+      "addedAt": "2026-12-12",
+      "chapter": {
+        "ar": "باب صلاة أهل الأعذار",
+        "en": "Chapter of the Prayer of Those with Excuses",
+        "ru": "Раздел о молитве людей с уважительными причинами",
+        "es": "Capítulo de la oración de quienes tienen excusa",
+        "uk": "Розділ про молитву людей з поважними причинами"
+      },
+      "title": {
+        "ar": "مسافة القصر وتقديرها بالبرد والأميال والأيام",
+        "en": "The Distance for Shortening the Prayer and Its Measure in Barīds, Miles and Days",
+        "ru": "Расстояние для сокращения молитвы и его мера в баридах, милях и днях",
+        "es": "La distancia para acortar la oración y su medida en barīds, millas y días",
+        "uk": "Відстань для скорочення молитви та її міра в барідах, милях і днях"
+      },
+      "summary": {
+        "ar": "ما المسافة التي تُقصر فيها الصلاة، وهل العبرة بالمسافة أم بزمن قطعها، وما حكم من قصد دونها؟",
+        "en": "What distance permits shortening the prayer, does the distance or the time taken to cover it count, and what of one heading for less?",
+        "ru": "Какое расстояние позволяет сокращать молитву, учитывается ли расстояние или время его преодоления, и каково положение того, кто направляется на меньшее?",
+        "es": "¿Qué distancia permite acortar la oración, cuenta la distancia o el tiempo en recorrerla, y qué ocurre con quien se dirige a un lugar más cercano?",
+        "uk": "Яка відстань дозволяє скорочувати молитву, чи враховується відстань, чи час її подолання, і яке положення того, хто прямує на меншу?"
+      }
+    },
+    {
+      "id": "salah-33",
+      "ref": "F130",
+      "bookId": "salah",
+      "number": 32,
+      "addedAt": "2026-12-12",
+      "chapter": {
+        "ar": "باب صلاة أهل الأعذار",
+        "en": "Chapter of the Prayer of Those with Excuses",
+        "ru": "Раздел о молитве людей с уважительными причинами",
+        "es": "Capítulo de la oración de quienes tienen excusa",
+        "uk": "Розділ про молитву людей з поважними причинами"
+      },
+      "title": {
+        "ar": "الموضع الذي يبدأ منه المسافر بالقصر والترخّص",
+        "en": "The Point from Which the Traveler Begins Shortening and Using the Travel Concessions",
+        "ru": "Место, с которого путник начинает сокращать молитву и пользоваться облегчениями",
+        "es": "El punto desde el que el viajero comienza a acortar la oración y a acogerse a las dispensas",
+        "uk": "Місце, з якого подорожній починає скорочувати молитву й користуватися полегшеннями"
+      },
+      "summary": {
+        "ar": "هل يبدأ المسافر بالقصر من بيته أم بمفارقة عمران بلده، ومن أين تُحسب المسافة؟",
+        "en": "Does the traveler begin shortening from his house or upon leaving his town's built-up area, and from where is the distance counted?",
+        "ru": "Начинает ли путник сокращать молитву от своего дома или по выходе за застройку своего города, и откуда отсчитывается расстояние?",
+        "es": "¿Comienza el viajero a acortar desde su casa o al dejar atrás la zona edificada de su localidad, y desde dónde se cuenta la distancia?",
+        "uk": "Чи починає подорожній скорочувати молитву від свого дому чи після виходу за забудову свого міста, і звідки відраховується відстань?"
+      }
+    },
+    {
+      "id": "salah-34",
+      "ref": "F131",
+      "bookId": "salah",
+      "number": 33,
+      "addedAt": "2026-12-12",
+      "chapter": {
+        "ar": "باب صلاة أهل الأعذار",
+        "en": "Chapter of the Prayer of Those with Excuses",
+        "ru": "Раздел о молитве людей с уважительными причинами",
+        "es": "Capítulo de la oración de quienes tienen excusa",
+        "uk": "Розділ про молитву людей з поважними причинами"
+      },
+      "title": {
+        "ar": "مدة الإقامة التي تقطع حكم السفر وبداية حسابها",
+        "en": "The Length of Stay That Ends the Ruling of Travel and When Its Count Begins",
+        "ru": "Срок пребывания, прекращающий статус путника, и начало его отсчёта",
+        "es": "La duración de la estancia que pone fin al régimen del viaje y el inicio de su cómputo",
+        "uk": "Тривалість перебування, що припиняє статус подорожнього, і початок її відліку"
+      },
+      "summary": {
+        "ar": "كم يوماً إذا نوى المسافر إقامتها أتمّ الصلاة، ومن متى تُحسب؟",
+        "en": "How many days must a traveler intend to stay for him to pray in full, and from when are they counted?",
+        "ru": "На сколько дней пребывания должен вознамериться путник, чтобы молиться полностью, и с какого момента их отсчитывают?",
+        "es": "¿Cuántos días debe proponerse permanecer el viajero para rezar completo, y desde cuándo se cuentan?",
+        "uk": "На скільки днів перебування має вирішити залишитися подорожній, щоб молитися повністю, і з якого моменту їх відлічують?"
+      }
+    },
+    {
+      "id": "salah-35",
+      "ref": "F132",
+      "bookId": "salah",
+      "number": 34,
+      "addedAt": "2026-12-12",
+      "chapter": {
+        "ar": "باب صلاة أهل الأعذار",
+        "en": "Chapter of the Prayer of Those with Excuses",
+        "ru": "Раздел о молитве людей с уважительными причинами",
+        "es": "Capítulo de la oración de quienes tienen excusa",
+        "uk": "Розділ про молитву людей з поважними причинами"
+      },
+      "title": {
+        "ar": "إتمام المسافر صلاته خلف الإمام المقيم",
+        "en": "The Traveler Completing His Prayer Behind a Resident Imam",
+        "ru": "Полное совершение молитвы путником за оседлым имамом",
+        "es": "El viajero que completa su oración detrás de un imam residente",
+        "uk": "Повне виконання молитви подорожнім за осілим імамом"
+      },
+      "summary": {
+        "ar": "هل يُتمّ المسافر خلف المقيم، وبأيّ قدرٍ يلزمه، وما حكم الشاكّ في حال إمامه؟",
+        "en": "Must a traveler complete his prayer behind a resident imam, how much of it must he catch for this, and what if he doubts the imam's state?",
+        "ru": "Должен ли путник совершать молитву полностью за оседлым имамом, с какой её части, и как быть сомневающемуся в положении имама?",
+        "es": "¿Debe el viajero completar su oración detrás de un imam residente, cuánto de ella debe alcanzar con él para que se le imponga, y qué ocurre si duda de la condición del imam?",
+        "uk": "Чи має подорожній виконувати молитву повністю за осілим імамом, з якої її частини, і як бути тому, хто сумнівається в стані імама?"
+      }
+    },
+    {
+      "id": "salah-36",
+      "ref": "F133",
+      "bookId": "salah",
+      "number": 35,
+      "addedAt": "2026-12-12",
+      "chapter": {
+        "ar": "باب صلاة أهل الأعذار",
+        "en": "Chapter of the Prayer of Those with Excuses",
+        "ru": "Раздел о молитве людей с уважительными причинами",
+        "es": "Capítulo de la oración de quienes tienen excusa",
+        "uk": "Розділ про молитву людей з поважними причинами"
+      },
+      "title": {
+        "ar": "حكم الجمع بين الصلاتين في السفر",
+        "en": "Ruling on Combining Two Prayers While Travelling",
+        "ru": "Постановление об объединении двух молитв в пути",
+        "es": "La norma sobre combinar dos oraciones durante el viaje",
+        "uk": "Постанова про об'єднання двох молитов у подорожі"
+      },
+      "summary": {
+        "ar": "هل يجوز للمسافر الجمع بين الظهر والعصر وبين المغرب والعشاء، وما شروطه؟",
+        "en": "May the traveler combine ẓuhr with ʿaṣr and maghrib with ʿishāʾ, and on what conditions?",
+        "ru": "Дозволено ли путнику объединять полуденную молитву с послеполуденной и вечернюю с ночной, и каковы условия этого?",
+        "es": "¿Puede el viajero combinar el ẓuhr con el ʿaṣr y el maghrib con el ʿishāʾ, y con qué condiciones?",
+        "uk": "Чи дозволено подорожньому об'єднувати полуденну молитву з післяполуденною та вечірню з нічною, і які умови цього?"
+      },
+      "grades": {
+        "hanafi": "haram",
+        "maliki": "mubah",
+        "shafii": "mubah",
+        "hanbali": "mubah"
+      }
+    },
+    {
+      "id": "salah-37",
+      "ref": "F134",
+      "bookId": "salah",
+      "number": 36,
+      "addedAt": "2026-12-12",
+      "chapter": {
+        "ar": "باب صلاة أهل الأعذار",
+        "en": "Chapter of the Prayer of Those with Excuses",
+        "ru": "Раздел о молитве людей с уважительными причинами",
+        "es": "Capítulo de la oración de quienes tienen excusa",
+        "uk": "Розділ про молитву людей з поважними причинами"
+      },
+      "title": {
+        "ar": "حكم الجمع بين الصلاتين للمرض والحاجة في الحضر",
+        "en": "Ruling on Combining Two Prayers Due to Illness or Need While Resident",
+        "ru": "Постановление об объединении двух молитв из-за болезни или нужды для оседлого",
+        "es": "La norma sobre combinar dos oraciones por enfermedad o necesidad sin estar de viaje",
+        "uk": "Постанова про об'єднання двох молитов через хворобу чи потребу для осілого"
+      },
+      "summary": {
+        "ar": "هل يجوز للمريض وصاحب الشغل ومن لا يجد مكاناً يصلّي فيه أن يجمع بين الصلاتين؟",
+        "en": "May a sick person, someone busy with work, or someone who finds no place to pray combine two prayers?",
+        "ru": "Может ли больной, занятый работой или тот, кто не находит места для молитвы, объединять две молитвы?",
+        "es": "¿Puede combinar dos oraciones el enfermo, quien está ocupado en su trabajo o quien no encuentra un lugar donde rezar?",
+        "uk": "Чи може хворий, зайнятий роботою або той, хто не знаходить місця для молитви, об'єднувати дві молитви?"
+      },
+      "grades": {
+        "hanafi": "haram",
+        "maliki": "mubah",
+        "shafii": "haram",
+        "hanbali": "mubah"
+      }
+    },
+    {
       "id": "salah-8",
       "ref": "F19",
       "bookId": "salah",
-      "number": 31,
+      "number": 37,
       "chapter": {
         "ar": "باب صلاة الجمعة",
         "en": "Chapter of Friday Prayer",

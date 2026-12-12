@@ -1,68 +1,68 @@
 {
   "featured": {
-    "ref": "F48",
-    "id": "salah-18",
-    "bookId": "salah",
+    "ref": "F52",
+    "id": "sawm-4",
+    "bookId": "sawm",
     "chapter": {
-      "ar": "باب صفة الصلاة",
-      "en": "Chapter of the Description of the Prayer",
-      "ru": "Раздел об описании молитвы",
-      "es": "Capítulo de la descripción de la oración",
-      "uk": "Розділ про опис молитви"
+      "ar": "وجوب الصيام ورؤية الهلال",
+      "en": "The Obligation of Fasting and Sighting the Crescent",
+      "ru": "Обязательность поста и наблюдение новолуния",
+      "es": "La obligatoriedad del ayuno y el avistamiento de la luna nueva",
+      "uk": "Обов'язковість посту та спостереження молодика"
     },
     "title": {
-      "ar": "حكم قراءة سورة بعد الفاتحة في الصلاة",
-      "en": "Ruling on reciting a sura after al-Fatiha in the prayer",
-      "ru": "Постановление о чтении суры после аль-Фатихи в молитве",
-      "es": "Norma sobre recitar una sura después de al-Fatiha en la oración",
-      "uk": "Постанова про читання сури після аль-Фатіха в молитві"
+      "ar": "العمل بالحساب الفلكي في ثبوت شهر رمضان",
+      "en": "Ruling on Using Astronomical Calculation to Confirm the Month of Ramadan",
+      "ru": "Постановление об использовании астрономических расчетов для подтверждения месяца Рамадан",
+      "es": "Norma sobre el uso de cálculos astronómicos para confirmar el mes de Ramadán",
+      "uk": "Постанова про використання астрономічних розрахунків для підтвердження місяця Рамадан"
     },
     "summary": {
-      "ar": "ما حكم قراءة ما تيسّر من القرآن بعد سورة الفاتحة في الصلاة؟",
-      "en": "What is the ruling on reciting whatever is easy of the Qurʾān after al-Fatiha in the prayer?",
-      "ru": "Каково постановление о чтении посильного из Корана после аль-Фатихи в молитве?",
-      "es": "¿Cuál es la norma sobre recitar lo que resulte fácil del Corán tras al-Fatiha en la oración?",
-      "uk": "Яка постанова щодо читання посильного з Корану після аль-Фатіха в молитві?"
+      "ar": "هل يجوز الاعتماد على الحسابات الفلكية وحدها في إثبات دخول شهر رمضان أم تشترط الرؤية البصرية؟",
+      "en": "Is it permissible to rely solely on astronomical calculations to confirm the entry of Ramadan, or is visual sighting required?",
+      "ru": "Допустимо ли полагаться исключительно на астрономические расчеты для подтверждения вступления Рамадана, или требуется визуальное наблюдение?",
+      "es": "¿Es permisible confiar únicamente en los cálculos astronómicos para confirmar la entrada de Ramadán, o se requiere la observación visual?",
+      "uk": "Чи допустимо покладатися виключно на астрономічні розрахунки для підтвердження настання Рамадану, чи потрібне візуальне спостереження?"
     },
     "rulings": {
       "hanafi": {
-        "grade": "wajib",
+        "grade": "haram",
         "lead": {
-          "ar": "قراءة سورة بعد الفاتحة واجبة في الأوليين من الفرض وفي كل ركعات النفل والوتر",
-          "en": "Reciting a sura after al-Fatiha is obligatory in the first two units of an obligatory prayer and in every unit of voluntary prayer and witr",
-          "ru": "Чтение суры после аль-Фатихи обязательно в первых двух ракатах обязательной молитвы и во всех ракатах нафиля и витра",
-          "es": "Recitar una sura tras al-Fatiha es obligatorio en las dos primeras unidades de la oración obligatoria y en todas las voluntarias y el witr",
-          "uk": "Читання сури після аль-Фатіха обов'язкове в перших двох ракатах обов'язкової молитви та в усіх ракатах нафлю й вітру"
+          "ar": "لا يُعْتمد على الحساب الفلكي في إثبات الأهلة",
+          "en": "Astronomical calculation is not relied upon to confirm crescents",
+          "ru": "Астрономические расчёты не принимаются при установлении новолуний",
+          "es": "No se confía en el cálculo astronómico para establecer las lunas nuevas",
+          "uk": "Астрономічні розрахунки не приймаються при встановленні молодиків"
         }
       },
       "maliki": {
-        "grade": "sunnah",
+        "grade": "haram",
         "lead": {
-          "ar": "قراءة سورة بعد الفاتحة في الأوليين سنّة مؤكّدة",
-          "en": "Reciting a sura after al-Fatiha in the first two units is a stressed sunnah",
-          "ru": "Чтение суры после аль-Фатихи в первых двух ракатах — подтверждённая сунна",
-          "es": "Recitar una sura tras al-Fatiha en las dos primeras unidades es sunna confirmada",
-          "uk": "Читання сури після аль-Фатіха в перших двох ракатах — підтверджена сунна"
+          "ar": "لا يلتفت إلى قول الحاسبين ولا يُعمد إلى الحساب الفلكي في إثبات رمضان",
+          "en": "The statements of calculators are ignored, and astronomical calculations are not used to establish Ramadan",
+          "ru": "Слова вычислителей игнорируются, и астрономические расчеты не используются для установления Рамадана",
+          "es": "Las declaraciones de los calculadores se ignoran y no se recurre al cálculo astronómico para establecer Ramadán",
+          "uk": "Слова обчислювачів ігноруються, і астрономічні розрахунки не використовуються для встановлення Рамадану"
         }
       },
       "shafii": {
-        "grade": "sunnah",
+        "grade": "haram",
         "lead": {
-          "ar": "قراءة السورة بعد الفاتحة في الأوليين سنّة للمنفرد والإمام وللمأموم فيما يُسرّ فيه",
-          "en": "Reciting the sura after al-Fatiha in the first two units is a sunnah for one praying alone",
-          "ru": "Чтение суры после аль-Фатихи в первых двух ракатах — сунна для молящегося в одиночку, имама и следующего там, где чтение тихое",
-          "es": "Recitar la sura tras al-Fatiha en las dos primeras unidades es sunna para quien reza solo",
-          "uk": "Читання сури після аль-Фатіха в перших двох ракатах — сунна для того"
+          "ar": "لا يثبت رمضان على عموم الناس بالحساب الفلكي ولا بقول المنجّم",
+          "en": "Ramadan is not established for people at large by astronomical calculation or by an astrologer's word",
+          "ru": "Рамадан не устанавливается для людей в целом астрономическим расчётом или словами звездочёта",
+          "es": "El Ramadán no se establece para la generalidad de la gente por el cálculo astronómico ni por la palabra del astrólogo",
+          "uk": "Рамадан не встановлюється для людей загалом астрономічними розрахунками чи словами звіздаря"
         }
       },
       "hanbali": {
-        "grade": "sunnah",
+        "grade": "haram",
         "lead": {
-          "ar": "تُسنّ قراءة سورة بعد الفاتحة في الأوليين",
-          "en": "Reciting a sura after al-Fatiha in the first two units is a sunnah",
-          "ru": "Чтение суры после аль-Фатихи в первых двух ракатах — сунна",
-          "es": "Recitar una sura tras al-Fatiha en las dos primeras unidades es sunna",
-          "uk": "Читання сури після аль-Фатіха в перших двох ракатах — сунна"
+          "ar": "لا يُعتمد على الحساب الفلكي في إثبات دخول رمضان",
+          "en": "Astronomical calculation is not relied upon to establish the entry of Ramadan",
+          "ru": "На астрономические расчёты не полагаются при установлении наступления Рамадана",
+          "es": "No se confía en el cálculo astronómico para establecer la entrada de Ramadán",
+          "uk": "На астрономічні розрахунки не покладаються при встановленні настання Рамадану"
         }
       }
     }

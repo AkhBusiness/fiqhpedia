@@ -1,0 +1,158 @@
+{
+  "ref": "F131",
+  "addedAt": "2026-12-12",
+  "id": "salah-34",
+  "bookId": "salah",
+  "seq": 4,
+  "chapter": {
+    "ar": "باب صلاة أهل الأعذار",
+    "en": "Chapter of the Prayer of Those with Excuses",
+    "ru": "Раздел о молитве людей с уважительными причинами",
+    "es": "Capítulo de la oración de quienes tienen excusa",
+    "uk": "Розділ про молитву людей з поважними причинами"
+  },
+  "title": {
+    "ar": "مدة الإقامة التي تقطع حكم السفر وبداية حسابها",
+    "en": "The Length of Stay That Ends the Ruling of Travel and When Its Count Begins",
+    "ru": "Срок пребывания, прекращающий статус путника, и начало его отсчёта",
+    "es": "La duración de la estancia que pone fin al régimen del viaje y el inicio de su cómputo",
+    "uk": "Тривалість перебування, що припиняє статус подорожнього, і початок її відліку"
+  },
+  "summary": {
+    "ar": "كم يوماً إذا نوى المسافر إقامتها أتمّ الصلاة، ومن متى تُحسب؟",
+    "en": "How many days must a traveler intend to stay for him to pray in full, and from when are they counted?",
+    "ru": "На сколько дней пребывания должен вознамериться путник, чтобы молиться полностью, и с какого момента их отсчитывают?",
+    "es": "¿Cuántos días debe proponerse permanecer el viajero para rezar completo, y desde cuándo se cuentan?",
+    "uk": "На скільки днів перебування має вирішити залишитися подорожній, щоб молитися повністю, і з якого моменту їх відлічують?"
+  },
+  "rulings": {
+    "hanafi": {
+      "text": {
+        "ar": "إذا نوى المسافر بعد أن ترك السير إقامة خمسة عشر يوماً فأكثر في موضع واحد صالح للإقامة صار مقيماً يتمّ، ويقصر إن نوى أقلّ منها، ومن دخل بلداً يترقّب السفر غداً أو بعده قصر ولو بقي سنين، إلا أن يعلم أنه لا يخرج قبل نصف شهر.",
+        "en": "If the traveler, having stopped journeying, intends to stay fifteen days or more in a single place fit for residence, he becomes resident and prays in full, and he shortens if he intends less; whoever enters a town expecting to leave tomorrow or the day after shortens even if he remains for years, unless he knows he will not leave before half a month.",
+        "ru": "Если путник, прекратив движение, вознамерится пробыть пятнадцать дней или больше в одном месте, пригодном для проживания, он становится мукимом (оседлым) и молится полностью, а если вознамерится меньше — сокращает; тот же, кто вошёл в город, ожидая отъезда завтра или послезавтра, сокращает, даже если пробудет там годы, если только не знает, что не уедет раньше чем через полмесяца.",
+        "es": "Si el viajero, tras detener la marcha, se propone permanecer quince días o más en un único lugar apto para residir, pasa a ser residente y reza completo, y acorta si se propone menos; quien entra en una ciudad esperando partir mañana o pasado mañana acorta aunque permanezca años, salvo que sepa que no saldrá antes de medio mes.",
+        "uk": "Якщо подорожній, припинивши рух, має намір пробути п'ятнадцять днів або більше в одному місці, придатному для проживання, він стає мукімом (осілим) і молиться повністю, а якщо має намір пробути менше — скорочує; той же, хто увійшов до міста, очікуючи вирушити завтра чи післязавтра, скорочує, навіть якщо пробуде там роки, хіба що знає, що не вирушить раніше ніж за пів місяця."
+      },
+      "sources": [
+        {
+          "ar": "الهداية",
+          "en": "Al-Hidāyah",
+          "ru": "«Аль-Хидая»",
+          "es": "Al-Hidāyah",
+          "uk": "«Аль-Хідая»"
+        },
+        {
+          "ar": "الدر المختار",
+          "en": "Al-Durr al-Mukhtār",
+          "ru": "«Ад-Дурр аль-Мухтар»",
+          "es": "Al-Durr al-Mukhtār",
+          "uk": "«Ад-Дурр аль-Мухтар»"
+        },
+        {
+          "ar": "رد المحتار",
+          "en": "Radd al-Muḥtār",
+          "ru": "«Радд аль-Мухтар»",
+          "es": "Radd al-Muḥtār",
+          "uk": "«Радд аль-Мухтар»"
+        }
+      ]
+    },
+    "maliki": {
+      "text": {
+        "ar": "إذا نوى إقامة أربعة أيام صحاح تجب عليه فيها عشرون صلاة، أو علم ذلك بالعادة، أتمّ ولو حدثت نيته في أثناء سفره، إلا العسكر بدار الحرب، ولا يُعتدّ بيوم الدخول إلا أن يدخل قبل الفجر ولا بيوم الخروج، ومن أقام لحاجة يظنّ قضاءها قبل الأربعة أو شكّ في بقائه أربعة قصر وإن تأخّر سفره.",
+        "en": "If he intends to stay four full days in which twenty prayers fall due upon him, or knows by custom that he will, he prays in full, even if the intention arises partway through his journey, except for an army in enemy territory; the day of entry does not count unless he enters before dawn, nor does the day of departure; and whoever stays for a need he expects to finish before the four days, or doubts that he will stay four, shortens even if his departure is delayed.",
+        "ru": "Если он вознамерится пробыть четыре полных дня, за которые на него приходятся двадцать обязательных молитв, или знает это по обычаю, он молится полностью, даже если намерение возникло посреди пути, — кроме войска на вражеской территории; день прибытия не засчитывается, если только он не прибыл до рассвета, как и день отъезда; а тот, кто остался ради надобности, которую рассчитывает завершить до истечения четырёх дней, или сомневается, что пробудет четыре, сокращает, даже если его отъезд задержится.",
+        "es": "Si se propone permanecer cuatro días completos en los que le correspondan veinte oraciones, o sabe por la costumbre que así será, reza completo, aunque la intención surja a mitad del viaje, salvo el ejército en territorio enemigo; el día de llegada no cuenta salvo que llegue antes del alba, ni tampoco el día de salida; y quien se queda por una necesidad que espera concluir antes de los cuatro días, o duda de que vaya a quedarse cuatro, acorta aunque su partida se retrase.",
+        "uk": "Якщо він має намір пробути чотири повні дні, за які на нього припадає двадцять обов'язкових молитов, або знає це за звичаєм, він молиться повністю, навіть якщо намір виник посеред шляху, — крім війська на ворожій території; день прибуття не зараховується, хіба що він прибув до світанку, як і день від'їзду; а той, хто залишився через потребу, яку розраховує завершити до спливу чотирьох днів, або сумнівається, що пробуде чотири, скорочує, навіть якщо його від'їзд затримається."
+      },
+      "sources": [
+        {
+          "ar": "الشرح الكبير",
+          "en": "Al-Sharḥ al-Kabīr",
+          "ru": "«Аш-Шарх аль-Кабир»",
+          "es": "Al-Sharḥ al-Kabīr",
+          "uk": "«Аш-Шарх аль-Кабір»"
+        },
+        {
+          "ar": "حاشية الدسوقي",
+          "en": "Ḥāshiyat al-Dasūqī",
+          "ru": "«Хашият ад-Дасуки»",
+          "es": "Ḥāshiyat al-Dasūqī",
+          "uk": "«Хашіят ад-Дасукі»"
+        },
+        {
+          "ar": "مواهب الجليل",
+          "en": "Mawāhib al-Jalīl",
+          "ru": "«Мавахиб аль-Джалиль»",
+          "es": "Mawāhib al-Jalīl",
+          "uk": "«Мавагіб аль-Джаліль»"
+        }
+      ]
+    },
+    "shafii": {
+      "text": {
+        "ar": "إذا نوى إقامة أربعة أيام كاملة بلياليها بموضع انقطع سفره بوصوله إليه، ولا يُحسب منها يوما الدخول والخروج، وإن نواها بعد وصوله انقطع سفره بالنية مع مكثه، ومن أقام أربعة أيام بلا نية انقطع سفره بتمامها، ومن أقام ينتظر حاجةً يتوقّعها كل وقت قصر ثمانية عشر يوماً كاملة غير يومي الدخول والخروج، فإن علم أنها تبقى أربعة أيام فأكثر لم يقصر.",
+        "en": "If he intends to stay four complete days with their nights in a place, his travel ends upon reaching it, and the days of entry and departure are not counted among them; if he forms the intention after arriving, his travel ends with the intention while he stays, and whoever stays four days without such an intention has his travel end once they are complete; whoever stays awaiting a need he expects to be met at any moment shortens for eighteen complete days besides the days of entry and departure, and if he knows it will last four days or more, he does not shorten.",
+        "ru": "Если он вознамерится пробыть в каком-либо месте четыре полных дня с их ночами, его путешествие прекращается по прибытии туда, причём дни прибытия и отъезда в них не засчитываются; если же он вознамерился после прибытия, путешествие прекращается с намерением, пока он там пребывает, а у того, кто пробыл четыре дня без намерения, оно прекращается по их истечении; тот же, кто остался в ожидании надобности, исполнения которой ждёт в любой момент, сокращает восемнадцать полных дней помимо дней прибытия и отъезда, а если знает, что она продлится четыре дня или больше, не сокращает.",
+        "es": "Si se propone permanecer en un lugar cuatro días completos con sus noches, su viaje termina al llegar allí, y no se cuentan entre ellos los días de llegada y de salida; si se lo propone después de llegar, su viaje termina con la intención mientras permanece, y a quien se queda cuatro días sin esa intención se le termina al completarlos; quien se queda esperando una necesidad que prevé resolver en cualquier momento acorta durante dieciocho días completos, sin contar los días de llegada y de salida, y si sabe que durará cuatro días o más, no acorta.",
+        "uk": "Якщо він має намір пробути в якомусь місці чотири повні дні з їхніми ночами, його подорож припиняється після прибуття туди, причому дні прибуття і від'їзду до них не зараховуються; якщо ж він вирішив так після прибуття, подорож припиняється з наміром, поки він там перебуває, а в того, хто пробув чотири дні без наміру, вона припиняється з їх завершенням; той же, хто залишився в очікуванні потреби, виконання якої чекає будь-якої миті, скорочує вісімнадцять повних днів, не рахуючи днів прибуття і від'їзду, а якщо знає, що вона триватиме чотири дні або більше, не скорочує."
+      },
+      "sources": [
+        {
+          "ar": "منهاج الطالبين",
+          "en": "Minhāj al-Ṭālibīn",
+          "ru": "«Минхадж ат-Талибин»",
+          "es": "Minhāj al-Ṭālibīn",
+          "uk": "«Мінхадж ат-Талібін»"
+        },
+        {
+          "ar": "تحفة المحتاج",
+          "en": "Tuḥfat al-Muḥtāj",
+          "ru": "«Тухфат аль-Мухтадж»",
+          "es": "Tuḥfat al-Muḥtāj",
+          "uk": "«Тухфат аль-Мухтадж»"
+        },
+        {
+          "ar": "مغني المحتاج",
+          "en": "Mughnī al-Muḥtāj",
+          "ru": "«Мугни аль-Мухтадж»",
+          "es": "Mughnī al-Muḥtāj",
+          "uk": "«Мугні аль-Мухтадж»"
+        }
+      ]
+    },
+    "hanbali": {
+      "text": {
+        "ar": "إذا نوى إقامة أكثر من أربعة أيام، وهي أكثر من عشرين صلاة، أتمّ، ويُحسب منها يوما الدخول والخروج بقدر ما بقي من الأول وما مضى من الآخر، ومن أقام لحاجة بلا نية إقامة لا يدري متى تنقضي قصر أبداً، فإن ظنّ أنها لا تنقضي إلا بعد الأربعة أتمّ.",
+        "en": "If he intends to stay more than four days, that is, more than twenty prayers, he prays in full, and the days of entry and departure count toward it by what remains of the first and what has passed of the last; whoever stays for a need without intending residence, not knowing when it will end, shortens indefinitely, but if he thinks it will only end after the four days, he prays in full.",
+        "ru": "Если он вознамерится пробыть более четырёх дней, то есть более двадцати обязательных молитв, он молится полностью, причём дни прибытия и отъезда засчитываются — оставшейся частью первого и прошедшей частью последнего; тот же, кто остался ради надобности без намерения пребывания, не зная, когда она завершится, сокращает бессрочно, но если полагает, что она завершится лишь после четырёх дней, молится полностью.",
+        "es": "Si se propone permanecer más de cuatro días, es decir, más de veinte oraciones, reza completo, y los días de llegada y de salida se cuentan por lo que queda del primero y lo transcurrido del último; quien se queda por una necesidad sin intención de residir, sin saber cuándo concluirá, acorta indefinidamente, pero si cree que no concluirá sino después de los cuatro días, reza completo.",
+        "uk": "Якщо він має намір пробути понад чотири дні, тобто понад двадцять обов'язкових молитов, він молиться повністю, причому дні прибуття і від'їзду зараховуються — рештою першого і минулою частиною останнього; той же, хто залишився через потребу без наміру перебування, не знаючи, коли вона завершиться, скорочує безстроково, але якщо вважає, що вона завершиться лише після чотирьох днів, молиться повністю."
+      },
+      "sources": [
+        {
+          "ar": "زاد المستقنع",
+          "en": "Zād al-Mustaqniʿ",
+          "ru": "«Зад аль-Мустакни»",
+          "es": "Zād al-Mustaqniʿ",
+          "uk": "«Зад аль-Мустакні»"
+        },
+        {
+          "ar": "شرح منتهى الإرادات",
+          "en": "Sharḥ Muntahā al-Irādāt",
+          "ru": "«Шарх Мунтаха аль-Ирадат»",
+          "es": "Sharḥ Muntahā al-Irādāt",
+          "uk": "«Шарх Мунтаха аль-Ірадат»"
+        },
+        {
+          "ar": "كشاف القناع",
+          "en": "Kashshāf al-Qināʿ",
+          "ru": "«Кашшаф аль-Кина»",
+          "es": "Kashshāf al-Qināʿ",
+          "uk": "«Кашшаф аль-Кіна»"
+        }
+      ]
+    }
+  }
+}

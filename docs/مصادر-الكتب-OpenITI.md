@@ -15,6 +15,7 @@
 | حاشية الدسوقي | مالكي | https://raw.githubusercontent.com/OpenITI/1250AH/master/data/1230IbnAhmadDasuqi/1230IbnAhmadDasuqi.HashiyatCalaSharhKabir/1230IbnAhmadDasuqi.HashiyatCalaSharhKabir.JK000241-ara1 |
 | الشرح الصغير (بلغة السالك) | مالكي | https://raw.githubusercontent.com/OpenITI/1250AH/master/data/1241IbnMuhammadKhalwatiSawi/1241IbnMuhammadKhalwatiSawi.BulghatSalik/1241IbnMuhammadKhalwatiSawi.BulghatSalik.Shamela0021607-ara1 |
 | منهاج الطالبين | شافعي | https://raw.githubusercontent.com/OpenITI/0700AH/master/data/0676Nawawi/0676Nawawi.MinhajTalibin/0676Nawawi.MinhajTalibin.Shamela0011444BK1-ara1 |
+| المجموع | شافعي | https://raw.githubusercontent.com/OpenITI/0700AH/master/data/0676Nawawi/0676Nawawi.Majmuc/0676Nawawi.Majmuc.JK000913-ara1 |
 | تحفة المحتاج | شافعي | https://raw.githubusercontent.com/OpenITI/0975AH/master/data/0974IbnHajarHaytami/0974IbnHajarHaytami.TuhfatMuhtaj/0974IbnHajarHaytami.TuhfatMuhtaj.Shamela0009059BK1-ara1 |
 | مغني المحتاج | شافعي | https://raw.githubusercontent.com/OpenITI/1000AH/master/data/0977KhatibShirbini/0977KhatibShirbini.MughniMuhtaj/0977KhatibShirbini.MughniMuhtaj.Shamela0011444BK2-ara1 |
 | المغني | حنبلي | https://raw.githubusercontent.com/OpenITI/0625AH/master/data/0620IbnQudamaMaqdisi/0620IbnQudamaMaqdisi.Mughni/0620IbnQudamaMaqdisi.Mughni.JK000154-ara1 |

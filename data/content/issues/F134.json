@@ -1,0 +1,162 @@
+{
+  "ref": "F134",
+  "addedAt": "2026-12-12",
+  "id": "salah-37",
+  "bookId": "salah",
+  "seq": 8,
+  "chapter": {
+    "ar": "باب صلاة أهل الأعذار",
+    "en": "Chapter of the Prayer of Those with Excuses",
+    "ru": "Раздел о молитве людей с уважительными причинами",
+    "es": "Capítulo de la oración de quienes tienen excusa",
+    "uk": "Розділ про молитву людей з поважними причинами"
+  },
+  "title": {
+    "ar": "حكم الجمع بين الصلاتين للمرض والحاجة في الحضر",
+    "en": "Ruling on Combining Two Prayers Due to Illness or Need While Resident",
+    "ru": "Постановление об объединении двух молитв из-за болезни или нужды для оседлого",
+    "es": "La norma sobre combinar dos oraciones por enfermedad o necesidad sin estar de viaje",
+    "uk": "Постанова про об'єднання двох молитов через хворобу чи потребу для осілого"
+  },
+  "summary": {
+    "ar": "هل يجوز للمريض وصاحب الشغل ومن لا يجد مكاناً يصلّي فيه أن يجمع بين الصلاتين؟",
+    "en": "May a sick person, someone busy with work, or someone who finds no place to pray combine two prayers?",
+    "ru": "Может ли больной, занятый работой или тот, кто не находит места для молитвы, объединять две молитвы?",
+    "es": "¿Puede combinar dos oraciones el enfermo, quien está ocupado en su trabajo o quien no encuentra un lugar donde rezar?",
+    "uk": "Чи може хворий, зайнятий роботою або той, хто не знаходить місця для молитви, об'єднувати дві молитви?"
+  },
+  "rulings": {
+    "hanafi": {
+      "grade": "haram",
+      "text": {
+        "ar": "لا يجوز الجمع بين فرضين في وقت أحدهما بأيّ عذر كان، سفراً أو مطراً أو مرضاً أو غيره، إلا للحاجّ بعرفة ومزدلفة، فإن قدّم لم تصحّ الثانية وإن أخّر أثم وصحّت قضاءً، وله أن يصلّي الأولى آخر وقتها والثانية أوّل وقتها؛ ومن خاف بنزوله لصّاً أو سبعاً على نفسه أو دابته أو ثيابه، أو منعه طين، أو زاده النزول مرضاً، صلّى الفرض على دابته بالإيماء، والمريض على دابة واقفة مستقبلَ القبلة إن أمكن، ولا يعيد.",
+        "en": "It is not permitted to combine two obligatory prayers in the time of one of them for any excuse whatsoever, whether travel, rain, illness or anything else, except for the pilgrim at ʿArafah and Muzdalifah; if he brings the second forward it is not valid, and if he delays the first he sins though it counts as a make-up prayer. He may, however, pray the first at the end of its time and the second at the start of its own. Whoever fears a thief or a predator for himself, his mount or his clothes if he dismounts, or is prevented by mud, or whose illness would worsen by dismounting, prays the obligatory prayer on his mount by gestures — the sick person with the mount halted and facing the qiblah if possible — and does not repeat it.",
+        "ru": "Не дозволено объединять две обязательные молитвы во время одной из них ни по какой уважительной причине — будь то путешествие, дождь, болезнь или иное, — кроме паломника в Арафате и Муздалифе; если он перенесёт вторую молитву вперёд, она недействительна, а если отложит первую, он грешит, хотя молитва засчитывается как восполнение. Но он может совершить первую в конце её времени, а вторую — в начале своего. Кто, спешившись, опасается вора или хищника для себя, своего животного или одежды, или кому мешает грязь, или чья болезнь усилится от спешивания, тот совершает обязательную молитву на животном знаками — больной при остановленном животном и обратившись к кибле, если возможно, — и не повторяет её.",
+        "es": "No está permitido combinar dos oraciones obligatorias en el tiempo de una de ellas por ninguna excusa, sea viaje, lluvia, enfermedad u otra, salvo para el peregrino en ʿArafah y Muzdalifah; si adelanta la segunda, no es válida, y si retrasa la primera, peca aunque vale como recuperación. Sin embargo, puede rezar la primera al final de su tiempo y la segunda al comienzo del suyo. Quien teme a un ladrón o a una fiera por sí mismo, su montura o su ropa si desmonta, o se lo impide el barro, o cuya enfermedad empeoraría al desmontar, reza la obligatoria sobre su montura con gestos —el enfermo con la montura detenida y orientado a la alquibla si es posible— y no la repite.",
+        "uk": "Не дозволено об'єднувати дві обов'язкові молитви в час однієї з них з будь-якої поважної причини — подорож, дощ, хвороба чи інше, — окрім паломника в Арафаті та Муздаліфі; якщо він перенесе другу молитву вперед, вона недійсна, а якщо відкладе першу, то грішить, хоча молитва зараховується як надолуження. Але він може здійснити першу наприкінці її часу, а другу — на початку свого. Хто, зійшовши, боїться злодія чи хижака для себе, своєї тварини чи одягу, або кому заважає багнюка, або чия хвороба посилиться від спішування, той здійснює обов'язкову молитву на тварині знаками — хворий при зупиненій тварині й звернувшись до кібли, якщо можливо, — і не повторює її."
+      },
+      "sources": [
+        {
+          "ar": "الدر المختار",
+          "en": "Al-Durr al-Mukhtār",
+          "ru": "«Ад-Дурр аль-Мухтар»",
+          "es": "Al-Durr al-Mukhtār",
+          "uk": "«Ад-Дурр аль-Мухтар»"
+        },
+        {
+          "ar": "مراقي الفلاح",
+          "en": "Marāqī al-Falāḥ",
+          "ru": "«Мараки аль-Фалях»",
+          "es": "Marāqī al-Falāḥ",
+          "uk": "«Маракі аль-Фалях»"
+        },
+        {
+          "ar": "رد المحتار",
+          "en": "Radd al-Muḥtār",
+          "ru": "«Радд аль-Мухтар»",
+          "es": "Radd al-Muḥtār",
+          "uk": "«Радд аль-Мухтар»"
+        }
+      ]
+    },
+    "maliki": {
+      "grade": "mubah",
+      "text": {
+        "ar": "لا يُجمع إلا لسفر أو مطر أو وحل مع ظلمة أو مرض أو بعرفة ومزدلفة، فالمريض الذي يشقّ عليه الوضوء أو القيام لكل صلاة كالمبطون يجمع جمعاً صورياً، وللصحيح فعله مع فوات فضيلة أوّل الوقت، ومن خاف إغماءً أو حمّى نافضاً أو دوخةً عند وقت الثانية قدّمها أوّل وقت الأولى، فإن سلم أعادها في الوقت؛ ومن خاف بنزوله سبعاً أو لصّاً، أو كان في طين لا يطيق النزول فيه وخشي خروج الوقت، صلّى الفرض على دابته إيماءً إلى القبلة، فإن لم يمكنه فلغيرها، ويعيد الخائف في الوقت إن أمن وتبيّن أن لا خطر؛ والمريض الذي يؤدّيها بالإيماء على الدابة كما يؤدّيها على الأرض يصلّيها عليها للقبلة بعد إيقافها، وفي ذلك كراهة على المختار.",
+        "en": "Prayers are combined only for travel, rain, mud together with darkness, illness, or at ʿArafah and Muzdalifah. A sick person for whom ablution or getting up for every prayer is hard, such as one with a bowel ailment, performs apparent combining (al-jamʿ al-ṣūrī), and a healthy person may also do so while forgoing the merit of the start of the time; whoever fears fainting, a shivering fever or dizziness at the time of the second prayer brings it forward to the start of the first's time, and if he is spared he repeats it within its time. Whoever fears a predator or a thief if he dismounts, or is in mud he cannot bear to dismount into and fears the time will lapse, prays the obligatory prayer on his mount by gestures facing the qiblah, or in another direction if he cannot; the one who feared repeats it within its time if he becomes safe and it turns out there was no danger. A sick person who would pray by gestures on the ground just as on his mount may pray it on the mount, halted and facing the qiblah, though this is disliked on the preferred view.",
+        "ru": "Объединять молитвы можно лишь из-за путешествия, дождя, грязи вместе с темнотой, болезни, а также в Арафате и Муздалифе. Больной, которому тяжело совершать омовение или вставать для каждой молитвы, например страдающий расстройством желудка, объединяет их внешне (каждую на краю своего времени), и здоровому это также дозволено, но он упускает достоинство начала времени; кто опасается обморока, лихорадки с ознобом или головокружения во время второй молитвы, переносит её на начало времени первой, а если этого не случилось, повторяет её в пределах времени. Кто опасается, спешившись, хищника или вора, или находится в грязи, в которую не в силах сойти, и боится, что время выйдет, совершает обязательную молитву на животном знаками, обратившись к кибле, а если это невозможно — в другую сторону; опасавшийся повторяет её в пределах времени, если оказался в безопасности и выяснилось, что угрозы не было. Больной, который и на земле молился бы знаками так же, как на животном, может совершить её на остановленном животном, обратившись к кибле, но это нежелательно по избранному мнению.",
+        "es": "Solo se combinan las oraciones por viaje, lluvia, barro junto con oscuridad, enfermedad, o en ʿArafah y Muzdalifah. El enfermo al que le resulta penoso hacer la ablución o levantarse para cada oración, como quien padece del vientre, las combina de forma aparente (cada una en el borde de su tiempo), y también puede hacerlo el sano, aunque pierde el mérito del comienzo del tiempo; quien teme un desmayo, una fiebre con escalofríos o un mareo en el tiempo de la segunda la adelanta al comienzo del tiempo de la primera, y si se libra la repite dentro de su tiempo. Quien teme a una fiera o a un ladrón si desmonta, o está en un barro en el que no soporta bajar y teme que se acabe el tiempo, reza la obligatoria sobre su montura con gestos, orientado a la alquibla, o en otra dirección si no puede; quien temía la repite dentro de su tiempo si queda a salvo y resulta que no había peligro. El enfermo que en el suelo rezaría con gestos igual que sobre la montura puede rezarla sobre ella, detenida y orientado a la alquibla, aunque es desaconsejable según la opinión preferida.",
+        "uk": "Об'єднувати молитви можна лише через подорож, дощ, багнюку разом із темрявою, хворобу, а також в Арафаті та Муздаліфі. Хворий, якому важко здійснювати омовіння або вставати до кожної молитви, наприклад хворий на розлад шлунка, об'єднує їх зовнішньо (кожну на краю свого часу), і здоровому це також дозволено, але він втрачає перевагу початку часу; хто боїться непритомності, лихоманки з дрожем або запаморочення в час другої молитви, переносить її на початок часу першої, а якщо цього не сталося, повторює її в межах часу. Хто боїться, зійшовши, хижака чи злодія, або перебуває в багнюці, в яку не в силі зійти, і боїться, що час мине, здійснює обов'язкову молитву на тварині знаками, звернувшись до кібли, а якщо це неможливо — в інший бік; той, хто боявся, повторює її в межах часу, якщо опинився в безпеці й з'ясувалося, що загрози не було. Хворий, який і на землі молився б знаками так само, як на тварині, може здійснити її на зупиненій тварині, звернувшись до кібли, але це небажано за обраною думкою."
+      },
+      "sources": [
+        {
+          "ar": "الشرح الكبير",
+          "en": "Al-Sharḥ al-Kabīr",
+          "ru": "«Аш-Шарх аль-Кабир»",
+          "es": "Al-Sharḥ al-Kabīr",
+          "uk": "«Аш-Шарх аль-Кабір»"
+        },
+        {
+          "ar": "الخرشي على خليل",
+          "en": "Al-Kharashī ʿalā Khalīl",
+          "ru": "«Аль-Хараши аля Халиль»",
+          "es": "Al-Kharashī ʿalā Khalīl",
+          "uk": "«Аль-Хараші аля Халіль»"
+        },
+        {
+          "ar": "الشرح الصغير",
+          "en": "Al-Sharḥ al-Ṣaghīr",
+          "ru": "«Аш-Шарх ас-Сагир»",
+          "es": "Al-Sharḥ al-Ṣaghīr",
+          "uk": "«Аш-Шарх ас-Сагір»"
+        }
+      ]
+    },
+    "shafii": {
+      "grade": "haram",
+      "text": {
+        "ar": "لا يجوز الجمع بغير السفر والمطر، فلا يُجمع لمرض ولا خوف ولا وحل ولا ريح ولا ظلمة؛ ومن عجز عن النزول عن دابته لمشقة لا تُحتمل عادةً أو خوف فوت الرفقة صلّى عليها على حسب حاله، وأعاد إن لم يستقبل القبلة أو لم يتمّ الأركان.",
+        "en": "Combining is not permitted for anything other than travel and rain, so prayers are not combined for illness, fear, mud, wind or darkness. Whoever cannot dismount from his mount because of hardship that is not ordinarily bearable, or for fear of losing his travelling companions, prays on it as best he can, and repeats the prayer if he did not face the qiblah or did not complete its pillars.",
+        "ru": "Объединять молитвы не дозволено ни по какой причине, кроме путешествия и дождя, поэтому их не объединяют из-за болезни, страха, грязи, ветра или темноты. Кто не может спешиться из-за тяготы, которую обычно не переносят, или из страха отстать от спутников, молится на животном как может и повторяет молитву, если не был обращён к кибле или не выполнил её столпы полностью.",
+        "es": "No está permitido combinar por nada que no sea el viaje y la lluvia, de modo que no se combina por enfermedad, miedo, barro, viento u oscuridad. Quien no puede desmontar por una penuria que normalmente no se soporta, o por temor a perder a sus compañeros de viaje, reza sobre la montura según su estado, y la repite si no se orientó a la alquibla o no completó sus pilares.",
+        "uk": "Об'єднувати молитви не дозволено з жодної причини, окрім подорожі та дощу, тож їх не об'єднують через хворобу, страх, багнюку, вітер чи темряву. Хто не може зійти з тварини через тяготу, яку зазвичай не витримують, або через страх відстати від супутників, молиться на ній як може і повторює молитву, якщо не був звернений до кібли або не виконав її стовпи повністю."
+      },
+      "sources": [
+        {
+          "ar": "منهاج الطالبين",
+          "en": "Minhāj al-Ṭālibīn",
+          "ru": "«Минхадж ат-Талибин»",
+          "es": "Minhāj al-Ṭālibīn",
+          "uk": "«Мінхадж ат-Талібін»"
+        },
+        {
+          "ar": "تحفة المحتاج",
+          "en": "Tuḥfat al-Muḥtāj",
+          "ru": "«Тухфат аль-Мухтадж»",
+          "es": "Tuḥfat al-Muḥtāj",
+          "uk": "«Тухфат аль-Мухтадж»"
+        },
+        {
+          "ar": "مغني المحتاج",
+          "en": "Mughnī al-Muḥtāj",
+          "ru": "«Мугни аль-Мухтадж»",
+          "es": "Mughnī al-Muḥtāj",
+          "uk": "«Мугні аль-Мухтадж»"
+        }
+      ]
+    },
+    "hanbali": {
+      "grade": "mubah",
+      "text": {
+        "ar": "يباح الجمع بين الظهرين والعشاءين في وقت إحداهما لمريض يلحقه بتركه مشقة، ولمرضع لمشقة كثرة النجاسة، ولمستحاضة ونحوها، ولعاجز عن الطهارة أو التيمم لكل صلاة أو عن معرفة الوقت، ولمن له عذر أو شغل يبيح ترك الجمعة والجماعة كخوفه على نفسه أو ماله أو ضرر في معيشة يحتاجها، وتركه أفضل؛ ولا تصحّ الفريضة على الراحلة لأجل المرض وحده، لكن من خاف بنزوله على نفسه أو انقطاعاً عن رفقته أو عجزاً عن الركوب بعده صلّى الفرض على راحلته مستقبلاً القبلة آتياً بما يقدر عليه.",
+        "en": "It is permissible to combine ẓuhr with ʿaṣr and maghrib with ʿishāʾ in the time of either: for a sick person who would suffer hardship by not combining, a nursing mother because of the difficulty of frequent impurity, a woman with irregular bleeding (istiḥāḍah) and the like, one unable to purify himself with water or tayammum for every prayer or to know the prayer times, and one with an excuse or occupation that excuses him from Friday prayer and congregation, such as fear for himself or his property or harm to a livelihood he needs; yet not combining is better. The obligatory prayer is not valid on a mount because of illness alone, but whoever fears for himself, being cut off from his companions, or being unable to remount if he dismounts prays the obligatory prayer on his mount, facing the qiblah and doing whatever he is able to.",
+        "ru": "Дозволено объединять полуденную молитву с послеполуденной и вечернюю с ночной во время одной из них: больному, которому тяжело не объединять; кормящей из-за тяготы частой нечистоты; женщине с истихадой (непрерывным кровотечением) и подобным ей; тому, кто не способен очищаться водой или таяммумом для каждой молитвы либо узнавать время; и тому, у кого есть причина или занятие, освобождающие от пятничной и коллективной молитвы, например страх за себя или имущество либо ущерб для необходимого заработка; но не объединять лучше. Обязательная молитва на животном недействительна из-за одной лишь болезни, но кто опасается, спешившись, за себя, отстать от спутников или не суметь снова сесть верхом, совершает обязательную молитву на животном, обратившись к кибле и выполняя всё, что в его силах.",
+        "es": "Se permite combinar el ẓuhr con el ʿaṣr y el maghrib con el ʿishāʾ en el tiempo de una de ellas: al enfermo al que no combinar le causaría penuria, a la que amamanta por la dificultad de la impureza frecuente, a la mujer con istiḥāḍah (sangrado irregular) y similares, a quien no puede purificarse con agua o tayammum para cada oración o conocer el tiempo, y a quien tiene una excusa u ocupación que le exime de la oración del viernes y de la oración en congregación, como el temor por sí mismo o por sus bienes o el perjuicio a un sustento que necesita; pero no combinar es mejor. La obligatoria no es válida sobre la montura por la sola enfermedad, pero quien teme por sí mismo, quedar separado de sus compañeros o no poder volver a montar si desmonta reza la obligatoria sobre su montura, orientado a la alquibla y haciendo lo que pueda.",
+        "uk": "Дозволено об'єднувати полуденну молитву з післяполуденною і вечірню з нічною в час однієї з них: хворому, якому тяжко не об'єднувати; жінці, що годує груддю, через тяготу частої нечистоти; жінці з істихадою (безперервною кровотечею) та подібним до неї; тому, хто не здатен очищатися водою чи таяммумом для кожної молитви або дізнаватися час; і тому, в кого є причина чи заняття, що звільняють від п'ятничної та спільної молитви, як-от страх за себе чи майно або шкода для потрібного заробітку; але не об'єднувати краще. Обов'язкова молитва на тварині недійсна через саму лише хворобу, але хто боїться, зійшовши, за себе, відстати від супутників чи не змогти знову сісти верхи, здійснює обов'язкову молитву на тварині, звернувшись до кібли й виконуючи все, що в його силах."
+      },
+      "sources": [
+        {
+          "ar": "زاد المستقنع",
+          "en": "Zād al-Mustaqniʿ",
+          "ru": "«Зад аль-Мустакни»",
+          "es": "Zād al-Mustaqniʿ",
+          "uk": "«Зад аль-Мустакні»"
+        },
+        {
+          "ar": "كشاف القناع",
+          "en": "Kashshāf al-Qināʿ",
+          "ru": "«Кашшаф аль-Кина»",
+          "es": "Kashshāf al-Qināʿ",
+          "uk": "«Кашшаф аль-Кіна»"
+        },
+        {
+          "ar": "شرح منتهى الإرادات",
+          "en": "Sharḥ Muntahā al-Irādāt",
+          "ru": "«Шарх Мунтаха аль-Ирадат»",
+          "es": "Sharḥ Muntahā al-Irādāt",
+          "uk": "«Шарх Мунтаха аль-Ірадат»"
+        }
+      ]
+    }
+  }
+}

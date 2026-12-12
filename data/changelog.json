@@ -1,6 +1,78 @@
 {
   "days": [
     {
+      "date": "2026-12-12",
+      "added": [
+        {
+          "kind": "issue",
+          "ref": "F129",
+          "title": {
+            "ar": "مسافة القصر وتقديرها بالبرد والأميال والأيام",
+            "en": "The Distance for Shortening the Prayer and Its Measure in Barīds, Miles and Days",
+            "ru": "Расстояние для сокращения молитвы и его мера в баридах, милях и днях",
+            "es": "La distancia para acortar la oración y su medida en barīds, millas y días",
+            "uk": "Відстань для скорочення молитви та її міра в барідах, милях і днях"
+          }
+        },
+        {
+          "kind": "issue",
+          "ref": "F130",
+          "title": {
+            "ar": "الموضع الذي يبدأ منه المسافر بالقصر والترخّص",
+            "en": "The Point from Which the Traveler Begins Shortening and Using the Travel Concessions",
+            "ru": "Место, с которого путник начинает сокращать молитву и пользоваться облегчениями",
+            "es": "El punto desde el que el viajero comienza a acortar la oración y a acogerse a las dispensas",
+            "uk": "Місце, з якого подорожній починає скорочувати молитву й користуватися полегшеннями"
+          }
+        },
+        {
+          "kind": "issue",
+          "ref": "F131",
+          "title": {
+            "ar": "مدة الإقامة التي تقطع حكم السفر وبداية حسابها",
+            "en": "The Length of Stay That Ends the Ruling of Travel and When Its Count Begins",
+            "ru": "Срок пребывания, прекращающий статус путника, и начало его отсчёта",
+            "es": "La duración de la estancia que pone fin al régimen del viaje y el inicio de su cómputo",
+            "uk": "Тривалість перебування, що припиняє статус подорожнього, і початок її відліку"
+          }
+        },
+        {
+          "kind": "issue",
+          "ref": "F132",
+          "title": {
+            "ar": "إتمام المسافر صلاته خلف الإمام المقيم",
+            "en": "The Traveler Completing His Prayer Behind a Resident Imam",
+            "ru": "Полное совершение молитвы путником за оседлым имамом",
+            "es": "El viajero que completa su oración detrás de un imam residente",
+            "uk": "Повне виконання молитви подорожнім за осілим імамом"
+          }
+        },
+        {
+          "kind": "issue",
+          "ref": "F133",
+          "title": {
+            "ar": "حكم الجمع بين الصلاتين في السفر",
+            "en": "Ruling on Combining Two Prayers While Travelling",
+            "ru": "Постановление об объединении двух молитв в пути",
+            "es": "La norma sobre combinar dos oraciones durante el viaje",
+            "uk": "Постанова про об'єднання двох молитов у подорожі"
+          }
+        },
+        {
+          "kind": "issue",
+          "ref": "F134",
+          "title": {
+            "ar": "حكم الجمع بين الصلاتين للمرض والحاجة في الحضر",
+            "en": "Ruling on Combining Two Prayers Due to Illness or Need While Resident",
+            "ru": "Постановление об объединении двух молитв из-за болезни или нужды для оседлого",
+            "es": "La norma sobre combinar dos oraciones por enfermedad o necesidad sin estar de viaje",
+            "uk": "Постанова про об'єднання двох молитов через хворобу чи потребу для осілого"
+          }
+        }
+      ],
+      "revised": []
+    },
+    {
       "date": "2026-11-09",
       "added": [
         {
@@ -2769,7 +2841,7 @@
     }
   ],
   "totals": {
-    "issues": 126,
+    "issues": 132,
     "articles": 11
   }
 }
