@@ -1,68 +1,68 @@
 {
   "featured": {
-    "ref": "F73",
-    "id": "salah-27",
+    "ref": "F48",
+    "id": "salah-18",
     "bookId": "salah",
     "chapter": {
       "ar": "باب صفة الصلاة",
-      "en": "Chapter on the Description of the Prayer",
+      "en": "Chapter of the Description of the Prayer",
       "ru": "Раздел об описании молитвы",
-      "es": "Capítulo sobre la descripción de la oración",
+      "es": "Capítulo de la descripción de la oración",
       "uk": "Розділ про опис молитви"
     },
     "title": {
-      "ar": "حكم البسملة في الفاتحة والجهر بها",
-      "en": "Whether the Basmalah Is Part of al-Fātiḥah, and the Ruling on Saying It Aloud",
-      "ru": "Является ли басмала частью аль-Фатихи и постановление о её произнесении вслух",
-      "es": "Si la basmalah forma parte de al-Fātiḥah y la norma sobre decirla en voz alta",
-      "uk": "Чи є басмала частиною аль-Фатіхи та постанова про її виголошення вголос"
+      "ar": "حكم قراءة سورة بعد الفاتحة في الصلاة",
+      "en": "Ruling on reciting a sura after al-Fatiha in the prayer",
+      "ru": "Постановление о чтении суры после аль-Фатихи в молитве",
+      "es": "Norma sobre recitar una sura después de al-Fatiha en la oración",
+      "uk": "Постанова про читання сури після аль-Фатіха в молитві"
     },
     "summary": {
-      "ar": "هل البسملة آية من الفاتحة، وما حكم الجهر بها أو الإسرار في الصلاة؟",
-      "en": "Is the basmalah a verse of al-Fātiḥah, and is it said aloud or silently in the prayer?",
-      "ru": "Является ли басмала аятом аль-Фатихи, и произносится ли она вслух или про себя в молитве?",
-      "es": "¿Es la basmalah una aleya de al-Fātiḥah, y se dice en voz alta o en voz baja en la oración?",
-      "uk": "Чи є басмала аятом аль-Фатіхи, і чи виголошується вона вголос чи про себе в молитві?"
+      "ar": "ما حكم قراءة ما تيسّر من القرآن بعد سورة الفاتحة في الصلاة؟",
+      "en": "What is the ruling on reciting whatever is easy of the Qurʾān after al-Fatiha in the prayer?",
+      "ru": "Каково постановление о чтении посильного из Корана после аль-Фатихи в молитве?",
+      "es": "¿Cuál es la norma sobre recitar lo que resulte fácil del Corán tras al-Fatiha en la oración?",
+      "uk": "Яка постанова щодо читання посильного з Корану після аль-Фатіха в молитві?"
     },
     "rulings": {
       "hanafi": {
-        "grade": "sunnah",
+        "grade": "wajib",
         "lead": {
-          "ar": "البسملة ليست آية من الفاتحة",
-          "en": "The basmalah is not a verse of al-Fātiḥah",
-          "ru": "Басмала не является аятом аль-Фатихи",
-          "es": "La basmalah no es una aleya de al-Fātiḥah",
-          "uk": "Басмала не є аятом аль-Фатіхи"
+          "ar": "قراءة سورة بعد الفاتحة واجبة في الأوليين من الفرض وفي كل ركعات النفل والوتر",
+          "en": "Reciting a sura after al-Fatiha is obligatory in the first two units of an obligatory prayer and in every unit of voluntary prayer and witr",
+          "ru": "Чтение суры после аль-Фатихи обязательно в первых двух ракатах обязательной молитвы и во всех ракатах нафиля и витра",
+          "es": "Recitar una sura tras al-Fatiha es obligatorio en las dos primeras unidades de la oración obligatoria y en todas las voluntarias y el witr",
+          "uk": "Читання сури після аль-Фатіха обов'язкове в перших двох ракатах обов'язкової молитви та в усіх ракатах нафлю й вітру"
         }
       },
       "maliki": {
-        "grade": "makruh",
+        "grade": "sunnah",
         "lead": {
-          "ar": "تُكره قراءة البسملة والتعوّذ قبل الفاتحة أو السورة في الفريضة سرّاً وجهراً للإمام والمأموم والمنفرد",
-          "en": "Reciting the basmalah and the taʿawwudh before al-Fātiḥah or the sūrah in the obligatory prayer is disliked",
-          "ru": "Чтение басмалы и истиазы перед аль-Фатихой или сурой в обязательной молитве нежелательно — и про себя",
-          "es": "Recitar la basmalah y la taʿawwudh antes de al-Fātiḥah o de la sūrah en la oración obligatoria es reprobable",
-          "uk": "Читання басмали та істіази перед аль-Фатіхою або сурою в обов'язковій молитві небажане — і про себе"
+          "ar": "قراءة سورة بعد الفاتحة في الأوليين سنّة مؤكّدة",
+          "en": "Reciting a sura after al-Fatiha in the first two units is a stressed sunnah",
+          "ru": "Чтение суры после аль-Фатихи в первых двух ракатах — подтверждённая сунна",
+          "es": "Recitar una sura tras al-Fatiha en las dos primeras unidades es sunna confirmada",
+          "uk": "Читання сури після аль-Фатіха в перших двох ракатах — підтверджена сунна"
         }
       },
       "shafii": {
-        "grade": "fard",
+        "grade": "sunnah",
         "lead": {
-          "ar": "البسملة آية كاملة من الفاتحة",
-          "en": "The basmalah is a full verse of al-Fātiḥah, so reciting it with the sūrah is obligatory for the prayer's validity",
-          "ru": "Басмала — полный аят аль-Фатихи, поэтому её чтение вместе с сурой обязательно для действительности молитвы",
-          "es": "La basmalah es una aleya completa de al-Fātiḥah, por lo que recitarla con la sūrah es obligatorio para la validez de la oración",
-          "uk": "Басмала — повний аят аль-Фатіхи, тож її читання разом із сурою обов'язкове для дійсності молитви"
+          "ar": "قراءة السورة بعد الفاتحة في الأوليين سنّة للمنفرد والإمام وللمأموم فيما يُسرّ فيه",
+          "en": "Reciting the sura after al-Fatiha in the first two units is a sunnah for one praying alone",
+          "ru": "Чтение суры после аль-Фатихи в первых двух ракатах — сунна для молящегося в одиночку, имама и следующего там, где чтение тихое",
+          "es": "Recitar la sura tras al-Fatiha en las dos primeras unidades es sunna para quien reza solo",
+          "uk": "Читання сури після аль-Фатіха в перших двох ракатах — сунна для того"
         }
       },
       "hanbali": {
         "grade": "sunnah",
         "lead": {
-          "ar": "البسملة ليست من الفاتحة",
-          "en": "The basmalah is not part of al-Fātiḥah",
-          "ru": "Басмала не является частью аль-Фатихи",
-          "es": "La basmalah no forma parte de al-Fātiḥah",
-          "uk": "Басмала не є частиною аль-Фатіхи"
+          "ar": "تُسنّ قراءة سورة بعد الفاتحة في الأوليين",
+          "en": "Reciting a sura after al-Fatiha in the first two units is a sunnah",
+          "ru": "Чтение суры после аль-Фатихи в первых двух ракатах — сунна",
+          "es": "Recitar una sura tras al-Fatiha en las dos primeras unidades es sunna",
+          "uk": "Читання сури після аль-Фатіха в перших двох ракатах — сунна"
         }
       }
     }
