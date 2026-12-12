@@ -1,0 +1,158 @@
+{
+  "ref": "F132",
+  "addedAt": "2026-12-12",
+  "id": "salah-35",
+  "bookId": "salah",
+  "seq": 5,
+  "chapter": {
+    "ar": "باب صلاة أهل الأعذار",
+    "en": "Chapter of the Prayer of Those with Excuses",
+    "ru": "Раздел о молитве людей с уважительными причинами",
+    "es": "Capítulo de la oración de quienes tienen excusa",
+    "uk": "Розділ про молитву людей з поважними причинами"
+  },
+  "title": {
+    "ar": "إتمام المسافر صلاته خلف الإمام المقيم",
+    "en": "The Traveler Completing His Prayer Behind a Resident Imam",
+    "ru": "Полное совершение молитвы путником за оседлым имамом",
+    "es": "El viajero que completa su oración detrás de un imam residente",
+    "uk": "Повне виконання молитви подорожнім за осілим імамом"
+  },
+  "summary": {
+    "ar": "هل يُتمّ المسافر خلف المقيم، وبأيّ قدرٍ يلزمه، وما حكم الشاكّ في حال إمامه؟",
+    "en": "Must a traveler complete his prayer behind a resident imam, how much of it must he catch for this, and what if he doubts the imam's state?",
+    "ru": "Должен ли путник совершать молитву полностью за оседлым имамом, с какой её части, и как быть сомневающемуся в положении имама?",
+    "es": "¿Debe el viajero completar su oración detrás de un imam residente, cuánto de ella debe alcanzar con él para que se le imponga, y qué ocurre si duda de la condición del imam?",
+    "uk": "Чи має подорожній виконувати молитву повністю за осілим імамом, з якої її частини, і як бути тому, хто сумнівається в стані імама?"
+  },
+  "rulings": {
+    "hanafi": {
+      "text": {
+        "ar": "إذا اقتدى المسافر بمقيم في الوقت لزمه إتمام الرباعية ولو أدركه في التشهد الأخير، ولا يصحّ اقتداؤه به فيها بعد خروج الوقت؛ ويُتمّ المقيم خلف المسافر بعد سلامه بلا قراءة، ومن جهل حال إمامه فصلّى الإمام ركعتين في بلدٍ أو قرية فسدت صلاته ما لم يعلم أنه مسافر.",
+        "en": "If a traveler follows a resident imam within the prayer's time, he must complete the four-unit prayer even if he joins him in the final tashahhud, and following him in it after the time has expired is not valid; a resident behind a traveler completes his prayer after the imam's salām without recitation; and whoever does not know his imam's state, if the imam prays two units in a town or village, his prayer is invalid unless he learns that the imam is a traveler.",
+        "ru": "Если путник последовал за оседлым имамом в пределах времени молитвы, он обязан совершить четырёхракаатную молитву полностью, даже если застал имама в последнем ташаххуде, а следование за ним в ней после истечения времени недействительно; оседлый за имамом-путником завершает молитву после его салама без чтения; а у того, кто не знает положения своего имама, если тот совершил два ракаата в городе или селении, молитва недействительна, пока он не узнает, что имам — путник.",
+        "es": "Si el viajero sigue a un imam residente dentro del tiempo de la oración, debe completar la oración de cuatro rakʿahs aunque lo alcance en el último tashahhud, y seguirlo en ella tras haber salido el tiempo no es válido; el residente detrás de un viajero completa su oración tras el salām del imam sin recitar; y quien desconoce la condición de su imam, si este reza dos rakʿahs en una ciudad o aldea, su oración es inválida mientras no sepa que el imam es viajero.",
+        "uk": "Якщо подорожній пішов за осілим імамом у межах часу молитви, він зобов'язаний виконати чотириракаатну молитву повністю, навіть якщо застав його в останньому ташаххуді, а слідування за ним у ній після виходу часу недійсне; осілий за імамом-подорожнім завершує молитву після його саламу без читання; а в того, хто не знає стану свого імама, якщо той помолився два ракаати в місті чи селі, молитва недійсна, доки він не дізнається, що імам — подорожній."
+      },
+      "sources": [
+        {
+          "ar": "الهداية",
+          "en": "Al-Hidāyah",
+          "ru": "«Аль-Хидая»",
+          "es": "Al-Hidāyah",
+          "uk": "«Аль-Хідая»"
+        },
+        {
+          "ar": "مراقي الفلاح",
+          "en": "Marāqī al-Falāḥ",
+          "ru": "«Мараки аль-Фалях»",
+          "es": "Marāqī al-Falāḥ",
+          "uk": "«Маракі аль-Фалях»"
+        },
+        {
+          "ar": "رد المحتار",
+          "en": "Radd al-Muḥtār",
+          "ru": "«Радд аль-Мухтар»",
+          "es": "Radd al-Muḥtār",
+          "uk": "«Радд аль-Мухтар»"
+        }
+      ]
+    },
+    "maliki": {
+      "text": {
+        "ar": "يُكره اقتداء المسافر بالمقيم كراهةً متأكّدة، ويُكره عكسُه، فإن أدرك المسافر معه ركعةً أتمّ ولو نوى القصر وأعاد في الوقت، وإلا قصر ما لم ينوِ الإتمام فيُتمّ ويعيد في الوقت؛ ويُتمّ المقيم خلف المسافر بعد سلامه، وإن ظنّ المسافر حال إمامه فبان خلافه أو لم يتبيّن أعاد أبداً.",
+        "en": "It is strongly disliked for a traveler to follow a resident imam, and the reverse is also disliked; if the traveler catches one rakʿah with him, he completes the prayer even if he intended shortening, and repeats it within the time; otherwise he shortens, unless he intended completing, in which case he completes and repeats within the time; a resident behind a traveler completes after the imam's salām; and if the traveler assumed his imam's state and it proved otherwise or never became clear, he must repeat the prayer without time limit.",
+        "ru": "Путнику крайне нежелательно следовать за оседлым имамом, нежелательно и обратное; если путник застал с ним один ракаат, он совершает молитву полностью, даже если намеревался сократить, и повторяет её в пределах времени; иначе он сокращает, если только не намеревался совершить полностью — тогда он совершает полностью и повторяет в пределах времени; оседлый за путником завершает молитву после его салама; а если путник предполагал положение имама, но оказалось иначе или так и не прояснилось, он обязан повторить молитву без ограничения временем.",
+        "es": "Es especialmente desaconsejable que el viajero siga a un imam residente, y también es desaconsejable lo inverso; si el viajero alcanza con él una rakʿah, completa la oración aunque hubiera tenido intención de acortar, y la repite dentro del tiempo; si no, acorta, salvo que hubiera tenido intención de completar, en cuyo caso completa y repite dentro del tiempo; el residente detrás de un viajero completa tras el salām del imam; y si el viajero supuso la condición de su imam y resultó lo contrario o nunca se aclaró, debe repetir la oración sin límite de tiempo.",
+        "uk": "Подорожньому особливо небажано йти за осілим імамом, небажане й зворотне; якщо подорожній застав із ним один ракаат, він виконує молитву повністю, навіть якщо мав намір скоротити, і повторює її в межах часу; інакше він скорочує, якщо тільки не мав наміру виконати повністю — тоді виконує повністю й повторює в межах часу; осілий за подорожнім завершує молитву після його саламу; а якщо подорожній припускав стан імама, але виявилося інакше або так і не з'ясувалося, він мусить повторити молитву без обмеження часом."
+      },
+      "sources": [
+        {
+          "ar": "الشرح الكبير",
+          "en": "Al-Sharḥ al-Kabīr",
+          "ru": "«Аш-Шарх аль-Кабир»",
+          "es": "Al-Sharḥ al-Kabīr",
+          "uk": "«Аш-Шарх аль-Кабір»"
+        },
+        {
+          "ar": "حاشية الدسوقي",
+          "en": "Ḥāshiyat al-Dasūqī",
+          "ru": "«Хашият ад-Дасуки»",
+          "es": "Ḥāshiyat al-Dasūqī",
+          "uk": "«Хашіят ад-Дасукі»"
+        },
+        {
+          "ar": "الخرشي على خليل",
+          "en": "Al-Kharashī ʿalā Khalīl",
+          "ru": "«Аль-Хараши аля Халиль»",
+          "es": "Al-Kharashī ʿalā Khalīl",
+          "uk": "«Аль-Хараші аля Халіль»"
+        }
+      ]
+    },
+    "shafii": {
+      "text": {
+        "ar": "إذا اقتدى المسافر بمتمّ في جزء من صلاته ولو لحظةً في آخرها لزمه الإتمام، وكذا إن اقتدى بمن جهل أمسافر هو أم مقيم وإن بان قاصراً، أمّا إن علمه مسافراً وشكّ في نيّته فله القصر إن قصر إمامه؛ ويُتمّ المقيم خلف المسافر بعد سلامه.",
+        "en": "If a traveler follows an imam who is completing the prayer for any part of it, even a moment at its end, he must complete; likewise if he follows one he does not know to be a traveler or a resident, even if the imam turns out to have shortened; but if he knows him to be a traveler and is unsure of his intention, he may shorten if his imam shortens; a resident behind a traveler completes after the imam's salām.",
+        "ru": "Если путник последовал за имамом, совершающим молитву полностью, в любой её части, хотя бы на мгновение в конце, он обязан совершить её полностью; так же, если он последовал за тем, о ком не знает, путник он или оседлый, даже если тот окажется сократившим; если же он знает, что имам — путник, но сомневается в его намерении, то может сократить, если сократит имам; оседлый за путником завершает молитву после его салама.",
+        "es": "Si el viajero sigue a un imam que completa la oración en cualquier parte de ella, aunque sea un instante al final, debe completarla; igualmente si sigue a alguien sin saber si es viajero o residente, aunque resulte que acortó; pero si sabe que es viajero y duda de su intención, puede acortar si su imam acorta; el residente detrás de un viajero completa tras el salām del imam.",
+        "uk": "Якщо подорожній пішов за імамом, який виконує молитву повністю, у будь-якій її частині, хоча б на мить наприкінці, він зобов'язаний виконати її повністю; так само, якщо він пішов за тим, про кого не знає, подорожній той чи осілий, навіть якщо той виявиться таким, що скоротив; якщо ж він знає, що імам — подорожній, але сумнівається в його намірі, то може скоротити, якщо скоротить імам; осілий за подорожнім завершує молитву після його саламу."
+      },
+      "sources": [
+        {
+          "ar": "منهاج الطالبين",
+          "en": "Minhāj al-Ṭālibīn",
+          "ru": "«Минхадж ат-Талибин»",
+          "es": "Minhāj al-Ṭālibīn",
+          "uk": "«Мінхадж ат-Талібін»"
+        },
+        {
+          "ar": "مغني المحتاج",
+          "en": "Mughnī al-Muḥtāj",
+          "ru": "«Мугни аль-Мухтадж»",
+          "es": "Mughnī al-Muḥtāj",
+          "uk": "«Мугні аль-Мухтадж»"
+        },
+        {
+          "ar": "المجموع",
+          "en": "Al-Majmūʿ",
+          "ru": "«Аль-Маджму»",
+          "es": "Al-Majmūʿ",
+          "uk": "«Аль-Маджму»"
+        }
+      ]
+    },
+    "hanbali": {
+      "text": {
+        "ar": "إذا ائتمّ المسافر بمقيم في الصلاة كلّها أو بعضها لزمه الإتمام، وكذا إن ائتمّ بمن يشكّ في سفره ولو بان مسافراً، ويكفيه العلم بسفره بعلامة كهيئة اللباس، وظنُّ نيّته القصر؛ ويُتمّ المقيم خلف المسافر إذا سلّم.",
+        "en": "If a traveler follows a resident imam for the whole prayer or part of it, he must complete; likewise if he follows one whose travel he doubts, even if he turns out to be a traveler; it suffices to know of his travel by a sign such as the style of dress, and presuming that he intends to shorten is enough; a resident behind a traveler completes when the imam gives salām.",
+        "ru": "Если путник последовал за оседлым имамом во всей молитве или в её части, он обязан совершить её полностью; так же, если он последовал за тем, о ком сомневается, путник ли он, даже если тот окажется путником; чтобы знать, что имам — путник, достаточно признака, например вида одежды, а о его намерении сократить достаточно предположения; оседлый за путником завершает молитву, когда имам произнесёт салам.",
+        "es": "Si el viajero sigue a un imam residente en toda la oración o en parte de ella, debe completarla; igualmente si sigue a alguien de cuyo viaje duda, aunque resulte ser viajero; basta con saber que viaja por un indicio como la vestimenta, y basta con presumir que tiene intención de acortar; el residente detrás de un viajero completa cuando el imam pronuncia el salām.",
+        "uk": "Якщо подорожній пішов за осілим імамом у всій молитві або в її частині, він зобов'язаний виконати її повністю; так само, якщо він пішов за тим, щодо кого сумнівається, чи той подорожній, навіть якщо той виявиться подорожнім; щоб знати, що імам — подорожній, достатньо ознаки, як-от вигляду одягу, а щодо його наміру скоротити достатньо припущення; осілий за подорожнім завершує молитву, коли імам промовить салам."
+      },
+      "sources": [
+        {
+          "ar": "زاد المستقنع",
+          "en": "Zād al-Mustaqniʿ",
+          "ru": "«Зад аль-Мустакни»",
+          "es": "Zād al-Mustaqniʿ",
+          "uk": "«Зад аль-Мустакні»"
+        },
+        {
+          "ar": "كشاف القناع",
+          "en": "Kashshāf al-Qināʿ",
+          "ru": "«Кашшаф аль-Кина»",
+          "es": "Kashshāf al-Qināʿ",
+          "uk": "«Кашшаф аль-Кіна»"
+        },
+        {
+          "ar": "شرح منتهى الإرادات",
+          "en": "Sharḥ Muntahā al-Irādāt",
+          "ru": "«Шарх Мунтаха аль-Ирадат»",
+          "es": "Sharḥ Muntahā al-Irādāt",
+          "uk": "«Шарх Мунтаха аль-Ірадат»"
+        }
+      ]
+    }
+  }
+}

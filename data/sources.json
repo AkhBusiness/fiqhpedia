@@ -3,7 +3,7 @@
     {
       "ar": "الشرح الكبير",
       "school": "maliki",
-      "cited": 121,
+      "cited": 127,
       "en": "Al-Sharḥ al-Kabīr",
       "ru": "«Аш-Шарх аль-Кабир»",
       "es": "Al-Sharḥ al-Kabīr",
@@ -12,7 +12,7 @@
     {
       "ar": "كشاف القناع",
       "school": "hanbali",
-      "cited": 121,
+      "cited": 127,
       "en": "Kashshāf al-Qināʿ",
       "ru": "«Кашшаф аль-Кина»",
       "es": "Kashshāf al-Qināʿ",
@@ -21,7 +21,7 @@
     {
       "ar": "رد المحتار",
       "school": "hanafi",
-      "cited": 119,
+      "cited": 125,
       "en": "Radd al-Muḥtār",
       "ru": "«Радд аль-Мухтар»",
       "es": "Radd al-Muḥtār",
@@ -30,7 +30,7 @@
     {
       "ar": "منهاج الطالبين",
       "school": "shafii",
-      "cited": 112,
+      "cited": 118,
       "en": "Minhāj al-Ṭālibīn",
       "ru": "«Минхадж ат-Талибин»",
       "es": "Minhāj al-Ṭālibīn",
@@ -39,7 +39,7 @@
     {
       "ar": "الهداية",
       "school": "hanafi",
-      "cited": 110,
+      "cited": 113,
       "en": "Al-Hidāyah",
       "ru": "«Аль-Хидая»",
       "es": "Al-Hidāyah",
@@ -48,7 +48,7 @@
     {
       "ar": "المجموع",
       "school": "shafii",
-      "cited": 106,
+      "cited": 107,
       "en": "Al-Majmūʿ",
       "ru": "«Аль-Маджму»",
       "es": "Al-Majmūʿ",
@@ -84,7 +84,7 @@
     {
       "ar": "مواهب الجليل",
       "school": "maliki",
-      "cited": 74,
+      "cited": 76,
       "en": "Mawāhib al-Jalīl",
       "ru": "«Мавахиб аль-Джалиль»",
       "es": "Mawāhib al-Jalīl",
@@ -111,7 +111,7 @@
     {
       "ar": "حاشية الدسوقي",
       "school": "maliki",
-      "cited": 41,
+      "cited": 45,
       "en": "Ḥāshiyat al-Dasūqī",
       "ru": "«Хашият ад-Дасуки»",
       "es": "Ḥāshiyat al-Dasūqī",
@@ -120,7 +120,7 @@
     {
       "ar": "مغني المحتاج",
       "school": "shafii",
-      "cited": 39,
+      "cited": 45,
       "en": "Mughnī al-Muḥtāj",
       "ru": "«Мугни аль-Мухтадж»",
       "es": "Mughnī al-Muḥtāj",
@@ -129,7 +129,7 @@
     {
       "ar": "زاد المستقنع",
       "school": "hanbali",
-      "cited": 36,
+      "cited": 42,
       "en": "Zād al-Mustaqniʿ",
       "ru": "«Зад аль-Мустакни»",
       "es": "Zād al-Mustaqniʿ",
@@ -138,7 +138,7 @@
     {
       "ar": "مراقي الفلاح",
       "school": "hanafi",
-      "cited": 31,
+      "cited": 35,
       "en": "Marāqī al-Falāḥ",
       "ru": "«Мараки аль-Фалях»",
       "es": "Marāqī al-Falāḥ",
@@ -165,29 +165,47 @@
     {
       "ar": "تحفة المحتاج",
       "school": "shafii",
-      "cited": 14,
+      "cited": 19,
       "en": "Tuḥfat al-Muḥtāj",
       "ru": "«Тухфат аль-Мухтадж»",
       "es": "Tuḥfat al-Muḥtāj",
       "uk": "«Тухфат аль-Мухтадж»"
     },
     {
+      "ar": "شرح منتهى الإرادات",
+      "school": "hanbali",
+      "cited": 17,
+      "en": "Sharḥ Muntahā al-Irādāt",
+      "ru": "«Шарх Мунтаха аль-Ирадат»",
+      "es": "Sharḥ Muntahā al-Irādāt",
+      "uk": "«Шарх Мунтаха аль-Ірадат»"
+    },
+    {
       "ar": "الدر المختار",
       "school": "hanafi",
-      "cited": 11,
+      "cited": 16,
       "en": "Al-Durr al-Mukhtār",
       "ru": "«Ад-Дурр аль-Мухтар»",
       "es": "Al-Durr al-Mukhtār",
       "uk": "«Ад-Дурр аль-Мухтар»"
     },
     {
-      "ar": "شرح منتهى الإرادات",
-      "school": "hanbali",
-      "cited": 11,
-      "en": "Sharḥ Muntahā al-Irādāt",
-      "ru": "«Шарх Мунтаха аль-Ирадат»",
-      "es": "Sharḥ Muntahā al-Irādāt",
-      "uk": "«Шарх Мунтаха аль-Ірадат»"
+      "ar": "الخرشي على خليل",
+      "school": "maliki",
+      "cited": 6,
+      "en": "Al-Kharashī ʿalā Khalīl",
+      "ru": "«Аль-Хараши аля Халиль»",
+      "es": "Al-Kharashī ʿalā Khalīl",
+      "uk": "«Аль-Хараші аля Халіль»"
+    },
+    {
+      "ar": "الشرح الصغير",
+      "school": "maliki",
+      "cited": 5,
+      "en": "Al-Sharḥ al-Ṣaghīr",
+      "ru": "«Аш-Шарх ас-Сагир»",
+      "es": "Al-Sharḥ al-Ṣaghīr",
+      "uk": "«Аш-Шарх ас-Сагір»"
     },
     {
       "ar": "بدائع الصنائع",
@@ -206,24 +224,6 @@
       "ru": "«Ат-Тадж ва-ль-Иклиль»",
       "es": "Al-Tāj wa-al-Iklīl",
       "uk": "«Ат-Тадж ва-ль-Іклиль»"
-    },
-    {
-      "ar": "الشرح الصغير",
-      "school": "maliki",
-      "cited": 3,
-      "en": "Al-Sharḥ al-Ṣaghīr",
-      "ru": "«Аш-Шарх ас-Сагир»",
-      "es": "Al-Sharḥ al-Ṣaghīr",
-      "uk": "«Аш-Шарх ас-Сагір»"
-    },
-    {
-      "ar": "الخرشي على خليل",
-      "school": "maliki",
-      "cited": 2,
-      "en": "Al-Kharashī ʿalā Khalīl",
-      "ru": "«Аль-Хараши аля Халиль»",
-      "es": "Al-Kharashī ʿalā Khalīl",
-      "uk": "«Аль-Хараші аля Халіль»"
     },
     {
       "ar": "روضة الطالبين",

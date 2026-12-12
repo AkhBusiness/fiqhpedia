@@ -1,0 +1,162 @@
+{
+  "ref": "F133",
+  "addedAt": "2026-12-12",
+  "id": "salah-36",
+  "bookId": "salah",
+  "seq": 6,
+  "chapter": {
+    "ar": "باب صلاة أهل الأعذار",
+    "en": "Chapter of the Prayer of Those with Excuses",
+    "ru": "Раздел о молитве людей с уважительными причинами",
+    "es": "Capítulo de la oración de quienes tienen excusa",
+    "uk": "Розділ про молитву людей з поважними причинами"
+  },
+  "title": {
+    "ar": "حكم الجمع بين الصلاتين في السفر",
+    "en": "Ruling on Combining Two Prayers While Travelling",
+    "ru": "Постановление об объединении двух молитв в пути",
+    "es": "La norma sobre combinar dos oraciones durante el viaje",
+    "uk": "Постанова про об'єднання двох молитов у подорожі"
+  },
+  "summary": {
+    "ar": "هل يجوز للمسافر الجمع بين الظهر والعصر وبين المغرب والعشاء، وما شروطه؟",
+    "en": "May the traveler combine ẓuhr with ʿaṣr and maghrib with ʿishāʾ, and on what conditions?",
+    "ru": "Дозволено ли путнику объединять полуденную молитву с послеполуденной и вечернюю с ночной, и каковы условия этого?",
+    "es": "¿Puede el viajero combinar el ẓuhr con el ʿaṣr y el maghrib con el ʿishāʾ, y con qué condiciones?",
+    "uk": "Чи дозволено подорожньому об'єднувати полуденну молитву з післяполуденною та вечірню з нічною, і які умови цього?"
+  },
+  "rulings": {
+    "hanafi": {
+      "grade": "haram",
+      "text": {
+        "ar": "لا يجوز الجمع بين فرضين في وقت أحدهما بعذر السفر، فإن قدّم الثانية لم تصحّ، وإن أخّر الأولى أثم وصحّت قضاءً، وما رُوي من الجمع في السفر محمول على الجمع الصوري: الأولى في آخر وقتها والثانية في أول وقتها، ويُستثنى الحاجّ المحرم بالحج: يجمع الظهر والعصر تقديماً بعرفة بشروطه، والمغرب والعشاء تأخيراً بمزدلفة.",
+        "en": "Combining two obligatory prayers in the time of one of them on account of travel is not permitted: if he brings the second forward it is not valid, and if he delays the first he is sinful, though it is valid as a make-up prayer; what is reported of combining in travel is understood as apparent combining (al-jamʿ al-ṣūrī), the first at the end of its time and the second at the start of its own; the exception is the pilgrim in iḥrām for Ḥajj, who combines ẓuhr and ʿaṣr in advance at ʿArafah under its conditions, and maghrib and ʿishāʾ by delay at Muzdalifah.",
+        "ru": "Объединять две обязательные молитвы во время одной из них по причине путешествия не дозволено: если он перенесёт вторую вперёд, она недействительна, а если отсрочит первую, то согрешит, хотя она действительна как восполнение; переданное об объединении в пути понимается как внешнее объединение: первая — в конце своего времени, вторая — в начале своего; исключение — паломник в ихраме для хаджа: он объединяет полуденную и послеполуденную молитвы с переносом вперёд в Арафате при соблюдении условий этого, а вечернюю и ночную — с отсрочкой в Муздалифе.",
+        "es": "No está permitido combinar dos oraciones obligatorias en el tiempo de una de ellas por causa del viaje: si adelanta la segunda, no es válida, y si retrasa la primera, peca, aunque es válida como recuperación; lo transmitido sobre combinar en el viaje se entiende como combinación aparente (al-jamʿ al-ṣūrī): la primera al final de su tiempo y la segunda al inicio del suyo; se exceptúa el peregrino en iḥrām para el ḥajj, que combina el ẓuhr y el ʿaṣr adelantándolos en ʿArafah según sus condiciones, y el maghrib y el ʿishāʾ retrasándolos en Muzdalifah.",
+        "uk": "Об'єднувати дві обов'язкові молитви в час однієї з них через подорож не дозволено: якщо він перенесе другу наперед, вона недійсна, а якщо відкладе першу, то згрішить, хоча вона дійсна як надолуження; передане про об'єднання в дорозі розуміється як зовнішнє об'єднання: перша — наприкінці свого часу, друга — на початку свого; виняток — паломник в іхрамі для хаджу: він об'єднує полуденну й післяполуденну молитви з перенесенням наперед в Арафаті за дотримання умов цього, а вечірню й нічну — з відкладенням у Муздаліфі."
+      },
+      "sources": [
+        {
+          "ar": "الدر المختار",
+          "en": "Al-Durr al-Mukhtār",
+          "ru": "«Ад-Дурр аль-Мухтар»",
+          "es": "Al-Durr al-Mukhtār",
+          "uk": "«Ад-Дурр аль-Мухтар»"
+        },
+        {
+          "ar": "رد المحتار",
+          "en": "Radd al-Muḥtār",
+          "ru": "«Радд аль-Мухтар»",
+          "es": "Radd al-Muḥtār",
+          "uk": "«Радд аль-Мухтар»"
+        },
+        {
+          "ar": "مراقي الفلاح",
+          "en": "Marāqī al-Falāḥ",
+          "ru": "«Мараки аль-Фалях»",
+          "es": "Marāqī al-Falāḥ",
+          "uk": "«Маракі аль-Фалях»"
+        }
+      ]
+    },
+    "maliki": {
+      "grade": "mubah",
+      "text": {
+        "ar": "يُرخَّص للمسافر في البرّ غير العاصي بسفره ولا اللاهي به، ولو قصر سفره ولم يجدّ به السير، أن يجمع بين الظهرين وكذا العشاءين، والأولى تركه بلا كراهة: فإن زالت عليه الشمس نازلاً وهو ينوي النزول بعد الغروب جمع تقديماً، وإن زالت عليه سائراً وهو ينوي النزول في الاصفرار أو قبله جمع تأخيراً؛ وإن زالت عليه نازلاً وهو ينوي النزول قبل الاصفرار صلّى الظهر وأخّر العصر، أو بعده خُيّر فيها، وإن زالت عليه سائراً وهو ينوي النزول بعد الغروب صلّاهما في وقتيهما جمعاً صورياً؛ ويصلّيهما متواليتين.",
+        "en": "A traveler on land whose journey is neither sinful nor frivolous is granted the concession of combining the two midday prayers, and likewise the two evening prayers, even if his journey is short and he is not hastening; leaving it is better, without it being disliked: if the sun passes its zenith while he is halted and he intends to halt next after sunset, he combines in advance, and if it passes while he is on the move and he intends to halt at the yellowing of the sun or before it, he combines by delay; if it passes while he is halted and he intends to halt next before the yellowing, he prays ẓuhr and delays ʿaṣr, and if after it, he has a choice regarding ʿaṣr; and if it passes while he is on the move and he intends to halt after sunset, he prays each in its own time, which is apparent combining (al-jamʿ al-ṣūrī); and he prays the two in succession.",
+        "ru": "Путнику по суше, чьё путешествие не греховно и не ради забавы, дано облегчение объединять две дневные молитвы, а также две вечерние, даже если путь его короток и он не спешит; оставить это лучше, хотя объединение и не является нежелательным: если солнце минует зенит, когда он на стоянке, и он намерен сделать следующую остановку после заката, он объединяет с переносом вперёд, а если минует, когда он в пути, и он намерен остановиться при пожелтении солнца или раньше, — объединяет с отсрочкой; если зенит застал его на стоянке и он намерен остановиться до пожелтения, он совершает полуденную, а послеполуденную откладывает, а если после пожелтения — в послеполуденной у него выбор; если же зенит застал его в пути и он намерен остановиться после заката, он совершает каждую в её время, объединяя их лишь внешне; и совершает обе молитвы одну за другой.",
+        "es": "Al viajero por tierra cuyo viaje no es pecaminoso ni frívolo se le concede la dispensa de combinar las dos oraciones del mediodía, y también las dos de la noche, aunque su viaje sea corto y no tenga prisa; dejarlo es mejor, aunque combinar no es desaconsejable: si el sol pasa el cenit estando él detenido y piensa detenerse de nuevo tras la puesta, combina adelantando, y si pasa estando en marcha y piensa detenerse al amarillear el sol o antes, combina retrasando; si pasa estando detenido y piensa detenerse antes del amarilleo, reza el ẓuhr y retrasa el ʿaṣr, y si después, elige respecto al ʿaṣr; y si pasa estando en marcha y piensa detenerse tras la puesta, reza cada una en su tiempo, combinándolas solo en apariencia; y reza ambas seguidas.",
+        "uk": "Подорожньому суходолом, чия подорож не гріховна й не заради розваги, дано полегшення об'єднувати дві денні молитви, а також дві вечірні, навіть якщо його шлях короткий і він не поспішає; залишити це краще, але без небажаності: якщо сонце мине зеніт, коли він на стоянці, і він має намір наступного разу зупинитися після заходу, він об'єднує з перенесенням наперед, а якщо мине, коли він у дорозі, і він має намір зупинитися під час пожовтіння сонця або раніше, — об'єднує з відкладенням; якщо зеніт застав його на стоянці й він має намір зупинитися до пожовтіння, він виконує полуденну, а післяполуденну відкладає, а якщо після пожовтіння — щодо післяполуденної в нього вибір; якщо ж зеніт застав його в дорозі й він має намір зупинитися після заходу, він виконує кожну в її час, об'єднуючи їх лише зовнішньо; і виконує обидві молитви одну за одною."
+      },
+      "sources": [
+        {
+          "ar": "الشرح الكبير",
+          "en": "Al-Sharḥ al-Kabīr",
+          "ru": "«Аш-Шарх аль-Кабир»",
+          "es": "Al-Sharḥ al-Kabīr",
+          "uk": "«Аш-Шарх аль-Кабір»"
+        },
+        {
+          "ar": "الخرشي على خليل",
+          "en": "Al-Kharashī ʿalā Khalīl",
+          "ru": "«Аль-Хараши аля Халиль»",
+          "es": "Al-Kharashī ʿalā Khalīl",
+          "uk": "«Аль-Хараші аля Халіль»"
+        },
+        {
+          "ar": "مواهب الجليل",
+          "en": "Mawāhib al-Jalīl",
+          "ru": "«Мавахиб аль-Джалиль»",
+          "es": "Mawāhib al-Jalīl",
+          "uk": "«Мавагіб аль-Джаліль»"
+        }
+      ]
+    },
+    "shafii": {
+      "grade": "mubah",
+      "text": {
+        "ar": "يجوز للمسافر سفراً طويلاً مباحاً، سائراً كان أو نازلاً، الجمع بين الظهرين وبين العشاءين تقديماً وتأخيراً، وتركه أفضل في غير عرفة ومزدلفة، ويُشترط للتقديم البداءة بالأولى ونية الجمع في أولها أو أثنائها والموالاة ودوام السفر إلى عقد الثانية، وللتأخير نية الجمع في وقت الأولى ما بقي منه ما يسعها ودوام السفر إلى تمامهما، ولا يجب فيه ترتيب ولا موالاة.",
+        "en": "A traveler on a long, permissible journey, whether on the move or halted, may combine the two midday prayers and the two evening prayers, in advance or by delay, though leaving it is better except at ʿArafah and Muzdalifah; combining in advance requires beginning with the first prayer, intending to combine at its start or during it, praying them in succession, and the journey continuing until he begins the second; combining by delay requires intending it within the first prayer's time while enough of that time remains to perform it, and the journey continuing until both are finished, and neither order nor succession is obligatory in it.",
+        "ru": "Путнику в дальнем дозволенном путешествии, находится ли он в пути или на стоянке, дозволено объединять две дневные и две вечерние молитвы с переносом вперёд или с отсрочкой, хотя оставить это лучше, кроме Арафата и Муздалифы; для объединения с переносом вперёд условия — начать с первой молитвы, иметь намерение объединить в её начале или во время неё, совершить их одну за другой и продолжение путешествия до начала второй; для объединения с отсрочкой — намерение объединить во время первой, пока от её времени остаётся достаточно для её совершения, и продолжение путешествия до завершения обеих, а порядок и непрерывность в нём не обязательны.",
+        "es": "Al viajero en un viaje largo y lícito, esté en marcha o detenido, le está permitido combinar las dos oraciones del mediodía y las dos de la noche, adelantando o retrasando, aunque dejarlo es mejor salvo en ʿArafah y Muzdalifah; para adelantar se exige empezar por la primera, tener la intención de combinar al inicio de ella o durante ella, rezarlas seguidas y que el viaje continúe hasta iniciar la segunda; para retrasar, tener la intención de combinar dentro del tiempo de la primera mientras quede de él lo suficiente para rezarla, y que el viaje continúe hasta terminar ambas, y en ello no son obligatorios ni el orden ni la continuidad.",
+        "uk": "Подорожньому в далекій дозволеній подорожі, чи він у дорозі, чи на стоянці, дозволено об'єднувати дві денні й дві вечірні молитви з перенесенням наперед або з відкладенням, хоча залишити це краще, окрім Арафату й Муздаліфи; для об'єднання з перенесенням наперед умови — почати з першої молитви, мати намір об'єднати на її початку або під час неї, виконати їх одну за одною і тривання подорожі до початку другої; для об'єднання з відкладенням — намір об'єднати в час першої, доки від її часу лишається досить для її виконання, і тривання подорожі до завершення обох, а порядок та безперервність у ньому не обов'язкові."
+      },
+      "sources": [
+        {
+          "ar": "منهاج الطالبين",
+          "en": "Minhāj al-Ṭālibīn",
+          "ru": "«Минхадж ат-Талибин»",
+          "es": "Minhāj al-Ṭālibīn",
+          "uk": "«Мінхадж ат-Талібін»"
+        },
+        {
+          "ar": "مغني المحتاج",
+          "en": "Mughnī al-Muḥtāj",
+          "ru": "«Мугни аль-Мухтадж»",
+          "es": "Mughnī al-Muḥtāj",
+          "uk": "«Мугні аль-Мухтадж»"
+        },
+        {
+          "ar": "تحفة المحتاج",
+          "en": "Tuḥfat al-Muḥtāj",
+          "ru": "«Тухфат аль-Мухтадж»",
+          "es": "Tuḥfat al-Muḥtāj",
+          "uk": "«Тухфат аль-Мухтадж»"
+        }
+      ]
+    },
+    "hanbali": {
+      "grade": "mubah",
+      "text": {
+        "ar": "يباح للمسافر سفرَ قصرٍ، نازلاً كان أو سائراً، الجمع بين الظهرين وبين العشاءين تقديماً وتأخيراً، وتركه أفضل في غير عرفة ومزدلفة، ويُشترط الترتيب فيهما، وللتقديم نية الجمع عند إحرام الأولى والموالاة ودوام السفر إلى فراغ الثانية، وللتأخير نيته في وقت الأولى ما لم يضق عن فعلها وبقاء السفر إلى دخول وقت الثانية.",
+        "en": "It is permissible for a traveler on a journey that allows shortening, whether halted or on the move, to combine the two midday prayers and the two evening prayers, in advance or by delay, though leaving it is better except at ʿArafah and Muzdalifah; order is a condition in both forms; combining in advance requires intending it at the opening takbīr of the first prayer, praying them in succession, and the journey continuing until the second is finished; combining by delay requires intending it within the first prayer's time before it becomes too short to perform it, and the journey continuing until the second prayer's time begins.",
+        "ru": "Путнику в путешествии, допускающем сокращение молитвы, находится ли он на стоянке или в пути, дозволено объединять две дневные и две вечерние молитвы с переносом вперёд или с отсрочкой, хотя оставить это лучше, кроме Арафата и Муздалифы; порядок — условие в обоих видах; для объединения с переносом вперёд условия — намерение объединить при начальном такбире первой молитвы, совершение их одну за другой и продолжение путешествия до завершения второй; для объединения с отсрочкой — намерение во время первой, пока его не осталось слишком мало для её совершения, и продолжение путешествия до наступления времени второй.",
+        "es": "Al viajero en un viaje que permite acortar la oración, esté detenido o en marcha, le es lícito combinar las dos oraciones del mediodía y las dos de la noche, adelantando o retrasando, aunque dejarlo es mejor salvo en ʿArafah y Muzdalifah; el orden es condición en ambas formas; para adelantar se exige la intención de combinar en el takbīr inicial de la primera, rezarlas seguidas y que el viaje continúe hasta terminar la segunda; para retrasar, la intención dentro del tiempo de la primera antes de que quede demasiado poco para rezarla, y que el viaje continúe hasta que entre el tiempo de la segunda.",
+        "uk": "Подорожньому в подорожі, що дозволяє скорочення молитви, чи він на стоянці, чи в дорозі, дозволено об'єднувати дві денні й дві вечірні молитви з перенесенням наперед або з відкладенням, хоча залишити це краще, окрім Арафату й Муздаліфи; порядок — умова в обох видах; для об'єднання з перенесенням наперед умови — намір об'єднати під час початкового такбіру першої молитви, виконання їх одну за одною і тривання подорожі до завершення другої; для об'єднання з відкладенням — намір у час першої, доки його не лишилося замало для її виконання, і тривання подорожі до настання часу другої."
+      },
+      "sources": [
+        {
+          "ar": "زاد المستقنع",
+          "en": "Zād al-Mustaqniʿ",
+          "ru": "«Зад аль-Мустакни»",
+          "es": "Zād al-Mustaqniʿ",
+          "uk": "«Зад аль-Мустакні»"
+        },
+        {
+          "ar": "شرح منتهى الإرادات",
+          "en": "Sharḥ Muntahā al-Irādāt",
+          "ru": "«Шарх Мунтаха аль-Ирадат»",
+          "es": "Sharḥ Muntahā al-Irādāt",
+          "uk": "«Шарх Мунтаха аль-Ірадат»"
+        },
+        {
+          "ar": "كشاف القناع",
+          "en": "Kashshāf al-Qināʿ",
+          "ru": "«Кашшаф аль-Кина»",
+          "es": "Kashshāf al-Qināʿ",
+          "uk": "«Кашшаф аль-Кіна»"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,158 @@
+{
+  "ref": "F130",
+  "addedAt": "2026-12-12",
+  "id": "salah-33",
+  "bookId": "salah",
+  "seq": 3,
+  "chapter": {
+    "ar": "باب صلاة أهل الأعذار",
+    "en": "Chapter of the Prayer of Those with Excuses",
+    "ru": "Раздел о молитве людей с уважительными причинами",
+    "es": "Capítulo de la oración de quienes tienen excusa",
+    "uk": "Розділ про молитву людей з поважними причинами"
+  },
+  "title": {
+    "ar": "الموضع الذي يبدأ منه المسافر بالقصر والترخّص",
+    "en": "The Point from Which the Traveler Begins Shortening and Using the Travel Concessions",
+    "ru": "Место, с которого путник начинает сокращать молитву и пользоваться облегчениями",
+    "es": "El punto desde el que el viajero comienza a acortar la oración y a acogerse a las dispensas",
+    "uk": "Місце, з якого подорожній починає скорочувати молитву й користуватися полегшеннями"
+  },
+  "summary": {
+    "ar": "هل يبدأ المسافر بالقصر من بيته أم بمفارقة عمران بلده، ومن أين تُحسب المسافة؟",
+    "en": "Does the traveler begin shortening from his house or upon leaving his town's built-up area, and from where is the distance counted?",
+    "ru": "Начинает ли путник сокращать молитву от своего дома или по выходе за застройку своего города, и откуда отсчитывается расстояние?",
+    "es": "¿Comienza el viajero a acortar desde su casa o al dejar atrás la zona edificada de su localidad, y desde dónde se cuenta la distancia?",
+    "uk": "Чи починає подорожній скорочувати молитву від свого дому чи після виходу за забудову свого міста, і звідки відраховується відстань?"
+  },
+  "rulings": {
+    "hanafi": {
+      "text": {
+        "ar": "يصير مسافراً يقصر إذا خرج قاصداً السفر من عمران موضع إقامته من جهة خروجه، ومنه الربض والفناء المتصل به وبيوت الأخبية لأهلها، لا البساتين ولو اتصلت، ولا الفناء المنفصل بمزرعة أو قدر غلوة، فلا يقصر قبل ذلك؛ والعبرة بآخر الوقت، فمن دخل عليه الوقت في بلده فخرج قبل أن يصلّي وقد بقي منه قدر التحريمة صلّاها ركعتين.",
+        "en": "He becomes a traveler who shortens once he leaves, intending to travel, the built-up area of his place of residence on the side he exits from, which includes its suburbs, its adjoining common ground (fināʾ) and, for tent-dwellers, their tents, but not orchards even if adjoining, nor common ground separated by farmland or by a bowshot's distance (ghalwah); he does not shorten before that. What counts is the end of the prayer's time: whoever has a prayer time begin while in his town and leaves before praying it, with time still remaining for the opening takbīr, prays it as two rakʿahs.",
+        "ru": "Он становится путником, сокращающим молитву, когда, намереваясь путешествовать, выходит за застройку места своего проживания с той стороны, откуда выходит, включая предместья, примыкающий к нему пустырь общего пользования (фина) и, для живущих в шатрах, их шатры, но не сады, даже примыкающие, и не пустырь, отделённый пашней или расстоянием полёта стрелы (гальва); до этого он не сокращает. Решающим является конец времени молитвы: у кого время молитвы наступило в его городе и кто вышел, не совершив её, когда оставалось времени на начальный такбир, тот совершает её в два ракаата.",
+        "es": "Se convierte en viajero que acorta al salir, con intención de viajar, de la zona edificada de su lugar de residencia por el lado por el que sale, lo que incluye sus arrabales, el terreno comunal contiguo (fināʾ) y, para quienes viven en tiendas, sus tiendas, pero no los huertos aunque sean contiguos, ni el terreno comunal separado por tierras de cultivo o por la distancia de un tiro de flecha (ghalwah); antes de eso no acorta. Lo determinante es el final del tiempo de la oración: a quien le entra el tiempo de una oración en su localidad y sale sin haberla rezado, quedando aún tiempo para el takbīr inicial, la reza en dos rakʿahs.",
+        "uk": "Він стає подорожнім, що скорочує молитву, коли, маючи намір подорожувати, виходить за забудову місця свого проживання з того боку, звідки виходить, включно з передмістями, прилеглим пустирем спільного користування (фіна) і, для тих, хто живе в наметах, їхніми наметами, але не садами, навіть прилеглими, і не пустирем, відокремленим ріллею або відстанню польоту стріли (гальва); до цього він не скорочує. Вирішальним є кінець часу молитви: в кого час молитви настав у його місті і хто вийшов, не здійснивши її, коли лишалося часу на початковий такбір, той здійснює її у два ракаати."
+      },
+      "sources": [
+        {
+          "ar": "الدر المختار",
+          "en": "Al-Durr al-Mukhtār",
+          "ru": "«Ад-Дурр аль-Мухтар»",
+          "es": "Al-Durr al-Mukhtār",
+          "uk": "«Ад-Дурр аль-Мухтар»"
+        },
+        {
+          "ar": "رد المحتار",
+          "en": "Radd al-Muḥtār",
+          "ru": "«Радд аль-Мухтар»",
+          "es": "Radd al-Muḥtār",
+          "uk": "«Радд аль-Мухтар»"
+        },
+        {
+          "ar": "مراقي الفلاح",
+          "en": "Marāqī al-Falāḥ",
+          "ru": "«Мараки аль-Фалях»",
+          "es": "Marāqī al-Falāḥ",
+          "uk": "«Маракі аль-Фалях»"
+        }
+      ]
+    },
+    "maliki": {
+      "text": {
+        "ar": "لا يقصر الحضري حتى يجاوز بنيان بلده والبساتين المتصلة به المسكونة ولو في بعض العام، ولا عبرة بالمزارع، وبعد مجاوزتها تُحسب مسافة القصر، ولا يقصر البدوي حتى يجاوز بيوت حلّته؛ ومن سافر في وقت الصلاة ولو الضروري قصرها: فإن جاوز البساتين وقد بقي قبل الغروب قدر ثلاث ركعات فأكثر قصر الظهرين، وإن بقي قدر ركعتين أو ركعة قصر العصر وحدها.",
+        "en": "A town-dweller does not shorten until he passes the buildings of his town and the adjoining orchards that are inhabited, even for part of the year, farmland not being taken into account, and the shortening distance is reckoned after passing them; a nomad does not shorten until he passes the tents of his encampment (ḥillah). Whoever sets out within a prayer's time, even its necessary time (al-waqt al-ḍarūrī), shortens it: if he passes the orchards with time for three rakʿahs or more left before sunset, he shortens both ẓuhr and ʿaṣr, and if time for two rakʿahs or one remains, he shortens ʿaṣr alone.",
+        "ru": "Горожанин не сокращает молитву, пока не минует постройки своего города и примыкающие к нему сады, обитаемые хотя бы часть года, а пашни в расчёт не берутся, и расстояние для сокращения отсчитывается после того, как он их минует; кочевник не сокращает, пока не минует шатры своей стоянки (хилла). Кто отправился в путь во время молитвы, даже в её вынужденное время (ад-дарури), сокращает её: если он миновал сады, когда до заката оставалось время на три ракаата и больше, он сокращает и полуденную, и послеполуденную молитвы, а если на два ракаата или один — только послеполуденную.",
+        "es": "El habitante de la ciudad no acorta hasta dejar atrás las construcciones de su localidad y los huertos contiguos habitados, aunque sea parte del año, sin tener en cuenta las tierras de cultivo, y la distancia del acortamiento se cuenta después de rebasarlos; el beduino no acorta hasta dejar atrás las tiendas de su campamento (ḥillah). Quien sale de viaje dentro del tiempo de una oración, aunque sea su tiempo de necesidad (al-waqt al-ḍarūrī), la acorta: si rebasa los huertos quedando antes del ocaso tiempo para tres rakʿahs o más, acorta el ẓuhr y el ʿaṣr, y si queda tiempo para dos rakʿahs o una, acorta solo el ʿaṣr.",
+        "uk": "Мешканець міста не скорочує молитву, доки не мине будівлі свого міста і прилеглі до нього сади, заселені хоча б частину року, а рілля до уваги не береться, і відстань для скорочення відраховується після того, як він їх мине; кочівник не скорочує, доки не мине намети своєї стоянки (хілла). Хто вирушив у дорогу під час молитви, навіть у її вимушений час (ад-дарурі), скорочує її: якщо він минув сади, коли до заходу сонця лишався час на три ракаати й більше, він скорочує і полуденну, і післяполуденну молитви, а якщо на два ракаати чи один — лише післяполуденну."
+      },
+      "sources": [
+        {
+          "ar": "الشرح الكبير",
+          "en": "Al-Sharḥ al-Kabīr",
+          "ru": "«Аш-Шарх аль-Кабир»",
+          "es": "Al-Sharḥ al-Kabīr",
+          "uk": "«Аш-Шарх аль-Кабір»"
+        },
+        {
+          "ar": "حاشية الدسوقي",
+          "en": "Ḥāshiyat al-Dasūqī",
+          "ru": "«Хашият ад-Дасуки»",
+          "es": "Ḥāshiyat al-Dasūqī",
+          "uk": "«Хашіят ад-Дасукі»"
+        },
+        {
+          "ar": "الخرشي على خليل",
+          "en": "Al-Kharashī ʿalā Khalīl",
+          "ru": "«Аль-Хараши аля Халиль»",
+          "es": "Al-Kharashī ʿalā Khalīl",
+          "uk": "«Аль-Хараші аля Халіль»"
+        }
+      ]
+    },
+    "shafii": {
+      "text": {
+        "ar": "أول سفره مجاوزة سور بلده المختص بها وإن كان وراءه عمران، فإن لم يكن لها سور فمجاوزة العمران لا الخراب المهجور ولا البساتين والمزارع ولو اتصلت، وساكن الخيام بمجاوزة الحلّة ومرافقها، فلا أثر لنية السفر قبل ذلك؛ ومن سافر في أثناء الوقت ولم يصلّ قصر ولو مضى منه ما يسعها، إن بقي منه ما يسع ركعة.",
+        "en": "His journey begins upon passing the wall belonging to his town, even if there are buildings beyond it; if it has no wall, upon passing the built-up area, not abandoned ruins nor orchards and farmland even if adjoining; a tent-dweller's journey begins upon passing the encampment (ḥillah) and its common amenities. The intention to travel has no effect before that. Whoever sets out partway through a prayer's time without having prayed it shortens it, even if enough time for it had already passed, provided enough time remains for one rakʿah.",
+        "ru": "Его путь начинается с того, как он минует стену, принадлежащую его городу, даже если за ней есть постройки; если стены нет — с того, как минует застройку, но не заброшенные развалины и не сады и пашни, даже примыкающие; путь живущего в шатрах начинается с того, как он минует стоянку (хилла) и относящиеся к ней места общего пользования. Намерение путешествовать до этого не имеет силы. Кто отправился в путь посреди времени молитвы, не совершив её, сокращает её, даже если уже прошло время, достаточное для неё, при условии, что осталось время на один ракаат.",
+        "es": "Su viaje comienza al rebasar la muralla propia de su localidad, aunque haya construcciones más allá; si no tiene muralla, al rebasar la zona edificada, no las ruinas abandonadas ni los huertos y tierras de cultivo aunque sean contiguos; el de quien vive en tiendas comienza al rebasar el campamento (ḥillah) y sus lugares de uso común. La intención de viajar no tiene efecto antes de eso. Quien sale de viaje en medio del tiempo de una oración sin haberla rezado la acorta, aunque ya haya pasado tiempo suficiente para ella, siempre que quede tiempo para una rakʿah.",
+        "uk": "Його шлях починається з того, як він мине мур, що належить його місту, навіть якщо за ним є будівлі; якщо муру немає — з того, як мине забудову, але не покинуті руїни і не сади та ріллю, навіть прилеглі; шлях того, хто живе в наметах, починається з того, як він мине стоянку (хілла) і належні до неї місця спільного користування. Намір подорожувати до цього не має сили. Хто вирушив у дорогу посеред часу молитви, не здійснивши її, скорочує її, навіть якщо вже минув час, достатній для неї, за умови, що лишився час на один ракаат."
+      },
+      "sources": [
+        {
+          "ar": "منهاج الطالبين",
+          "en": "Minhāj al-Ṭālibīn",
+          "ru": "«Минхадж ат-Талибин»",
+          "es": "Minhāj al-Ṭālibīn",
+          "uk": "«Мінхадж ат-Талібін»"
+        },
+        {
+          "ar": "تحفة المحتاج",
+          "en": "Tuḥfat al-Muḥtāj",
+          "ru": "«Тухфат аль-Мухтадж»",
+          "es": "Tuḥfat al-Muḥtāj",
+          "uk": "«Тухфат аль-Мухтадж»"
+        },
+        {
+          "ar": "مغني المحتاج",
+          "en": "Mughnī al-Muḥtāj",
+          "ru": "«Мугни аль-Мухтадж»",
+          "es": "Mughnī al-Muḥtāj",
+          "uk": "«Мугні аль-Мухтадж»"
+        }
+      ]
+    },
+    "hanbali": {
+      "text": {
+        "ar": "لا يقصر حتى يفارق بيوت قريته العامرة داخل السور أو خارجه، أو خيام قومه، بما يُعدّ مفارقة عرفاً، ولا يُعتبر الخراب الذي لا يليه عامر ما لم يُجعل مزارع وبساتين يسكنها أهلها ولو في فصل النزهة؛ ومن دخل عليه وقت الصلاة في الحضر ثم سافر لزمه إتمامها.",
+        "en": "He does not shorten until he leaves the inhabited houses of his town, inside or outside its wall, or the tents of his people, by what custom counts as leaving; ruins not followed by inhabited buildings are not taken into account unless they have been turned into farms and orchards whose owners live there, even if only in the leisure season. Whoever has a prayer time begin while still resident and then travels must pray it in full.",
+        "ru": "Он не сокращает молитву, пока не покинет обитаемые дома своего селения — внутри стены или вне её — или шатры своего племени настолько, что по обычаю это считается выходом; развалины, за которыми нет обитаемых построек, в расчёт не берутся, если только их не превратили в пашни и сады, где живут их владельцы, хотя бы в сезон отдыха. У кого время молитвы наступило в месте проживания и кто затем отправился в путь, обязан совершить её полностью.",
+        "es": "No acorta hasta dejar las casas habitadas de su localidad, dentro o fuera de la muralla, o las tiendas de su gente, en la medida en que la costumbre lo considere salida; no se tienen en cuenta las ruinas tras las cuales no hay construcciones habitadas, salvo que se hayan convertido en tierras de cultivo y huertos donde viven sus dueños, aunque sea solo en la temporada de recreo. Quien estando aún residente ve entrar el tiempo de una oración y luego viaja debe rezarla completa.",
+        "uk": "Він не скорочує молитву, доки не покине заселені будинки свого поселення — всередині муру чи поза ним — або намети свого племені настільки, що за звичаєм це вважається виходом; руїни, за якими немає заселених будівель, до уваги не беруться, якщо тільки їх не перетворили на ріллю та сади, де живуть їхні власники, хоча б у сезон відпочинку. У кого час молитви настав у місці проживання і хто потім вирушив у дорогу, той зобов'язаний здійснити її повністю."
+      },
+      "sources": [
+        {
+          "ar": "زاد المستقنع",
+          "en": "Zād al-Mustaqniʿ",
+          "ru": "«Зад аль-Мустакни»",
+          "es": "Zād al-Mustaqniʿ",
+          "uk": "«Зад аль-Мустакні»"
+        },
+        {
+          "ar": "كشاف القناع",
+          "en": "Kashshāf al-Qināʿ",
+          "ru": "«Кашшаф аль-Кина»",
+          "es": "Kashshāf al-Qināʿ",
+          "uk": "«Кашшаф аль-Кіна»"
+        },
+        {
+          "ar": "شرح منتهى الإرادات",
+          "en": "Sharḥ Muntahā al-Irādāt",
+          "ru": "«Шарх Мунтаха аль-Ирадат»",
+          "es": "Sharḥ Muntahā al-Irādāt",
+          "uk": "«Шарх Мунтаха аль-Ірадат»"
+        }
+      ]
+    }
+  }
+}

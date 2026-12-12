@@ -23935,11 +23935,11 @@
       "bookId": "salah",
       "number": 30,
       "chapter": {
-        "ar": "باب صلاة المسافر",
-        "en": "Chapter of the Traveler's Prayer",
-        "ru": "Раздел о молитве путника",
-        "es": "Capítulo de la oración del viajero",
-        "uk": "Розділ про молитву подорожнього"
+        "ar": "باب صلاة أهل الأعذار",
+        "en": "Chapter of the Prayer of Those with Excuses",
+        "ru": "Раздел о молитве людей с уважительными причинами",
+        "es": "Capítulo de la oración de quienes tienen excusa",
+        "uk": "Розділ про молитву людей з поважними причинами"
       },
       "title": {
         "ar": "حكم قصر الصلاة الرباعية للمسافر",
@@ -24100,10 +24100,966 @@
       "addedAt": "2026-09-01"
     },
     {
+      "id": "salah-32",
+      "ref": "F129",
+      "bookId": "salah",
+      "number": 31,
+      "addedAt": "2026-12-12",
+      "chapter": {
+        "ar": "باب صلاة أهل الأعذار",
+        "en": "Chapter of the Prayer of Those with Excuses",
+        "ru": "Раздел о молитве людей с уважительными причинами",
+        "es": "Capítulo de la oración de quienes tienen excusa",
+        "uk": "Розділ про молитву людей з поважними причинами"
+      },
+      "title": {
+        "ar": "مسافة القصر وتقديرها بالبرد والأميال والأيام",
+        "en": "The Distance for Shortening the Prayer and Its Measure in Barīds, Miles and Days",
+        "ru": "Расстояние для сокращения молитвы и его мера в баридах, милях и днях",
+        "es": "La distancia para acortar la oración y su medida en barīds, millas y días",
+        "uk": "Відстань для скорочення молитви та її міра в барідах, милях і днях"
+      },
+      "summary": {
+        "ar": "ما المسافة التي تُقصر فيها الصلاة، وهل العبرة بالمسافة أم بزمن قطعها، وما حكم من قصد دونها؟",
+        "en": "What distance permits shortening the prayer, does the distance or the time taken to cover it count, and what of one heading for less?",
+        "ru": "Какое расстояние позволяет сокращать молитву, учитывается ли расстояние или время его преодоления, и каково положение того, кто направляется на меньшее?",
+        "es": "¿Qué distancia permite acortar la oración, cuenta la distancia o el tiempo en recorrerla, y qué ocurre con quien se dirige a un lugar más cercano?",
+        "uk": "Яка відстань дозволяє скорочувати молитву, чи враховується відстань, чи час її подолання, і яке положення того, хто прямує на меншу?"
+      },
+      "rulings": {
+        "hanafi": {
+          "text": {
+            "ar": "مسافة القصر مسيرة ثلاثة أيام من أقصر أيام السنة بالسير الوسط، وهو سير الإبل ومشي الأقدام مع الاستراحات المعتادة، وفي الجبل والبحر ما يليق بهما، والمعتاد في كل يوم مرحلة، ولا اعتبار بالفراسخ؛ فإن أسرع فقطعها في يومين قصر، ومن قصد ما دونها أتمّ، ومن كان لمقصده طريقان قصر في الطويل ولو سلكه بلا غرض، لا في القصير.",
+            "en": "The distance for shortening is a journey of three days, taken from the shortest days of the year, at a moderate pace, namely that of camels and of walking with the usual rests, and in mountains and at sea whatever pace suits them; the usual journey of each day is one stage (marḥalah), and farsakhs are not taken into account. If he hurries and covers it in two days, he shortens; one who heads for less than that completes the prayer; and one whose destination has two routes shortens on the long one, even if he took it for no purpose, but not on the short one.",
+            "ru": "Расстояние для сокращения — путь в три дня, взятых из самых коротких дней года, при умеренном ходе, то есть ходе верблюдов и пешем ходе с обычными остановками, а в горах и на море — тем ходом, что им подобает; обычный путь каждого дня — один переход (мархаля), а фарсахи не учитываются. Если он поспешит и пройдёт его за два дня, он сокращает; тот, кто направляется на меньшее, совершает молитву полностью; а у кого к цели два пути, тот сокращает на длинном, даже если избрал его без всякой цели, но не на коротком.",
+            "es": "La distancia para acortar es un viaje de tres días, tomados de los días más cortos del año, a paso moderado, que es el de los camellos y el de quien va a pie con los descansos habituales, y en la montaña y en el mar el paso que les corresponde; lo habitual en cada día es una etapa (marḥalah), y no se toman en cuenta los farsajes. Si se apresura y la recorre en dos días, acorta; quien se dirige a menos que eso completa la oración; y quien tiene dos caminos hacia su destino acorta en el largo, aunque lo tome sin ningún propósito, pero no en el corto.",
+            "uk": "Відстань для скорочення — шлях у три дні, узяті з найкоротших днів року, помірним ходом, тобто ходом верблюдів і пішим ходом зі звичними зупинками, а в горах і на морі — тим ходом, що їм личить; звичайний шлях кожного дня — один перехід (мархаля), а фарсахи не враховуються. Якщо він поспішить і подолає його за два дні, він скорочує; той, хто прямує на меншу відстань, виконує молитву повністю; а в кого до мети два шляхи, той скорочує на довгому, навіть якщо обрав його без жодної мети, але не на короткому."
+          },
+          "sources": [
+            {
+              "ar": "الهداية",
+              "en": "Al-Hidāyah",
+              "ru": "«Аль-Хидая»",
+              "es": "Al-Hidāyah",
+              "uk": "«Аль-Хідая»"
+            },
+            {
+              "ar": "الدر المختار",
+              "en": "Al-Durr al-Mukhtār",
+              "ru": "«Ад-Дурр аль-Мухтар»",
+              "es": "Al-Durr al-Mukhtār",
+              "uk": "«Ад-Дурр аль-Мухтар»"
+            },
+            {
+              "ar": "رد المحتار",
+              "en": "Radd al-Muḥtār",
+              "ru": "«Радд аль-Мухтар»",
+              "es": "Radd al-Muḥtār",
+              "uk": "«Радд аль-Мухтар»"
+            }
+          ]
+        },
+        "maliki": {
+          "text": {
+            "ar": "مسافة القصر أربعة بُرُد، وهي ستة عشر فرسخاً، أي ثمانية وأربعون ميلاً، وهي بالزمن مرحلتان: سير يومين معتدلين بسير الإبل المثقلة بالأحمال؛ والعبرة بالمسافة ذهاباً ولو في البحر أو قُطعت في لحظة، ويحرم القصر فيما دونها إلا المكّي ونحوه في خروجه إلى عرفة للحج ورجوعه، فإن قصر بطلت في خمسة وثلاثين ميلاً فأقلّ وصحّت فيما زاد عليها، ولا يقصر من عدل عن طريق قصير إلى طويل بلا عذر.",
+            "en": "The distance for shortening is four barīds, which are sixteen farsakhs, that is, forty-eight miles; in time it is two stages (marḥalatān): two moderate days' journey at the pace of camels laden with loads. What counts is the distance one way, even at sea or if covered in an instant. Shortening for less is prohibited, except for the Makkan and the like going out to ʿArafah for the Ḥajj and returning; if he does shorten, the prayer is invalid at thirty-five miles or less and valid above that. One who turns from a short route to a long one without an excuse does not shorten.",
+            "ru": "Расстояние для сокращения — четыре барида, то есть шестнадцать фарсахов, или сорок восемь миль; по времени это два перехода (мархалятан): путь двух умеренных дней ходом верблюдов, нагруженных поклажей. Учитывается расстояние в одну сторону, даже на море или если оно пройдено в одно мгновение. Сокращать на меньшем расстоянии запрещено, кроме жителя Мекки и подобных ему, выходящих в Арафат для хаджа и возвращающихся оттуда; если же он сократит, молитва недействительна при тридцати пяти милях и менее и действительна при большем расстоянии. Не сокращает тот, кто без уважительной причины свернул с короткого пути на длинный.",
+            "es": "La distancia para acortar es de cuatro barīds, que son dieciséis farsajes, es decir, cuarenta y ocho millas; en tiempo son dos etapas (marḥalatān): el viaje de dos días moderados al paso de camellos cargados. Cuenta la distancia de ida, aunque sea por mar o se recorra en un instante. Acortar en menos está prohibido, salvo el mecano y sus semejantes al salir hacia ʿArafah para el ḥajj y al regresar; si aun así acorta, la oración es inválida a treinta y cinco millas o menos y válida por encima de ellas. No acorta quien se desvía de un camino corto a uno largo sin excusa.",
+            "uk": "Відстань для скорочення — чотири баріди, тобто шістнадцять фарсахів, або сорок вісім миль; за часом це два переходи (мархалятан): шлях двох помірних днів ходом верблюдів, навантажених поклажею. Враховується відстань в один бік, навіть морем або якщо її подолано за одну мить. Скорочувати на меншій відстані заборонено, окрім мешканця Мекки та подібних до нього, які виходять до Арафату для хаджу й повертаються звідти; якщо ж він скоротить, молитва недійсна на відстані тридцяти п'яти миль і менше та дійсна на більшій відстані. Не скорочує той, хто без поважної причини звернув з короткого шляху на довгий."
+          },
+          "sources": [
+            {
+              "ar": "الشرح الكبير",
+              "en": "Al-Sharḥ al-Kabīr",
+              "ru": "«Аш-Шарх аль-Кабир»",
+              "es": "Al-Sharḥ al-Kabīr",
+              "uk": "«Аш-Шарх аль-Кабір»"
+            },
+            {
+              "ar": "حاشية الدسوقي",
+              "en": "Ḥāshiyat al-Dasūqī",
+              "ru": "«Хашият ад-Дасуки»",
+              "es": "Ḥāshiyat al-Dasūqī",
+              "uk": "«Хашіят ад-Дасукі»"
+            },
+            {
+              "ar": "الشرح الصغير",
+              "en": "Al-Sharḥ al-Ṣaghīr",
+              "ru": "«Аш-Шарх ас-Сагир»",
+              "es": "Al-Sharḥ al-Ṣaghīr",
+              "uk": "«Аш-Шарх ас-Сагір»"
+            }
+          ]
+        },
+        "shafii": {
+          "text": {
+            "ar": "مسافة القصر ثمانية وأربعون ميلاً هاشمية، وهي ستة عشر فرسخاً، أي أربعة بُرُد، ومرحلتان بسير الأثقال، تحديداً لا تقريباً، ذهاباً لا إياباً، والبحر فيها كالبرّ، فلو قطعها في ساعة قصر؛ ومن قصد ما دونها لم يقصر وإن نالته مشقة مرحلتين، ومن سلك أطول طريقين إلى مقصده قصر إن كان لغرض كسهولة أو أمن، وإلا فلا.",
+            "en": "The distance for shortening is forty-eight Hāshimī miles, which are sixteen farsakhs, that is, four barīds, and two stages (marḥalatān) at the pace of laden animals; it is an exact limit, not an approximation, counted one way and not the return, and the sea is like land in it, so if he covers it in an hour he shortens. One who heads for less does not shorten even if he bears the hardship of two stages; and one who takes the longer of two routes to his destination shortens if he does so for a purpose such as ease or safety, and otherwise not.",
+            "ru": "Расстояние для сокращения — сорок восемь хашимитских миль, то есть шестнадцать фарсахов, или четыре барида, и два перехода (мархалятан) ходом навьюченных животных; это точный предел, а не приблизительный, считается в одну сторону без обратного пути, и море здесь как суша, так что если он пройдёт его за час, то сокращает. Тот, кто направляется на меньшее, не сокращает, даже если претерпел тяготу двух переходов; а кто избрал более длинный из двух путей к своей цели, тот сокращает, если сделал это ради цели, как лёгкость или безопасность, а иначе нет.",
+            "es": "La distancia para acortar es de cuarenta y ocho millas hāshimíes, que son dieciséis farsajes, es decir, cuatro barīds, y dos etapas (marḥalatān) al paso de animales cargados; es un límite exacto y no aproximado, contado a la ida y no a la vuelta, y en ello el mar es como la tierra, de modo que si la recorre en una hora acorta. Quien se dirige a menos no acorta aunque sufra la fatiga de dos etapas; y quien toma el más largo de dos caminos hacia su destino acorta si lo hace con un propósito como la facilidad o la seguridad, y si no, no.",
+            "uk": "Відстань для скорочення — сорок вісім хашимітських миль, тобто шістнадцять фарсахів, або чотири баріди, і два переходи (мархалятан) ходом нав'ючених тварин; це точна межа, а не приблизна, рахується в один бік без зворотного шляху, і море тут як суходіл, тож якщо він подолає її за годину, то скорочує. Той, хто прямує на меншу відстань, не скорочує, навіть якщо зазнав тягаря двох переходів; а хто обрав довший із двох шляхів до своєї мети, той скорочує, якщо зробив це заради мети, як-от легкість чи безпека, а інакше ні."
+          },
+          "sources": [
+            {
+              "ar": "منهاج الطالبين",
+              "en": "Minhāj al-Ṭālibīn",
+              "ru": "«Минхадж ат-Талибин»",
+              "es": "Minhāj al-Ṭālibīn",
+              "uk": "«Мінхадж ат-Талібін»"
+            },
+            {
+              "ar": "مغني المحتاج",
+              "en": "Mughnī al-Muḥtāj",
+              "ru": "«Мугни аль-Мухтадж»",
+              "es": "Mughnī al-Muḥtāj",
+              "uk": "«Мугні аль-Мухтадж»"
+            },
+            {
+              "ar": "تحفة المحتاج",
+              "en": "Tuḥfat al-Muḥtāj",
+              "ru": "«Тухфат аль-Мухтадж»",
+              "es": "Tuḥfat al-Muḥtāj",
+              "uk": "«Тухфат аль-Мухтадж»"
+            }
+          ]
+        },
+        "hanbali": {
+          "text": {
+            "ar": "مسافة القصر ستة عشر فرسخاً تقريباً لا تحديداً، والفرسخ ثلاثة أميال هاشمية، وهي أربعة بُرُد، ومسيرة يومين قاصدين بسير الأثقال ودبيب الأقدام، ذهاباً، برّاً أو بحراً، ولو قطعها في ساعة واحدة؛ ومن قصد ما دونها لم يقصر لأنه في حكم المقيم، ومن سلك أبعد طريقين قصر ولو سلكه ليقصر.",
+            "en": "The distance for shortening is sixteen farsakhs, approximately and not as an exact limit, a farsakh being three Hāshimī miles; this is four barīds, and a journey of two moderate days at the pace of laden animals and of walking, counted one way, by land or sea, even if he covers it in a single hour. One who heads for less does not shorten, since he has the status of a resident; and one who takes the farther of two routes shortens, even if he took it in order to shorten.",
+            "ru": "Расстояние для сокращения — шестнадцать фарсахов, приблизительно, а не как точный предел, а фарсах — три хашимитские мили; это четыре барида и путь двух умеренных дней ходом навьюченных животных и пешим ходом, в одну сторону, по суше или по морю, даже если он пройдёт его за один час. Тот, кто направляется на меньшее, не сокращает, так как он в положении оседлого; а кто избрал более дальний из двух путей, тот сокращает, даже если избрал его ради сокращения.",
+            "es": "La distancia para acortar es de dieciséis farsajes, de forma aproximada y no como límite exacto, siendo el farsaj tres millas hāshimíes; equivale a cuatro barīds y al viaje de dos días moderados al paso de animales cargados y de quien va a pie, contado a la ida, por tierra o por mar, aunque la recorra en una sola hora. Quien se dirige a menos no acorta, pues tiene la condición de residente; y quien toma el más lejano de dos caminos acorta, aunque lo tome para poder acortar.",
+            "uk": "Відстань для скорочення — шістнадцять фарсахів, приблизно, а не як точна межа, а фарсах — три хашимітські милі; це чотири баріди і шлях двох помірних днів ходом нав'ючених тварин і пішим ходом, в один бік, суходолом чи морем, навіть якщо він подолає її за одну годину. Той, хто прямує на меншу відстань, не скорочує, бо він у положенні осілого; а хто обрав дальший із двох шляхів, той скорочує, навіть якщо обрав його заради скорочення."
+          },
+          "sources": [
+            {
+              "ar": "زاد المستقنع",
+              "en": "Zād al-Mustaqniʿ",
+              "ru": "«Зад аль-Мустакни»",
+              "es": "Zād al-Mustaqniʿ",
+              "uk": "«Зад аль-Мустакні»"
+            },
+            {
+              "ar": "كشاف القناع",
+              "en": "Kashshāf al-Qināʿ",
+              "ru": "«Кашшаф аль-Кина»",
+              "es": "Kashshāf al-Qināʿ",
+              "uk": "«Кашшаф аль-Кіна»"
+            },
+            {
+              "ar": "شرح منتهى الإرادات",
+              "en": "Sharḥ Muntahā al-Irādāt",
+              "ru": "«Шарх Мунтаха аль-Ирадат»",
+              "es": "Sharḥ Muntahā al-Irādāt",
+              "uk": "«Шарх Мунтаха аль-Ірадат»"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "salah-33",
+      "ref": "F130",
+      "bookId": "salah",
+      "number": 32,
+      "addedAt": "2026-12-12",
+      "chapter": {
+        "ar": "باب صلاة أهل الأعذار",
+        "en": "Chapter of the Prayer of Those with Excuses",
+        "ru": "Раздел о молитве людей с уважительными причинами",
+        "es": "Capítulo de la oración de quienes tienen excusa",
+        "uk": "Розділ про молитву людей з поважними причинами"
+      },
+      "title": {
+        "ar": "الموضع الذي يبدأ منه المسافر بالقصر والترخّص",
+        "en": "The Point from Which the Traveler Begins Shortening and Using the Travel Concessions",
+        "ru": "Место, с которого путник начинает сокращать молитву и пользоваться облегчениями",
+        "es": "El punto desde el que el viajero comienza a acortar la oración y a acogerse a las dispensas",
+        "uk": "Місце, з якого подорожній починає скорочувати молитву й користуватися полегшеннями"
+      },
+      "summary": {
+        "ar": "هل يبدأ المسافر بالقصر من بيته أم بمفارقة عمران بلده، ومن أين تُحسب المسافة؟",
+        "en": "Does the traveler begin shortening from his house or upon leaving his town's built-up area, and from where is the distance counted?",
+        "ru": "Начинает ли путник сокращать молитву от своего дома или по выходе за застройку своего города, и откуда отсчитывается расстояние?",
+        "es": "¿Comienza el viajero a acortar desde su casa o al dejar atrás la zona edificada de su localidad, y desde dónde se cuenta la distancia?",
+        "uk": "Чи починає подорожній скорочувати молитву від свого дому чи після виходу за забудову свого міста, і звідки відраховується відстань?"
+      },
+      "rulings": {
+        "hanafi": {
+          "text": {
+            "ar": "يصير مسافراً يقصر إذا خرج قاصداً السفر من عمران موضع إقامته من جهة خروجه، ومنه الربض والفناء المتصل به وبيوت الأخبية لأهلها، لا البساتين ولو اتصلت، ولا الفناء المنفصل بمزرعة أو قدر غلوة، فلا يقصر قبل ذلك؛ والعبرة بآخر الوقت، فمن دخل عليه الوقت في بلده فخرج قبل أن يصلّي وقد بقي منه قدر التحريمة صلّاها ركعتين.",
+            "en": "He becomes a traveler who shortens once he leaves, intending to travel, the built-up area of his place of residence on the side he exits from, which includes its suburbs, its adjoining common ground (fināʾ) and, for tent-dwellers, their tents, but not orchards even if adjoining, nor common ground separated by farmland or by a bowshot's distance (ghalwah); he does not shorten before that. What counts is the end of the prayer's time: whoever has a prayer time begin while in his town and leaves before praying it, with time still remaining for the opening takbīr, prays it as two rakʿahs.",
+            "ru": "Он становится путником, сокращающим молитву, когда, намереваясь путешествовать, выходит за застройку места своего проживания с той стороны, откуда выходит, включая предместья, примыкающий к нему пустырь общего пользования (фина) и, для живущих в шатрах, их шатры, но не сады, даже примыкающие, и не пустырь, отделённый пашней или расстоянием полёта стрелы (гальва); до этого он не сокращает. Решающим является конец времени молитвы: у кого время молитвы наступило в его городе и кто вышел, не совершив её, когда оставалось времени на начальный такбир, тот совершает её в два ракаата.",
+            "es": "Se convierte en viajero que acorta al salir, con intención de viajar, de la zona edificada de su lugar de residencia por el lado por el que sale, lo que incluye sus arrabales, el terreno comunal contiguo (fināʾ) y, para quienes viven en tiendas, sus tiendas, pero no los huertos aunque sean contiguos, ni el terreno comunal separado por tierras de cultivo o por la distancia de un tiro de flecha (ghalwah); antes de eso no acorta. Lo determinante es el final del tiempo de la oración: a quien le entra el tiempo de una oración en su localidad y sale sin haberla rezado, quedando aún tiempo para el takbīr inicial, la reza en dos rakʿahs.",
+            "uk": "Він стає подорожнім, що скорочує молитву, коли, маючи намір подорожувати, виходить за забудову місця свого проживання з того боку, звідки виходить, включно з передмістями, прилеглим пустирем спільного користування (фіна) і, для тих, хто живе в наметах, їхніми наметами, але не садами, навіть прилеглими, і не пустирем, відокремленим ріллею або відстанню польоту стріли (гальва); до цього він не скорочує. Вирішальним є кінець часу молитви: в кого час молитви настав у його місті і хто вийшов, не здійснивши її, коли лишалося часу на початковий такбір, той здійснює її у два ракаати."
+          },
+          "sources": [
+            {
+              "ar": "الدر المختار",
+              "en": "Al-Durr al-Mukhtār",
+              "ru": "«Ад-Дурр аль-Мухтар»",
+              "es": "Al-Durr al-Mukhtār",
+              "uk": "«Ад-Дурр аль-Мухтар»"
+            },
+            {
+              "ar": "رد المحتار",
+              "en": "Radd al-Muḥtār",
+              "ru": "«Радд аль-Мухтар»",
+              "es": "Radd al-Muḥtār",
+              "uk": "«Радд аль-Мухтар»"
+            },
+            {
+              "ar": "مراقي الفلاح",
+              "en": "Marāqī al-Falāḥ",
+              "ru": "«Мараки аль-Фалях»",
+              "es": "Marāqī al-Falāḥ",
+              "uk": "«Маракі аль-Фалях»"
+            }
+          ]
+        },
+        "maliki": {
+          "text": {
+            "ar": "لا يقصر الحضري حتى يجاوز بنيان بلده والبساتين المتصلة به المسكونة ولو في بعض العام، ولا عبرة بالمزارع، وبعد مجاوزتها تُحسب مسافة القصر، ولا يقصر البدوي حتى يجاوز بيوت حلّته؛ ومن سافر في وقت الصلاة ولو الضروري قصرها: فإن جاوز البساتين وقد بقي قبل الغروب قدر ثلاث ركعات فأكثر قصر الظهرين، وإن بقي قدر ركعتين أو ركعة قصر العصر وحدها.",
+            "en": "A town-dweller does not shorten until he passes the buildings of his town and the adjoining orchards that are inhabited, even for part of the year, farmland not being taken into account, and the shortening distance is reckoned after passing them; a nomad does not shorten until he passes the tents of his encampment (ḥillah). Whoever sets out within a prayer's time, even its necessary time (al-waqt al-ḍarūrī), shortens it: if he passes the orchards with time for three rakʿahs or more left before sunset, he shortens both ẓuhr and ʿaṣr, and if time for two rakʿahs or one remains, he shortens ʿaṣr alone.",
+            "ru": "Горожанин не сокращает молитву, пока не минует постройки своего города и примыкающие к нему сады, обитаемые хотя бы часть года, а пашни в расчёт не берутся, и расстояние для сокращения отсчитывается после того, как он их минует; кочевник не сокращает, пока не минует шатры своей стоянки (хилла). Кто отправился в путь во время молитвы, даже в её вынужденное время (ад-дарури), сокращает её: если он миновал сады, когда до заката оставалось время на три ракаата и больше, он сокращает и полуденную, и послеполуденную молитвы, а если на два ракаата или один — только послеполуденную.",
+            "es": "El habitante de la ciudad no acorta hasta dejar atrás las construcciones de su localidad y los huertos contiguos habitados, aunque sea parte del año, sin tener en cuenta las tierras de cultivo, y la distancia del acortamiento se cuenta después de rebasarlos; el beduino no acorta hasta dejar atrás las tiendas de su campamento (ḥillah). Quien sale de viaje dentro del tiempo de una oración, aunque sea su tiempo de necesidad (al-waqt al-ḍarūrī), la acorta: si rebasa los huertos quedando antes del ocaso tiempo para tres rakʿahs o más, acorta el ẓuhr y el ʿaṣr, y si queda tiempo para dos rakʿahs o una, acorta solo el ʿaṣr.",
+            "uk": "Мешканець міста не скорочує молитву, доки не мине будівлі свого міста і прилеглі до нього сади, заселені хоча б частину року, а рілля до уваги не береться, і відстань для скорочення відраховується після того, як він їх мине; кочівник не скорочує, доки не мине намети своєї стоянки (хілла). Хто вирушив у дорогу під час молитви, навіть у її вимушений час (ад-дарурі), скорочує її: якщо він минув сади, коли до заходу сонця лишався час на три ракаати й більше, він скорочує і полуденну, і післяполуденну молитви, а якщо на два ракаати чи один — лише післяполуденну."
+          },
+          "sources": [
+            {
+              "ar": "الشرح الكبير",
+              "en": "Al-Sharḥ al-Kabīr",
+              "ru": "«Аш-Шарх аль-Кабир»",
+              "es": "Al-Sharḥ al-Kabīr",
+              "uk": "«Аш-Шарх аль-Кабір»"
+            },
+            {
+              "ar": "حاشية الدسوقي",
+              "en": "Ḥāshiyat al-Dasūqī",
+              "ru": "«Хашият ад-Дасуки»",
+              "es": "Ḥāshiyat al-Dasūqī",
+              "uk": "«Хашіят ад-Дасукі»"
+            },
+            {
+              "ar": "الخرشي على خليل",
+              "en": "Al-Kharashī ʿalā Khalīl",
+              "ru": "«Аль-Хараши аля Халиль»",
+              "es": "Al-Kharashī ʿalā Khalīl",
+              "uk": "«Аль-Хараші аля Халіль»"
+            }
+          ]
+        },
+        "shafii": {
+          "text": {
+            "ar": "أول سفره مجاوزة سور بلده المختص بها وإن كان وراءه عمران، فإن لم يكن لها سور فمجاوزة العمران لا الخراب المهجور ولا البساتين والمزارع ولو اتصلت، وساكن الخيام بمجاوزة الحلّة ومرافقها، فلا أثر لنية السفر قبل ذلك؛ ومن سافر في أثناء الوقت ولم يصلّ قصر ولو مضى منه ما يسعها، إن بقي منه ما يسع ركعة.",
+            "en": "His journey begins upon passing the wall belonging to his town, even if there are buildings beyond it; if it has no wall, upon passing the built-up area, not abandoned ruins nor orchards and farmland even if adjoining; a tent-dweller's journey begins upon passing the encampment (ḥillah) and its common amenities. The intention to travel has no effect before that. Whoever sets out partway through a prayer's time without having prayed it shortens it, even if enough time for it had already passed, provided enough time remains for one rakʿah.",
+            "ru": "Его путь начинается с того, как он минует стену, принадлежащую его городу, даже если за ней есть постройки; если стены нет — с того, как минует застройку, но не заброшенные развалины и не сады и пашни, даже примыкающие; путь живущего в шатрах начинается с того, как он минует стоянку (хилла) и относящиеся к ней места общего пользования. Намерение путешествовать до этого не имеет силы. Кто отправился в путь посреди времени молитвы, не совершив её, сокращает её, даже если уже прошло время, достаточное для неё, при условии, что осталось время на один ракаат.",
+            "es": "Su viaje comienza al rebasar la muralla propia de su localidad, aunque haya construcciones más allá; si no tiene muralla, al rebasar la zona edificada, no las ruinas abandonadas ni los huertos y tierras de cultivo aunque sean contiguos; el de quien vive en tiendas comienza al rebasar el campamento (ḥillah) y sus lugares de uso común. La intención de viajar no tiene efecto antes de eso. Quien sale de viaje en medio del tiempo de una oración sin haberla rezado la acorta, aunque ya haya pasado tiempo suficiente para ella, siempre que quede tiempo para una rakʿah.",
+            "uk": "Його шлях починається з того, як він мине мур, що належить його місту, навіть якщо за ним є будівлі; якщо муру немає — з того, як мине забудову, але не покинуті руїни і не сади та ріллю, навіть прилеглі; шлях того, хто живе в наметах, починається з того, як він мине стоянку (хілла) і належні до неї місця спільного користування. Намір подорожувати до цього не має сили. Хто вирушив у дорогу посеред часу молитви, не здійснивши її, скорочує її, навіть якщо вже минув час, достатній для неї, за умови, що лишився час на один ракаат."
+          },
+          "sources": [
+            {
+              "ar": "منهاج الطالبين",
+              "en": "Minhāj al-Ṭālibīn",
+              "ru": "«Минхадж ат-Талибин»",
+              "es": "Minhāj al-Ṭālibīn",
+              "uk": "«Мінхадж ат-Талібін»"
+            },
+            {
+              "ar": "تحفة المحتاج",
+              "en": "Tuḥfat al-Muḥtāj",
+              "ru": "«Тухфат аль-Мухтадж»",
+              "es": "Tuḥfat al-Muḥtāj",
+              "uk": "«Тухфат аль-Мухтадж»"
+            },
+            {
+              "ar": "مغني المحتاج",
+              "en": "Mughnī al-Muḥtāj",
+              "ru": "«Мугни аль-Мухтадж»",
+              "es": "Mughnī al-Muḥtāj",
+              "uk": "«Мугні аль-Мухтадж»"
+            }
+          ]
+        },
+        "hanbali": {
+          "text": {
+            "ar": "لا يقصر حتى يفارق بيوت قريته العامرة داخل السور أو خارجه، أو خيام قومه، بما يُعدّ مفارقة عرفاً، ولا يُعتبر الخراب الذي لا يليه عامر ما لم يُجعل مزارع وبساتين يسكنها أهلها ولو في فصل النزهة؛ ومن دخل عليه وقت الصلاة في الحضر ثم سافر لزمه إتمامها.",
+            "en": "He does not shorten until he leaves the inhabited houses of his town, inside or outside its wall, or the tents of his people, by what custom counts as leaving; ruins not followed by inhabited buildings are not taken into account unless they have been turned into farms and orchards whose owners live there, even if only in the leisure season. Whoever has a prayer time begin while still resident and then travels must pray it in full.",
+            "ru": "Он не сокращает молитву, пока не покинет обитаемые дома своего селения — внутри стены или вне её — или шатры своего племени настолько, что по обычаю это считается выходом; развалины, за которыми нет обитаемых построек, в расчёт не берутся, если только их не превратили в пашни и сады, где живут их владельцы, хотя бы в сезон отдыха. У кого время молитвы наступило в месте проживания и кто затем отправился в путь, обязан совершить её полностью.",
+            "es": "No acorta hasta dejar las casas habitadas de su localidad, dentro o fuera de la muralla, o las tiendas de su gente, en la medida en que la costumbre lo considere salida; no se tienen en cuenta las ruinas tras las cuales no hay construcciones habitadas, salvo que se hayan convertido en tierras de cultivo y huertos donde viven sus dueños, aunque sea solo en la temporada de recreo. Quien estando aún residente ve entrar el tiempo de una oración y luego viaja debe rezarla completa.",
+            "uk": "Він не скорочує молитву, доки не покине заселені будинки свого поселення — всередині муру чи поза ним — або намети свого племені настільки, що за звичаєм це вважається виходом; руїни, за якими немає заселених будівель, до уваги не беруться, якщо тільки їх не перетворили на ріллю та сади, де живуть їхні власники, хоча б у сезон відпочинку. У кого час молитви настав у місці проживання і хто потім вирушив у дорогу, той зобов'язаний здійснити її повністю."
+          },
+          "sources": [
+            {
+              "ar": "زاد المستقنع",
+              "en": "Zād al-Mustaqniʿ",
+              "ru": "«Зад аль-Мустакни»",
+              "es": "Zād al-Mustaqniʿ",
+              "uk": "«Зад аль-Мустакні»"
+            },
+            {
+              "ar": "كشاف القناع",
+              "en": "Kashshāf al-Qināʿ",
+              "ru": "«Кашшаф аль-Кина»",
+              "es": "Kashshāf al-Qināʿ",
+              "uk": "«Кашшаф аль-Кіна»"
+            },
+            {
+              "ar": "شرح منتهى الإرادات",
+              "en": "Sharḥ Muntahā al-Irādāt",
+              "ru": "«Шарх Мунтаха аль-Ирадат»",
+              "es": "Sharḥ Muntahā al-Irādāt",
+              "uk": "«Шарх Мунтаха аль-Ірадат»"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "salah-34",
+      "ref": "F131",
+      "bookId": "salah",
+      "number": 33,
+      "addedAt": "2026-12-12",
+      "chapter": {
+        "ar": "باب صلاة أهل الأعذار",
+        "en": "Chapter of the Prayer of Those with Excuses",
+        "ru": "Раздел о молитве людей с уважительными причинами",
+        "es": "Capítulo de la oración de quienes tienen excusa",
+        "uk": "Розділ про молитву людей з поважними причинами"
+      },
+      "title": {
+        "ar": "مدة الإقامة التي تقطع حكم السفر وبداية حسابها",
+        "en": "The Length of Stay That Ends the Ruling of Travel and When Its Count Begins",
+        "ru": "Срок пребывания, прекращающий статус путника, и начало его отсчёта",
+        "es": "La duración de la estancia que pone fin al régimen del viaje y el inicio de su cómputo",
+        "uk": "Тривалість перебування, що припиняє статус подорожнього, і початок її відліку"
+      },
+      "summary": {
+        "ar": "كم يوماً إذا نوى المسافر إقامتها أتمّ الصلاة، ومن متى تُحسب؟",
+        "en": "How many days must a traveler intend to stay for him to pray in full, and from when are they counted?",
+        "ru": "На сколько дней пребывания должен вознамериться путник, чтобы молиться полностью, и с какого момента их отсчитывают?",
+        "es": "¿Cuántos días debe proponerse permanecer el viajero para rezar completo, y desde cuándo se cuentan?",
+        "uk": "На скільки днів перебування має вирішити залишитися подорожній, щоб молитися повністю, і з якого моменту їх відлічують?"
+      },
+      "rulings": {
+        "hanafi": {
+          "text": {
+            "ar": "إذا نوى المسافر بعد أن ترك السير إقامة خمسة عشر يوماً فأكثر في موضع واحد صالح للإقامة صار مقيماً يتمّ، ويقصر إن نوى أقلّ منها، ومن دخل بلداً يترقّب السفر غداً أو بعده قصر ولو بقي سنين، إلا أن يعلم أنه لا يخرج قبل نصف شهر.",
+            "en": "If the traveler, having stopped journeying, intends to stay fifteen days or more in a single place fit for residence, he becomes resident and prays in full, and he shortens if he intends less; whoever enters a town expecting to leave tomorrow or the day after shortens even if he remains for years, unless he knows he will not leave before half a month.",
+            "ru": "Если путник, прекратив движение, вознамерится пробыть пятнадцать дней или больше в одном месте, пригодном для проживания, он становится мукимом (оседлым) и молится полностью, а если вознамерится меньше — сокращает; тот же, кто вошёл в город, ожидая отъезда завтра или послезавтра, сокращает, даже если пробудет там годы, если только не знает, что не уедет раньше чем через полмесяца.",
+            "es": "Si el viajero, tras detener la marcha, se propone permanecer quince días o más en un único lugar apto para residir, pasa a ser residente y reza completo, y acorta si se propone menos; quien entra en una ciudad esperando partir mañana o pasado mañana acorta aunque permanezca años, salvo que sepa que no saldrá antes de medio mes.",
+            "uk": "Якщо подорожній, припинивши рух, має намір пробути п'ятнадцять днів або більше в одному місці, придатному для проживання, він стає мукімом (осілим) і молиться повністю, а якщо має намір пробути менше — скорочує; той же, хто увійшов до міста, очікуючи вирушити завтра чи післязавтра, скорочує, навіть якщо пробуде там роки, хіба що знає, що не вирушить раніше ніж за пів місяця."
+          },
+          "sources": [
+            {
+              "ar": "الهداية",
+              "en": "Al-Hidāyah",
+              "ru": "«Аль-Хидая»",
+              "es": "Al-Hidāyah",
+              "uk": "«Аль-Хідая»"
+            },
+            {
+              "ar": "الدر المختار",
+              "en": "Al-Durr al-Mukhtār",
+              "ru": "«Ад-Дурр аль-Мухтар»",
+              "es": "Al-Durr al-Mukhtār",
+              "uk": "«Ад-Дурр аль-Мухтар»"
+            },
+            {
+              "ar": "رد المحتار",
+              "en": "Radd al-Muḥtār",
+              "ru": "«Радд аль-Мухтар»",
+              "es": "Radd al-Muḥtār",
+              "uk": "«Радд аль-Мухтар»"
+            }
+          ]
+        },
+        "maliki": {
+          "text": {
+            "ar": "إذا نوى إقامة أربعة أيام صحاح تجب عليه فيها عشرون صلاة، أو علم ذلك بالعادة، أتمّ ولو حدثت نيته في أثناء سفره، إلا العسكر بدار الحرب، ولا يُعتدّ بيوم الدخول إلا أن يدخل قبل الفجر ولا بيوم الخروج، ومن أقام لحاجة يظنّ قضاءها قبل الأربعة أو شكّ في بقائه أربعة قصر وإن تأخّر سفره.",
+            "en": "If he intends to stay four full days in which twenty prayers fall due upon him, or knows by custom that he will, he prays in full, even if the intention arises partway through his journey, except for an army in enemy territory; the day of entry does not count unless he enters before dawn, nor does the day of departure; and whoever stays for a need he expects to finish before the four days, or doubts that he will stay four, shortens even if his departure is delayed.",
+            "ru": "Если он вознамерится пробыть четыре полных дня, за которые на него приходятся двадцать обязательных молитв, или знает это по обычаю, он молится полностью, даже если намерение возникло посреди пути, — кроме войска на вражеской территории; день прибытия не засчитывается, если только он не прибыл до рассвета, как и день отъезда; а тот, кто остался ради надобности, которую рассчитывает завершить до истечения четырёх дней, или сомневается, что пробудет четыре, сокращает, даже если его отъезд задержится.",
+            "es": "Si se propone permanecer cuatro días completos en los que le correspondan veinte oraciones, o sabe por la costumbre que así será, reza completo, aunque la intención surja a mitad del viaje, salvo el ejército en territorio enemigo; el día de llegada no cuenta salvo que llegue antes del alba, ni tampoco el día de salida; y quien se queda por una necesidad que espera concluir antes de los cuatro días, o duda de que vaya a quedarse cuatro, acorta aunque su partida se retrase.",
+            "uk": "Якщо він має намір пробути чотири повні дні, за які на нього припадає двадцять обов'язкових молитов, або знає це за звичаєм, він молиться повністю, навіть якщо намір виник посеред шляху, — крім війська на ворожій території; день прибуття не зараховується, хіба що він прибув до світанку, як і день від'їзду; а той, хто залишився через потребу, яку розраховує завершити до спливу чотирьох днів, або сумнівається, що пробуде чотири, скорочує, навіть якщо його від'їзд затримається."
+          },
+          "sources": [
+            {
+              "ar": "الشرح الكبير",
+              "en": "Al-Sharḥ al-Kabīr",
+              "ru": "«Аш-Шарх аль-Кабир»",
+              "es": "Al-Sharḥ al-Kabīr",
+              "uk": "«Аш-Шарх аль-Кабір»"
+            },
+            {
+              "ar": "حاشية الدسوقي",
+              "en": "Ḥāshiyat al-Dasūqī",
+              "ru": "«Хашият ад-Дасуки»",
+              "es": "Ḥāshiyat al-Dasūqī",
+              "uk": "«Хашіят ад-Дасукі»"
+            },
+            {
+              "ar": "مواهب الجليل",
+              "en": "Mawāhib al-Jalīl",
+              "ru": "«Мавахиб аль-Джалиль»",
+              "es": "Mawāhib al-Jalīl",
+              "uk": "«Мавагіб аль-Джаліль»"
+            }
+          ]
+        },
+        "shafii": {
+          "text": {
+            "ar": "إذا نوى إقامة أربعة أيام كاملة بلياليها بموضع انقطع سفره بوصوله إليه، ولا يُحسب منها يوما الدخول والخروج، وإن نواها بعد وصوله انقطع سفره بالنية مع مكثه، ومن أقام أربعة أيام بلا نية انقطع سفره بتمامها، ومن أقام ينتظر حاجةً يتوقّعها كل وقت قصر ثمانية عشر يوماً كاملة غير يومي الدخول والخروج، فإن علم أنها تبقى أربعة أيام فأكثر لم يقصر.",
+            "en": "If he intends to stay four complete days with their nights in a place, his travel ends upon reaching it, and the days of entry and departure are not counted among them; if he forms the intention after arriving, his travel ends with the intention while he stays, and whoever stays four days without such an intention has his travel end once they are complete; whoever stays awaiting a need he expects to be met at any moment shortens for eighteen complete days besides the days of entry and departure, and if he knows it will last four days or more, he does not shorten.",
+            "ru": "Если он вознамерится пробыть в каком-либо месте четыре полных дня с их ночами, его путешествие прекращается по прибытии туда, причём дни прибытия и отъезда в них не засчитываются; если же он вознамерился после прибытия, путешествие прекращается с намерением, пока он там пребывает, а у того, кто пробыл четыре дня без намерения, оно прекращается по их истечении; тот же, кто остался в ожидании надобности, исполнения которой ждёт в любой момент, сокращает восемнадцать полных дней помимо дней прибытия и отъезда, а если знает, что она продлится четыре дня или больше, не сокращает.",
+            "es": "Si se propone permanecer en un lugar cuatro días completos con sus noches, su viaje termina al llegar allí, y no se cuentan entre ellos los días de llegada y de salida; si se lo propone después de llegar, su viaje termina con la intención mientras permanece, y a quien se queda cuatro días sin esa intención se le termina al completarlos; quien se queda esperando una necesidad que prevé resolver en cualquier momento acorta durante dieciocho días completos, sin contar los días de llegada y de salida, y si sabe que durará cuatro días o más, no acorta.",
+            "uk": "Якщо він має намір пробути в якомусь місці чотири повні дні з їхніми ночами, його подорож припиняється після прибуття туди, причому дні прибуття і від'їзду до них не зараховуються; якщо ж він вирішив так після прибуття, подорож припиняється з наміром, поки він там перебуває, а в того, хто пробув чотири дні без наміру, вона припиняється з їх завершенням; той же, хто залишився в очікуванні потреби, виконання якої чекає будь-якої миті, скорочує вісімнадцять повних днів, не рахуючи днів прибуття і від'їзду, а якщо знає, що вона триватиме чотири дні або більше, не скорочує."
+          },
+          "sources": [
+            {
+              "ar": "منهاج الطالبين",
+              "en": "Minhāj al-Ṭālibīn",
+              "ru": "«Минхадж ат-Талибин»",
+              "es": "Minhāj al-Ṭālibīn",
+              "uk": "«Мінхадж ат-Талібін»"
+            },
+            {
+              "ar": "تحفة المحتاج",
+              "en": "Tuḥfat al-Muḥtāj",
+              "ru": "«Тухфат аль-Мухтадж»",
+              "es": "Tuḥfat al-Muḥtāj",
+              "uk": "«Тухфат аль-Мухтадж»"
+            },
+            {
+              "ar": "مغني المحتاج",
+              "en": "Mughnī al-Muḥtāj",
+              "ru": "«Мугни аль-Мухтадж»",
+              "es": "Mughnī al-Muḥtāj",
+              "uk": "«Мугні аль-Мухтадж»"
+            }
+          ]
+        },
+        "hanbali": {
+          "text": {
+            "ar": "إذا نوى إقامة أكثر من أربعة أيام، وهي أكثر من عشرين صلاة، أتمّ، ويُحسب منها يوما الدخول والخروج بقدر ما بقي من الأول وما مضى من الآخر، ومن أقام لحاجة بلا نية إقامة لا يدري متى تنقضي قصر أبداً، فإن ظنّ أنها لا تنقضي إلا بعد الأربعة أتمّ.",
+            "en": "If he intends to stay more than four days, that is, more than twenty prayers, he prays in full, and the days of entry and departure count toward it by what remains of the first and what has passed of the last; whoever stays for a need without intending residence, not knowing when it will end, shortens indefinitely, but if he thinks it will only end after the four days, he prays in full.",
+            "ru": "Если он вознамерится пробыть более четырёх дней, то есть более двадцати обязательных молитв, он молится полностью, причём дни прибытия и отъезда засчитываются — оставшейся частью первого и прошедшей частью последнего; тот же, кто остался ради надобности без намерения пребывания, не зная, когда она завершится, сокращает бессрочно, но если полагает, что она завершится лишь после четырёх дней, молится полностью.",
+            "es": "Si se propone permanecer más de cuatro días, es decir, más de veinte oraciones, reza completo, y los días de llegada y de salida se cuentan por lo que queda del primero y lo transcurrido del último; quien se queda por una necesidad sin intención de residir, sin saber cuándo concluirá, acorta indefinidamente, pero si cree que no concluirá sino después de los cuatro días, reza completo.",
+            "uk": "Якщо він має намір пробути понад чотири дні, тобто понад двадцять обов'язкових молитов, він молиться повністю, причому дні прибуття і від'їзду зараховуються — рештою першого і минулою частиною останнього; той же, хто залишився через потребу без наміру перебування, не знаючи, коли вона завершиться, скорочує безстроково, але якщо вважає, що вона завершиться лише після чотирьох днів, молиться повністю."
+          },
+          "sources": [
+            {
+              "ar": "زاد المستقنع",
+              "en": "Zād al-Mustaqniʿ",
+              "ru": "«Зад аль-Мустакни»",
+              "es": "Zād al-Mustaqniʿ",
+              "uk": "«Зад аль-Мустакні»"
+            },
+            {
+              "ar": "شرح منتهى الإرادات",
+              "en": "Sharḥ Muntahā al-Irādāt",
+              "ru": "«Шарх Мунтаха аль-Ирадат»",
+              "es": "Sharḥ Muntahā al-Irādāt",
+              "uk": "«Шарх Мунтаха аль-Ірадат»"
+            },
+            {
+              "ar": "كشاف القناع",
+              "en": "Kashshāf al-Qināʿ",
+              "ru": "«Кашшаф аль-Кина»",
+              "es": "Kashshāf al-Qināʿ",
+              "uk": "«Кашшаф аль-Кіна»"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "salah-35",
+      "ref": "F132",
+      "bookId": "salah",
+      "number": 34,
+      "addedAt": "2026-12-12",
+      "chapter": {
+        "ar": "باب صلاة أهل الأعذار",
+        "en": "Chapter of the Prayer of Those with Excuses",
+        "ru": "Раздел о молитве людей с уважительными причинами",
+        "es": "Capítulo de la oración de quienes tienen excusa",
+        "uk": "Розділ про молитву людей з поважними причинами"
+      },
+      "title": {
+        "ar": "إتمام المسافر صلاته خلف الإمام المقيم",
+        "en": "The Traveler Completing His Prayer Behind a Resident Imam",
+        "ru": "Полное совершение молитвы путником за оседлым имамом",
+        "es": "El viajero que completa su oración detrás de un imam residente",
+        "uk": "Повне виконання молитви подорожнім за осілим імамом"
+      },
+      "summary": {
+        "ar": "هل يُتمّ المسافر خلف المقيم، وبأيّ قدرٍ يلزمه، وما حكم الشاكّ في حال إمامه؟",
+        "en": "Must a traveler complete his prayer behind a resident imam, how much of it must he catch for this, and what if he doubts the imam's state?",
+        "ru": "Должен ли путник совершать молитву полностью за оседлым имамом, с какой её части, и как быть сомневающемуся в положении имама?",
+        "es": "¿Debe el viajero completar su oración detrás de un imam residente, cuánto de ella debe alcanzar con él para que se le imponga, y qué ocurre si duda de la condición del imam?",
+        "uk": "Чи має подорожній виконувати молитву повністю за осілим імамом, з якої її частини, і як бути тому, хто сумнівається в стані імама?"
+      },
+      "rulings": {
+        "hanafi": {
+          "text": {
+            "ar": "إذا اقتدى المسافر بمقيم في الوقت لزمه إتمام الرباعية ولو أدركه في التشهد الأخير، ولا يصحّ اقتداؤه به فيها بعد خروج الوقت؛ ويُتمّ المقيم خلف المسافر بعد سلامه بلا قراءة، ومن جهل حال إمامه فصلّى الإمام ركعتين في بلدٍ أو قرية فسدت صلاته ما لم يعلم أنه مسافر.",
+            "en": "If a traveler follows a resident imam within the prayer's time, he must complete the four-unit prayer even if he joins him in the final tashahhud, and following him in it after the time has expired is not valid; a resident behind a traveler completes his prayer after the imam's salām without recitation; and whoever does not know his imam's state, if the imam prays two units in a town or village, his prayer is invalid unless he learns that the imam is a traveler.",
+            "ru": "Если путник последовал за оседлым имамом в пределах времени молитвы, он обязан совершить четырёхракаатную молитву полностью, даже если застал имама в последнем ташаххуде, а следование за ним в ней после истечения времени недействительно; оседлый за имамом-путником завершает молитву после его салама без чтения; а у того, кто не знает положения своего имама, если тот совершил два ракаата в городе или селении, молитва недействительна, пока он не узнает, что имам — путник.",
+            "es": "Si el viajero sigue a un imam residente dentro del tiempo de la oración, debe completar la oración de cuatro rakʿahs aunque lo alcance en el último tashahhud, y seguirlo en ella tras haber salido el tiempo no es válido; el residente detrás de un viajero completa su oración tras el salām del imam sin recitar; y quien desconoce la condición de su imam, si este reza dos rakʿahs en una ciudad o aldea, su oración es inválida mientras no sepa que el imam es viajero.",
+            "uk": "Якщо подорожній пішов за осілим імамом у межах часу молитви, він зобов'язаний виконати чотириракаатну молитву повністю, навіть якщо застав його в останньому ташаххуді, а слідування за ним у ній після виходу часу недійсне; осілий за імамом-подорожнім завершує молитву після його саламу без читання; а в того, хто не знає стану свого імама, якщо той помолився два ракаати в місті чи селі, молитва недійсна, доки він не дізнається, що імам — подорожній."
+          },
+          "sources": [
+            {
+              "ar": "الهداية",
+              "en": "Al-Hidāyah",
+              "ru": "«Аль-Хидая»",
+              "es": "Al-Hidāyah",
+              "uk": "«Аль-Хідая»"
+            },
+            {
+              "ar": "مراقي الفلاح",
+              "en": "Marāqī al-Falāḥ",
+              "ru": "«Мараки аль-Фалях»",
+              "es": "Marāqī al-Falāḥ",
+              "uk": "«Маракі аль-Фалях»"
+            },
+            {
+              "ar": "رد المحتار",
+              "en": "Radd al-Muḥtār",
+              "ru": "«Радд аль-Мухтар»",
+              "es": "Radd al-Muḥtār",
+              "uk": "«Радд аль-Мухтар»"
+            }
+          ]
+        },
+        "maliki": {
+          "text": {
+            "ar": "يُكره اقتداء المسافر بالمقيم كراهةً متأكّدة، ويُكره عكسُه، فإن أدرك المسافر معه ركعةً أتمّ ولو نوى القصر وأعاد في الوقت، وإلا قصر ما لم ينوِ الإتمام فيُتمّ ويعيد في الوقت؛ ويُتمّ المقيم خلف المسافر بعد سلامه، وإن ظنّ المسافر حال إمامه فبان خلافه أو لم يتبيّن أعاد أبداً.",
+            "en": "It is strongly disliked for a traveler to follow a resident imam, and the reverse is also disliked; if the traveler catches one rakʿah with him, he completes the prayer even if he intended shortening, and repeats it within the time; otherwise he shortens, unless he intended completing, in which case he completes and repeats within the time; a resident behind a traveler completes after the imam's salām; and if the traveler assumed his imam's state and it proved otherwise or never became clear, he must repeat the prayer without time limit.",
+            "ru": "Путнику крайне нежелательно следовать за оседлым имамом, нежелательно и обратное; если путник застал с ним один ракаат, он совершает молитву полностью, даже если намеревался сократить, и повторяет её в пределах времени; иначе он сокращает, если только не намеревался совершить полностью — тогда он совершает полностью и повторяет в пределах времени; оседлый за путником завершает молитву после его салама; а если путник предполагал положение имама, но оказалось иначе или так и не прояснилось, он обязан повторить молитву без ограничения временем.",
+            "es": "Es especialmente desaconsejable que el viajero siga a un imam residente, y también es desaconsejable lo inverso; si el viajero alcanza con él una rakʿah, completa la oración aunque hubiera tenido intención de acortar, y la repite dentro del tiempo; si no, acorta, salvo que hubiera tenido intención de completar, en cuyo caso completa y repite dentro del tiempo; el residente detrás de un viajero completa tras el salām del imam; y si el viajero supuso la condición de su imam y resultó lo contrario o nunca se aclaró, debe repetir la oración sin límite de tiempo.",
+            "uk": "Подорожньому особливо небажано йти за осілим імамом, небажане й зворотне; якщо подорожній застав із ним один ракаат, він виконує молитву повністю, навіть якщо мав намір скоротити, і повторює її в межах часу; інакше він скорочує, якщо тільки не мав наміру виконати повністю — тоді виконує повністю й повторює в межах часу; осілий за подорожнім завершує молитву після його саламу; а якщо подорожній припускав стан імама, але виявилося інакше або так і не з'ясувалося, він мусить повторити молитву без обмеження часом."
+          },
+          "sources": [
+            {
+              "ar": "الشرح الكبير",
+              "en": "Al-Sharḥ al-Kabīr",
+              "ru": "«Аш-Шарх аль-Кабир»",
+              "es": "Al-Sharḥ al-Kabīr",
+              "uk": "«Аш-Шарх аль-Кабір»"
+            },
+            {
+              "ar": "حاشية الدسوقي",
+              "en": "Ḥāshiyat al-Dasūqī",
+              "ru": "«Хашият ад-Дасуки»",
+              "es": "Ḥāshiyat al-Dasūqī",
+              "uk": "«Хашіят ад-Дасукі»"
+            },
+            {
+              "ar": "الخرشي على خليل",
+              "en": "Al-Kharashī ʿalā Khalīl",
+              "ru": "«Аль-Хараши аля Халиль»",
+              "es": "Al-Kharashī ʿalā Khalīl",
+              "uk": "«Аль-Хараші аля Халіль»"
+            }
+          ]
+        },
+        "shafii": {
+          "text": {
+            "ar": "إذا اقتدى المسافر بمتمّ في جزء من صلاته ولو لحظةً في آخرها لزمه الإتمام، وكذا إن اقتدى بمن جهل أمسافر هو أم مقيم وإن بان قاصراً، أمّا إن علمه مسافراً وشكّ في نيّته فله القصر إن قصر إمامه؛ ويُتمّ المقيم خلف المسافر بعد سلامه.",
+            "en": "If a traveler follows an imam who is completing the prayer for any part of it, even a moment at its end, he must complete; likewise if he follows one he does not know to be a traveler or a resident, even if the imam turns out to have shortened; but if he knows him to be a traveler and is unsure of his intention, he may shorten if his imam shortens; a resident behind a traveler completes after the imam's salām.",
+            "ru": "Если путник последовал за имамом, совершающим молитву полностью, в любой её части, хотя бы на мгновение в конце, он обязан совершить её полностью; так же, если он последовал за тем, о ком не знает, путник он или оседлый, даже если тот окажется сократившим; если же он знает, что имам — путник, но сомневается в его намерении, то может сократить, если сократит имам; оседлый за путником завершает молитву после его салама.",
+            "es": "Si el viajero sigue a un imam que completa la oración en cualquier parte de ella, aunque sea un instante al final, debe completarla; igualmente si sigue a alguien sin saber si es viajero o residente, aunque resulte que acortó; pero si sabe que es viajero y duda de su intención, puede acortar si su imam acorta; el residente detrás de un viajero completa tras el salām del imam.",
+            "uk": "Якщо подорожній пішов за імамом, який виконує молитву повністю, у будь-якій її частині, хоча б на мить наприкінці, він зобов'язаний виконати її повністю; так само, якщо він пішов за тим, про кого не знає, подорожній той чи осілий, навіть якщо той виявиться таким, що скоротив; якщо ж він знає, що імам — подорожній, але сумнівається в його намірі, то може скоротити, якщо скоротить імам; осілий за подорожнім завершує молитву після його саламу."
+          },
+          "sources": [
+            {
+              "ar": "منهاج الطالبين",
+              "en": "Minhāj al-Ṭālibīn",
+              "ru": "«Минхадж ат-Талибин»",
+              "es": "Minhāj al-Ṭālibīn",
+              "uk": "«Мінхадж ат-Талібін»"
+            },
+            {
+              "ar": "مغني المحتاج",
+              "en": "Mughnī al-Muḥtāj",
+              "ru": "«Мугни аль-Мухтадж»",
+              "es": "Mughnī al-Muḥtāj",
+              "uk": "«Мугні аль-Мухтадж»"
+            },
+            {
+              "ar": "المجموع",
+              "en": "Al-Majmūʿ",
+              "ru": "«Аль-Маджму»",
+              "es": "Al-Majmūʿ",
+              "uk": "«Аль-Маджму»"
+            }
+          ]
+        },
+        "hanbali": {
+          "text": {
+            "ar": "إذا ائتمّ المسافر بمقيم في الصلاة كلّها أو بعضها لزمه الإتمام، وكذا إن ائتمّ بمن يشكّ في سفره ولو بان مسافراً، ويكفيه العلم بسفره بعلامة كهيئة اللباس، وظنُّ نيّته القصر؛ ويُتمّ المقيم خلف المسافر إذا سلّم.",
+            "en": "If a traveler follows a resident imam for the whole prayer or part of it, he must complete; likewise if he follows one whose travel he doubts, even if he turns out to be a traveler; it suffices to know of his travel by a sign such as the style of dress, and presuming that he intends to shorten is enough; a resident behind a traveler completes when the imam gives salām.",
+            "ru": "Если путник последовал за оседлым имамом во всей молитве или в её части, он обязан совершить её полностью; так же, если он последовал за тем, о ком сомневается, путник ли он, даже если тот окажется путником; чтобы знать, что имам — путник, достаточно признака, например вида одежды, а о его намерении сократить достаточно предположения; оседлый за путником завершает молитву, когда имам произнесёт салам.",
+            "es": "Si el viajero sigue a un imam residente en toda la oración o en parte de ella, debe completarla; igualmente si sigue a alguien de cuyo viaje duda, aunque resulte ser viajero; basta con saber que viaja por un indicio como la vestimenta, y basta con presumir que tiene intención de acortar; el residente detrás de un viajero completa cuando el imam pronuncia el salām.",
+            "uk": "Якщо подорожній пішов за осілим імамом у всій молитві або в її частині, він зобов'язаний виконати її повністю; так само, якщо він пішов за тим, щодо кого сумнівається, чи той подорожній, навіть якщо той виявиться подорожнім; щоб знати, що імам — подорожній, достатньо ознаки, як-от вигляду одягу, а щодо його наміру скоротити достатньо припущення; осілий за подорожнім завершує молитву, коли імам промовить салам."
+          },
+          "sources": [
+            {
+              "ar": "زاد المستقنع",
+              "en": "Zād al-Mustaqniʿ",
+              "ru": "«Зад аль-Мустакни»",
+              "es": "Zād al-Mustaqniʿ",
+              "uk": "«Зад аль-Мустакні»"
+            },
+            {
+              "ar": "كشاف القناع",
+              "en": "Kashshāf al-Qināʿ",
+              "ru": "«Кашшаф аль-Кина»",
+              "es": "Kashshāf al-Qināʿ",
+              "uk": "«Кашшаф аль-Кіна»"
+            },
+            {
+              "ar": "شرح منتهى الإرادات",
+              "en": "Sharḥ Muntahā al-Irādāt",
+              "ru": "«Шарх Мунтаха аль-Ирадат»",
+              "es": "Sharḥ Muntahā al-Irādāt",
+              "uk": "«Шарх Мунтаха аль-Ірадат»"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "salah-36",
+      "ref": "F133",
+      "bookId": "salah",
+      "number": 35,
+      "addedAt": "2026-12-12",
+      "chapter": {
+        "ar": "باب صلاة أهل الأعذار",
+        "en": "Chapter of the Prayer of Those with Excuses",
+        "ru": "Раздел о молитве людей с уважительными причинами",
+        "es": "Capítulo de la oración de quienes tienen excusa",
+        "uk": "Розділ про молитву людей з поважними причинами"
+      },
+      "title": {
+        "ar": "حكم الجمع بين الصلاتين في السفر",
+        "en": "Ruling on Combining Two Prayers While Travelling",
+        "ru": "Постановление об объединении двух молитв в пути",
+        "es": "La norma sobre combinar dos oraciones durante el viaje",
+        "uk": "Постанова про об'єднання двох молитов у подорожі"
+      },
+      "summary": {
+        "ar": "هل يجوز للمسافر الجمع بين الظهر والعصر وبين المغرب والعشاء، وما شروطه؟",
+        "en": "May the traveler combine ẓuhr with ʿaṣr and maghrib with ʿishāʾ, and on what conditions?",
+        "ru": "Дозволено ли путнику объединять полуденную молитву с послеполуденной и вечернюю с ночной, и каковы условия этого?",
+        "es": "¿Puede el viajero combinar el ẓuhr con el ʿaṣr y el maghrib con el ʿishāʾ, y con qué condiciones?",
+        "uk": "Чи дозволено подорожньому об'єднувати полуденну молитву з післяполуденною та вечірню з нічною, і які умови цього?"
+      },
+      "rulings": {
+        "hanafi": {
+          "grade": "haram",
+          "text": {
+            "ar": "لا يجوز الجمع بين فرضين في وقت أحدهما بعذر السفر، فإن قدّم الثانية لم تصحّ، وإن أخّر الأولى أثم وصحّت قضاءً، وما رُوي من الجمع في السفر محمول على الجمع الصوري: الأولى في آخر وقتها والثانية في أول وقتها، ويُستثنى الحاجّ المحرم بالحج: يجمع الظهر والعصر تقديماً بعرفة بشروطه، والمغرب والعشاء تأخيراً بمزدلفة.",
+            "en": "Combining two obligatory prayers in the time of one of them on account of travel is not permitted: if he brings the second forward it is not valid, and if he delays the first he is sinful, though it is valid as a make-up prayer; what is reported of combining in travel is understood as apparent combining (al-jamʿ al-ṣūrī), the first at the end of its time and the second at the start of its own; the exception is the pilgrim in iḥrām for Ḥajj, who combines ẓuhr and ʿaṣr in advance at ʿArafah under its conditions, and maghrib and ʿishāʾ by delay at Muzdalifah.",
+            "ru": "Объединять две обязательные молитвы во время одной из них по причине путешествия не дозволено: если он перенесёт вторую вперёд, она недействительна, а если отсрочит первую, то согрешит, хотя она действительна как восполнение; переданное об объединении в пути понимается как внешнее объединение: первая — в конце своего времени, вторая — в начале своего; исключение — паломник в ихраме для хаджа: он объединяет полуденную и послеполуденную молитвы с переносом вперёд в Арафате при соблюдении условий этого, а вечернюю и ночную — с отсрочкой в Муздалифе.",
+            "es": "No está permitido combinar dos oraciones obligatorias en el tiempo de una de ellas por causa del viaje: si adelanta la segunda, no es válida, y si retrasa la primera, peca, aunque es válida como recuperación; lo transmitido sobre combinar en el viaje se entiende como combinación aparente (al-jamʿ al-ṣūrī): la primera al final de su tiempo y la segunda al inicio del suyo; se exceptúa el peregrino en iḥrām para el ḥajj, que combina el ẓuhr y el ʿaṣr adelantándolos en ʿArafah según sus condiciones, y el maghrib y el ʿishāʾ retrasándolos en Muzdalifah.",
+            "uk": "Об'єднувати дві обов'язкові молитви в час однієї з них через подорож не дозволено: якщо він перенесе другу наперед, вона недійсна, а якщо відкладе першу, то згрішить, хоча вона дійсна як надолуження; передане про об'єднання в дорозі розуміється як зовнішнє об'єднання: перша — наприкінці свого часу, друга — на початку свого; виняток — паломник в іхрамі для хаджу: він об'єднує полуденну й післяполуденну молитви з перенесенням наперед в Арафаті за дотримання умов цього, а вечірню й нічну — з відкладенням у Муздаліфі."
+          },
+          "sources": [
+            {
+              "ar": "الدر المختار",
+              "en": "Al-Durr al-Mukhtār",
+              "ru": "«Ад-Дурр аль-Мухтар»",
+              "es": "Al-Durr al-Mukhtār",
+              "uk": "«Ад-Дурр аль-Мухтар»"
+            },
+            {
+              "ar": "رد المحتار",
+              "en": "Radd al-Muḥtār",
+              "ru": "«Радд аль-Мухтар»",
+              "es": "Radd al-Muḥtār",
+              "uk": "«Радд аль-Мухтар»"
+            },
+            {
+              "ar": "مراقي الفلاح",
+              "en": "Marāqī al-Falāḥ",
+              "ru": "«Мараки аль-Фалях»",
+              "es": "Marāqī al-Falāḥ",
+              "uk": "«Маракі аль-Фалях»"
+            }
+          ]
+        },
+        "maliki": {
+          "grade": "mubah",
+          "text": {
+            "ar": "يُرخَّص للمسافر في البرّ غير العاصي بسفره ولا اللاهي به، ولو قصر سفره ولم يجدّ به السير، أن يجمع بين الظهرين وكذا العشاءين، والأولى تركه بلا كراهة: فإن زالت عليه الشمس نازلاً وهو ينوي النزول بعد الغروب جمع تقديماً، وإن زالت عليه سائراً وهو ينوي النزول في الاصفرار أو قبله جمع تأخيراً؛ وإن زالت عليه نازلاً وهو ينوي النزول قبل الاصفرار صلّى الظهر وأخّر العصر، أو بعده خُيّر فيها، وإن زالت عليه سائراً وهو ينوي النزول بعد الغروب صلّاهما في وقتيهما جمعاً صورياً؛ ويصلّيهما متواليتين.",
+            "en": "A traveler on land whose journey is neither sinful nor frivolous is granted the concession of combining the two midday prayers, and likewise the two evening prayers, even if his journey is short and he is not hastening; leaving it is better, without it being disliked: if the sun passes its zenith while he is halted and he intends to halt next after sunset, he combines in advance, and if it passes while he is on the move and he intends to halt at the yellowing of the sun or before it, he combines by delay; if it passes while he is halted and he intends to halt next before the yellowing, he prays ẓuhr and delays ʿaṣr, and if after it, he has a choice regarding ʿaṣr; and if it passes while he is on the move and he intends to halt after sunset, he prays each in its own time, which is apparent combining (al-jamʿ al-ṣūrī); and he prays the two in succession.",
+            "ru": "Путнику по суше, чьё путешествие не греховно и не ради забавы, дано облегчение объединять две дневные молитвы, а также две вечерние, даже если путь его короток и он не спешит; оставить это лучше, хотя объединение и не является нежелательным: если солнце минует зенит, когда он на стоянке, и он намерен сделать следующую остановку после заката, он объединяет с переносом вперёд, а если минует, когда он в пути, и он намерен остановиться при пожелтении солнца или раньше, — объединяет с отсрочкой; если зенит застал его на стоянке и он намерен остановиться до пожелтения, он совершает полуденную, а послеполуденную откладывает, а если после пожелтения — в послеполуденной у него выбор; если же зенит застал его в пути и он намерен остановиться после заката, он совершает каждую в её время, объединяя их лишь внешне; и совершает обе молитвы одну за другой.",
+            "es": "Al viajero por tierra cuyo viaje no es pecaminoso ni frívolo se le concede la dispensa de combinar las dos oraciones del mediodía, y también las dos de la noche, aunque su viaje sea corto y no tenga prisa; dejarlo es mejor, aunque combinar no es desaconsejable: si el sol pasa el cenit estando él detenido y piensa detenerse de nuevo tras la puesta, combina adelantando, y si pasa estando en marcha y piensa detenerse al amarillear el sol o antes, combina retrasando; si pasa estando detenido y piensa detenerse antes del amarilleo, reza el ẓuhr y retrasa el ʿaṣr, y si después, elige respecto al ʿaṣr; y si pasa estando en marcha y piensa detenerse tras la puesta, reza cada una en su tiempo, combinándolas solo en apariencia; y reza ambas seguidas.",
+            "uk": "Подорожньому суходолом, чия подорож не гріховна й не заради розваги, дано полегшення об'єднувати дві денні молитви, а також дві вечірні, навіть якщо його шлях короткий і він не поспішає; залишити це краще, але без небажаності: якщо сонце мине зеніт, коли він на стоянці, і він має намір наступного разу зупинитися після заходу, він об'єднує з перенесенням наперед, а якщо мине, коли він у дорозі, і він має намір зупинитися під час пожовтіння сонця або раніше, — об'єднує з відкладенням; якщо зеніт застав його на стоянці й він має намір зупинитися до пожовтіння, він виконує полуденну, а післяполуденну відкладає, а якщо після пожовтіння — щодо післяполуденної в нього вибір; якщо ж зеніт застав його в дорозі й він має намір зупинитися після заходу, він виконує кожну в її час, об'єднуючи їх лише зовнішньо; і виконує обидві молитви одну за одною."
+          },
+          "sources": [
+            {
+              "ar": "الشرح الكبير",
+              "en": "Al-Sharḥ al-Kabīr",
+              "ru": "«Аш-Шарх аль-Кабир»",
+              "es": "Al-Sharḥ al-Kabīr",
+              "uk": "«Аш-Шарх аль-Кабір»"
+            },
+            {
+              "ar": "الخرشي على خليل",
+              "en": "Al-Kharashī ʿalā Khalīl",
+              "ru": "«Аль-Хараши аля Халиль»",
+              "es": "Al-Kharashī ʿalā Khalīl",
+              "uk": "«Аль-Хараші аля Халіль»"
+            },
+            {
+              "ar": "مواهب الجليل",
+              "en": "Mawāhib al-Jalīl",
+              "ru": "«Мавахиб аль-Джалиль»",
+              "es": "Mawāhib al-Jalīl",
+              "uk": "«Мавагіб аль-Джаліль»"
+            }
+          ]
+        },
+        "shafii": {
+          "grade": "mubah",
+          "text": {
+            "ar": "يجوز للمسافر سفراً طويلاً مباحاً، سائراً كان أو نازلاً، الجمع بين الظهرين وبين العشاءين تقديماً وتأخيراً، وتركه أفضل في غير عرفة ومزدلفة، ويُشترط للتقديم البداءة بالأولى ونية الجمع في أولها أو أثنائها والموالاة ودوام السفر إلى عقد الثانية، وللتأخير نية الجمع في وقت الأولى ما بقي منه ما يسعها ودوام السفر إلى تمامهما، ولا يجب فيه ترتيب ولا موالاة.",
+            "en": "A traveler on a long, permissible journey, whether on the move or halted, may combine the two midday prayers and the two evening prayers, in advance or by delay, though leaving it is better except at ʿArafah and Muzdalifah; combining in advance requires beginning with the first prayer, intending to combine at its start or during it, praying them in succession, and the journey continuing until he begins the second; combining by delay requires intending it within the first prayer's time while enough of that time remains to perform it, and the journey continuing until both are finished, and neither order nor succession is obligatory in it.",
+            "ru": "Путнику в дальнем дозволенном путешествии, находится ли он в пути или на стоянке, дозволено объединять две дневные и две вечерние молитвы с переносом вперёд или с отсрочкой, хотя оставить это лучше, кроме Арафата и Муздалифы; для объединения с переносом вперёд условия — начать с первой молитвы, иметь намерение объединить в её начале или во время неё, совершить их одну за другой и продолжение путешествия до начала второй; для объединения с отсрочкой — намерение объединить во время первой, пока от её времени остаётся достаточно для её совершения, и продолжение путешествия до завершения обеих, а порядок и непрерывность в нём не обязательны.",
+            "es": "Al viajero en un viaje largo y lícito, esté en marcha o detenido, le está permitido combinar las dos oraciones del mediodía y las dos de la noche, adelantando o retrasando, aunque dejarlo es mejor salvo en ʿArafah y Muzdalifah; para adelantar se exige empezar por la primera, tener la intención de combinar al inicio de ella o durante ella, rezarlas seguidas y que el viaje continúe hasta iniciar la segunda; para retrasar, tener la intención de combinar dentro del tiempo de la primera mientras quede de él lo suficiente para rezarla, y que el viaje continúe hasta terminar ambas, y en ello no son obligatorios ni el orden ni la continuidad.",
+            "uk": "Подорожньому в далекій дозволеній подорожі, чи він у дорозі, чи на стоянці, дозволено об'єднувати дві денні й дві вечірні молитви з перенесенням наперед або з відкладенням, хоча залишити це краще, окрім Арафату й Муздаліфи; для об'єднання з перенесенням наперед умови — почати з першої молитви, мати намір об'єднати на її початку або під час неї, виконати їх одну за одною і тривання подорожі до початку другої; для об'єднання з відкладенням — намір об'єднати в час першої, доки від її часу лишається досить для її виконання, і тривання подорожі до завершення обох, а порядок та безперервність у ньому не обов'язкові."
+          },
+          "sources": [
+            {
+              "ar": "منهاج الطالبين",
+              "en": "Minhāj al-Ṭālibīn",
+              "ru": "«Минхадж ат-Талибин»",
+              "es": "Minhāj al-Ṭālibīn",
+              "uk": "«Мінхадж ат-Талібін»"
+            },
+            {
+              "ar": "مغني المحتاج",
+              "en": "Mughnī al-Muḥtāj",
+              "ru": "«Мугни аль-Мухтадж»",
+              "es": "Mughnī al-Muḥtāj",
+              "uk": "«Мугні аль-Мухтадж»"
+            },
+            {
+              "ar": "تحفة المحتاج",
+              "en": "Tuḥfat al-Muḥtāj",
+              "ru": "«Тухфат аль-Мухтадж»",
+              "es": "Tuḥfat al-Muḥtāj",
+              "uk": "«Тухфат аль-Мухтадж»"
+            }
+          ]
+        },
+        "hanbali": {
+          "grade": "mubah",
+          "text": {
+            "ar": "يباح للمسافر سفرَ قصرٍ، نازلاً كان أو سائراً، الجمع بين الظهرين وبين العشاءين تقديماً وتأخيراً، وتركه أفضل في غير عرفة ومزدلفة، ويُشترط الترتيب فيهما، وللتقديم نية الجمع عند إحرام الأولى والموالاة ودوام السفر إلى فراغ الثانية، وللتأخير نيته في وقت الأولى ما لم يضق عن فعلها وبقاء السفر إلى دخول وقت الثانية.",
+            "en": "It is permissible for a traveler on a journey that allows shortening, whether halted or on the move, to combine the two midday prayers and the two evening prayers, in advance or by delay, though leaving it is better except at ʿArafah and Muzdalifah; order is a condition in both forms; combining in advance requires intending it at the opening takbīr of the first prayer, praying them in succession, and the journey continuing until the second is finished; combining by delay requires intending it within the first prayer's time before it becomes too short to perform it, and the journey continuing until the second prayer's time begins.",
+            "ru": "Путнику в путешествии, допускающем сокращение молитвы, находится ли он на стоянке или в пути, дозволено объединять две дневные и две вечерние молитвы с переносом вперёд или с отсрочкой, хотя оставить это лучше, кроме Арафата и Муздалифы; порядок — условие в обоих видах; для объединения с переносом вперёд условия — намерение объединить при начальном такбире первой молитвы, совершение их одну за другой и продолжение путешествия до завершения второй; для объединения с отсрочкой — намерение во время первой, пока его не осталось слишком мало для её совершения, и продолжение путешествия до наступления времени второй.",
+            "es": "Al viajero en un viaje que permite acortar la oración, esté detenido o en marcha, le es lícito combinar las dos oraciones del mediodía y las dos de la noche, adelantando o retrasando, aunque dejarlo es mejor salvo en ʿArafah y Muzdalifah; el orden es condición en ambas formas; para adelantar se exige la intención de combinar en el takbīr inicial de la primera, rezarlas seguidas y que el viaje continúe hasta terminar la segunda; para retrasar, la intención dentro del tiempo de la primera antes de que quede demasiado poco para rezarla, y que el viaje continúe hasta que entre el tiempo de la segunda.",
+            "uk": "Подорожньому в подорожі, що дозволяє скорочення молитви, чи він на стоянці, чи в дорозі, дозволено об'єднувати дві денні й дві вечірні молитви з перенесенням наперед або з відкладенням, хоча залишити це краще, окрім Арафату й Муздаліфи; порядок — умова в обох видах; для об'єднання з перенесенням наперед умови — намір об'єднати під час початкового такбіру першої молитви, виконання їх одну за одною і тривання подорожі до завершення другої; для об'єднання з відкладенням — намір у час першої, доки його не лишилося замало для її виконання, і тривання подорожі до настання часу другої."
+          },
+          "sources": [
+            {
+              "ar": "زاد المستقنع",
+              "en": "Zād al-Mustaqniʿ",
+              "ru": "«Зад аль-Мустакни»",
+              "es": "Zād al-Mustaqniʿ",
+              "uk": "«Зад аль-Мустакні»"
+            },
+            {
+              "ar": "شرح منتهى الإرادات",
+              "en": "Sharḥ Muntahā al-Irādāt",
+              "ru": "«Шарх Мунтаха аль-Ирадат»",
+              "es": "Sharḥ Muntahā al-Irādāt",
+              "uk": "«Шарх Мунтаха аль-Ірадат»"
+            },
+            {
+              "ar": "كشاف القناع",
+              "en": "Kashshāf al-Qināʿ",
+              "ru": "«Кашшаф аль-Кина»",
+              "es": "Kashshāf al-Qināʿ",
+              "uk": "«Кашшаф аль-Кіна»"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "salah-37",
+      "ref": "F134",
+      "bookId": "salah",
+      "number": 36,
+      "addedAt": "2026-12-12",
+      "chapter": {
+        "ar": "باب صلاة أهل الأعذار",
+        "en": "Chapter of the Prayer of Those with Excuses",
+        "ru": "Раздел о молитве людей с уважительными причинами",
+        "es": "Capítulo de la oración de quienes tienen excusa",
+        "uk": "Розділ про молитву людей з поважними причинами"
+      },
+      "title": {
+        "ar": "حكم الجمع بين الصلاتين للمرض والحاجة في الحضر",
+        "en": "Ruling on Combining Two Prayers Due to Illness or Need While Resident",
+        "ru": "Постановление об объединении двух молитв из-за болезни или нужды для оседлого",
+        "es": "La norma sobre combinar dos oraciones por enfermedad o necesidad sin estar de viaje",
+        "uk": "Постанова про об'єднання двох молитов через хворобу чи потребу для осілого"
+      },
+      "summary": {
+        "ar": "هل يجوز للمريض وصاحب الشغل ومن لا يجد مكاناً يصلّي فيه أن يجمع بين الصلاتين؟",
+        "en": "May a sick person, someone busy with work, or someone who finds no place to pray combine two prayers?",
+        "ru": "Может ли больной, занятый работой или тот, кто не находит места для молитвы, объединять две молитвы?",
+        "es": "¿Puede combinar dos oraciones el enfermo, quien está ocupado en su trabajo o quien no encuentra un lugar donde rezar?",
+        "uk": "Чи може хворий, зайнятий роботою або той, хто не знаходить місця для молитви, об'єднувати дві молитви?"
+      },
+      "rulings": {
+        "hanafi": {
+          "grade": "haram",
+          "text": {
+            "ar": "لا يجوز الجمع بين فرضين في وقت أحدهما بأيّ عذر كان، سفراً أو مطراً أو مرضاً أو غيره، إلا للحاجّ بعرفة ومزدلفة، فإن قدّم لم تصحّ الثانية وإن أخّر أثم وصحّت قضاءً، وله أن يصلّي الأولى آخر وقتها والثانية أوّل وقتها؛ ومن خاف بنزوله لصّاً أو سبعاً على نفسه أو دابته أو ثيابه، أو منعه طين، أو زاده النزول مرضاً، صلّى الفرض على دابته بالإيماء، والمريض على دابة واقفة مستقبلَ القبلة إن أمكن، ولا يعيد.",
+            "en": "It is not permitted to combine two obligatory prayers in the time of one of them for any excuse whatsoever, whether travel, rain, illness or anything else, except for the pilgrim at ʿArafah and Muzdalifah; if he brings the second forward it is not valid, and if he delays the first he sins though it counts as a make-up prayer. He may, however, pray the first at the end of its time and the second at the start of its own. Whoever fears a thief or a predator for himself, his mount or his clothes if he dismounts, or is prevented by mud, or whose illness would worsen by dismounting, prays the obligatory prayer on his mount by gestures — the sick person with the mount halted and facing the qiblah if possible — and does not repeat it.",
+            "ru": "Не дозволено объединять две обязательные молитвы во время одной из них ни по какой уважительной причине — будь то путешествие, дождь, болезнь или иное, — кроме паломника в Арафате и Муздалифе; если он перенесёт вторую молитву вперёд, она недействительна, а если отложит первую, он грешит, хотя молитва засчитывается как восполнение. Но он может совершить первую в конце её времени, а вторую — в начале своего. Кто, спешившись, опасается вора или хищника для себя, своего животного или одежды, или кому мешает грязь, или чья болезнь усилится от спешивания, тот совершает обязательную молитву на животном знаками — больной при остановленном животном и обратившись к кибле, если возможно, — и не повторяет её.",
+            "es": "No está permitido combinar dos oraciones obligatorias en el tiempo de una de ellas por ninguna excusa, sea viaje, lluvia, enfermedad u otra, salvo para el peregrino en ʿArafah y Muzdalifah; si adelanta la segunda, no es válida, y si retrasa la primera, peca aunque vale como recuperación. Sin embargo, puede rezar la primera al final de su tiempo y la segunda al comienzo del suyo. Quien teme a un ladrón o a una fiera por sí mismo, su montura o su ropa si desmonta, o se lo impide el barro, o cuya enfermedad empeoraría al desmontar, reza la obligatoria sobre su montura con gestos —el enfermo con la montura detenida y orientado a la alquibla si es posible— y no la repite.",
+            "uk": "Не дозволено об'єднувати дві обов'язкові молитви в час однієї з них з будь-якої поважної причини — подорож, дощ, хвороба чи інше, — окрім паломника в Арафаті та Муздаліфі; якщо він перенесе другу молитву вперед, вона недійсна, а якщо відкладе першу, то грішить, хоча молитва зараховується як надолуження. Але він може здійснити першу наприкінці її часу, а другу — на початку свого. Хто, зійшовши, боїться злодія чи хижака для себе, своєї тварини чи одягу, або кому заважає багнюка, або чия хвороба посилиться від спішування, той здійснює обов'язкову молитву на тварині знаками — хворий при зупиненій тварині й звернувшись до кібли, якщо можливо, — і не повторює її."
+          },
+          "sources": [
+            {
+              "ar": "الدر المختار",
+              "en": "Al-Durr al-Mukhtār",
+              "ru": "«Ад-Дурр аль-Мухтар»",
+              "es": "Al-Durr al-Mukhtār",
+              "uk": "«Ад-Дурр аль-Мухтар»"
+            },
+            {
+              "ar": "مراقي الفلاح",
+              "en": "Marāqī al-Falāḥ",
+              "ru": "«Мараки аль-Фалях»",
+              "es": "Marāqī al-Falāḥ",
+              "uk": "«Маракі аль-Фалях»"
+            },
+            {
+              "ar": "رد المحتار",
+              "en": "Radd al-Muḥtār",
+              "ru": "«Радд аль-Мухтар»",
+              "es": "Radd al-Muḥtār",
+              "uk": "«Радд аль-Мухтар»"
+            }
+          ]
+        },
+        "maliki": {
+          "grade": "mubah",
+          "text": {
+            "ar": "لا يُجمع إلا لسفر أو مطر أو وحل مع ظلمة أو مرض أو بعرفة ومزدلفة، فالمريض الذي يشقّ عليه الوضوء أو القيام لكل صلاة كالمبطون يجمع جمعاً صورياً، وللصحيح فعله مع فوات فضيلة أوّل الوقت، ومن خاف إغماءً أو حمّى نافضاً أو دوخةً عند وقت الثانية قدّمها أوّل وقت الأولى، فإن سلم أعادها في الوقت؛ ومن خاف بنزوله سبعاً أو لصّاً، أو كان في طين لا يطيق النزول فيه وخشي خروج الوقت، صلّى الفرض على دابته إيماءً إلى القبلة، فإن لم يمكنه فلغيرها، ويعيد الخائف في الوقت إن أمن وتبيّن أن لا خطر؛ والمريض الذي يؤدّيها بالإيماء على الدابة كما يؤدّيها على الأرض يصلّيها عليها للقبلة بعد إيقافها، وفي ذلك كراهة على المختار.",
+            "en": "Prayers are combined only for travel, rain, mud together with darkness, illness, or at ʿArafah and Muzdalifah. A sick person for whom ablution or getting up for every prayer is hard, such as one with a bowel ailment, performs apparent combining (al-jamʿ al-ṣūrī), and a healthy person may also do so while forgoing the merit of the start of the time; whoever fears fainting, a shivering fever or dizziness at the time of the second prayer brings it forward to the start of the first's time, and if he is spared he repeats it within its time. Whoever fears a predator or a thief if he dismounts, or is in mud he cannot bear to dismount into and fears the time will lapse, prays the obligatory prayer on his mount by gestures facing the qiblah, or in another direction if he cannot; the one who feared repeats it within its time if he becomes safe and it turns out there was no danger. A sick person who would pray by gestures on the ground just as on his mount may pray it on the mount, halted and facing the qiblah, though this is disliked on the preferred view.",
+            "ru": "Объединять молитвы можно лишь из-за путешествия, дождя, грязи вместе с темнотой, болезни, а также в Арафате и Муздалифе. Больной, которому тяжело совершать омовение или вставать для каждой молитвы, например страдающий расстройством желудка, объединяет их внешне (каждую на краю своего времени), и здоровому это также дозволено, но он упускает достоинство начала времени; кто опасается обморока, лихорадки с ознобом или головокружения во время второй молитвы, переносит её на начало времени первой, а если этого не случилось, повторяет её в пределах времени. Кто опасается, спешившись, хищника или вора, или находится в грязи, в которую не в силах сойти, и боится, что время выйдет, совершает обязательную молитву на животном знаками, обратившись к кибле, а если это невозможно — в другую сторону; опасавшийся повторяет её в пределах времени, если оказался в безопасности и выяснилось, что угрозы не было. Больной, который и на земле молился бы знаками так же, как на животном, может совершить её на остановленном животном, обратившись к кибле, но это нежелательно по избранному мнению.",
+            "es": "Solo se combinan las oraciones por viaje, lluvia, barro junto con oscuridad, enfermedad, o en ʿArafah y Muzdalifah. El enfermo al que le resulta penoso hacer la ablución o levantarse para cada oración, como quien padece del vientre, las combina de forma aparente (cada una en el borde de su tiempo), y también puede hacerlo el sano, aunque pierde el mérito del comienzo del tiempo; quien teme un desmayo, una fiebre con escalofríos o un mareo en el tiempo de la segunda la adelanta al comienzo del tiempo de la primera, y si se libra la repite dentro de su tiempo. Quien teme a una fiera o a un ladrón si desmonta, o está en un barro en el que no soporta bajar y teme que se acabe el tiempo, reza la obligatoria sobre su montura con gestos, orientado a la alquibla, o en otra dirección si no puede; quien temía la repite dentro de su tiempo si queda a salvo y resulta que no había peligro. El enfermo que en el suelo rezaría con gestos igual que sobre la montura puede rezarla sobre ella, detenida y orientado a la alquibla, aunque es desaconsejable según la opinión preferida.",
+            "uk": "Об'єднувати молитви можна лише через подорож, дощ, багнюку разом із темрявою, хворобу, а також в Арафаті та Муздаліфі. Хворий, якому важко здійснювати омовіння або вставати до кожної молитви, наприклад хворий на розлад шлунка, об'єднує їх зовнішньо (кожну на краю свого часу), і здоровому це також дозволено, але він втрачає перевагу початку часу; хто боїться непритомності, лихоманки з дрожем або запаморочення в час другої молитви, переносить її на початок часу першої, а якщо цього не сталося, повторює її в межах часу. Хто боїться, зійшовши, хижака чи злодія, або перебуває в багнюці, в яку не в силі зійти, і боїться, що час мине, здійснює обов'язкову молитву на тварині знаками, звернувшись до кібли, а якщо це неможливо — в інший бік; той, хто боявся, повторює її в межах часу, якщо опинився в безпеці й з'ясувалося, що загрози не було. Хворий, який і на землі молився б знаками так само, як на тварині, може здійснити її на зупиненій тварині, звернувшись до кібли, але це небажано за обраною думкою."
+          },
+          "sources": [
+            {
+              "ar": "الشرح الكبير",
+              "en": "Al-Sharḥ al-Kabīr",
+              "ru": "«Аш-Шарх аль-Кабир»",
+              "es": "Al-Sharḥ al-Kabīr",
+              "uk": "«Аш-Шарх аль-Кабір»"
+            },
+            {
+              "ar": "الخرشي على خليل",
+              "en": "Al-Kharashī ʿalā Khalīl",
+              "ru": "«Аль-Хараши аля Халиль»",
+              "es": "Al-Kharashī ʿalā Khalīl",
+              "uk": "«Аль-Хараші аля Халіль»"
+            },
+            {
+              "ar": "الشرح الصغير",
+              "en": "Al-Sharḥ al-Ṣaghīr",
+              "ru": "«Аш-Шарх ас-Сагир»",
+              "es": "Al-Sharḥ al-Ṣaghīr",
+              "uk": "«Аш-Шарх ас-Сагір»"
+            }
+          ]
+        },
+        "shafii": {
+          "grade": "haram",
+          "text": {
+            "ar": "لا يجوز الجمع بغير السفر والمطر، فلا يُجمع لمرض ولا خوف ولا وحل ولا ريح ولا ظلمة؛ ومن عجز عن النزول عن دابته لمشقة لا تُحتمل عادةً أو خوف فوت الرفقة صلّى عليها على حسب حاله، وأعاد إن لم يستقبل القبلة أو لم يتمّ الأركان.",
+            "en": "Combining is not permitted for anything other than travel and rain, so prayers are not combined for illness, fear, mud, wind or darkness. Whoever cannot dismount from his mount because of hardship that is not ordinarily bearable, or for fear of losing his travelling companions, prays on it as best he can, and repeats the prayer if he did not face the qiblah or did not complete its pillars.",
+            "ru": "Объединять молитвы не дозволено ни по какой причине, кроме путешествия и дождя, поэтому их не объединяют из-за болезни, страха, грязи, ветра или темноты. Кто не может спешиться из-за тяготы, которую обычно не переносят, или из страха отстать от спутников, молится на животном как может и повторяет молитву, если не был обращён к кибле или не выполнил её столпы полностью.",
+            "es": "No está permitido combinar por nada que no sea el viaje y la lluvia, de modo que no se combina por enfermedad, miedo, barro, viento u oscuridad. Quien no puede desmontar por una penuria que normalmente no se soporta, o por temor a perder a sus compañeros de viaje, reza sobre la montura según su estado, y la repite si no se orientó a la alquibla o no completó sus pilares.",
+            "uk": "Об'єднувати молитви не дозволено з жодної причини, окрім подорожі та дощу, тож їх не об'єднують через хворобу, страх, багнюку, вітер чи темряву. Хто не може зійти з тварини через тяготу, яку зазвичай не витримують, або через страх відстати від супутників, молиться на ній як може і повторює молитву, якщо не був звернений до кібли або не виконав її стовпи повністю."
+          },
+          "sources": [
+            {
+              "ar": "منهاج الطالبين",
+              "en": "Minhāj al-Ṭālibīn",
+              "ru": "«Минхадж ат-Талибин»",
+              "es": "Minhāj al-Ṭālibīn",
+              "uk": "«Мінхадж ат-Талібін»"
+            },
+            {
+              "ar": "تحفة المحتاج",
+              "en": "Tuḥfat al-Muḥtāj",
+              "ru": "«Тухфат аль-Мухтадж»",
+              "es": "Tuḥfat al-Muḥtāj",
+              "uk": "«Тухфат аль-Мухтадж»"
+            },
+            {
+              "ar": "مغني المحتاج",
+              "en": "Mughnī al-Muḥtāj",
+              "ru": "«Мугни аль-Мухтадж»",
+              "es": "Mughnī al-Muḥtāj",
+              "uk": "«Мугні аль-Мухтадж»"
+            }
+          ]
+        },
+        "hanbali": {
+          "grade": "mubah",
+          "text": {
+            "ar": "يباح الجمع بين الظهرين والعشاءين في وقت إحداهما لمريض يلحقه بتركه مشقة، ولمرضع لمشقة كثرة النجاسة، ولمستحاضة ونحوها، ولعاجز عن الطهارة أو التيمم لكل صلاة أو عن معرفة الوقت، ولمن له عذر أو شغل يبيح ترك الجمعة والجماعة كخوفه على نفسه أو ماله أو ضرر في معيشة يحتاجها، وتركه أفضل؛ ولا تصحّ الفريضة على الراحلة لأجل المرض وحده، لكن من خاف بنزوله على نفسه أو انقطاعاً عن رفقته أو عجزاً عن الركوب بعده صلّى الفرض على راحلته مستقبلاً القبلة آتياً بما يقدر عليه.",
+            "en": "It is permissible to combine ẓuhr with ʿaṣr and maghrib with ʿishāʾ in the time of either: for a sick person who would suffer hardship by not combining, a nursing mother because of the difficulty of frequent impurity, a woman with irregular bleeding (istiḥāḍah) and the like, one unable to purify himself with water or tayammum for every prayer or to know the prayer times, and one with an excuse or occupation that excuses him from Friday prayer and congregation, such as fear for himself or his property or harm to a livelihood he needs; yet not combining is better. The obligatory prayer is not valid on a mount because of illness alone, but whoever fears for himself, being cut off from his companions, or being unable to remount if he dismounts prays the obligatory prayer on his mount, facing the qiblah and doing whatever he is able to.",
+            "ru": "Дозволено объединять полуденную молитву с послеполуденной и вечернюю с ночной во время одной из них: больному, которому тяжело не объединять; кормящей из-за тяготы частой нечистоты; женщине с истихадой (непрерывным кровотечением) и подобным ей; тому, кто не способен очищаться водой или таяммумом для каждой молитвы либо узнавать время; и тому, у кого есть причина или занятие, освобождающие от пятничной и коллективной молитвы, например страх за себя или имущество либо ущерб для необходимого заработка; но не объединять лучше. Обязательная молитва на животном недействительна из-за одной лишь болезни, но кто опасается, спешившись, за себя, отстать от спутников или не суметь снова сесть верхом, совершает обязательную молитву на животном, обратившись к кибле и выполняя всё, что в его силах.",
+            "es": "Se permite combinar el ẓuhr con el ʿaṣr y el maghrib con el ʿishāʾ en el tiempo de una de ellas: al enfermo al que no combinar le causaría penuria, a la que amamanta por la dificultad de la impureza frecuente, a la mujer con istiḥāḍah (sangrado irregular) y similares, a quien no puede purificarse con agua o tayammum para cada oración o conocer el tiempo, y a quien tiene una excusa u ocupación que le exime de la oración del viernes y de la oración en congregación, como el temor por sí mismo o por sus bienes o el perjuicio a un sustento que necesita; pero no combinar es mejor. La obligatoria no es válida sobre la montura por la sola enfermedad, pero quien teme por sí mismo, quedar separado de sus compañeros o no poder volver a montar si desmonta reza la obligatoria sobre su montura, orientado a la alquibla y haciendo lo que pueda.",
+            "uk": "Дозволено об'єднувати полуденну молитву з післяполуденною і вечірню з нічною в час однієї з них: хворому, якому тяжко не об'єднувати; жінці, що годує груддю, через тяготу частої нечистоти; жінці з істихадою (безперервною кровотечею) та подібним до неї; тому, хто не здатен очищатися водою чи таяммумом для кожної молитви або дізнаватися час; і тому, в кого є причина чи заняття, що звільняють від п'ятничної та спільної молитви, як-от страх за себе чи майно або шкода для потрібного заробітку; але не об'єднувати краще. Обов'язкова молитва на тварині недійсна через саму лише хворобу, але хто боїться, зійшовши, за себе, відстати від супутників чи не змогти знову сісти верхи, здійснює обов'язкову молитву на тварині, звернувшись до кібли й виконуючи все, що в його силах."
+          },
+          "sources": [
+            {
+              "ar": "زاد المستقنع",
+              "en": "Zād al-Mustaqniʿ",
+              "ru": "«Зад аль-Мустакни»",
+              "es": "Zād al-Mustaqniʿ",
+              "uk": "«Зад аль-Мустакні»"
+            },
+            {
+              "ar": "كشاف القناع",
+              "en": "Kashshāf al-Qināʿ",
+              "ru": "«Кашшаф аль-Кина»",
+              "es": "Kashshāf al-Qināʿ",
+              "uk": "«Кашшаф аль-Кіна»"
+            },
+            {
+              "ar": "شرح منتهى الإرادات",
+              "en": "Sharḥ Muntahā al-Irādāt",
+              "ru": "«Шарх Мунтаха аль-Ирадат»",
+              "es": "Sharḥ Muntahā al-Irādāt",
+              "uk": "«Шарх Мунтаха аль-Ірадат»"
+            }
+          ]
+        }
+      }
+    },
+    {
       "id": "salah-8",
       "ref": "F19",
       "bookId": "salah",
-      "number": 31,
+      "number": 37,
       "chapter": {
         "ar": "باب صلاة الجمعة",
         "en": "Chapter of Friday Prayer",
