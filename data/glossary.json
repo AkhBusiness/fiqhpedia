@@ -9,12 +9,114 @@
         "es": "Ḥadaz",
         "uk": "Хадас"
       },
-      "definition": {
-        "ar": "حالة معنوية تمنع من الصلاة ونحوها، وترتفع بالوضوء أو الغسل. الأصغر يرتفع بالوضوء، والأكبر بالغسل.",
-        "en": "A state of ritual impurity that prevents prayer until removed. The minor state is lifted by ablution (wudu), the major by a full bath (ghusl).",
-        "ru": "Состояние ритуальной нечистоты, мешающее молитве. Малый хадас снимается омовением (вуду), большой — полным омовением (гусль).",
-        "es": "Un estado de impureza ritual que impide la oración hasta que se elimina. El estado menor se levanta con la ablución menor (wuḍūʾ), y el mayor con el baño completo (gusl).",
-        "uk": "Стан ритуальної нечистоти, що перешкоджає молитві тощо і знімається омиванням або повним обмиванням. Малий хадас знімається омиванням (вуду), великий — повним обмиванням (ґусль)."
+      "briefDefinition": {
+        "ar": "وصفٌ يقوم بالبدن يمنع من الصلاة ونحوها حتى يرتفع؛ الأصغر يرتفع بالوضوء، والأكبر بالغسل.",
+        "en": "A state residing in the body that bars prayer and the like until it is lifted; the minor state is lifted by ablution (wuḍūʾ), the major by the ritual bath (ghusl).",
+        "ru": "Состояние, пребывающее в теле и препятствующее молитве и подобному, пока не будет снято; малый хадас снимается омовением (вуду), большой — полным омовением (гусль).",
+        "es": "Un estado que reside en el cuerpo e impide la oración y lo semejante hasta que se levanta; el menor se levanta con la ablución (wuḍūʾ), el mayor con el baño ritual (gusl).",
+        "uk": "Стан, що перебуває в тілі й перешкоджає молитві та подібному, доки його не знято; малий хадас знімається омиванням (вуду), великий — повним обмиванням (ґусль)."
+      },
+      "linguistic": {
+        "ar": "الشيء الحادث، أي الذي يقع بعد أن لم يكن.",
+        "en": "Something that occurs — that comes about after it was not.",
+        "ru": "Нечто случившееся — то, что возникает после того, как его не было.",
+        "es": "Algo que sucede: lo que acontece después de no haber sido.",
+        "uk": "Щось, що сталося, — те, що виникає після того, як його не було."
+      },
+      "legal": {
+        "ar": "يُطلق في كلام الفقهاء على أربعة معانٍ: الخارج الناقض كالبول، وخروجه، والوصف المانع الذي يترتّب عليه، والمنع نفسه. والمراد به عند قولهم «رفع الحدث» الوصف المانع.",
+        "en": "In the jurists' usage it has four senses: the invalidating discharge such as urine, its coming out, the barring state that results from it, and the bar itself. When they speak of «lifting the ḥadath» they mean the barring state.",
+        "ru": "В речи факихов слово имеет четыре значения: нарушающее выделение, например моча; его выход; препятствующее состояние, которое за ним следует; и сам запрет. Когда говорят «снятие хадаса», имеют в виду препятствующее состояние.",
+        "es": "En el uso de los juristas tiene cuatro sentidos: la excreción que invalida, como la orina; su salida; el estado impeditivo que de ella resulta; y el impedimento mismo. Cuando hablan de «levantar el ḥadaz» se refieren al estado impeditivo.",
+        "uk": "У мові факіхів слово має чотири значення: виділення, що порушує, наприклад сеча; його вихід; стан-перешкода, що за ним настає; і сама заборона. Коли кажуть «зняття хадасу», мають на увазі стан-перешкоду."
+      },
+      "technical": {
+        "hanafi": {
+          "text": {
+            "ar": "وصفٌ شرعي يحلّ في الأعضاء يزيل الطهارة.",
+            "en": "A legal attribute settling in the limbs that removes purity.",
+            "ru": "Шариатское качество, пребывающее в органах и устраняющее чистоту.",
+            "es": "Un atributo legal que se asienta en los miembros y elimina la pureza.",
+            "uk": "Шаріатська якість, що перебуває в органах і усуває чистоту."
+          },
+          "sources": [
+            {
+              "ar": "الدر المختار",
+              "en": "Al-Durr al-Mukhtār",
+              "ru": "«Ад-Дурр аль-Мухтар»",
+              "es": "Al-Durr al-Mukhtār",
+              "uk": "«Ад-Дурр аль-Мухтар»"
+            }
+          ]
+        },
+        "maliki": {
+          "text": {
+            "ar": "الوصف الحكمي الذي يُقدَّر قيامه بالأعضاء، أو المنع المترتّب عليه في الأعضاء كلّها أو بعضها.",
+            "en": "The legal attribute deemed to reside in the limbs, or the bar that results from it in all the limbs or some of them.",
+            "ru": "Правовое качество, которое считается пребывающим в органах, или запрет, следующий из него, во всех органах или в некоторых.",
+            "es": "El atributo legal que se considera presente en los miembros, o el impedimento que de él resulta en todos ellos o en algunos.",
+            "uk": "Правова якість, яка вважається присутньою в органах, або заборона, що з неї випливає, в усіх органах чи в деяких."
+          },
+          "sources": [
+            {
+              "ar": "الشرح الكبير",
+              "en": "Al-Sharḥ al-Kabīr",
+              "ru": "«Аш-Шарх аль-Кабир»",
+              "es": "Al-Sharḥ al-Kabīr",
+              "uk": "«Аш-Шарх аль-Кабір»"
+            },
+            {
+              "ar": "حاشية الدسوقي",
+              "en": "Ḥāshiyat al-Dasūqī",
+              "ru": "«Хашият ад-Дасуки»",
+              "es": "Ḥāshiyat al-Dasūqī",
+              "uk": "«Хашіят ад-Дасукі»"
+            }
+          ]
+        },
+        "shafii": {
+          "text": {
+            "ar": "أمرٌ اعتباري يقوم بالأعضاء يمنع صحة الصلاة حيث لا مرخِّص.",
+            "en": "A notional matter residing in the limbs that prevents the validity of prayer where there is no dispensation.",
+            "ru": "Умозрительное явление, пребывающее в органах и препятствующее действительности молитвы там, где нет послабления.",
+            "es": "Un elemento nocional que reside en los miembros e impide la validez de la oración donde no hay dispensa.",
+            "uk": "Умоглядне явище, що перебуває в органах і перешкоджає дійсності молитви там, де немає послаблення."
+          },
+          "sources": [
+            {
+              "ar": "مغني المحتاج",
+              "en": "Mughnī al-Muḥtāj",
+              "ru": "«Мугни аль-Мухтадж»",
+              "es": "Mughnī al-Muḥtāj",
+              "uk": "«Мугні аль-Мухтадж»"
+            },
+            {
+              "ar": "تحفة المحتاج",
+              "en": "Tuḥfat al-Muḥtāj",
+              "ru": "«Тухфат аль-Мухтадж»",
+              "es": "Tuḥfat al-Muḥtāj",
+              "uk": "«Тухфат аль-Мухтадж»"
+            }
+          ]
+        },
+        "hanbali": {
+          "text": {
+            "ar": "معنىً يقوم بالبدن، أوجب وضوءاً فيوصف بالأصغر، أو غسلاً فيوصف بالأكبر؛ وليس نجاسة، فلا تفسد الصلاة بحمل مُحدِث.",
+            "en": "A quality residing in the body that requires ablution, and is called minor, or the ritual bath, and is called major. It is not impurity, so prayer is not spoiled by carrying someone in that state.",
+            "ru": "Свойство, пребывающее в теле: если оно обязывает к омовению, его называют малым, если к полному омовению — большим. Это не нечистота, поэтому молитва не портится, если нести человека в таком состоянии.",
+            "es": "Una cualidad que reside en el cuerpo: si obliga a la ablución se llama menor, si al baño ritual, mayor. No es impureza, de modo que la oración no se estropea por llevar a alguien en ese estado.",
+            "uk": "Властивість, що перебуває в тілі: якщо вона зобов'язує до омивання, її називають малою, якщо до повного обмивання — великою. Це не нечистота, тому молитва не псується, якщо нести людину в такому стані."
+          },
+          "sources": [
+            {
+              "ar": "شرح منتهى الإرادات",
+              "en": "Sharḥ Muntahā al-Irādāt",
+              "ru": "«Шарх Мунтаха аль-Ирадат»",
+              "es": "Sharḥ Muntahā al-Irādāt",
+              "uk": "«Шарх Мунтаха аль-Ірадат»"
+            }
+          ]
+        }
       }
     },
     {
@@ -26,12 +128,100 @@
         "es": "Niyyah",
         "uk": "Нійя"
       },
-      "definition": {
-        "ar": "قصد القلب للعبادة تقرباً إلى الله، وهي شرط لصحة أغلب العبادات كالصلاة والصيام والوضوء.",
-        "en": "The heart's intention to perform an act of worship for God's sake — a condition for the validity of most acts such as prayer, fasting, and ablution.",
-        "ru": "Намерение сердца совершить поклонение ради Аллаха — условие действительности большинства обрядов: молитвы, поста, омовения.",
-        "es": "La intención del corazón de realizar un acto de adoración buscando la cercanía de Dios; es condición para la validez de la mayoría de los actos de adoración, como la oración, el ayuno y la ablución.",
-        "uk": "Намір серця здійснити поклоніння задля наближення до Аллаха; є умовою дійсності більшості обрядів, як-от молитви, посту та омивання."
+      "briefDefinition": {
+        "ar": "قصد القلب إلى الفعل تقرّباً إلى الله؛ بها تتميّز العبادة عن العادة، وتتميّز العبادات بعضها عن بعض.",
+        "en": "The heart's intent toward an act, seeking nearness to God. It distinguishes worship from habit, and one act of worship from another.",
+        "ru": "Намерение сердца совершить действие ради приближения к Богу. Оно отличает поклонение от привычки и одно поклонение от другого.",
+        "es": "La intención del corazón hacia un acto buscando acercarse a Dios. Distingue la adoración de la costumbre, y unos actos de adoración de otros.",
+        "uk": "Намір серця вчинити дію заради наближення до Бога. Він відрізняє поклоніння від звички й одне поклоніння від іншого."
+      },
+      "linguistic": {
+        "ar": "القصد والعزم؛ يقال: نوى الشيء إذا قصده وعزم عليه.",
+        "en": "Aim and resolve: one says nawā a thing when one aims at it and resolves upon it.",
+        "ru": "Устремление и решимость: говорят «нава» что-либо, когда устремляются к этому и решаются на это.",
+        "es": "Propósito y determinación: se dice nawā una cosa cuando uno se propone y se decide a ella.",
+        "uk": "Спрямування й рішучість: кажуть «нава» щось, коли спрямовуються до цього й наважуються на це."
+      },
+      "legal": {
+        "ar": "إرادة القلب فعلَ العبادة لله، ومحلّها القلب لا اللسان. وأصلها قوله ﷺ: «إنما الأعمال بالنيات» رواه البخاري ومسلم.",
+        "en": "The heart's willing of an act of worship for God; its seat is the heart, not the tongue. Its basis is the Prophet's ﷺ saying that deeds are only by intentions — narrated by al-Bukhārī and Muslim.",
+        "ru": "Воля сердца совершить поклонение ради Бога; её место — сердце, а не язык. Её основа — слова Пророка ﷺ о том, что дела оцениваются лишь по намерениям, — передали аль-Бухари и Муслим.",
+        "es": "La voluntad del corazón de realizar un acto de adoración por Dios; su sede es el corazón, no la lengua. Su base es el dicho del Profeta ﷺ de que las obras solo valen por las intenciones —lo narran al-Bujārī y Muslim—.",
+        "uk": "Воля серця здійснити поклоніння заради Бога; її місце — серце, а не язик. Її основа — слова Пророка ﷺ про те, що діла оцінюються лише за намірами, — передали аль-Бухарі та Муслім."
+      },
+      "technical": {
+        "hanafi": {
+          "text": {
+            "ar": "قصد الطاعة والتقرّب إلى الله تعالى في إيجاد الفعل.",
+            "en": "Intending obedience and nearness to God Most High in bringing the act into being.",
+            "ru": "Стремление к покорности и приближению к Всевышнему Богу при совершении действия.",
+            "es": "Proponerse la obediencia y el acercamiento a Dios Altísimo al realizar el acto.",
+            "uk": "Прагнення до покори й наближення до Всевишнього Бога під час здійснення дії."
+          },
+          "sources": [
+            {
+              "ar": "رد المحتار",
+              "en": "Radd al-Muḥtār",
+              "ru": "«Радд аль-Мухтар»",
+              "es": "Radd al-Muḥtār",
+              "uk": "«Радд аль-Мухтар»"
+            }
+          ]
+        },
+        "maliki": {
+          "text": {
+            "ar": "القصد إلى الشيء، ومحلّها القلب.",
+            "en": "Aiming at the thing; its seat is the heart.",
+            "ru": "Устремление к чему-либо; её место — сердце.",
+            "es": "Dirigirse a la cosa; su sede es el corazón.",
+            "uk": "Спрямування до чогось; її місце — серце."
+          },
+          "sources": [
+            {
+              "ar": "الشرح الكبير",
+              "en": "Al-Sharḥ al-Kabīr",
+              "ru": "«Аш-Шарх аль-Кабир»",
+              "es": "Al-Sharḥ al-Kabīr",
+              "uk": "«Аш-Шарх аль-Кабір»"
+            }
+          ]
+        },
+        "shafii": {
+          "text": {
+            "ar": "قصد الشيء مقترناً بفعله؛ فإن قصده وتراخى عنه فهو عزم لا نية.",
+            "en": "Aiming at a thing joined to doing it; if one aims at it and delays, that is resolve, not intention.",
+            "ru": "Устремление к чему-либо, сопряжённое с его совершением; если устремился, но отложил, — это решимость, а не намерение.",
+            "es": "Proponerse algo unido a su realización; si uno se lo propone y lo demora, eso es determinación, no intención.",
+            "uk": "Спрямування до чогось, поєднане з його здійсненням; якщо спрямувався, але відклав, — це рішучість, а не намір."
+          },
+          "sources": [
+            {
+              "ar": "مغني المحتاج",
+              "en": "Mughnī al-Muḥtāj",
+              "ru": "«Мугни аль-Мухтадж»",
+              "es": "Mughnī al-Muḥtāj",
+              "uk": "«Мугні аль-Мухтадж»"
+            }
+          ]
+        },
+        "hanbali": {
+          "text": {
+            "ar": "العزم على فعل الشيء من عبادة أو غيرها، ويُزاد في حدّها في العبادة: تقرّباً إلى الله تعالى.",
+            "en": "Resolving to do a thing, whether worship or otherwise; in worship the definition adds: seeking nearness to God Most High.",
+            "ru": "Решимость совершить что-либо, будь то поклонение или иное; в поклонении к определению добавляется: ради приближения к Всевышнему Богу.",
+            "es": "La determinación de hacer algo, sea adoración u otra cosa; en la adoración la definición añade: buscando acercarse a Dios Altísimo.",
+            "uk": "Рішучість здійснити щось, чи то поклоніння, чи інше; у поклонінні до визначення додається: заради наближення до Всевишнього Бога."
+          },
+          "sources": [
+            {
+              "ar": "شرح منتهى الإرادات",
+              "en": "Sharḥ Muntahā al-Irādāt",
+              "ru": "«Шарх Мунтаха аль-Ирадат»",
+              "es": "Sharḥ Muntahā al-Irādāt",
+              "uk": "«Шарх Мунтаха аль-Ірадат»"
+            }
+          ]
+        }
       }
     },
     {
@@ -43,12 +233,100 @@
         "es": "Tawátur",
         "uk": "Таватур"
       },
-      "definition": {
-        "ar": "نقل الخبر عن جمع كثير يستحيل تواطؤهم على الكذب، مما يفيد العلم اليقيني. والقرآن منقول بالتواتر.",
-        "en": "Transmission of a report by so many independent narrators that their collusion on a lie is impossible, yielding certain knowledge. The Qurʾān is transmitted this way.",
-        "ru": "Передача сообщения множеством независимых передатчиков, сговор которых о лжи невозможен, что даёт достоверное знание. Так передан Коран.",
-        "es": "La transmisión de una noticia por tantos narradores independientes que resulta imposible que se hayan puesto de acuerdo en una mentira, lo cual produce un conocimiento cierto. El Corán se transmite de esta manera.",
-        "uk": "Передача повідомлення такою кількістю незалежних передавачів, що їхня змова про брехню неможлива, і це дає достовірне знання. Коран переданий саме так."
+      "briefDefinition": {
+        "ar": "أن ينقل الخبرَ جمعٌ يستحيل في العادة تواطؤهم على الكذب، عن مثلهم إلى منتهاه، عن أمرٍ محسوس؛ وهو يفيد العلم القطعي.",
+        "en": "A report transmitted by a group who could not by custom have agreed on a lie, from others like them back to its source, about something perceived by the senses; it yields certain knowledge.",
+        "ru": "Передача сообщения группой, сговор которой на ложь обычно невозможен, от подобных им до самого источника, о воспринятом чувствами; оно даёт достоверное знание.",
+        "es": "Que transmita la noticia un grupo cuyo acuerdo en la mentira es imposible según la costumbre, de otros como ellos hasta su origen, sobre algo percibido por los sentidos; produce conocimiento cierto.",
+        "uk": "Передання повідомлення групою, змова якої на неправду зазвичай неможлива, від подібних до них аж до джерела, про сприйняте чуттями; воно дає достеменне знання."
+      },
+      "linguistic": {
+        "ar": "التتابع: مجيء الواحد بعد الواحد بفترةٍ بينهما، ومنه قوله تعالى: ﴿ثُمَّ أَرْسَلْنَا رُسُلَنَا تَتْرَا﴾ سورة المؤمنون: ٤٤.",
+        "en": "Succession: one coming after another with an interval between them, as in His saying: ﴿ثُمَّ أَرْسَلْنَا رُسُلَنَا تَتْرَا﴾ — Sūrat al-Muʾminūn, verse 44.",
+        "ru": "Последовательность: приход одного за другим с промежутком между ними, как в словах Всевышнего: ﴿ثُمَّ أَرْسَلْنَا رُسُلَنَا تَتْرَا﴾ — сура «аль-Муминун», аят 44.",
+        "es": "Sucesión: la llegada de uno tras otro con un intervalo entre ellos, como en Su dicho: ﴿ثُمَّ أَرْسَلْنَا رُسُلَنَا تَتْرَا﴾ — sura al-Muʾminūn, aleya 44.",
+        "uk": "Послідовність: прихід одного за одним із проміжком між ними, як у словах Всевишнього: ﴿ثُمَّ أَرْسَلْنَا رُسُلَنَا تَتْرَا﴾ — сура «аль-Мумінун», аят 44."
+      },
+      "legal": {
+        "ar": "به نُقل القرآن الكريم، وأعداد الصلوات والركعات، ومقادير الزكاة. ولا عدد محصور له، وإنما يُعرف كمال العدد بحصول العلم بالخبر.",
+        "en": "By it were transmitted the Qurʾān, the number of prayers and units, and the amounts of zakat. It has no fixed number; the number is known to be sufficient when the report yields knowledge.",
+        "ru": "Так переданы Коран, число молитв и ракаатов, размеры закята. Определённого числа нет: достаточность числа узнаётся по тому, что сообщение дало знание.",
+        "es": "Así se transmitieron el Corán, el número de oraciones y de unidades y las cuantías del azaque. No tiene número fijo: se sabe que el número basta cuando la noticia produce conocimiento.",
+        "uk": "Так передано Коран, кількість молитов і ракаатів, розміри закяту. Визначеної кількості немає: достатність кількості пізнається з того, що повідомлення дало знання."
+      },
+      "technical": {
+        "hanafi": {
+          "text": {
+            "ar": "أن ينقله قومٌ لا يُتوهّم اجتماعهم وتواطؤهم على الكذب لكثرة عددهم وتباين أمكنتهم، عن قومٍ مثلهم، إلى أن يتّصل برسول الله ﷺ، فيكون أوّله كآخره وأوسطه كطرفيه.",
+            "en": "That it be transmitted by people whose gathering and collusion on a lie cannot be imagined, given their number and the distance between their places, from people like them, until it reaches the Messenger of God ﷺ, so that its beginning is like its end and its middle like its two ends.",
+            "ru": "Чтобы его передавали люди, сговор которых на ложь невозможно представить из-за их многочисленности и удалённости мест, от подобных им, пока цепь не дойдёт до Посланника Бога ﷺ, так что начало подобно концу, а середина — краям.",
+            "es": "Que lo transmitan gentes cuya reunión y confabulación en la mentira no cabe imaginar por su número y la distancia entre sus lugares, de otras como ellas, hasta llegar al Mensajero de Dios ﷺ, de modo que su comienzo sea como su final y su parte media como sus extremos.",
+            "uk": "Щоб його передавали люди, змову яких на неправду неможливо уявити через їхню численність і віддаленість місць, від подібних до них, доки ланцюг не дійде до Посланця Бога ﷺ, так що початок подібний до кінця, а середина — до країв."
+          },
+          "sources": [
+            {
+              "ar": "أصول السرخسي",
+              "en": "Uṣūl al-Sarakhsī",
+              "ru": "«Усуль ас-Сарахси»",
+              "es": "Uṣūl al-Sarakhsī",
+              "uk": "«Усуль ас-Сарахсі»"
+            }
+          ]
+        },
+        "maliki": {
+          "text": {
+            "ar": "خبر أقوامٍ عن أمرٍ محسوس يستحيل تواطؤهم على الكذب عادةً.",
+            "en": "A report from groups about something perceived by the senses, whose collusion on a lie is impossible by custom.",
+            "ru": "Сообщение групп людей о воспринятом чувствами, сговор которых на ложь обычно невозможен.",
+            "es": "La noticia de grupos sobre algo percibido por los sentidos, cuya confabulación en la mentira es imposible según la costumbre.",
+            "uk": "Повідомлення груп людей про сприйняте чуттями, змова яких на неправду зазвичай неможлива."
+          },
+          "sources": [
+            {
+              "ar": "شرح تنقيح الفصول",
+              "en": "Sharḥ Tanqīḥ al-Fuṣūl",
+              "ru": "«Шарх Танких аль-Фусуль»",
+              "es": "Sharḥ Tanqīḥ al-Fuṣūl",
+              "uk": "«Шарх Танкіх аль-Фусуль»"
+            }
+          ]
+        },
+        "shafii": {
+          "text": {
+            "ar": "خبرٌ يفيد العلم بأربعة شروط: أن يخبروا عن علمٍ لا عن ظنّ، وأن يكون علمهم ضرورياً مستنداً إلى محسوس، وأن يستوي طرفاه وواسطته في هذه الصفات وفي كمال العدد، وأن يبلغوا العدد الكامل الذي يورث العلم، وهو غير معلومٍ لنا إلا بحصول العلم.",
+            "en": "A report that yields knowledge under four conditions: that they report from knowledge, not supposition; that their knowledge be necessary and based on the senses; that its two ends and its middle be equal in these qualities and in a complete number; and that they reach the complete number that produces knowledge, which we know only by the knowledge occurring.",
+            "ru": "Сообщение, дающее знание при четырёх условиях: передающие сообщают на основе знания, а не предположения; их знание необходимое и опирается на чувства; начало, конец и середина цепи равны в этих качествах и в полноте числа; и они достигают полного числа, порождающего знание, которое нам известно лишь по возникновению знания.",
+            "es": "Una noticia que produce conocimiento con cuatro condiciones: que informen desde el conocimiento y no la suposición; que su conocimiento sea necesario y basado en los sentidos; que sus extremos y su parte media sean iguales en estas cualidades y en la plenitud del número; y que alcancen el número pleno que genera conocimiento, el cual solo conocemos al producirse el conocimiento.",
+            "uk": "Повідомлення, що дає знання за чотирьох умов: ті, хто передає, повідомляють на основі знання, а не припущення; їхнє знання необхідне й спирається на чуття; початок, кінець і середина ланцюга рівні в цих якостях і в повноті кількості; і вони досягають повної кількості, що породжує знання, яку ми пізнаємо лише з виникнення знання."
+          },
+          "sources": [
+            {
+              "ar": "المستصفى",
+              "en": "Al-Mustaṣfā",
+              "ru": "«Аль-Мустасфа»",
+              "es": "Al-Mustaṣfā",
+              "uk": "«Аль-Мустасфа»"
+            }
+          ]
+        },
+        "hanbali": {
+          "text": {
+            "ar": "الخبر الذي يفيد العلم ويجب تصديقه وإن لم يدلّ عليه دليلٌ آخر، وليس في الأخبار ما يُعلم صدقه بمجرّده إلا هو؛ وشرطه أن يخبروا عن علمٍ ضروري مستندٍ إلى محسوس، ولا عدد محصور له.",
+            "en": "The report that yields knowledge and must be believed even without other evidence for it; no report but this is known to be true by itself alone. Its condition is that they report necessary knowledge based on the senses, and it has no fixed number.",
+            "ru": "Сообщение, которое даёт знание и которому обязательно верить, даже если нет иного доказательства; ни одно другое сообщение не признаётся истинным само по себе. Его условие — сообщать о необходимом знании, опирающемся на чувства; определённого числа нет.",
+            "es": "La noticia que produce conocimiento y debe creerse aunque no haya otra prueba de ella; ninguna otra noticia se sabe verdadera por sí sola. Su condición es que informen de un conocimiento necesario basado en los sentidos, y no tiene número fijo.",
+            "uk": "Повідомлення, яке дає знання і якому обов'язково вірити, навіть якщо немає іншого доказу; жодне інше повідомлення не визнається істинним саме собою. Його умова — повідомляти про необхідне знання, що спирається на чуття; визначеної кількості немає."
+          },
+          "sources": [
+            {
+              "ar": "روضة الناظر",
+              "en": "Rawḍat al-Nāẓir",
+              "ru": "«Раудат ан-Назир»",
+              "es": "Rawḍat al-Nāẓir",
+              "uk": "«Раудат ан-Назір»"
+            }
+          ]
+        }
       }
     },
     {
@@ -60,12 +338,107 @@
         "es": "Wuḍūʾ",
         "uk": "Вуду"
       },
-      "definition": {
-        "ar": "طهارة بالماء تشمل غسل الوجه واليدين ومسح الرأس وغسل الرجلين، تُشترط لصحة الصلاة.",
-        "en": "Ritual ablution with water — washing the face, arms, wiping the head, and washing the feet — required for the validity of prayer.",
-        "ru": "Ритуальное омовение водой: лицо, руки, протирание головы и мытьё ног — необходимо для действительности молитвы.",
-        "es": "Purificación con agua que incluye lavar el rostro y los brazos, pasar la mano húmeda por la cabeza y lavar los pies; es condición para la validez de la oración.",
-        "uk": "Очищення водою, що включає миття обличчя й рук, протирання голови та миття ніг; є умовою дійсності молитви."
+      "briefDefinition": {
+        "ar": "طهارة بالماء تُغسل فيها أعضاء مخصوصة ويُمسح الرأس، يُرفع بها الحدث الأصغر.",
+        "en": "Purification with water in which specific limbs are washed and the head is wiped; it lifts the minor state of impurity.",
+        "ru": "Очищение водой, при котором омываются определённые органы и протирается голова; им снимается малый хадас.",
+        "es": "Purificación con agua en la que se lavan miembros determinados y se frota la cabeza; con ella se levanta el estado de impureza menor.",
+        "uk": "Очищення водою, під час якого обмиваються визначені органи й протирається голова; ним знімається малий хадас."
+      },
+      "linguistic": {
+        "ar": "من الوَضاءة، وهي الحُسن والنظافة. والوُضوء بالضم: الفعل، والوَضوء بالفتح: الماء الذي يُتوضّأ به.",
+        "en": "From waḍāʾah, beauty and cleanliness. Wuḍūʾ with u is the act; waḍūʾ with a is the water used for it.",
+        "ru": "От «вадаа» — красота и чистота. «Вуду» с «у» — само действие, «ваду» с «а» — вода, которой его совершают.",
+        "es": "De waḍāʾah, la belleza y la limpieza. Wuḍūʾ con u es el acto; waḍūʾ con a, el agua con que se hace.",
+        "uk": "Від «вадаа» — краса й чистота. «Вуду» з «у» — сама дія, «ваду» з «а» — вода, якою її здійснюють."
+      },
+      "legal": {
+        "ar": "غسل الوجه واليدين إلى المرفقين ومسح الرأس وغسل الرجلين إلى الكعبين، كما في قوله تعالى: ﴿إِذَا قُمْتُمْ إِلَى الصَّلَاةِ فَاغْسِلُوا وُجُوهَكُمْ وَأَيْدِيَكُمْ إِلَى الْمَرَافِقِ وَامْسَحُوا بِرُءُوسِكُمْ وَأَرْجُلَكُمْ إِلَى الْكَعْبَيْنِ﴾ سورة المائدة: ٦.",
+        "en": "Washing the face and the arms to the elbows, wiping the head and washing the feet to the ankles, as in His saying: ﴿إِذَا قُمْتُمْ إِلَى الصَّلَاةِ فَاغْسِلُوا وُجُوهَكُمْ وَأَيْدِيَكُمْ إِلَى الْمَرَافِقِ وَامْسَحُوا بِرُءُوسِكُمْ وَأَرْجُلَكُمْ إِلَى الْكَعْبَيْنِ﴾ — Sūrat al-Māʾidah, verse 6.",
+        "ru": "Омовение лица и рук до локтей, протирание головы и омовение ног до щиколоток, как в словах Всевышнего: ﴿إِذَا قُمْتُمْ إِلَى الصَّلَاةِ فَاغْسِلُوا وُجُوهَكُمْ وَأَيْدِيَكُمْ إِلَى الْمَرَافِقِ وَامْسَحُوا بِرُءُوسِكُمْ وَأَرْجُلَكُمْ إِلَى الْكَعْبَيْنِ﴾ — сура «аль-Маида», аят 6.",
+        "es": "Lavar el rostro y los brazos hasta los codos, frotar la cabeza y lavar los pies hasta los tobillos, como en Su dicho: ﴿إِذَا قُمْتُمْ إِلَى الصَّلَاةِ فَاغْسِلُوا وُجُوهَكُمْ وَأَيْدِيَكُمْ إِلَى الْمَرَافِقِ وَامْسَحُوا بِرُءُوسِكُمْ وَأَرْجُلَكُمْ إِلَى الْكَعْبَيْنِ﴾ — sura al-Māʾidah, aleya 6.",
+        "uk": "Обмивання обличчя й рук до ліктів, протирання голови й обмивання ніг до кісточок, як у словах Всевишнього: ﴿إِذَا قُمْتُمْ إِلَى الصَّلَاةِ فَاغْسِلُوا وُجُوهَكُمْ وَأَيْدِيَكُمْ إِلَى الْمَرَافِقِ وَامْسَحُوا بِرُءُوسِكُمْ وَأَرْجُلَكُمْ إِلَى الْكَعْبَيْنِ﴾ — сура «аль-Маїда», аят 6."
+      },
+      "technical": {
+        "hanafi": {
+          "text": {
+            "ar": "نظافةٌ مخصوصة؛ ففيه المعنى اللغوي، لأنه يحسّن أعضاء الوضوء بالتنظيف في الدنيا وبالتحجيل في الآخرة.",
+            "en": "A specific cleansing; the linguistic sense is in it, for it beautifies the limbs of ablution with cleanliness in this world and with radiance in the Hereafter.",
+            "ru": "Особое очищение; в нём есть и языковой смысл, ведь оно украшает органы омовения чистотой в этом мире и сиянием в мире вечном.",
+            "es": "Una limpieza determinada; contiene el sentido lingüístico, pues embellece los miembros de la ablución con la limpieza en este mundo y con el resplandor en la otra vida.",
+            "uk": "Особливе очищення; у ньому є й мовний зміст, адже воно прикрашає органи омивання чистотою в цьому світі й сяйвом у вічному."
+          },
+          "sources": [
+            {
+              "ar": "مراقي الفلاح",
+              "en": "Marāqī al-Falāḥ",
+              "ru": "«Мараки аль-Фалях»",
+              "es": "Marāqī al-Falāḥ",
+              "uk": "«Маракі аль-Фалях»"
+            }
+          ]
+        },
+        "maliki": {
+          "text": {
+            "ar": "غسل أعضاء مخصوصة على وجه مخصوص.",
+            "en": "Washing specific limbs in a specific manner.",
+            "ru": "Омовение определённых органов определённым образом.",
+            "es": "Lavar miembros determinados de una manera determinada.",
+            "uk": "Обмивання визначених органів визначеним чином."
+          },
+          "sources": [
+            {
+              "ar": "مواهب الجليل",
+              "en": "Mawāhib al-Jalīl",
+              "ru": "«Мавахиб аль-Джалиль»",
+              "es": "Mawāhib al-Jalīl",
+              "uk": "«Мавагіб аль-Джаліль»"
+            }
+          ]
+        },
+        "shafii": {
+          "text": {
+            "ar": "أفعال مخصوصة مفتتحة بالنية.",
+            "en": "Specific actions opened with the intention.",
+            "ru": "Определённые действия, начинаемые с намерения.",
+            "es": "Acciones determinadas que se inician con la intención.",
+            "uk": "Визначені дії, що починаються з наміру."
+          },
+          "sources": [
+            {
+              "ar": "مغني المحتاج",
+              "en": "Mughnī al-Muḥtāj",
+              "ru": "«Мугни аль-Мухтадж»",
+              "es": "Mughnī al-Muḥtāj",
+              "uk": "«Мугні аль-Мухтадж»"
+            }
+          ]
+        },
+        "hanbali": {
+          "text": {
+            "ar": "استعمال ماء طهور في الأعضاء الأربعة — الوجه واليدين والرأس والرجلين — على صفة مخصوصة في الشرع، بأن يأتي بها مرتّبة متوالية. وقيّد شرح المنتهى الماء بأن يكون مباحاً.",
+            "en": "Using purifying water on the four limbs — face, arms, head and feet — in the manner specified by the Law, doing them in order and without interruption. Sharḥ al-Muntahā adds that the water must be lawful to use.",
+            "ru": "Использование очищающей воды для четырёх органов — лица, рук, головы и ног — способом, установленным шариатом: по порядку и без перерыва. «Шарх аль-Мунтаха» добавляет, что вода должна быть дозволенной.",
+            "es": "Usar agua purificadora en los cuatro miembros —rostro, brazos, cabeza y pies— de la manera fijada por la Ley, en orden y sin interrupción. Sharḥ al-Muntahā añade que el agua ha de ser de uso lícito.",
+            "uk": "Використання очищувальної води для чотирьох органів — обличчя, рук, голови й ніг — способом, установленим шаріатом: за порядком і без перерви. «Шарх аль-Мунтаха» додає, що вода має бути дозволеною."
+          },
+          "sources": [
+            {
+              "ar": "كشاف القناع",
+              "en": "Kashshāf al-Qināʿ",
+              "ru": "«Кашшаф аль-Кина»",
+              "es": "Kashshāf al-Qināʿ",
+              "uk": "«Кашшаф аль-Кіна»"
+            },
+            {
+              "ar": "شرح منتهى الإرادات",
+              "en": "Sharḥ Muntahā al-Irādāt",
+              "ru": "«Шарх Мунтаха аль-Ирадат»",
+              "es": "Sharḥ Muntahā al-Irādāt",
+              "uk": "«Шарх Мунтаха аль-Ірадат»"
+            }
+          ]
+        }
       }
     },
     {
@@ -77,12 +450,107 @@
         "es": "Naÿasah",
         "uk": "Наджаса"
       },
-      "definition": {
-        "ar": "قذارة حسية حكم الشرع بنجاستها كالبول والدم المسفوح، يجب إزالتها عن البدن والثوب والمكان للصلاة.",
-        "en": "A physical impurity ruled unclean by the Sharia (e.g., urine, flowing blood) that must be removed from body, clothes, and place before prayer.",
-        "ru": "Материальная нечистота, признанная Шариатом (моча, пролитая кровь), которую нужно удалить с тела, одежды и места перед молитвой.",
-        "es": "Una impureza física que la Ley islámica ha declarado sucia, como la orina o la sangre derramada, y que debe eliminarse del cuerpo, la ropa y el lugar antes de la oración.",
-        "uk": "Матеріальна нечистота, яку шаріат визнав нечистою, як-от сеча чи пролита кров; її належить усунути з тіла, одягу та місця перед молитвою."
+      "briefDefinition": {
+        "ar": "عينٌ مستقذرة شرعاً تمنع صحة الصلاة، كالبول والدم، أو أثرها الباقي في محلّ طاهر.",
+        "en": "A substance the Law deems filthy that prevents the validity of prayer, such as urine and blood, or its trace remaining on a clean place.",
+        "ru": "Вещество, которое шариат считает скверным и которое препятствует действительности молитвы, например моча и кровь, или его след на чистом месте.",
+        "es": "Una sustancia que la Ley considera inmunda y que impide la validez de la oración, como la orina y la sangre, o su rastro sobre un lugar limpio.",
+        "uk": "Речовина, яку шаріат вважає скверною і яка перешкоджає дійсності молитви, наприклад сеча й кров, або її слід на чистому місці."
+      },
+      "linguistic": {
+        "ar": "ضد الطهارة، وكل ما يُستقذر.",
+        "en": "The opposite of purity; anything held filthy.",
+        "ru": "Противоположность чистоты; всё, что считается скверным.",
+        "es": "Lo contrario de la pureza; todo lo que se tiene por inmundo.",
+        "uk": "Протилежність чистоти; усе, що вважається скверним."
+      },
+      "legal": {
+        "ar": "ما أمر الشرع بإزالته عن البدن والثوب والمكان لصحة الصلاة، كما في قوله تعالى: ﴿وَثِيَابَكَ فَطَهِّرْ﴾ سورة المدثر: ٤.",
+        "en": "What the Law orders removed from the body, the clothing and the place for prayer to be valid, as in His saying: ﴿وَثِيَابَكَ فَطَهِّرْ﴾ — Sūrat al-Muddaththir, verse 4.",
+        "ru": "То, что шариат велит удалить с тела, одежды и места для действительности молитвы, как в словах Всевышнего: ﴿وَثِيَابَكَ فَطَهِّرْ﴾ — сура «аль-Муддассир», аят 4.",
+        "es": "Lo que la Ley ordena quitar del cuerpo, la ropa y el lugar para que la oración sea válida, como en Su dicho: ﴿وَثِيَابَكَ فَطَهِّرْ﴾ — sura al-Muddaṯṯir, aleya 4.",
+        "uk": "Те, що шаріат велить усунути з тіла, одягу й місця для дійсності молитви, як у словах Всевишнього: ﴿وَثِيَابَكَ فَطَهِّرْ﴾ — сура «аль-Муддассір», аят 4."
+      },
+      "technical": {
+        "hanafi": {
+          "text": {
+            "ar": "عينٌ مستقذرة شرعاً، وتسمّى الخَبَث، وهي النجاسة الحقيقية في مقابل الحدث.",
+            "en": "A substance the Law deems filthy; it is called khabath, the real impurity as opposed to ḥadath.",
+            "ru": "Вещество, которое шариат считает скверным; его называют «хабас» — подлинная нечистота в противоположность хадасу.",
+            "es": "Una sustancia que la Ley considera inmunda; se llama jabaz, la impureza real en oposición al ḥadaz.",
+            "uk": "Речовина, яку шаріат вважає скверною; її називають «хабас» — справжня нечистота на противагу хадасу."
+          },
+          "sources": [
+            {
+              "ar": "الدر المختار",
+              "en": "Al-Durr al-Mukhtār",
+              "ru": "«Ад-Дурр аль-Мухтар»",
+              "es": "Al-Durr al-Mukhtār",
+              "uk": "«Ад-Дурр аль-Мухтар»"
+            }
+          ]
+        },
+        "maliki": {
+          "text": {
+            "ar": "صفةٌ حكمية توجب لموصوفها منع استباحة الصلاة به أو فيه، على تعريف ابن عرفة الذي نقله الشرح الكبير ومواهب الجليل.",
+            "en": "A legal attribute that makes what bears it bar prayer with it or in it — the definition of Ibn ʿArafah.",
+            "ru": "Правовое качество, из-за которого носящее его не позволяет молиться с ним или на нём, — определение Ибн Арафы.",
+            "es": "Un atributo legal que hace que lo que lo porta impida orar con ello o sobre ello —definición de Ibn ʿArafah—.",
+            "uk": "Правова якість, через яку те, що її несе, не дозволяє молитися з ним чи на ньому, — визначення Ібн Арафи."
+          },
+          "sources": [
+            {
+              "ar": "الشرح الكبير",
+              "en": "Al-Sharḥ al-Kabīr",
+              "ru": "«Аш-Шарх аль-Кабир»",
+              "es": "Al-Sharḥ al-Kabīr",
+              "uk": "«Аш-Шарх аль-Кабір»"
+            },
+            {
+              "ar": "مواهب الجليل",
+              "en": "Mawāhib al-Jalīl",
+              "ru": "«Мавахиб аль-Джалиль»",
+              "es": "Mawāhib al-Jalīl",
+              "uk": "«Мавагіб аль-Джаліль»"
+            }
+          ]
+        },
+        "shafii": {
+          "text": {
+            "ar": "مستقذَرٌ يمنع صحة الصلاة حيث لا مرخِّص.",
+            "en": "Something filthy that prevents the validity of prayer where there is no dispensation.",
+            "ru": "Скверное, препятствующее действительности молитвы там, где нет послабления.",
+            "es": "Algo inmundo que impide la validez de la oración donde no hay dispensa.",
+            "uk": "Скверне, що перешкоджає дійсності молитви там, де немає послаблення."
+          },
+          "sources": [
+            {
+              "ar": "مغني المحتاج",
+              "en": "Mughnī al-Muḥtāj",
+              "ru": "«Мугни аль-Мухтадж»",
+              "es": "Mughnī al-Muḥtāj",
+              "uk": "«Мугні аль-Мухтадж»"
+            }
+          ]
+        },
+        "hanbali": {
+          "text": {
+            "ar": "عينٌ كالميتة والدم، أو صفةٌ كأثر بول في محلّ طاهر، منع الشرع منها بلا ضرورة، لا لأذى فيها طبعاً، ولا لحقّ الله أو حقّ غيره شرعاً.",
+            "en": "A substance such as carrion and blood, or a trace such as that of urine on a clean place, which the Law bars without necessity — not because it is harmful by nature, nor for a right of God or of another.",
+            "ru": "Вещество, как мертвечина и кровь, или признак, как след мочи на чистом месте, которые шариат запрещает без необходимости — не из-за природного вреда и не ради права Бога или другого.",
+            "es": "Una sustancia como la carroña y la sangre, o un rastro como el de la orina sobre un lugar limpio, que la Ley prohíbe sin necesidad —no por ser nociva por naturaleza ni por un derecho de Dios o de otro—.",
+            "uk": "Речовина, як мертвечина й кров, або ознака, як слід сечі на чистому місці, які шаріат забороняє без потреби — не через природну шкоду й не заради права Бога чи іншого."
+          },
+          "sources": [
+            {
+              "ar": "شرح منتهى الإرادات",
+              "en": "Sharḥ Muntahā al-Irādāt",
+              "ru": "«Шарх Мунтаха аль-Ирадат»",
+              "es": "Sharḥ Muntahā al-Irādāt",
+              "uk": "«Шарх Мунтаха аль-Ірадат»"
+            }
+          ]
+        }
       }
     },
     {
@@ -241,12 +709,100 @@
         "es": "Iÿmāʿ",
         "uk": "Іджма"
       },
-      "definition": {
-        "ar": "اتفاق مجتهدي الأمة في عصر من العصور على حكم شرعي، وهو أحد أصول التشريع بعد القرآن والسنة.",
-        "en": "The consensus of the qualified scholars of an era on a legal ruling — a source of law after the Qurʾān and sunnah.",
-        "ru": "Единогласное мнение авторитетных учёных эпохи по правовому вопросу — источник права после Корана и Сунны.",
-        "es": "El acuerdo de los sabios cualificados de una época sobre una norma legal; es una de las fuentes de la legislación después del Corán y la Sunna.",
-        "uk": "Одностайна згода вчених-муджтагідів громади певної епохи щодо шаріатської постанови; одне з джерел законодавства після Корану та Сунни."
+      "briefDefinition": {
+        "ar": "اتفاق المجتهدين من أمة محمد ﷺ في عصرٍ على حكمٍ من أمور الدين، وهو الأصل الثالث بعد الكتاب والسنة.",
+        "en": "The agreement of the qualified jurists of Muḥammad's ﷺ community in one age on a ruling of religion; the third source after the Qurʾān and the sunnah.",
+        "ru": "Согласие муджтахидов общины Мухаммада ﷺ в одну эпоху относительно положения религии; третий источник после Корана и сунны.",
+        "es": "El acuerdo de los juristas cualificados de la comunidad de Muḥammad ﷺ en una época sobre una norma de la religión; la tercera fuente tras el Corán y la sunna.",
+        "uk": "Згода муджтахідів громади Мухаммада ﷺ в одну епоху щодо положення релігії; третє джерело після Корану та сунни."
+      },
+      "linguistic": {
+        "ar": "العزم والاتفاق؛ يقال: أجمع على الأمر إذا صمّم عليه، وأجمع القوم إذا اتفقوا.",
+        "en": "Resolve and agreement: one says ajmaʿa upon a matter when determined on it, and the people ajmaʿū when they agreed.",
+        "ru": "Решимость и согласие: говорят «аджмаа» на что-либо, когда твёрдо решился, и «аджмау» о людях, когда они согласились.",
+        "es": "Determinación y acuerdo: se dice ajmaʿa sobre un asunto cuando uno se decide, y los de un grupo ajmaʿū cuando se ponen de acuerdo.",
+        "uk": "Рішучість і згода: кажуть «аджмаа» на щось, коли твердо вирішив, і «аджмау» про людей, коли вони погодилися."
+      },
+      "legal": {
+        "ar": "حجةٌ شرعية عند المذاهب الأربعة، ومن أدلتها قوله تعالى: ﴿وَمَن يُشَاقِقِ الرَّسُولَ مِن بَعْدِ مَا تَبَيَّنَ لَهُ الْهُدَىٰ وَيَتَّبِعْ غَيْرَ سَبِيلِ الْمُؤْمِنِينَ نُوَلِّهِ مَا تَوَلَّىٰ﴾ سورة النساء: ١١٥.",
+        "en": "A binding proof for all four schools; among its proofs is His saying: ﴿وَمَن يُشَاقِقِ الرَّسُولَ مِن بَعْدِ مَا تَبَيَّنَ لَهُ الْهُدَىٰ وَيَتَّبِعْ غَيْرَ سَبِيلِ الْمُؤْمِنِينَ نُوَلِّهِ مَا تَوَلَّىٰ﴾ — Sūrat al-Nisāʾ, verse 115.",
+        "ru": "Обязательный довод для всех четырёх мазхабов; среди его доказательств — слова Всевышнего: ﴿وَمَن يُشَاقِقِ الرَّسُولَ مِن بَعْدِ مَا تَبَيَّنَ لَهُ الْهُدَىٰ وَيَتَّبِعْ غَيْرَ سَبِيلِ الْمُؤْمِنِينَ نُوَلِّهِ مَا تَوَلَّىٰ﴾ — сура «ан-Ниса», аят 115.",
+        "es": "Una prueba vinculante para las cuatro escuelas; entre sus pruebas está Su dicho: ﴿وَمَن يُشَاقِقِ الرَّسُولَ مِن بَعْدِ مَا تَبَيَّنَ لَهُ الْهُدَىٰ وَيَتَّبِعْ غَيْرَ سَبِيلِ الْمُؤْمِنِينَ نُوَلِّهِ مَا تَوَلَّىٰ﴾ — sura al-Nisāʾ, aleya 115.",
+        "uk": "Обов'язковий доказ для всіх чотирьох мазхабів; серед його доказів — слова Всевишнього: ﴿وَمَن يُشَاقِقِ الرَّسُولَ مِن بَعْدِ مَا تَبَيَّنَ لَهُ الْهُدَىٰ وَيَتَّبِعْ غَيْرَ سَبِيلِ الْمُؤْمِنِينَ نُوَلِّهِ مَا تَوَلَّىٰ﴾ — сура «ан-Ніса», аят 115."
+      },
+      "technical": {
+        "hanafi": {
+          "text": {
+            "ar": "ركنه في الأصل اتفاق الكلّ على الحكم بقولٍ يُسمع منهم أو فعلٍ يباشرونه، ويشترك فيه جميع علماء العصر؛ وهو موجب للعلم قطعاً كرامةً لهذه الأمة.",
+            "en": "Its essential element is the agreement of all on the ruling, by a statement heard from them or an act they perform, with all the scholars of the age sharing in it; it yields certain knowledge as an honour to this community.",
+            "ru": "Его основа — согласие всех относительно положения словом, услышанным от них, или действием, которое они совершают, при участии всех учёных эпохи; оно даёт достоверное знание как почесть этой общине.",
+            "es": "Su elemento esencial es el acuerdo de todos sobre la norma, por una palabra que se les oye o un acto que realizan, con la participación de todos los sabios de la época; produce conocimiento cierto como honra para esta comunidad.",
+            "uk": "Його основа — згода всіх щодо положення словом, почутим від них, або дією, яку вони здійснюють, за участі всіх учених епохи; вона дає достеменне знання як шану цій громаді."
+          },
+          "sources": [
+            {
+              "ar": "أصول السرخسي",
+              "en": "Uṣūl al-Sarakhsī",
+              "ru": "«Усуль ас-Сарахси»",
+              "es": "Uṣūl al-Sarakhsī",
+              "uk": "«Усуль ас-Сарахсі»"
+            }
+          ]
+        },
+        "maliki": {
+          "text": {
+            "ar": "اتفاق أهل الحلّ والعقد من هذه الأمة في أمرٍ من الأمور؛ وأهل الحلّ والعقد هم المجتهدون في الأحكام الشرعية، والاتفاق يكون في القول أو الفعل أو الاعتقاد.",
+            "en": "The agreement of those who loose and bind in this community on some matter; they are the qualified jurists in legal rulings, and the agreement may be in word, deed or belief.",
+            "ru": "Согласие «людей решения» этой общины относительно какого-либо дела; это муджтахиды в шариатских положениях, а согласие может быть в слове, действии или убеждении.",
+            "es": "El acuerdo de quienes atan y desatan en esta comunidad sobre algún asunto; son los juristas cualificados en las normas legales, y el acuerdo puede ser de palabra, de obra o de creencia.",
+            "uk": "Згода «людей рішення» цієї громади щодо якоїсь справи; це муджтахіди в шаріатських положеннях, а згода може бути в слові, дії чи переконанні."
+          },
+          "sources": [
+            {
+              "ar": "شرح تنقيح الفصول",
+              "en": "Sharḥ Tanqīḥ al-Fuṣūl",
+              "ru": "«Шарх Танких аль-Фусуль»",
+              "es": "Sharḥ Tanqīḥ al-Fuṣūl",
+              "uk": "«Шарх Танкіх аль-Фусуль»"
+            }
+          ]
+        },
+        "shafii": {
+          "text": {
+            "ar": "اتفاق أمة محمد ﷺ خاصةً على أمرٍ من الأمور الدينية.",
+            "en": "The agreement of the community of Muḥammad ﷺ specifically on a religious matter.",
+            "ru": "Согласие именно общины Мухаммада ﷺ относительно религиозного дела.",
+            "es": "El acuerdo de la comunidad de Muḥammad ﷺ en particular sobre un asunto religioso.",
+            "uk": "Згода саме громади Мухаммада ﷺ щодо релігійної справи."
+          },
+          "sources": [
+            {
+              "ar": "المستصفى",
+              "en": "Al-Mustaṣfā",
+              "ru": "«Аль-Мустасфа»",
+              "es": "Al-Mustaṣfā",
+              "uk": "«Аль-Мустасфа»"
+            }
+          ]
+        },
+        "hanbali": {
+          "text": {
+            "ar": "اتفاق علماء العصر من أمة محمد ﷺ على أمرٍ من أمور الدين.",
+            "en": "The agreement of the scholars of an age from the community of Muḥammad ﷺ on a matter of religion.",
+            "ru": "Согласие учёных одной эпохи из общины Мухаммада ﷺ относительно дела религии.",
+            "es": "El acuerdo de los sabios de una época de la comunidad de Muḥammad ﷺ sobre un asunto de la religión.",
+            "uk": "Згода вчених однієї епохи з громади Мухаммада ﷺ щодо справи релігії."
+          },
+          "sources": [
+            {
+              "ar": "روضة الناظر",
+              "en": "Rawḍat al-Nāẓir",
+              "ru": "«Раудат ан-Назир»",
+              "es": "Rawḍat al-Nāẓir",
+              "uk": "«Раудат ан-Назір»"
+            }
+          ]
+        }
       }
     },
     {
@@ -258,12 +814,100 @@
         "es": "Qiyās",
         "uk": "Кияс"
       },
-      "definition": {
-        "ar": "إلحاق مسألة لا نص فيها بمسألة منصوصة لاشتراكهما في العلة، وهو من أصول الاستنباط.",
-        "en": "Analogical reasoning: extending a ruling from a textually addressed case to a new case sharing the same effective cause.",
-        "ru": "Аналогия: перенос заключения с прямо оговорённого случая на новый, имеющий ту же причину.",
-        "es": "El razonamiento analógico: extender la norma de un caso mencionado en los textos a un caso nuevo que comparte la misma causa (ʿillah); es uno de los fundamentos de la deducción jurídica.",
-        "uk": "Аналогія: поширення постанови з прямо обумовленого в текстах випадку на новий, що має ту саму причину; одне з джерел правового виведення."
+      "briefDefinition": {
+        "ar": "إلحاق مسألةٍ لا نصّ فيها بمسألةٍ منصوصٍ على حكمها، لاشتراكهما في علّة الحكم.",
+        "en": "Joining a case with no text to a case whose ruling is stated, because they share the reason for the ruling.",
+        "ru": "Присоединение случая, о котором нет текста, к случаю с установленным положением, поскольку у них общая причина положения.",
+        "es": "Unir un caso sin texto a otro cuya norma está fijada, porque comparten la causa de la norma.",
+        "uk": "Приєднання випадку, про який немає тексту, до випадку з установленим положенням, оскільки в них спільна причина положення."
+      },
+      "linguistic": {
+        "ar": "التقدير؛ يقال: قاس النعل بالنعل إذا قدّرها بها، وقاس الطبيب الجرح إذا سبره ليعرف غوره.",
+        "en": "Measuring: one says qāsa a sandal by a sandal when sizing it against it, and the physician qāsa a wound when probing it to learn its depth.",
+        "ru": "Измерение: говорят «каса» сандалию по сандалии, когда её примеряют, и лекарь «каса» рану, когда зондирует её, чтобы узнать глубину.",
+        "es": "Medir: se dice qāsa una sandalia por otra cuando se ajusta a ella, y el médico qāsa una herida cuando la sondea para conocer su profundidad.",
+        "uk": "Вимірювання: кажуть «каса» сандалію за сандалією, коли її приміряють, і лікар «каса» рану, коли зондує її, щоб дізнатися глибину."
+      },
+      "legal": {
+        "ar": "الأصل الرابع من أدلة الأحكام بعد الكتاب والسنة والإجماع، وأركانه أربعة: الأصل، والفرع، والعلّة، والحكم.",
+        "en": "The fourth source of rulings after the Qurʾān, the sunnah and consensus. Its elements are four: the original case, the new case, the reason, and the ruling.",
+        "ru": "Четвёртый источник положений после Корана, сунны и иджмы. У него четыре основы: исходный случай, новый случай, причина и положение.",
+        "es": "La cuarta fuente de las normas tras el Corán, la sunna y el consenso. Sus elementos son cuatro: el caso original, el caso nuevo, la causa y la norma.",
+        "uk": "Четверте джерело положень після Корану, сунни та іджми. У нього чотири основи: вихідний випадок, новий випадок, причина й положення."
+      },
+      "technical": {
+        "hanafi": {
+          "text": {
+            "ar": "معنىً يُستنبط بالرأي ممّا ظهر له أثرٌ في الشرع، ليتعدّى به الحكم إلى ما لا نصّ فيه.",
+            "en": "A meaning drawn out by reasoning, from what has shown its effect in the Law, so that the ruling extends through it to what has no text.",
+            "ru": "Смысл, извлекаемый рассуждением из того, чьё действие проявилось в шариате, чтобы через него положение распространилось на то, о чём нет текста.",
+            "es": "Un sentido extraído por el razonamiento de aquello cuyo efecto se ha manifestado en la Ley, para que por él la norma se extienda a lo que no tiene texto.",
+            "uk": "Зміст, що добувається міркуванням із того, чия дія виявилася в шаріаті, щоб через нього положення поширилося на те, про що немає тексту."
+          },
+          "sources": [
+            {
+              "ar": "أصول السرخسي",
+              "en": "Uṣūl al-Sarakhsī",
+              "ru": "«Усуль ас-Сарахси»",
+              "es": "Uṣūl al-Sarakhsī",
+              "uk": "«Усуль ас-Сарахсі»"
+            }
+          ]
+        },
+        "maliki": {
+          "text": {
+            "ar": "إثبات مثل حكمٍ معلوم لمعلومٍ آخر لأجل اشتباههما في علّة الحكم عند المُثبِت.",
+            "en": "Affirming a ruling like that of one known case for another, because they resemble each other in the reason for the ruling in the view of the one affirming it.",
+            "ru": "Утверждение для одного известного случая положения, подобного положению другого, из-за их сходства в причине положения по мнению утверждающего.",
+            "es": "Afirmar para un caso conocido una norma igual a la de otro, por su semejanza en la causa de la norma a juicio de quien la afirma.",
+            "uk": "Ствердження для одного відомого випадку положення, подібного до положення іншого, через їхню схожість у причині положення на думку того, хто стверджує."
+          },
+          "sources": [
+            {
+              "ar": "شرح تنقيح الفصول",
+              "en": "Sharḥ Tanqīḥ al-Fuṣūl",
+              "ru": "«Шарх Танких аль-Фусуль»",
+              "es": "Sharḥ Tanqīḥ al-Fuṣūl",
+              "uk": "«Шарх Танкіх аль-Фусуль»"
+            }
+          ]
+        },
+        "shafii": {
+          "text": {
+            "ar": "حمل معلومٍ على معلوم في إثبات حكمٍ لهما أو نفيه عنهما، بأمرٍ جامعٍ بينهما من إثبات حكمٍ أو صفة أو نفيهما عنهما.",
+            "en": "Carrying one known case over to another in affirming a ruling for both or denying it of both, by something that unites them: affirming or denying a ruling or a quality of both.",
+            "ru": "Перенесение одного известного случая на другой в утверждении положения для обоих или в его отрицании, по объединяющему их признаку — утверждению или отрицанию для них положения или свойства.",
+            "es": "Llevar un caso conocido a otro al afirmar una norma para ambos o negarla de ambos, por algo que los une: afirmar o negar de ambos una norma o una cualidad.",
+            "uk": "Перенесення одного відомого випадку на інший у ствердженні положення для обох чи в його запереченні, за спільною ознакою — ствердженням чи запереченням для них положення або властивості."
+          },
+          "sources": [
+            {
+              "ar": "المستصفى",
+              "en": "Al-Mustaṣfā",
+              "ru": "«Аль-Мустасфа»",
+              "es": "Al-Mustaṣfā",
+              "uk": "«Аль-Мустасфа»"
+            }
+          ]
+        },
+        "hanbali": {
+          "text": {
+            "ar": "حمل فرعٍ على أصلٍ في حكمٍ بجامعٍ بينهما.",
+            "en": "Carrying a new case over to an original case in a ruling, by something common to both.",
+            "ru": "Перенесение нового случая на исходный в положении по общему для них признаку.",
+            "es": "Llevar un caso nuevo a uno original en una norma, por algo común a ambos.",
+            "uk": "Перенесення нового випадку на вихідний у положенні за спільною для них ознакою."
+          },
+          "sources": [
+            {
+              "ar": "روضة الناظر",
+              "en": "Rawḍat al-Nāẓir",
+              "ru": "«Раудат ан-Назир»",
+              "es": "Rawḍat al-Nāẓir",
+              "uk": "«Раудат ан-Назір»"
+            }
+          ]
+        }
       }
     },
     {
