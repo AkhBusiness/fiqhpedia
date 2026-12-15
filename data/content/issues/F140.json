@@ -1,0 +1,164 @@
+{
+  "ref": "F140",
+  "addedAt": "2026-12-15",
+  "id": "salah-43",
+  "bookId": "salah",
+  "seq": 13,
+  "chapter": {
+    "ar": "باب صلاة أهل الأعذار",
+    "en": "Chapter of the Prayer of Those with Excuses",
+    "ru": "Раздел о молитве людей с уважительными причинами",
+    "es": "Capítulo de la oración de quienes tienen excusa",
+    "uk": "Розділ про молитву людей з поважними причинами"
+  },
+  "title": {
+    "ar": "ترتيب الفوائت وما يُسقطه والفور في قضائها",
+    "en": "Order in Making Up Missed Prayers, What Waives It, and Making Them Up Promptly",
+    "ru": "Порядок восполнения пропущенных молитв, что его отменяет, и безотлагательность их восполнения",
+    "es": "El orden al recuperar las oraciones perdidas, lo que lo suprime y la prontitud en recuperarlas",
+    "uk": "Порядок надолуження пропущених молитов, що його скасовує, і невідкладність їх надолуження"
+  },
+  "summary": {
+    "ar": "هل يجب ترتيب الفوائت فيما بينها ومع الحاضرة، وما الذي يُسقطه، وهل يجب قضاؤها على الفور؟",
+    "en": "Must missed prayers be made up in order among themselves and before the current prayer, what waives this, and must they be made up at once?",
+    "ru": "Обязателен ли порядок между пропущенными молитвами и по отношению к текущей молитве, что его отменяет, и нужно ли восполнять их безотлагательно?",
+    "es": "¿Es obligatorio el orden entre las oraciones perdidas y respecto de la oración del momento, qué lo suprime, y deben recuperarse de inmediato?",
+    "uk": "Чи обов'язковий порядок між пропущеними молитвами та щодо поточної молитви, що його скасовує, і чи треба надолужувати їх невідкладно?"
+  },
+  "rulings": {
+    "hanafi": {
+      "grade": "fard",
+      "nature": "shart",
+      "text": {
+        "ar": "الترتيب بين الفائتة والحاضرة وبين الفوائت أنفسها، والوترُ منها، فرضٌ عمليّ لازم يفوت الجواز بفوته، ويسقط بضيق الوقت المستحب للحاضرة، وبالنسيان، وبالظنّ المعتبر، وبصيرورة الفوائت ستّاً غير الوتر بخروج وقت السادسة، ولا يعود بعودها إلى القلّة بقضاء بعضها، والقضاء على الفور، ويجوز تأخير الكثيرة منها لعذر السعي على العيال وقضاء الحوائج.",
+        "en": "Order between a missed prayer and the current prayer, and among the missed prayers themselves, witr included, is a binding practical obligation (farḍ ʿamalī), and without it the prayer is not valid; it is waived when the preferred time of the current prayer becomes too short, by forgetfulness, by a valid assumption (al-ẓann al-muʿtabar), and when the missed prayers reach six, not counting witr, once the time of the sixth has ended, and it does not return when they fall back below that by making some of them up; making up is to be done promptly, though many missed prayers may be delayed for the excuse of earning for one's dependants and attending to one's needs.",
+        "ru": "Порядок между пропущенной молитвой и текущей, а также между самими пропущенными, включая витр, — практический фард (фард амали), обязательный: без него молитва недействительна; он отменяется, когда предпочтительное время текущей молитвы становится слишком коротким, при забывчивости, при обоснованном предположении, а также когда пропущенных становится шесть, не считая витра, по истечении времени шестой, и он не возвращается, когда их снова становится меньше из-за восполнения части; восполнять следует безотлагательно, но многочисленные пропущенные можно отложить по уважительной причине — заработка на иждивенцев и удовлетворения своих нужд.",
+        "es": "El orden entre la oración perdida y la del momento, y entre las perdidas entre sí —incluido el witr (oración impar de la noche)—, es una obligación práctica (farḍ ʿamalī) ineludible, y sin él la oración no es válida; queda suprimido cuando el tiempo preferible de la oración del momento se vuelve demasiado corto, por olvido, por una suposición admisible (al-ẓann al-muʿtabar) y cuando las perdidas llegan a seis, sin contar el witr, al terminar el tiempo de la sexta, y no vuelve cuando bajan de nuevo de ese número al recuperar algunas; la recuperación es inmediata, aunque las perdidas numerosas pueden aplazarse por la excusa de ganar el sustento de los dependientes y atender a las propias necesidades.",
+        "uk": "Порядок між пропущеною молитвою і поточною, а також між самими пропущеними, включно з молитвою вітр, — практичний фард (фард амалі), обов'язковий: без нього молитва недійсна; він скасовується, коли бажаний час поточної молитви стає надто коротким, через забудькуватість, через обґрунтоване припущення, а також коли пропущених стає шість, не враховуючи молитви вітр, після закінчення часу шостої, і він не повертається, коли їх знову стає менше через надолуження частини; надолужувати слід невідкладно, але численні пропущені можна відкласти з поважної причини — заробітку на утриманців і задоволення власних потреб."
+      },
+      "sources": [
+        {
+          "ar": "الدر المختار",
+          "en": "Al-Durr al-Mukhtār",
+          "ru": "«Ад-Дурр аль-Мухтар»",
+          "es": "Al-Durr al-Mukhtār",
+          "uk": "«Ад-Дурр аль-Мухтар»"
+        },
+        {
+          "ar": "الهداية",
+          "en": "Al-Hidāyah",
+          "ru": "«Аль-Хидая»",
+          "es": "Al-Hidāyah",
+          "uk": "«Аль-Хідая»"
+        },
+        {
+          "ar": "مراقي الفلاح",
+          "en": "Marāqī al-Falāḥ",
+          "ru": "«Мараки аль-Фалях»",
+          "es": "Marāqī al-Falāḥ",
+          "uk": "«Маракі аль-Фалях»"
+        }
+      ]
+    },
+    "maliki": {
+      "grade": "wajib",
+      "text": {
+        "ar": "يجب مع الذكر، وجوباً غير شرط، ترتيب الفوائت في أنفسها وتقديم يسيرها على الحاضرة وإن خرج بذلك وقت الحاضرة، فإن قدّم الحاضرة ولو عمداً صحّت وأعادها ندباً في الوقت الضروري، والأربع يسيرة والستّ كثيرة اتفاقاً وفي الخمس خلاف، ويُندب تقديم الحاضرة على الكثيرة ويجب إن خاف خروج وقتها، والقضاء على الفور فيحرم تأخيره إلا وقت تحصيل الضروريات.",
+        "en": "When he remembers, it is obligatory, though not a condition of validity, to make up missed prayers in order among themselves and to put a small number of them before the current prayer even if its time thereby ends; if he puts the current prayer first, even deliberately, it is valid, and it is recommended that he repeat it within the necessary time (al-waqt al-ḍarūrī); four are a small number and six a large number by agreement, and there is disagreement about five; with a large number it is recommended to put the current prayer first, and obligatory if he fears its time will end; making up is to be done promptly, so delaying it is forbidden except for the time spent securing necessities.",
+        "ru": "Если он помнит, обязательно — но не как условие действительности — соблюдать порядок между самими пропущенными молитвами и ставить их малое число прежде текущей молитвы, даже если из-за этого выйдет её время; если он поставит текущую молитву первой, даже намеренно, она действительна, и желательно повторить её в пределах вынужденного времени; четыре — это малое число, а шесть — большое по единому мнению, о пяти же есть разногласие; при большом числе желательно ставить текущую молитву первой, а если он опасается, что её время выйдет, — обязательно; восполнять следует безотлагательно, поэтому откладывать запрещено, кроме времени, уходящего на обеспечение необходимого.",
+        "es": "Si lo recuerda, es obligatorio, aunque no condición de validez, recuperar las oraciones perdidas en orden entre sí y anteponer un número pequeño de ellas a la oración del momento aunque con ello termine su tiempo; si antepone la oración del momento, aun deliberadamente, es válida, y se recomienda repetirla dentro del tiempo de necesidad; cuatro son un número pequeño y seis un número grande por acuerdo, y sobre cinco hay discrepancia; con un número grande se recomienda anteponer la oración del momento, y es obligatorio si teme que termine su tiempo; la recuperación es inmediata, por lo que aplazarla está prohibido salvo el tiempo dedicado a procurarse lo necesario.",
+        "uk": "Якщо він пам'ятає, обов'язково — але не як умова дійсності — дотримуватися порядку між самими пропущеними молитвами і ставити їх мале число перед поточною молитвою, навіть якщо через це мине її час; якщо він поставить поточну молитву першою, навіть навмисно, вона дійсна, і бажано повторити її в межах вимушеного часу; чотири — це мале число, а шість — велике за одностайною думкою, щодо п'яти ж є розбіжність; за великого числа бажано ставити поточну молитву першою, а якщо він побоюється, що її час мине, — обов'язково; надолужувати слід невідкладно, тож відкладати заборонено, крім часу, що йде на забезпечення необхідного."
+      },
+      "sources": [
+        {
+          "ar": "الشرح الكبير",
+          "en": "Al-Sharḥ al-Kabīr",
+          "ru": "«Аш-Шарх аль-Кабир»",
+          "es": "Al-Sharḥ al-Kabīr",
+          "uk": "«Аш-Шарх аль-Кабір»"
+        },
+        {
+          "ar": "حاشية الدسوقي",
+          "en": "Ḥāshiyat al-Dasūqī",
+          "ru": "«Хашият ад-Дасуки»",
+          "es": "Ḥāshiyat al-Dasūqī",
+          "uk": "«Хашіят ад-Дасукі»"
+        },
+        {
+          "ar": "الخرشي على خليل",
+          "en": "Al-Kharashī ʿalā Khalīl",
+          "ru": "«Аль-Хараши аля Халиль»",
+          "es": "Al-Kharashī ʿalā Khalīl",
+          "uk": "«Аль-Хараші аля Халіль»"
+        }
+      ]
+    },
+    "shafii": {
+      "grade": "sunnah",
+      "text": {
+        "ar": "يُسنّ ترتيب الفوائت وتقديم ما فات منها بعذر على الحاضرة التي لا يخاف فوتها وإن خشي فوت جماعتها، فإن خاف فوتها لزمه البداءة بها، ولو ترك الترتيب صحّ، ويجب قضاء ما فات بغير عذر على الفور، فيُقدَّم على ما فات بعذر وعلى الحاضرة إن اتّسع وقتها، ولا يصرف زمناً لغيره إلا لضرورة كنوم ومؤنة من تلزمه مؤنته، ويُندب الفور فيما فات بعذر كنوم ونسيان.",
+        "en": "It is sunnah to make up missed prayers in order and to put those missed with an excuse before the current prayer when he does not fear missing it, even if he fears missing its congregation; if he fears missing it, he must begin with it, and if he leaves the order the prayer is still valid; what was missed without an excuse must be made up promptly, so it comes before what was missed with an excuse and before the current prayer if its time is ample, and he may not spend time on anything else except out of necessity, such as sleep and providing for those he must support; making up promptly is recommended for what was missed with an excuse, such as sleep or forgetfulness.",
+        "ru": "Сунной является соблюдать порядок пропущенных молитв и ставить пропущенные по уважительной причине прежде текущей молитвы, если он не опасается её упустить, даже если опасается упустить коллективное её совершение; если же опасается упустить саму молитву, он обязан начать с неё, а если он не соблюдёт порядок, молитва всё равно действительна; пропущенное без уважительной причины обязательно восполнять безотлагательно, поэтому оно ставится прежде пропущенного по уважительной причине и прежде текущей молитвы, если её время просторно, и нельзя тратить время на что-либо иное, кроме необходимого, например сна и содержания тех, кого он обязан содержать; безотлагательное восполнение желательно для пропущенного по уважительной причине, например из-за сна или забывчивости.",
+        "es": "Es sunnah recuperar las oraciones perdidas en orden y anteponer las que perdió con excusa a la oración del momento cuando no teme perderla, aunque tema perder su congregación; si teme perderla, debe comenzar por ella, y si deja el orden la oración sigue siendo válida; lo perdido sin excusa debe recuperarse de inmediato, por lo que va antes de lo perdido con excusa y antes de la oración del momento si su tiempo es holgado, y no puede dedicar tiempo a otra cosa salvo por necesidad, como el sueño y el sustento de quienes debe mantener; la recuperación inmediata se recomienda para lo perdido con excusa, como el sueño o el olvido.",
+        "uk": "Сунною є дотримуватися порядку пропущених молитов і ставити пропущені з поважної причини перед поточною молитвою, якщо він не побоюється її пропустити, навіть якщо побоюється пропустити спільне її виконання; якщо ж побоюється пропустити саму молитву, він зобов'язаний почати з неї, а якщо він не дотримається порядку, молитва все одно дійсна; пропущене без поважної причини обов'язково надолужувати невідкладно, тож воно ставиться перед пропущеним з поважної причини і перед поточною молитвою, якщо її час просторий, і не можна витрачати час на щось інше, крім необхідного, як-от сну та утримання тих, кого він зобов'язаний утримувати; невідкладне надолуження бажане для пропущеного з поважної причини, як-от через сон чи забудькуватість."
+      },
+      "sources": [
+        {
+          "ar": "منهاج الطالبين",
+          "en": "Minhāj al-Ṭālibīn",
+          "ru": "«Минхадж ат-Талибин»",
+          "es": "Minhāj al-Ṭālibīn",
+          "uk": "«Мінхадж ат-Талібін»"
+        },
+        {
+          "ar": "تحفة المحتاج",
+          "en": "Tuḥfat al-Muḥtāj",
+          "ru": "«Тухфат аль-Мухтадж»",
+          "es": "Tuḥfat al-Muḥtāj",
+          "uk": "«Тухфат аль-Мухтадж»"
+        },
+        {
+          "ar": "مغني المحتاج",
+          "en": "Mughnī al-Muḥtāj",
+          "ru": "«Мугни аль-Мухтадж»",
+          "es": "Mughnī al-Muḥtāj",
+          "uk": "«Мугні аль-Мухтадж»"
+        }
+      ]
+    },
+    "hanbali": {
+      "grade": "wajib",
+      "nature": "shart",
+      "text": {
+        "ar": "يجب قضاء الفوائت مرتّبةً ولو كثرت، والترتيب شرط فإن قدّم المتأخرة بلا عذر لم تصحّ، ويسقط بالنسيان إن لم يذكر حتى فرغ، وبخشية خروج وقت الحاضرة أو وقت اختيارها، لا بالجهل ولا بخشية فوت الجماعة، والقضاء على الفور ما لم يتضرّر في بدنه أو معيشة يحتاجها، ويجوز تأخيره لغرض صحيح كانتظار رفقة أو جماعة.",
+        "en": "Missed prayers must be made up in order, however many they are, and order is a condition: if he puts a later one first without an excuse, it is not valid; it is waived by forgetfulness if he does not remember until he has finished, and by fearing that the time of the current prayer, or its preferred time, will end, but not by ignorance nor by fearing to miss the congregation; making up is to be done promptly unless this harms his body or a livelihood he needs, and it may be delayed for a sound purpose, such as waiting for companions or for a congregation.",
+        "ru": "Пропущенные молитвы обязательно восполнять по порядку, сколько бы их ни было, и порядок является условием: если он без уважительной причины поставит более позднюю первой, она недействительна; порядок отменяется забывчивостью, если он не вспомнил до окончания, и опасением, что выйдет время текущей молитвы или её избранное время, но не незнанием и не опасением упустить коллективную молитву; восполнять следует безотлагательно, если это не вредит его телу или средствам к существованию, в которых он нуждается, и можно отложить ради обоснованной цели, например ожидая спутников или коллективную молитву.",
+        "es": "Las oraciones perdidas deben recuperarse en orden, por muchas que sean, y el orden es condición: si antepone una posterior sin excusa, no es válida; queda suprimido por el olvido si no lo recuerda hasta terminar, y por temer que termine el tiempo de la oración del momento o su tiempo preferible, pero no por la ignorancia ni por temer perder la oración en congregación; la recuperación es inmediata salvo que perjudique su cuerpo o un sustento que necesita, y puede aplazarse por un propósito válido, como esperar a los compañeros o a una congregación.",
+        "uk": "Пропущені молитви обов'язково надолужувати по порядку, скільки б їх не було, і порядок є умовою: якщо він без поважної причини поставить пізнішу першою, вона недійсна; порядок скасовується забудькуватістю, якщо він не згадав до закінчення, і побоюванням, що мине час поточної молитви або її обраний час, але не незнанням і не побоюванням пропустити спільну молитву; надолужувати слід невідкладно, якщо це не шкодить його тілу чи засобам до існування, яких він потребує, і можна відкласти заради обґрунтованої мети, як-от чекаючи супутників чи спільну молитву."
+      },
+      "sources": [
+        {
+          "ar": "زاد المستقنع",
+          "en": "Zād al-Mustaqniʿ",
+          "ru": "«Зад аль-Мустакни»",
+          "es": "Zād al-Mustaqniʿ",
+          "uk": "«Зад аль-Мустакні»"
+        },
+        {
+          "ar": "شرح منتهى الإرادات",
+          "en": "Sharḥ Muntahā al-Irādāt",
+          "ru": "«Шарх Мунтаха аль-Ирадат»",
+          "es": "Sharḥ Muntahā al-Irādāt",
+          "uk": "«Шарх Мунтаха аль-Ірадат»"
+        },
+        {
+          "ar": "كشاف القناع",
+          "en": "Kashshāf al-Qināʿ",
+          "ru": "«Кашшаф аль-Кина»",
+          "es": "Kashshāf al-Qināʿ",
+          "uk": "«Кашшаф аль-Кіна»"
+        }
+      ]
+    }
+  }
+}

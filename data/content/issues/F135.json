@@ -1,0 +1,162 @@
+{
+  "ref": "F135",
+  "addedAt": "2026-12-15",
+  "id": "salah-38",
+  "bookId": "salah",
+  "seq": 7,
+  "chapter": {
+    "ar": "باب صلاة أهل الأعذار",
+    "en": "Chapter of the Prayer of Those with Excuses",
+    "ru": "Раздел о молитве людей с уважительными причинами",
+    "es": "Capítulo de la oración de quienes tienen excusa",
+    "uk": "Розділ про молитву людей з поважними причинами"
+  },
+  "title": {
+    "ar": "حكم الجمع بين الصلاتين للمطر وما في معناه",
+    "en": "Ruling on Combining Two Prayers Due to Rain and Similar Causes",
+    "ru": "Постановление об объединении двух молитв из-за дождя и подобного ему",
+    "es": "La norma sobre combinar dos oraciones por la lluvia y lo que se le asemeja",
+    "uk": "Постанова про об'єднання двох молитов через дощ і подібне до нього"
+  },
+  "summary": {
+    "ar": "هل يجوز الجمع بين الصلاتين للمطر والثلج والوحل والريح، وأيّ الصلوات تُجمع، وما شروطه؟",
+    "en": "May two prayers be combined because of rain, snow, mud or wind, which prayers may be combined, and what are the conditions?",
+    "ru": "Можно ли объединять две молитвы из-за дождя, снега, грязи или ветра, какие молитвы объединяются и каковы условия?",
+    "es": "¿Se pueden combinar dos oraciones por la lluvia, la nieve, el barro o el viento, qué oraciones se combinan y cuáles son las condiciones?",
+    "uk": "Чи можна об'єднувати дві молитви через дощ, сніг, багнюку чи вітер, які молитви об'єднуються і які умови?"
+  },
+  "rulings": {
+    "hanafi": {
+      "grade": "haram",
+      "text": {
+        "ar": "لا يجوز الجمع بين فرضين في وقت أحدهما لمطر ولا لغيره من الأعذار، فإن قدّم الثانية لم تصحّ، وإن أخّر الأولى أثم وصحّت قضاءً، وما رُوي من الجمع محمول على الجمع الصوري: الأولى في آخر وقتها والثانية في أول وقتها، ولا يُستثنى إلا الحاجّ بعرفة ومزدلفة.",
+        "en": "It is not permitted to combine two obligatory prayers in the time of one of them because of rain or any other excuse; if he brings the second forward it is not valid, and if he delays the first he sins though it counts as a make-up prayer. What is reported of combining is understood as apparent combining (al-jamʿ al-ṣūrī): the first at the end of its time and the second at the start of its own. The only exception is the pilgrim at ʿArafah and Muzdalifah.",
+        "ru": "Не дозволено объединять две обязательные молитвы во время одной из них ни из-за дождя, ни по иной уважительной причине; если он перенесёт вторую вперёд, она недействительна, а если отложит первую, он грешит, хотя молитва засчитывается как восполнение. Переданное об объединении понимается как внешнее объединение: первая в конце своего времени, вторая — в начале своего. Исключение — лишь паломник в Арафате и Муздалифе.",
+        "es": "No está permitido combinar dos oraciones obligatorias en el tiempo de una de ellas por la lluvia ni por ninguna otra excusa; si adelanta la segunda, no es válida, y si retrasa la primera, peca aunque vale como recuperación. Lo que se ha transmitido sobre combinar se entiende como combinación aparente: la primera al final de su tiempo y la segunda al comienzo del suyo. La única excepción es el peregrino en ʿArafah y Muzdalifah.",
+        "uk": "Не дозволено об'єднувати дві обов'язкові молитви в час однієї з них ні через дощ, ні з іншої поважної причини; якщо він перенесе другу вперед, вона недійсна, а якщо відкладе першу, то грішить, хоча молитва зараховується як надолуження. Передане про об'єднання розуміють як зовнішнє об'єднання: перша наприкінці свого часу, друга — на початку свого. Виняток — лише паломник в Арафаті та Муздаліфі."
+      },
+      "sources": [
+        {
+          "ar": "الدر المختار",
+          "en": "Al-Durr al-Mukhtār",
+          "ru": "«Ад-Дурр аль-Мухтар»",
+          "es": "Al-Durr al-Mukhtār",
+          "uk": "«Ад-Дурр аль-Мухтар»"
+        },
+        {
+          "ar": "رد المحتار",
+          "en": "Radd al-Muḥtār",
+          "ru": "«Радд аль-Мухтар»",
+          "es": "Radd al-Muḥtār",
+          "uk": "«Радд аль-Мухтар»"
+        },
+        {
+          "ar": "مراقي الفلاح",
+          "en": "Marāqī al-Falāḥ",
+          "ru": "«Мараки аль-Фалях»",
+          "es": "Marāqī al-Falāḥ",
+          "uk": "«Маракі аль-Фалях»"
+        }
+      ]
+    },
+    "maliki": {
+      "grade": "mandub",
+      "text": {
+        "ar": "يُندب في الحضر جمع المغرب والعشاء وحدهما جمع تقديم في كل مسجد لمطر غزير واقع أو متوقّع، ومثله البرد، والثلج إن كثر بحيث يتعذّر نفضه، أو لطين كثير مع ظلمة الشهر، لا لطين وحده ولا لظلمة وحدها ولو مع ريح شديدة: يؤذَّن للمغرب في وقتها وتؤخَّر قليلاً، ثم تصلّيان متواليتين بينهما أذان منخفض وإقامة؛ ويُشترط الجماعة في المسجد، فلا يجمع المنفرد فيه إلا الإمام الراتب، ولا المرأة والضعيف في بيتهما المجاور للمسجد، ولا جماعة لا مشقّة عليهم كالمقيمين بالمسجد إلا تبعاً لمن يأتي للصلاة معهم، ولا من حدث سببه بعد الشروع في الأولى.",
+        "en": "While resident, it is recommended to combine maghrib and ʿishāʾ only, by bringing the second forward, in any mosque because of heavy rain that is falling or expected — hail being like rain, and snow too if it is so heavy that it cannot be shaken off — or because of much mud together with the darkness of the month's end, but not for mud alone or darkness alone, even with a strong wind. The call to prayer for maghrib is given at its time and the prayer is delayed a little, then both are prayed in succession with a lowered call to prayer and the iqāmah between them. Congregation in the mosque is a condition, so a person praying alone in the mosque does not combine unless he is its appointed imam, nor do a woman or a weak person at their home next to the mosque, nor a group who face no hardship, such as those staying in the mosque, except as followers of those who come to pray with them, nor one whose cause arose after starting the first prayer.",
+        "ru": "Для оседлого желательно объединять только вечернюю и ночную молитвы, перенося вторую вперёд, в любой мечети из-за сильного дождя, идущего или ожидаемого, — подобен ему град, а также снег, если он настолько обилен, что его невозможно стряхнуть, — или из-за обильной грязи вместе с темнотой конца месяца, но не из-за одной лишь грязи или одной лишь темноты, даже при сильном ветре. Азан к вечерней молитве произносится в её время, и молитву немного откладывают, затем обе совершаются подряд, а между ними — негромкий азан и икама. Условие — коллективная молитва в мечети, поэтому молящийся в мечети в одиночку не объединяет, если он не её постоянный имам; не объединяют также женщина и слабый у себя дома, расположенном рядом с мечетью, группа, которой это не причиняет тяготы, например живущие при мечети, — разве что вслед за теми, кто приходит молиться с ними, — и тот, у кого причина возникла после начала первой молитвы.",
+        "es": "Para el residente es recomendable combinar solo el maghrib y el ʿishāʾ, adelantando la segunda, en cualquier mezquita por una lluvia fuerte que cae o se espera —el granizo es como la lluvia, y también la nieve si es tanta que no se puede sacudir— o por mucho barro junto con la oscuridad del final del mes, pero no por el barro solo ni por la oscuridad sola, aunque haya un viento fuerte. Se llama a la oración del maghrib a su hora y se retrasa un poco, y luego se rezan ambas seguidas, con un llamado en voz baja y la iqāmah entre ellas. Es condición la congregación en la mezquita, de modo que no combina quien reza solo en ella salvo el imam titular, ni la mujer y el débil en su casa contigua a la mezquita, ni un grupo que no sufre penuria, como quienes residen en la mezquita, salvo siguiendo a quienes vienen a rezar con ellos, ni aquel cuya causa surgió después de comenzar la primera.",
+        "uk": "Для осілого бажано об'єднувати лише вечірню і нічну молитви, переносячи другу вперед, у будь-якій мечеті через сильний дощ, що йде або очікується, — подібний до нього град, а також сніг, якщо його стільки, що струсити його неможливо, — або через рясну багнюку разом із темрявою кінця місяця, але не через саму лише багнюку чи саму лише темряву, навіть за сильного вітру. Азан до вечірньої молитви проголошують у її час, і молитву трохи відкладають, потім обидві здійснюють поспіль, а між ними — тихий азан та ікама. Умова — спільна молитва в мечеті, тож той, хто молиться в ній сам, не об'єднує, якщо він не її постійний імам; не об'єднують також жінка та слабкий у себе вдома, що поруч із мечеттю, група, якій це не завдає тяготи, як-от ті, хто живе при мечеті, — хіба що слідом за тими, хто приходить молитися з ними, — і той, у кого причина виникла після початку першої молитви."
+      },
+      "sources": [
+        {
+          "ar": "الشرح الكبير",
+          "en": "Al-Sharḥ al-Kabīr",
+          "ru": "«Аш-Шарх аль-Кабир»",
+          "es": "Al-Sharḥ al-Kabīr",
+          "uk": "«Аш-Шарх аль-Кабір»"
+        },
+        {
+          "ar": "الخرشي على خليل",
+          "en": "Al-Kharashī ʿalā Khalīl",
+          "ru": "«Аль-Хараши аля Халиль»",
+          "es": "Al-Kharashī ʿalā Khalīl",
+          "uk": "«Аль-Хараші аля Халіль»"
+        },
+        {
+          "ar": "حاشية الدسوقي",
+          "en": "Ḥāshiyat al-Dasūqī",
+          "ru": "«Хашият ад-Дасуки»",
+          "es": "Ḥāshiyat al-Dasūqī",
+          "uk": "«Хашіят ад-Дасукі»"
+        }
+      ]
+    },
+    "shafii": {
+      "grade": "mubah",
+      "text": {
+        "ar": "يجوز للمقيم أن يجمع الظهر والعصر، والجمعة مع العصر، والمغرب والعشاء بالمطر الذي يبلّ الثوب، ومثله الثلج والبرد إن ذابا، جمع تقديم لا تأخير، ويُشترط مع شروط جمع التقديم في السفر وجود المطر عند افتتاح الصلاتين وعند سلام الأولى، وأن يصلّي جماعة في مسجد أو مصلّى بعيد عن بيته عرفاً يتأذّى بالمطر في طريقه إليه، فلا يجمع من صلّى في بيته أو مشى إليه في كِنّ أو كان قريباً، إلا الإمام فيجمع بهم وإن كان مقيماً بالمسجد، ومن اتّفق له المطر وهو في المسجد، ولا يُجمع لوحل ولا ريح ولا ظلمة.",
+        "en": "A resident may combine ẓuhr with ʿaṣr — and the Friday prayer with ʿaṣr — and maghrib with ʿishāʾ because of rain that wets the clothes, snow and hail being like it if they melt, by bringing the second forward but not by delaying the first. Besides the conditions of bringing forward in travel, it is a condition that the rain be present at the start of both prayers and at the closing salutation of the first, and that he pray in congregation in a mosque or prayer place customarily far from his home, so that the rain harms him on the way; thus one who prays at home, walks there under shelter, or whose mosque is near does not combine — except the imam, who leads them in combining even if he is staying in the mosque, and one whom the rain overtakes while he is in the mosque. Prayers are not combined for mud, wind or darkness.",
+        "ru": "Оседлый может объединять полуденную молитву с послеполуденной — и пятничную с послеполуденной — и вечернюю с ночной из-за дождя, который мочит одежду, а снег и град подобны ему, если тают, перенося вторую вперёд, но не откладывая первую. Помимо условий переноса вперёд в путешествии, условие — чтобы дождь шёл в начале обеих молитв и при завершающем приветствии первой, и чтобы он молился коллективно в мечети или месте молитвы, по обычаю далёком от его дома, так что дождь причиняет ему неудобство в пути; поэтому не объединяет тот, кто молится дома, идёт туда под укрытием или живёт рядом; исключение — имам, который объединяет молитвы с ними, даже если живёт при мечети, и тот, кого дождь застал уже в мечети. Из-за грязи, ветра или темноты молитвы не объединяют.",
+        "es": "El residente puede combinar el ẓuhr con el ʿaṣr —y la oración del viernes con el ʿaṣr— y el maghrib con el ʿishāʾ por una lluvia que moja la ropa, y la nieve y el granizo son como ella si se derriten, adelantando la segunda pero no retrasando la primera. Además de las condiciones del adelanto en el viaje, es condición que la lluvia exista al comienzo de ambas oraciones y en el saludo final de la primera, y que rece en congregación en una mezquita u oratorio alejado de su casa según la costumbre, de modo que la lluvia le perjudique en el camino; así, no combina quien reza en su casa, va hasta allí a cubierto o vive cerca, salvo el imam, que combina con ellos aunque resida en la mezquita, y quien se encuentra con la lluvia estando ya en la mezquita. No se combina por barro, viento u oscuridad.",
+        "uk": "Осілий може об'єднувати полуденну молитву з післяполуденною — і п'ятничну з післяполуденною — і вечірню з нічною через дощ, що мочить одяг, а сніг і град подібні до нього, якщо тануть, переносячи другу вперед, але не відкладаючи першу. Окрім умов перенесення вперед у подорожі, умова — щоб дощ ішов на початку обох молитов і під час завершального привітання першої, і щоб він молився спільно в мечеті чи місці молитви, за звичаєм далекому від його дому, так що дощ завдає йому незручності в дорозі; тож не об'єднує той, хто молиться вдома, йде туди під укриттям або живе поруч; виняток — імам, який об'єднує молитви з ними, навіть якщо живе при мечеті, і той, кого дощ застав уже в мечеті. Через багнюку, вітер чи темряву молитви не об'єднують."
+      },
+      "sources": [
+        {
+          "ar": "منهاج الطالبين",
+          "en": "Minhāj al-Ṭālibīn",
+          "ru": "«Минхадж ат-Талибин»",
+          "es": "Minhāj al-Ṭālibīn",
+          "uk": "«Мінхадж ат-Талібін»"
+        },
+        {
+          "ar": "تحفة المحتاج",
+          "en": "Tuḥfat al-Muḥtāj",
+          "ru": "«Тухфат аль-Мухтадж»",
+          "es": "Tuḥfat al-Muḥtāj",
+          "uk": "«Тухфат аль-Мухтадж»"
+        },
+        {
+          "ar": "مغني المحتاج",
+          "en": "Mughnī al-Muḥtāj",
+          "ru": "«Мугни аль-Мухтадж»",
+          "es": "Mughnī al-Muḥtāj",
+          "uk": "«Мугні аль-Мухтадж»"
+        }
+      ]
+    },
+    "hanbali": {
+      "grade": "mubah",
+      "text": {
+        "ar": "يباح الجمع بين المغرب والعشاء خاصة، لا الظهر والعصر، لمطر يبلّ الثياب وتوجد معه مشقة، ولثلج وبرد وجليد ووحل، ولريح شديدة باردة، أو شديدة في ليلة مظلمة وإن لم تكن باردة، ولو صلّى في بيته أو في مسجد طريقه تحت ساباط، وتركه أفضل، والأفضل فعل الأرفق به من تقديم وتأخير؛ ويُشترط للتقديم وجود العذر عند افتتاح الصلاتين وعند سلام الأولى، وللتأخير بقاؤه من نية الجمع إلى دخول وقت الثانية.",
+        "en": "It is permissible to combine maghrib and ʿishāʾ specifically, not ẓuhr and ʿaṣr, because of rain that wets the clothes and brings hardship, because of snow, hail, ice or mud, because of a strong cold wind, or a strong wind on a dark night even if it is not cold, even if he prays at home or in a mosque on his way under a covered passage; yet not combining is better, and when combining it is best to do what is easier for him, bringing forward or delaying. For bringing forward, the excuse must be present at the start of both prayers and at the closing salutation of the first; for delaying, it must last from the intention to combine until the time of the second begins.",
+        "ru": "Дозволено объединять именно вечернюю и ночную молитвы, но не полуденную и послеполуденную, из-за дождя, который мочит одежду и сопровождается тяготой, из-за снега, града, гололёда или грязи и из-за сильного холодного ветра или сильного ветра тёмной ночью, даже если он не холодный, даже если он молится дома или в мечети на своём пути под крытым проходом; но не объединять лучше, а при объединении лучше делать то, что легче для него, — переносить вперёд или откладывать. Для переноса вперёд нужно, чтобы причина имелась в начале обеих молитв и при завершающем приветствии первой, а для откладывания — чтобы она длилась от намерения объединить до наступления времени второй.",
+        "es": "Se permite combinar específicamente el maghrib y el ʿishāʾ, no el ẓuhr y el ʿaṣr, por una lluvia que moja la ropa y causa penuria, por la nieve, el granizo, el hielo o el barro, y por un viento fuerte y frío, o fuerte en una noche oscura aunque no sea frío, y ello aunque rece en su casa o en una mezquita de su camino bajo un pasaje cubierto; pero no combinar es mejor, y al combinar lo mejor es hacer lo que le resulte más fácil, adelantar o retrasar. Para adelantar, la excusa debe existir al comienzo de ambas oraciones y en el saludo final de la primera; para retrasar, debe durar desde la intención de combinar hasta que entre el tiempo de la segunda.",
+        "uk": "Дозволено об'єднувати саме вечірню і нічну молитви, але не полуденну й післяполуденну, через дощ, що мочить одяг і супроводжується тяготою, через сніг, град, ожеледь чи багнюку і через сильний холодний вітер або сильний вітер темної ночі, навіть якщо він не холодний, навіть якщо він молиться вдома або в мечеті на своєму шляху під критим переходом; але не об'єднувати краще, а при об'єднанні краще робити те, що легше для нього, — переносити вперед чи відкладати. Для перенесення вперед потрібно, щоб причина була на початку обох молитов і під час завершального привітання першої, а для відкладання — щоб вона тривала від наміру об'єднати до настання часу другої."
+      },
+      "sources": [
+        {
+          "ar": "زاد المستقنع",
+          "en": "Zād al-Mustaqniʿ",
+          "ru": "«Зад аль-Мустакни»",
+          "es": "Zād al-Mustaqniʿ",
+          "uk": "«Зад аль-Мустакні»"
+        },
+        {
+          "ar": "شرح منتهى الإرادات",
+          "en": "Sharḥ Muntahā al-Irādāt",
+          "ru": "«Шарх Мунтаха аль-Ирадат»",
+          "es": "Sharḥ Muntahā al-Irādāt",
+          "uk": "«Шарх Мунтаха аль-Ірадат»"
+        },
+        {
+          "ar": "كشاف القناع",
+          "en": "Kashshāf al-Qināʿ",
+          "ru": "«Кашшаф аль-Кина»",
+          "es": "Kashshāf al-Qināʿ",
+          "uk": "«Кашшаф аль-Кіна»"
+        }
+      ]
+    }
+  }
+}

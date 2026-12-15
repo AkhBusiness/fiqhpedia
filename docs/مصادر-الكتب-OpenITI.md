@@ -23,6 +23,7 @@
 | كشاف القناع | حنبلي | https://raw.githubusercontent.com/OpenITI/1075AH/master/data/1051IbnYunusBuhutiHanbali/1051IbnYunusBuhutiHanbali.KashshafQinac/1051IbnYunusBuhutiHanbali.KashshafQinac.Shamela0021642-ara1 |
 | الروض المربع (شرح الزاد) | حنبلي | https://raw.githubusercontent.com/OpenITI/1075AH/master/data/1051IbnYunusBuhutiHanbali/1051IbnYunusBuhutiHanbali.RawdMurbic/1051IbnYunusBuhutiHanbali.RawdMurbic.Sham19Y0147658-ara1 |
 | شرح منتهى الإرادات | حنبلي | https://raw.githubusercontent.com/OpenITI/1075AH/master/data/1051IbnYunusBuhutiHanbali/1051IbnYunusBuhutiHanbali.SharhMuntahaIradat/1051IbnYunusBuhutiHanbali.SharhMuntahaIradat.JK000225-ara1 |
+| الإنصاف | حنبلي | https://raw.githubusercontent.com/OpenITI/0900AH/master/data/0885CalaDinMardawi/0885CalaDinMardawi.Insaf/0885CalaDinMardawi.Insaf.JK000788-ara1 |
 | أصول السرخسي | حنفي — أصول | https://raw.githubusercontent.com/OpenITI/0500AH/master/data/0483IbnAhmadSarakhsi/0483IbnAhmadSarakhsi.Usul/0483IbnAhmadSarakhsi.Usul.JK000211-ara1 |
 | شرح تنقيح الفصول | مالكي — أصول | https://raw.githubusercontent.com/OpenITI/0700AH/master/data/0684ShihabDinQarafi/0684ShihabDinQarafi.SharhTanqih/0684ShihabDinQarafi.SharhTanqih.Shamela0009879-ara1 |
 | المستصفى | شافعي — أصول | https://raw.githubusercontent.com/OpenITI/0525AH/master/data/0505Ghazali/0505Ghazali.Mustasfa/0505Ghazali.Mustasfa.Shamela0005459-ara1 |

@@ -24894,10 +24894,172 @@
       }
     },
     {
+      "id": "salah-38",
+      "ref": "F135",
+      "bookId": "salah",
+      "number": 36,
+      "addedAt": "2026-12-15",
+      "chapter": {
+        "ar": "باب صلاة أهل الأعذار",
+        "en": "Chapter of the Prayer of Those with Excuses",
+        "ru": "Раздел о молитве людей с уважительными причинами",
+        "es": "Capítulo de la oración de quienes tienen excusa",
+        "uk": "Розділ про молитву людей з поважними причинами"
+      },
+      "title": {
+        "ar": "حكم الجمع بين الصلاتين للمطر وما في معناه",
+        "en": "Ruling on Combining Two Prayers Due to Rain and Similar Causes",
+        "ru": "Постановление об объединении двух молитв из-за дождя и подобного ему",
+        "es": "La norma sobre combinar dos oraciones por la lluvia y lo que se le asemeja",
+        "uk": "Постанова про об'єднання двох молитов через дощ і подібне до нього"
+      },
+      "summary": {
+        "ar": "هل يجوز الجمع بين الصلاتين للمطر والثلج والوحل والريح، وأيّ الصلوات تُجمع، وما شروطه؟",
+        "en": "May two prayers be combined because of rain, snow, mud or wind, which prayers may be combined, and what are the conditions?",
+        "ru": "Можно ли объединять две молитвы из-за дождя, снега, грязи или ветра, какие молитвы объединяются и каковы условия?",
+        "es": "¿Se pueden combinar dos oraciones por la lluvia, la nieve, el barro o el viento, qué oraciones se combinan y cuáles son las condiciones?",
+        "uk": "Чи можна об'єднувати дві молитви через дощ, сніг, багнюку чи вітер, які молитви об'єднуються і які умови?"
+      },
+      "rulings": {
+        "hanafi": {
+          "grade": "haram",
+          "text": {
+            "ar": "لا يجوز الجمع بين فرضين في وقت أحدهما لمطر ولا لغيره من الأعذار، فإن قدّم الثانية لم تصحّ، وإن أخّر الأولى أثم وصحّت قضاءً، وما رُوي من الجمع محمول على الجمع الصوري: الأولى في آخر وقتها والثانية في أول وقتها، ولا يُستثنى إلا الحاجّ بعرفة ومزدلفة.",
+            "en": "It is not permitted to combine two obligatory prayers in the time of one of them because of rain or any other excuse; if he brings the second forward it is not valid, and if he delays the first he sins though it counts as a make-up prayer. What is reported of combining is understood as apparent combining (al-jamʿ al-ṣūrī): the first at the end of its time and the second at the start of its own. The only exception is the pilgrim at ʿArafah and Muzdalifah.",
+            "ru": "Не дозволено объединять две обязательные молитвы во время одной из них ни из-за дождя, ни по иной уважительной причине; если он перенесёт вторую вперёд, она недействительна, а если отложит первую, он грешит, хотя молитва засчитывается как восполнение. Переданное об объединении понимается как внешнее объединение: первая в конце своего времени, вторая — в начале своего. Исключение — лишь паломник в Арафате и Муздалифе.",
+            "es": "No está permitido combinar dos oraciones obligatorias en el tiempo de una de ellas por la lluvia ni por ninguna otra excusa; si adelanta la segunda, no es válida, y si retrasa la primera, peca aunque vale como recuperación. Lo que se ha transmitido sobre combinar se entiende como combinación aparente: la primera al final de su tiempo y la segunda al comienzo del suyo. La única excepción es el peregrino en ʿArafah y Muzdalifah.",
+            "uk": "Не дозволено об'єднувати дві обов'язкові молитви в час однієї з них ні через дощ, ні з іншої поважної причини; якщо він перенесе другу вперед, вона недійсна, а якщо відкладе першу, то грішить, хоча молитва зараховується як надолуження. Передане про об'єднання розуміють як зовнішнє об'єднання: перша наприкінці свого часу, друга — на початку свого. Виняток — лише паломник в Арафаті та Муздаліфі."
+          },
+          "sources": [
+            {
+              "ar": "الدر المختار",
+              "en": "Al-Durr al-Mukhtār",
+              "ru": "«Ад-Дурр аль-Мухтар»",
+              "es": "Al-Durr al-Mukhtār",
+              "uk": "«Ад-Дурр аль-Мухтар»"
+            },
+            {
+              "ar": "رد المحتار",
+              "en": "Radd al-Muḥtār",
+              "ru": "«Радд аль-Мухтар»",
+              "es": "Radd al-Muḥtār",
+              "uk": "«Радд аль-Мухтар»"
+            },
+            {
+              "ar": "مراقي الفلاح",
+              "en": "Marāqī al-Falāḥ",
+              "ru": "«Мараки аль-Фалях»",
+              "es": "Marāqī al-Falāḥ",
+              "uk": "«Маракі аль-Фалях»"
+            }
+          ]
+        },
+        "maliki": {
+          "grade": "mandub",
+          "text": {
+            "ar": "يُندب في الحضر جمع المغرب والعشاء وحدهما جمع تقديم في كل مسجد لمطر غزير واقع أو متوقّع، ومثله البرد، والثلج إن كثر بحيث يتعذّر نفضه، أو لطين كثير مع ظلمة الشهر، لا لطين وحده ولا لظلمة وحدها ولو مع ريح شديدة: يؤذَّن للمغرب في وقتها وتؤخَّر قليلاً، ثم تصلّيان متواليتين بينهما أذان منخفض وإقامة؛ ويُشترط الجماعة في المسجد، فلا يجمع المنفرد فيه إلا الإمام الراتب، ولا المرأة والضعيف في بيتهما المجاور للمسجد، ولا جماعة لا مشقّة عليهم كالمقيمين بالمسجد إلا تبعاً لمن يأتي للصلاة معهم، ولا من حدث سببه بعد الشروع في الأولى.",
+            "en": "While resident, it is recommended to combine maghrib and ʿishāʾ only, by bringing the second forward, in any mosque because of heavy rain that is falling or expected — hail being like rain, and snow too if it is so heavy that it cannot be shaken off — or because of much mud together with the darkness of the month's end, but not for mud alone or darkness alone, even with a strong wind. The call to prayer for maghrib is given at its time and the prayer is delayed a little, then both are prayed in succession with a lowered call to prayer and the iqāmah between them. Congregation in the mosque is a condition, so a person praying alone in the mosque does not combine unless he is its appointed imam, nor do a woman or a weak person at their home next to the mosque, nor a group who face no hardship, such as those staying in the mosque, except as followers of those who come to pray with them, nor one whose cause arose after starting the first prayer.",
+            "ru": "Для оседлого желательно объединять только вечернюю и ночную молитвы, перенося вторую вперёд, в любой мечети из-за сильного дождя, идущего или ожидаемого, — подобен ему град, а также снег, если он настолько обилен, что его невозможно стряхнуть, — или из-за обильной грязи вместе с темнотой конца месяца, но не из-за одной лишь грязи или одной лишь темноты, даже при сильном ветре. Азан к вечерней молитве произносится в её время, и молитву немного откладывают, затем обе совершаются подряд, а между ними — негромкий азан и икама. Условие — коллективная молитва в мечети, поэтому молящийся в мечети в одиночку не объединяет, если он не её постоянный имам; не объединяют также женщина и слабый у себя дома, расположенном рядом с мечетью, группа, которой это не причиняет тяготы, например живущие при мечети, — разве что вслед за теми, кто приходит молиться с ними, — и тот, у кого причина возникла после начала первой молитвы.",
+            "es": "Para el residente es recomendable combinar solo el maghrib y el ʿishāʾ, adelantando la segunda, en cualquier mezquita por una lluvia fuerte que cae o se espera —el granizo es como la lluvia, y también la nieve si es tanta que no se puede sacudir— o por mucho barro junto con la oscuridad del final del mes, pero no por el barro solo ni por la oscuridad sola, aunque haya un viento fuerte. Se llama a la oración del maghrib a su hora y se retrasa un poco, y luego se rezan ambas seguidas, con un llamado en voz baja y la iqāmah entre ellas. Es condición la congregación en la mezquita, de modo que no combina quien reza solo en ella salvo el imam titular, ni la mujer y el débil en su casa contigua a la mezquita, ni un grupo que no sufre penuria, como quienes residen en la mezquita, salvo siguiendo a quienes vienen a rezar con ellos, ni aquel cuya causa surgió después de comenzar la primera.",
+            "uk": "Для осілого бажано об'єднувати лише вечірню і нічну молитви, переносячи другу вперед, у будь-якій мечеті через сильний дощ, що йде або очікується, — подібний до нього град, а також сніг, якщо його стільки, що струсити його неможливо, — або через рясну багнюку разом із темрявою кінця місяця, але не через саму лише багнюку чи саму лише темряву, навіть за сильного вітру. Азан до вечірньої молитви проголошують у її час, і молитву трохи відкладають, потім обидві здійснюють поспіль, а між ними — тихий азан та ікама. Умова — спільна молитва в мечеті, тож той, хто молиться в ній сам, не об'єднує, якщо він не її постійний імам; не об'єднують також жінка та слабкий у себе вдома, що поруч із мечеттю, група, якій це не завдає тяготи, як-от ті, хто живе при мечеті, — хіба що слідом за тими, хто приходить молитися з ними, — і той, у кого причина виникла після початку першої молитви."
+          },
+          "sources": [
+            {
+              "ar": "الشرح الكبير",
+              "en": "Al-Sharḥ al-Kabīr",
+              "ru": "«Аш-Шарх аль-Кабир»",
+              "es": "Al-Sharḥ al-Kabīr",
+              "uk": "«Аш-Шарх аль-Кабір»"
+            },
+            {
+              "ar": "الخرشي على خليل",
+              "en": "Al-Kharashī ʿalā Khalīl",
+              "ru": "«Аль-Хараши аля Халиль»",
+              "es": "Al-Kharashī ʿalā Khalīl",
+              "uk": "«Аль-Хараші аля Халіль»"
+            },
+            {
+              "ar": "حاشية الدسوقي",
+              "en": "Ḥāshiyat al-Dasūqī",
+              "ru": "«Хашият ад-Дасуки»",
+              "es": "Ḥāshiyat al-Dasūqī",
+              "uk": "«Хашіят ад-Дасукі»"
+            }
+          ]
+        },
+        "shafii": {
+          "grade": "mubah",
+          "text": {
+            "ar": "يجوز للمقيم أن يجمع الظهر والعصر، والجمعة مع العصر، والمغرب والعشاء بالمطر الذي يبلّ الثوب، ومثله الثلج والبرد إن ذابا، جمع تقديم لا تأخير، ويُشترط مع شروط جمع التقديم في السفر وجود المطر عند افتتاح الصلاتين وعند سلام الأولى، وأن يصلّي جماعة في مسجد أو مصلّى بعيد عن بيته عرفاً يتأذّى بالمطر في طريقه إليه، فلا يجمع من صلّى في بيته أو مشى إليه في كِنّ أو كان قريباً، إلا الإمام فيجمع بهم وإن كان مقيماً بالمسجد، ومن اتّفق له المطر وهو في المسجد، ولا يُجمع لوحل ولا ريح ولا ظلمة.",
+            "en": "A resident may combine ẓuhr with ʿaṣr — and the Friday prayer with ʿaṣr — and maghrib with ʿishāʾ because of rain that wets the clothes, snow and hail being like it if they melt, by bringing the second forward but not by delaying the first. Besides the conditions of bringing forward in travel, it is a condition that the rain be present at the start of both prayers and at the closing salutation of the first, and that he pray in congregation in a mosque or prayer place customarily far from his home, so that the rain harms him on the way; thus one who prays at home, walks there under shelter, or whose mosque is near does not combine — except the imam, who leads them in combining even if he is staying in the mosque, and one whom the rain overtakes while he is in the mosque. Prayers are not combined for mud, wind or darkness.",
+            "ru": "Оседлый может объединять полуденную молитву с послеполуденной — и пятничную с послеполуденной — и вечернюю с ночной из-за дождя, который мочит одежду, а снег и град подобны ему, если тают, перенося вторую вперёд, но не откладывая первую. Помимо условий переноса вперёд в путешествии, условие — чтобы дождь шёл в начале обеих молитв и при завершающем приветствии первой, и чтобы он молился коллективно в мечети или месте молитвы, по обычаю далёком от его дома, так что дождь причиняет ему неудобство в пути; поэтому не объединяет тот, кто молится дома, идёт туда под укрытием или живёт рядом; исключение — имам, который объединяет молитвы с ними, даже если живёт при мечети, и тот, кого дождь застал уже в мечети. Из-за грязи, ветра или темноты молитвы не объединяют.",
+            "es": "El residente puede combinar el ẓuhr con el ʿaṣr —y la oración del viernes con el ʿaṣr— y el maghrib con el ʿishāʾ por una lluvia que moja la ropa, y la nieve y el granizo son como ella si se derriten, adelantando la segunda pero no retrasando la primera. Además de las condiciones del adelanto en el viaje, es condición que la lluvia exista al comienzo de ambas oraciones y en el saludo final de la primera, y que rece en congregación en una mezquita u oratorio alejado de su casa según la costumbre, de modo que la lluvia le perjudique en el camino; así, no combina quien reza en su casa, va hasta allí a cubierto o vive cerca, salvo el imam, que combina con ellos aunque resida en la mezquita, y quien se encuentra con la lluvia estando ya en la mezquita. No se combina por barro, viento u oscuridad.",
+            "uk": "Осілий може об'єднувати полуденну молитву з післяполуденною — і п'ятничну з післяполуденною — і вечірню з нічною через дощ, що мочить одяг, а сніг і град подібні до нього, якщо тануть, переносячи другу вперед, але не відкладаючи першу. Окрім умов перенесення вперед у подорожі, умова — щоб дощ ішов на початку обох молитов і під час завершального привітання першої, і щоб він молився спільно в мечеті чи місці молитви, за звичаєм далекому від його дому, так що дощ завдає йому незручності в дорозі; тож не об'єднує той, хто молиться вдома, йде туди під укриттям або живе поруч; виняток — імам, який об'єднує молитви з ними, навіть якщо живе при мечеті, і той, кого дощ застав уже в мечеті. Через багнюку, вітер чи темряву молитви не об'єднують."
+          },
+          "sources": [
+            {
+              "ar": "منهاج الطالبين",
+              "en": "Minhāj al-Ṭālibīn",
+              "ru": "«Минхадж ат-Талибин»",
+              "es": "Minhāj al-Ṭālibīn",
+              "uk": "«Мінхадж ат-Талібін»"
+            },
+            {
+              "ar": "تحفة المحتاج",
+              "en": "Tuḥfat al-Muḥtāj",
+              "ru": "«Тухфат аль-Мухтадж»",
+              "es": "Tuḥfat al-Muḥtāj",
+              "uk": "«Тухфат аль-Мухтадж»"
+            },
+            {
+              "ar": "مغني المحتاج",
+              "en": "Mughnī al-Muḥtāj",
+              "ru": "«Мугни аль-Мухтадж»",
+              "es": "Mughnī al-Muḥtāj",
+              "uk": "«Мугні аль-Мухтадж»"
+            }
+          ]
+        },
+        "hanbali": {
+          "grade": "mubah",
+          "text": {
+            "ar": "يباح الجمع بين المغرب والعشاء خاصة، لا الظهر والعصر، لمطر يبلّ الثياب وتوجد معه مشقة، ولثلج وبرد وجليد ووحل، ولريح شديدة باردة، أو شديدة في ليلة مظلمة وإن لم تكن باردة، ولو صلّى في بيته أو في مسجد طريقه تحت ساباط، وتركه أفضل، والأفضل فعل الأرفق به من تقديم وتأخير؛ ويُشترط للتقديم وجود العذر عند افتتاح الصلاتين وعند سلام الأولى، وللتأخير بقاؤه من نية الجمع إلى دخول وقت الثانية.",
+            "en": "It is permissible to combine maghrib and ʿishāʾ specifically, not ẓuhr and ʿaṣr, because of rain that wets the clothes and brings hardship, because of snow, hail, ice or mud, because of a strong cold wind, or a strong wind on a dark night even if it is not cold, even if he prays at home or in a mosque on his way under a covered passage; yet not combining is better, and when combining it is best to do what is easier for him, bringing forward or delaying. For bringing forward, the excuse must be present at the start of both prayers and at the closing salutation of the first; for delaying, it must last from the intention to combine until the time of the second begins.",
+            "ru": "Дозволено объединять именно вечернюю и ночную молитвы, но не полуденную и послеполуденную, из-за дождя, который мочит одежду и сопровождается тяготой, из-за снега, града, гололёда или грязи и из-за сильного холодного ветра или сильного ветра тёмной ночью, даже если он не холодный, даже если он молится дома или в мечети на своём пути под крытым проходом; но не объединять лучше, а при объединении лучше делать то, что легче для него, — переносить вперёд или откладывать. Для переноса вперёд нужно, чтобы причина имелась в начале обеих молитв и при завершающем приветствии первой, а для откладывания — чтобы она длилась от намерения объединить до наступления времени второй.",
+            "es": "Se permite combinar específicamente el maghrib y el ʿishāʾ, no el ẓuhr y el ʿaṣr, por una lluvia que moja la ropa y causa penuria, por la nieve, el granizo, el hielo o el barro, y por un viento fuerte y frío, o fuerte en una noche oscura aunque no sea frío, y ello aunque rece en su casa o en una mezquita de su camino bajo un pasaje cubierto; pero no combinar es mejor, y al combinar lo mejor es hacer lo que le resulte más fácil, adelantar o retrasar. Para adelantar, la excusa debe existir al comienzo de ambas oraciones y en el saludo final de la primera; para retrasar, debe durar desde la intención de combinar hasta que entre el tiempo de la segunda.",
+            "uk": "Дозволено об'єднувати саме вечірню і нічну молитви, але не полуденну й післяполуденну, через дощ, що мочить одяг і супроводжується тяготою, через сніг, град, ожеледь чи багнюку і через сильний холодний вітер або сильний вітер темної ночі, навіть якщо він не холодний, навіть якщо він молиться вдома або в мечеті на своєму шляху під критим переходом; але не об'єднувати краще, а при об'єднанні краще робити те, що легше для нього, — переносити вперед чи відкладати. Для перенесення вперед потрібно, щоб причина була на початку обох молитов і під час завершального привітання першої, а для відкладання — щоб вона тривала від наміру об'єднати до настання часу другої."
+          },
+          "sources": [
+            {
+              "ar": "زاد المستقنع",
+              "en": "Zād al-Mustaqniʿ",
+              "ru": "«Зад аль-Мустакни»",
+              "es": "Zād al-Mustaqniʿ",
+              "uk": "«Зад аль-Мустакні»"
+            },
+            {
+              "ar": "شرح منتهى الإرادات",
+              "en": "Sharḥ Muntahā al-Irādāt",
+              "ru": "«Шарх Мунтаха аль-Ирадат»",
+              "es": "Sharḥ Muntahā al-Irādāt",
+              "uk": "«Шарх Мунтаха аль-Ірадат»"
+            },
+            {
+              "ar": "كشاف القناع",
+              "en": "Kashshāf al-Qināʿ",
+              "ru": "«Кашшаф аль-Кина»",
+              "es": "Kashshāf al-Qināʿ",
+              "uk": "«Кашшаф аль-Кіна»"
+            }
+          ]
+        }
+      }
+    },
+    {
       "id": "salah-37",
       "ref": "F134",
       "bookId": "salah",
-      "number": 36,
+      "number": 37,
       "addedAt": "2026-12-12",
       "chapter": {
         "ar": "باب صلاة أهل الأعذار",
@@ -25056,10 +25218,789 @@
       }
     },
     {
+      "id": "salah-39",
+      "ref": "F136",
+      "bookId": "salah",
+      "number": 38,
+      "addedAt": "2026-12-15",
+      "chapter": {
+        "ar": "باب صلاة أهل الأعذار",
+        "en": "Chapter of the Prayer of Those with Excuses",
+        "ru": "Раздел о молитве людей с уважительными причинами",
+        "es": "Capítulo de la oración de quienes tienen excusa",
+        "uk": "Розділ про молитву людей з поважними причинами"
+      },
+      "title": {
+        "ar": "صفة صلاة المريض العاجز عن القيام والقعود",
+        "en": "How a Sick Person Unable to Stand or Sit Prays",
+        "ru": "Как молится больной, не способный стоять или сидеть",
+        "es": "Cómo reza el enfermo que no puede estar de pie ni sentado",
+        "uk": "Як молиться хворий, нездатний стояти чи сидіти"
+      },
+      "summary": {
+        "ar": "متى يُعدّ المريض عاجزاً عن القيام، وكيف يجلس ويضطجع، وكيف يركع ويسجد؟",
+        "en": "When is a sick person deemed unable to stand, how does he sit and lie down, and how does he bow and prostrate?",
+        "ru": "Когда больной считается неспособным стоять, как он сидит и лежит и как совершает поясной и земной поклоны?",
+        "es": "¿Cuándo se considera al enfermo incapaz de estar de pie, cómo se sienta y se acuesta, y cómo hace la inclinación y la postración?",
+        "uk": "Коли хворий вважається нездатним стояти, як він сидить і лежить і як здійснює поясний і земний уклони?"
+      },
+      "rulings": {
+        "hanafi": {
+          "text": {
+            "ar": "من تعذّر عليه القيام كلّه، أو خاف به زيادة المرض أو بطء البرء أو دوران رأسه، أو وجد به ألماً شديداً، صلّى قاعداً يركع ويسجد، ويلزمه ذلك ولو مستنداً إلى وسادة أو إنسان، ويقعد كيف شاء مما يتيسّر له بغير ضرر من تربّع أو غيره، وإن قدر على بعض القيام ولو متّكئاً على عصا أو حائط قام بقدره لزوماً ولو قدر آية أو تكبيرة؛ ومن عجز عن الركوع والسجود أومأ برأسه قاعداً ولو قدر على القيام، فلا يلزمه القيام والإيماء قاعداً أفضل، ويجعل إيماء السجود أخفض من الركوع لزوماً وإلا لم تصحّ، ويُكره تحريماً أن يُرفع إلى وجهه شيء يسجد عليه؛ فإن تعذّر القعود أومأ مستلقياً على ظهره ورجلاه نحو القبلة، أو على جنبه ووجهه إليها، والأوّل أفضل.",
+            "en": "Whoever is entirely unable to stand, or fears that standing will worsen his illness, slow his recovery or make his head spin, or finds severe pain in it, prays sitting, bowing and prostrating — even leaning against a cushion or a person, and this is required of him — and sits however is easy for him without harm, cross-legged or otherwise; if he can stand for part of it, even leaning on a stick or a wall, he must stand for that much, even if only the length of a verse or a takbīr. Whoever cannot bow and prostrate gestures with his head while sitting, even if he can stand, for standing is then not required of him and gesturing while sitting is better; he must make the gesture for prostration lower than that for bowing, otherwise the prayer is not valid, and it is prohibitively disliked (makrūh taḥrīman) for something to be raised to his face for him to prostrate on. If he cannot sit, he gestures lying on his back with his feet towards the qiblah, or on his side with his face towards it, and the first is better.",
+            "ru": "Тот, кто совсем не может стоять, или опасается, что стояние усилит болезнь, замедлит выздоровление или вызовет головокружение, или испытывает при нём сильную боль, молится сидя, совершая поясной и земной поклоны, — даже прислонившись к подушке или к человеку, и это для него обязательно, — и сидит как ему легко без вреда: скрестив ноги или иначе; если он может простоять часть молитвы, хотя бы опираясь на посох или стену, он обязан стоять столько, сколько может, пусть даже время одного аята или такбира. Кто не может совершать поясной и земной поклоны, обозначает их наклоном головы сидя, даже если может стоять: стояние тогда от него не требуется, а знаки сидя лучше; знак земного поклона он обязательно делает ниже знака поясного, иначе молитва недействительна, и крайне нежелательно (макрух тахриман), чтобы к его лицу поднимали что-либо для земного поклона. Если он не может сидеть, то обозначает поклоны лёжа на спине ногами к кибле или на боку лицом к ней, и первое лучше.",
+            "es": "Quien no puede en absoluto estar de pie, o teme que estar de pie agrave su enfermedad, retrase su curación o le provoque mareo, o siente en ello un dolor intenso, reza sentado haciendo la inclinación y la postración, y está obligado a ello aunque tenga que apoyarse en un cojín o en una persona; se sienta como le resulte fácil sin perjuicio, con las piernas cruzadas o de otro modo. Si puede estar de pie parte de la oración, aunque sea apoyado en un bastón o en una pared, está obligado a permanecer de pie esa medida, aunque solo dure lo que una aleya o un takbīr. Quien no puede inclinarse ni postrarse hace gestos con la cabeza sentado, aunque pueda estar de pie, pues entonces no se le exige estar de pie y el gesto sentado es mejor; debe hacer el gesto de la postración más bajo que el de la inclinación, de lo contrario la oración no es válida, y es desaconsejable con carácter prohibitivo (makrūh taḥrīman) que se le alce algo hasta la cara para postrarse sobre ello. Si no puede sentarse, hace gestos tumbado boca arriba con los pies hacia la alquibla, o de costado con el rostro hacia ella, y lo primero es mejor.",
+            "uk": "Той, хто зовсім не може стояти, або боїться, що стояння посилить хворобу, сповільнить одужання чи спричинить запаморочення, або відчуває при ньому сильний біль, молиться сидячи, здійснюючи поясний і земний уклони, — навіть прихилившись до подушки чи до людини, і це для нього обов'язково, — і сидить так, як йому легко без шкоди: схрестивши ноги чи інакше; якщо він може простояти частину молитви, хоча б спираючись на ціпок чи стіну, він зобов'язаний стояти стільки, скільки може, нехай навіть час одного аяту чи такбіру. Хто не може здійснювати поясний і земний уклони, позначає їх нахилом голови сидячи, навіть якщо може стояти: стояння тоді від нього не вимагається, а знаки сидячи кращі; знак земного уклону він обов'язково робить нижче за знак поясного, інакше молитва недійсна, і вкрай небажано (макрух тахріман), щоб до його обличчя піднімали щось для земного уклону. Якщо він не може сидіти, то позначає уклони лежачи на спині ногами до кібли або на боці обличчям до неї, і перше краще."
+          },
+          "sources": [
+            {
+              "ar": "الدر المختار",
+              "en": "Al-Durr al-Mukhtār",
+              "ru": "«Ад-Дурр аль-Мухтар»",
+              "es": "Al-Durr al-Mukhtār",
+              "uk": "«Ад-Дурр аль-Мухтар»"
+            },
+            {
+              "ar": "الهداية",
+              "en": "Al-Hidāyah",
+              "ru": "«Аль-Хидая»",
+              "es": "Al-Hidāyah",
+              "uk": "«Аль-Хідая»"
+            },
+            {
+              "ar": "مراقي الفلاح",
+              "en": "Marāqī al-Falāḥ",
+              "ru": "«Мараки аль-Фалях»",
+              "es": "Marāqī al-Falāḥ",
+              "uk": "«Маракі аль-Фалях»"
+            }
+          ]
+        },
+        "maliki": {
+          "text": {
+            "ar": "يسقط القيام في الفرض بمشقة فادحة، أو بخوف ضرر منه كإغماء أو دوخة أو حدوث مرض أو زيادته أو تأخّر برء كالضرر المبيح للتيمم؛ فيقوم مستنداً إن قدر، ثم يجلس مستقلاً ثم مستنداً، والترتيب بين هذه المراتب واجب إلا تقديم القيام مستنداً على الجلوس مستقلاً فمندوب، ويُندب أن يتربّع في محلّ القيام ويغيّر جلسته للسجود وبين السجدتين كجلسة التشهّد؛ فإن عجز عن الجلوس اضطجع، ويُندب على شقّه الأيمن ثم الأيسر ثم على ظهره ورجلاه إلى القبلة، فإن عجز فعلى بطنه ورأسه إلى القبلة وجوباً؛ ومن عجز عن الركوع والسجود وقدر على القيام أومأ لهما من قيامه، فإن قدر معه على الجلوس أومأ للسجود منه، ويكون إيماء السجود أخفض من الركوع.",
+            "en": "Standing in an obligatory prayer is dropped through crushing hardship, or through fear that it will cause harm such as fainting, dizziness, the onset or worsening of illness, or delayed recovery, like the harm that permits tayammum (dry ablution). He then stands leaning on something if he can, then sits unsupported, then sits leaning; the order between these stages is obligatory, except that putting standing while leaning before sitting unsupported is only recommended. It is recommended that he sit cross-legged in place of standing, and change his sitting for the prostration and between the two prostrations to the sitting of the tashahhud. If he cannot sit, he lies down, preferably on his right side, then his left, then on his back with his feet towards the qiblah; if he cannot, he must lie on his stomach with his head towards the qiblah. Whoever cannot bow and prostrate but can stand gestures for both from standing, and if he can also sit, he gestures for the prostration from sitting; the gesture for prostration is lower than that for bowing.",
+            "ru": "Стояние в обязательной молитве отменяется при тяжкой тяготе либо при опасении, что оно причинит вред — обморок, головокружение, появление или усиление болезни, замедление выздоровления, — подобно вреду, дозволяющему таяммум (сухое омовение). Тогда он стоит, опираясь на что-либо, если может, затем сидит без опоры, затем сидит с опорой; соблюдать порядок этих ступеней обязательно, кроме того что предпочтение стояния с опорой сидению без опоры лишь желательно. Желательно, чтобы он сидел скрестив ноги на месте стояния, а для земного поклона и между двумя земными поклонами менял посадку на ту, что при ташаххуде. Если он не может сидеть, то ложится — желательно на правый бок, затем на левый, затем на спину ногами к кибле; если не может и этого, то обязательно ложится на живот головой к кибле. Кто не может совершать поясной и земной поклоны, но может стоять, обозначает их знаками стоя, а если может и сидеть, то знак земного поклона делает сидя; знак земного поклона ниже знака поясного.",
+            "es": "La posición de pie en la oración obligatoria se dispensa por una penuria grave, o por temor a que cause un perjuicio como un desmayo, un mareo, la aparición o el agravamiento de una enfermedad o el retraso de la curación, al igual que el perjuicio que permite el tayammum (ablución seca). Entonces está de pie apoyado en algo si puede, luego sentado sin apoyo, luego sentado con apoyo; el orden entre estos grados es obligatorio, salvo que anteponer estar de pie apoyado a sentarse sin apoyo es solo recomendable. Se recomienda que se siente con las piernas cruzadas en lugar de estar de pie y que cambie su postura para la postración y entre las dos postraciones a la del tashahhud. Si no puede sentarse, se acuesta, preferiblemente sobre el costado derecho, luego el izquierdo, luego boca arriba con los pies hacia la alquibla; y si tampoco puede, es obligatorio que se acueste boca abajo con la cabeza hacia la alquibla. Quien no puede inclinarse ni postrarse pero puede estar de pie hace los gestos de ambas de pie, y si además puede sentarse, hace el gesto de la postración sentado; el gesto de la postración es más bajo que el de la inclinación.",
+            "uk": "Стояння в обов'язковій молитві скасовується через тяжку тяготу або через побоювання, що воно завдасть шкоди — непритомність, запаморочення, поява чи посилення хвороби, сповільнення одужання, — подібно до шкоди, що дозволяє таяммум (сухе омовіння). Тоді він стоїть, спираючись на щось, якщо може, потім сидить без опори, потім сидить з опорою; дотримуватися порядку цих щаблів обов'язково, окрім того що надання переваги стоянню з опорою над сидінням без опори лише бажане. Бажано, щоб він сидів схрестивши ноги на місці стояння, а для земного уклону й між двома земними уклонами змінював посадку на ту, що при ташаххуді. Якщо він не може сидіти, то лягає — бажано на правий бік, потім на лівий, потім на спину ногами до кібли; якщо не може й цього, то обов'язково лягає на живіт головою до кібли. Хто не може здійснювати поясний і земний уклони, але може стояти, позначає їх знаками стоячи, а якщо може й сидіти, то знак земного уклону робить сидячи; знак земного уклону нижчий за знак поясного."
+          },
+          "sources": [
+            {
+              "ar": "الشرح الكبير",
+              "en": "Al-Sharḥ al-Kabīr",
+              "ru": "«Аш-Шарх аль-Кабир»",
+              "es": "Al-Sharḥ al-Kabīr",
+              "uk": "«Аш-Шарх аль-Кабір»"
+            },
+            {
+              "ar": "الخرشي على خليل",
+              "en": "Al-Kharashī ʿalā Khalīl",
+              "ru": "«Аль-Хараши аля Халиль»",
+              "es": "Al-Kharashī ʿalā Khalīl",
+              "uk": "«Аль-Хараші аля Халіль»"
+            },
+            {
+              "ar": "حاشية الدسوقي",
+              "en": "Ḥāshiyat al-Dasūqī",
+              "ru": "«Хашият ад-Дасуки»",
+              "es": "Ḥāshiyat al-Dasūqī",
+              "uk": "«Хашіят ад-Дасукі»"
+            }
+          ]
+        },
+        "shafii": {
+          "text": {
+            "ar": "من عجز عن القيام، بأن لحقته به مشقة شديدة لا تُحتمل عادةً كدوران رأس راكب السفينة وإن لم تُبح التيمم، قعد كيف شاء، وافتراشه أفضل من تربّعه، ويُكره الإقعاء، وينحني لركوعه بحيث تحاذي جبهته ما قدّام ركبتيه؛ ومن قدر على القيام دون الركوع والسجود قام وفعلهما بقدر إمكانه؛ فإن عجز عن القعود صلّى على جنبه مستقبلاً القبلة بوجهه ومقدّم بدنه، والأيمن سنّة والأيسر مكروه مع إمكانه، فإن عجز فمستلقياً وأخمصاه إلى القبلة ويرفع رأسه بنحو مخدّة ليستقبلها بوجهه؛ وإن عجز عن الركوع والسجود أومأ بهما برأسه وقرّب جبهته من الأرض ما أمكنه وجعل السجود أخفض.",
+            "en": "Whoever is unable to stand, in that standing causes him severe hardship not ordinarily bearable, like the dizziness of one riding a ship, even if it does not permit tayammum, sits however he wishes; sitting in the iftirāsh posture is better than sitting cross-legged, squatting on the haunches (iqʿāʾ) is disliked, and for bowing he leans forward so that his forehead is level with the ground in front of his knees. Whoever can stand but cannot bow and prostrate stands and performs them as far as he is able. If he cannot sit, he prays on his side, facing the qiblah with his face and the front of his body; the right side is sunnah and the left is disliked if the right is possible. If he cannot do that, he prays lying on his back with the soles of his feet towards the qiblah, raising his head on something like a pillow so that his face is towards it. If he cannot bow and prostrate, he gestures for them with his head, brings his forehead as close to the ground as he can, and makes the prostration lower.",
+            "ru": "Тот, кто не может стоять, то есть стояние причиняет ему сильную тяготу, которую обычно не переносят, как головокружение у плывущего на корабле, даже если она не дозволяет таяммум, сидит как пожелает; сидеть в позе ифтираш лучше, чем скрестив ноги, сидеть на корточках (икъа) нежелательно, а для поясного поклона он наклоняется так, чтобы лоб оказался напротив места перед коленями. Кто может стоять, но не может совершать поясной и земной поклоны, стоит и совершает их насколько способен. Если он не может сидеть, то молится на боку, обратившись к кибле лицом и передней частью тела; правый бок — сунна, а левый нежелателен, если возможен правый. Если не может и этого, то молится лёжа на спине ступнями к кибле, приподняв голову чем-нибудь вроде подушки, чтобы лицо было обращено к ней. Если он не может совершать поясной и земной поклоны, то обозначает их наклоном головы, приближает лоб к земле насколько может и делает земной поклон ниже.",
+            "es": "Quien no puede estar de pie, es decir, estar de pie le causa una penuria grave que normalmente no se soporta, como el mareo de quien viaja en barco, aunque no permita el tayammum, se sienta como quiera; sentarse en la postura de iftirāsh es mejor que con las piernas cruzadas, sentarse en cuclillas sobre las nalgas (iqʿāʾ) es desaconsejable, y para la inclinación se dobla de modo que su frente quede a la altura del suelo delante de sus rodillas. Quien puede estar de pie pero no inclinarse ni postrarse está de pie y las realiza en la medida de su capacidad. Si no puede sentarse, reza de costado, orientado a la alquibla con el rostro y la parte delantera del cuerpo; el costado derecho es sunnah y el izquierdo es desaconsejable si es posible el derecho. Si tampoco puede, reza boca arriba con las plantas de los pies hacia la alquibla, levantando la cabeza con algo como una almohada para que su rostro quede hacia ella. Si no puede inclinarse ni postrarse, hace los gestos con la cabeza, acerca la frente al suelo cuanto pueda y hace la postración más baja.",
+            "uk": "Той, хто не може стояти, тобто стояння завдає йому сильної тяготи, яку зазвичай не витримують, як-от запаморочення в того, хто пливе на кораблі, навіть якщо вона не дозволяє таяммум, сидить як забажає; сидіти в позі іфтіраш краще, ніж схрестивши ноги, сидіти навпочіпки на сідницях (ікʿа) небажано, а для поясного уклону він нахиляється так, щоб чоло опинилося навпроти місця перед колінами. Хто може стояти, але не може здійснювати поясний і земний уклони, стоїть і здійснює їх наскільки здатен. Якщо він не може сидіти, то молиться на боці, звернувшись до кібли обличчям і передньою частиною тіла; правий бік — сунна, а лівий небажаний, якщо можливий правий. Якщо не може й цього, то молиться лежачи на спині ступнями до кібли, піднявши голову чимось на кшталт подушки, щоб обличчя було звернене до неї. Якщо він не може здійснювати поясний і земний уклони, то позначає їх нахилом голови, наближає чоло до землі наскільки може і робить земний уклін нижчим."
+          },
+          "sources": [
+            {
+              "ar": "منهاج الطالبين",
+              "en": "Minhāj al-Ṭālibīn",
+              "ru": "«Минхадж ат-Талибин»",
+              "es": "Minhāj al-Ṭālibīn",
+              "uk": "«Мінхадж ат-Талібін»"
+            },
+            {
+              "ar": "تحفة المحتاج",
+              "en": "Tuḥfat al-Muḥtāj",
+              "ru": "«Тухфат аль-Мухтадж»",
+              "es": "Tuḥfat al-Muḥtāj",
+              "uk": "«Тухфат аль-Мухтадж»"
+            },
+            {
+              "ar": "مغني المحتاج",
+              "en": "Mughnī al-Muḥtāj",
+              "ru": "«Мугни аль-Мухтадж»",
+              "es": "Mughnī al-Muḥtāj",
+              "uk": "«Мугні аль-Мухтадж»"
+            }
+          ]
+        },
+        "hanbali": {
+          "text": {
+            "ar": "يلزم المريض أن يصلّي المكتوبة قائماً ولو معتمداً أو مستنداً، فإن لم يستطع أو شقّ عليه القيام مشقة شديدة لضرر من زيادة مرض أو تأخّر برء ونحوه صلّى قاعداً، متربّعاً ندباً، ويثني رجليه في الركوع والسجود، وكيف قعد جاز؛ فإن عجز عن القعود أو شقّ عليه فعلى جنبه، والأيمن أفضل، وتصحّ صلاته على ظهره ورجلاه إلى القبلة مع القدرة على الجنب مع الكراهة، وتتعيّن إن عجز عن الجنب؛ ويومئ بالركوع والسجود برأسه ما أمكنه ويجعل السجود أخفض وجوباً، ومن قدر على القيام والقعود دون الركوع والسجود أومأ بالركوع قائماً وبالسجود قاعداً.",
+            "en": "The sick person must pray the prescribed prayer standing, even if leaning or propped against something; if he cannot, or standing causes him severe hardship through harm such as worsening illness or delayed recovery and the like, he prays sitting, cross-legged as a recommendation, folding his legs for bowing and prostration, and however he sits is permissible. If he cannot sit, or it is hard for him, he prays on his side, the right being better; his prayer on his back with his feet towards the qiblah is valid, though disliked, if he can lie on his side, and it becomes required if he cannot. He gestures for bowing and prostration with his head as far as he can, and must make the prostration lower; whoever can stand and sit but cannot bow and prostrate gestures for the bowing while standing and for the prostration while sitting.",
+            "ru": "Больной обязан совершать предписанную молитву стоя, даже опираясь или прислонившись к чему-либо; если он не может или стояние причиняет ему сильную тяготу из-за вреда — усиления болезни, замедления выздоровления и подобного, — он молится сидя, желательно скрестив ноги, подгибая их при поясном и земном поклонах, а как бы он ни сел — дозволено. Если он не может сидеть или ему это тяжело, то молится на боку, и правый лучше; молитва на спине ногами к кибле действительна, но нежелательна, если он может лечь на бок, а если не может — она становится обязательной. Поясной и земной поклоны он обозначает наклоном головы насколько может, и обязан делать земной поклон ниже; кто может стоять и сидеть, но не может совершать поясной и земной поклоны, делает знак поясного поклона стоя, а знак земного — сидя.",
+            "es": "El enfermo debe rezar la oración prescrita de pie, aunque sea apoyado o recostado en algo; si no puede, o estar de pie le causa una penuria grave por un perjuicio como el agravamiento de la enfermedad, el retraso de la curación y similares, reza sentado, con las piernas cruzadas como recomendación, doblándolas para la inclinación y la postración, y como sea que se siente es permisible. Si no puede sentarse, o le resulta penoso, reza de costado, y el derecho es mejor; su oración boca arriba con los pies hacia la alquibla es válida, aunque desaconsejable, si puede ponerse de costado, y pasa a ser obligatoria si no puede. Hace los gestos de la inclinación y la postración con la cabeza en la medida de lo posible, y debe hacer la postración más baja; quien puede estar de pie y sentarse pero no inclinarse ni postrarse hace el gesto de la inclinación de pie y el de la postración sentado.",
+            "uk": "Хворий зобов'язаний здійснювати приписану молитву стоячи, навіть спираючись чи прихилившись до чогось; якщо він не може або стояння завдає йому сильної тяготи через шкоду — посилення хвороби, сповільнення одужання тощо, — він молиться сидячи, бажано схрестивши ноги, підгинаючи їх при поясному й земному уклонах, а хоч як він сяде — дозволено. Якщо він не може сидіти або йому це тяжко, то молиться на боці, і правий кращий; молитва на спині ногами до кібли дійсна, але небажана, якщо він може лягти на бік, а якщо не може — вона стає обов'язковою. Поясний і земний уклони він позначає нахилом голови наскільки може і зобов'язаний робити земний уклін нижчим; хто може стояти й сидіти, але не може здійснювати поясний і земний уклони, робить знак поясного уклону стоячи, а знак земного — сидячи."
+          },
+          "sources": [
+            {
+              "ar": "زاد المستقنع",
+              "en": "Zād al-Mustaqniʿ",
+              "ru": "«Зад аль-Мустакни»",
+              "es": "Zād al-Mustaqniʿ",
+              "uk": "«Зад аль-Мустакні»"
+            },
+            {
+              "ar": "كشاف القناع",
+              "en": "Kashshāf al-Qināʿ",
+              "ru": "«Кашшаф аль-Кина»",
+              "es": "Kashshāf al-Qināʿ",
+              "uk": "«Кашшаф аль-Кіна»"
+            },
+            {
+              "ar": "شرح منتهى الإرادات",
+              "en": "Sharḥ Muntahā al-Irādāt",
+              "ru": "«Шарх Мунтаха аль-Ирадат»",
+              "es": "Sharḥ Muntahā al-Irādāt",
+              "uk": "«Шарх Мунтаха аль-Ірадат»"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "salah-40",
+      "ref": "F137",
+      "bookId": "salah",
+      "number": 39,
+      "addedAt": "2026-12-15",
+      "chapter": {
+        "ar": "باب صلاة أهل الأعذار",
+        "en": "Chapter of the Prayer of Those with Excuses",
+        "ru": "Раздел о молитве людей с уважительными причинами",
+        "es": "Capítulo de la oración de quienes tienen excusa",
+        "uk": "Розділ про молитву людей з поважними причинами"
+      },
+      "title": {
+        "ar": "صلاة العاجز عن الإيماء برأسه وقضاؤها",
+        "en": "The Prayer of One Unable to Gesture with His Head, and Making It Up",
+        "ru": "Молитва того, кто не способен делать знаки головой, и её восполнение",
+        "es": "La oración de quien no puede hacer gestos con la cabeza y su recuperación",
+        "uk": "Молитва того, хто не здатен робити знаки головою, та її надолуження"
+      },
+      "summary": {
+        "ar": "هل تسقط الصلاة عمّن عجز عن الإيماء برأسه، أم يومئ بعينه أو يصلّي بقلبه، وهل يقضي؟",
+        "en": "Does the prayer lapse for one unable to gesture with his head, or does he gesture with his eyes or pray with his heart, and must he make it up?",
+        "ru": "Снимается ли молитва с того, кто не способен делать знаки головой, или он делает знаки глазами либо молится сердцем, и должен ли он восполнить её?",
+        "es": "¿Queda eximido de la oración quien no puede hacer gestos con la cabeza, o hace gestos con los ojos o reza con el corazón, y debe recuperarla?",
+        "uk": "Чи знімається молитва з того, хто не здатен робити знаки головою, чи він робить знаки очима або молиться серцем, і чи має він її надолужити?"
+      },
+      "rulings": {
+        "hanafi": {
+          "text": {
+            "ar": "من عجز عن الإيماء برأسه أُخّرت عنه الصلاة، ولا يومئ بعينه ولا بقلبه ولا بحاجبه؛ فإن زادت الفوائت على يوم وليلة سقط عنه قضاؤها وإن كان يفهم الخطاب، وإن كانت يوماً وليلة فأقلّ قضاها إذا قدر.",
+            "en": "Whoever is unable to gesture with his head has the prayer deferred for him, and he does not gesture with his eyes, his heart or his eyebrows; if the missed prayers exceed a day and a night, making them up lapses for him even if he understands what is addressed to him, and if they are a day and a night or fewer he makes them up once he is able.",
+            "ru": "Тому, кто не способен делать знаки головой, молитва откладывается, и он не делает знаков ни глазами, ни сердцем, ни бровями; если пропущенные молитвы превысят сутки, их восполнение с него снимается, даже если он понимает обращённое к нему, а если их сутки или меньше, он восполняет их, когда станет способен.",
+            "es": "A quien no puede hacer gestos con la cabeza se le aplaza la oración, y no hace gestos con los ojos, ni con el corazón, ni con las cejas; si las oraciones perdidas superan un día y una noche, queda eximido de recuperarlas aunque entienda lo que se le dirige, y si son un día y una noche o menos, las recupera cuando pueda.",
+            "uk": "Тому, хто не здатен робити знаки головою, молитва відкладається, і він не робить знаків ні очима, ні серцем, ні бровами; якщо пропущені молитви перевищать добу, їх надолуження з нього знімається, навіть якщо він розуміє звернене до нього, а якщо їх доба чи менше, він надолужує їх, коли стане здатен."
+          },
+          "sources": [
+            {
+              "ar": "الدر المختار",
+              "en": "Al-Durr al-Mukhtār",
+              "ru": "«Ад-Дурр аль-Мухтар»",
+              "es": "Al-Durr al-Mukhtār",
+              "uk": "«Ад-Дурр аль-Мухтар»"
+            },
+            {
+              "ar": "رد المحتار",
+              "en": "Radd al-Muḥtār",
+              "ru": "«Радд аль-Мухтар»",
+              "es": "Radd al-Muḥtār",
+              "uk": "«Радд аль-Мухтар»"
+            },
+            {
+              "ar": "مراقي الفلاح",
+              "en": "Marāqī al-Falāḥ",
+              "ru": "«Мараки аль-Фалях»",
+              "es": "Marāqī al-Falāḥ",
+              "uk": "«Маракі аль-Фалях»"
+            }
+          ]
+        },
+        "maliki": {
+          "text": {
+            "ar": "من عجز عن الإيماء برأسه وقدر على تحريك عضو كطرفه أو حاجبه أو يده صلّى وأومأ بما قدر على تحريكه بلا خلاف، ومن لم يقدر إلا على النية، بأن يقصد الصلاة ويلاحظ أجزاءها بقلبه، وجبت عليه الصلاة بها ولم تسقط عنه، وهو مقتضى المذهب ولا نصّ فيه صريحاً.",
+            "en": "Whoever is unable to gesture with his head but can move a limb, such as his eye, eyebrow or hand, prays and gestures with whatever he can move, without disagreement. Whoever can do nothing but intend, that is, direct himself to the prayer and keep its parts in mind with his heart, is obliged to pray by that means and the prayer does not lapse for him; this is what the school's principles entail, there being no explicit text on it.",
+            "ru": "Кто не способен делать знаки головой, но может двигать каким-либо органом — глазом, бровью или рукой, — молится и делает знаки тем, чем может двигать, и в этом нет разногласия. А кто способен лишь на намерение, то есть устремиться к молитве и держать в сердце её части, обязан молиться так, и молитва с него не снимается; таково следствие из положений мазхаба, хотя прямого текста об этом нет.",
+            "es": "Quien no puede hacer gestos con la cabeza pero puede mover algún miembro, como el ojo, la ceja o la mano, reza y hace los gestos con lo que pueda mover, sin discrepancia. Quien solo puede tener la intención, es decir, dirigirse a la oración y tener presentes sus partes en el corazón, está obligado a rezar con ella y no queda eximido de la oración; esto es lo que exigen los principios de la escuela, aunque no hay un texto explícito al respecto.",
+            "uk": "Хто не здатен робити знаки головою, але може рухати якимось органом — оком, бровою чи рукою, — молиться й робить знаки тим, чим може рухати, і в цьому немає розбіжності. А хто здатен лише на намір, тобто спрямуватися до молитви й тримати в серці її частини, зобов'язаний молитися так, і молитва з нього не знімається; таким є висновок із засад мазгабу, хоча прямого тексту про це немає."
+          },
+          "sources": [
+            {
+              "ar": "الشرح الكبير",
+              "en": "Al-Sharḥ al-Kabīr",
+              "ru": "«Аш-Шарх аль-Кабир»",
+              "es": "Al-Sharḥ al-Kabīr",
+              "uk": "«Аш-Шарх аль-Кабір»"
+            },
+            {
+              "ar": "حاشية الدسوقي",
+              "en": "Ḥāshiyat al-Dasūqī",
+              "ru": "«Хашият ад-Дасуки»",
+              "es": "Ḥāshiyat al-Dasūqī",
+              "uk": "«Хашіят ад-Дасукі»"
+            },
+            {
+              "ar": "الخرشي على خليل",
+              "en": "Al-Kharashī ʿalā Khalīl",
+              "ru": "«Аль-Хараши аля Халиль»",
+              "es": "Al-Kharashī ʿalā Khalīl",
+              "uk": "«Аль-Хараші аля Халіль»"
+            }
+          ]
+        },
+        "shafii": {
+          "text": {
+            "ar": "من عجز عن الإيماء برأسه أومأ بأجفانه، فإن عجز أجرى أفعال الصلاة بسننها على قلبه كالأقوال إن اعتقل لسانه، ولا إعادة عليه، ولا تسقط عنه الصلاة ما دام عقله ثابتاً.",
+            "en": "Whoever is unable to gesture with his head gestures with his eyelids; if he cannot, he runs the acts of the prayer, with its sunnahs, through his heart, as he does the spoken parts if his tongue is tied; he does not repeat it, and the prayer does not lapse for him as long as his mind remains sound.",
+            "ru": "Кто не способен делать знаки головой, делает знаки веками; если не может и этого, проводит действия молитвы вместе с её сунной в сердце, как и произносимое, если у него отнялся язык; повторять он не обязан, и молитва с него не снимается, пока его разум в сохранности.",
+            "es": "Quien no puede hacer gestos con la cabeza los hace con los párpados; si tampoco puede, recorre en su corazón los actos de la oración con sus sunnas, como las palabras si se le ha trabado la lengua; no la repite, y no queda eximido de la oración mientras conserve el juicio.",
+            "uk": "Хто не здатен робити знаки головою, робить знаки повіками; якщо не може й цього, проводить дії молитви разом з її сунною в серці, як і вимовлене, якщо в нього відняло мову; повторювати він не зобов'язаний, і молитва з нього не знімається, доки його розум при ньому."
+          },
+          "sources": [
+            {
+              "ar": "تحفة المحتاج",
+              "en": "Tuḥfat al-Muḥtāj",
+              "ru": "«Тухфат аль-Мухтадж»",
+              "es": "Tuḥfat al-Muḥtāj",
+              "uk": "«Тухфат аль-Мухтадж»"
+            },
+            {
+              "ar": "مغني المحتاج",
+              "en": "Mughnī al-Muḥtāj",
+              "ru": "«Мугни аль-Мухтадж»",
+              "es": "Mughnī al-Muḥtāj",
+              "uk": "«Мугні аль-Мухтадж»"
+            }
+          ]
+        },
+        "hanbali": {
+          "text": {
+            "ar": "من عجز عن الإيماء برأسه أومأ بطرفه، أي عينه، ناوياً بقلبه الفعل عند إيمائه، ومستحضراً القول بقلبه إن عجز عنه بلسانه، فإن عجز عن الطرف صلّى بقلبه، ولا تسقط عنه الصلاة ما دام عقله ثابتاً.",
+            "en": "Whoever is unable to gesture with his head gestures with his eye, intending in his heart each act as he gestures for it, and calling the spoken parts to mind in his heart if he cannot say them; if he cannot gesture with his eye, he prays with his heart, and the prayer does not lapse for him as long as his mind remains sound.",
+            "ru": "Кто не способен делать знаки головой, делает знаки глазом, намереваясь в сердце каждое действие, когда указывает на него, и представляя произносимое в сердце, если не может произнести его языком; если не способен и на знак глазом, молится сердцем, и молитва с него не снимается, пока его разум в сохранности.",
+            "es": "Quien no puede hacer gestos con la cabeza los hace con el ojo, teniendo en su corazón la intención de cada acto al señalarlo y evocando en su corazón las palabras si no puede pronunciarlas; si tampoco puede con el ojo, reza con el corazón, y no queda eximido de la oración mientras conserve el juicio.",
+            "uk": "Хто не здатен робити знаки головою, робить знаки оком, наміряючись у серці на кожну дію, коли вказує на неї, і уявляючи вимовлене в серці, якщо не може вимовити його язиком; якщо не здатен і на знак оком, молиться серцем, і молитва з нього не знімається, доки його розум при ньому."
+          },
+          "sources": [
+            {
+              "ar": "زاد المستقنع",
+              "en": "Zād al-Mustaqniʿ",
+              "ru": "«Зад аль-Мустакни»",
+              "es": "Zād al-Mustaqniʿ",
+              "uk": "«Зад аль-Мустакні»"
+            },
+            {
+              "ar": "كشاف القناع",
+              "en": "Kashshāf al-Qināʿ",
+              "ru": "«Кашшаф аль-Кина»",
+              "es": "Kashshāf al-Qināʿ",
+              "uk": "«Кашшаф аль-Кіна»"
+            },
+            {
+              "ar": "شرح منتهى الإرادات",
+              "en": "Sharḥ Muntahā al-Irādāt",
+              "ru": "«Шарх Мунтаха аль-Ирадат»",
+              "es": "Sharḥ Muntahā al-Irādāt",
+              "uk": "«Шарх Мунтаха аль-Ірадат»"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "salah-41",
+      "ref": "F138",
+      "bookId": "salah",
+      "number": 40,
+      "addedAt": "2026-12-15",
+      "chapter": {
+        "ar": "باب صلاة أهل الأعذار",
+        "en": "Chapter of the Prayer of Those with Excuses",
+        "ru": "Раздел о молитве людей с уважительными причинами",
+        "es": "Capítulo de la oración de quienes tienen excusa",
+        "uk": "Розділ про молитву людей з поважними причинами"
+      },
+      "title": {
+        "ar": "صفة الصلاة عند اشتداد الخوف والتحام القتال",
+        "en": "How to Pray When Fear Becomes Intense and Battle Is Joined",
+        "ru": "Порядок молитвы при сильном страхе и в разгар сражения",
+        "es": "La forma de la oración cuando el temor se intensifica y se traba el combate",
+        "uk": "Порядок молитви за сильного страху та в розпалі бою"
+      },
+      "summary": {
+        "ar": "هل يصلّي المقاتلون عند التحام القتال ماشين وراكبين بالإيماء، أم يؤخّرون الصلاة، وهل يعيدونها؟",
+        "en": "When battle is joined, do fighters pray on foot or mounted by gestures, or do they delay the prayer, and must they repeat it?",
+        "ru": "Молятся ли воины в разгар сражения пешими и верхом, обозначая движения знаками, или откладывают молитву, и должны ли они её повторить?",
+        "es": "Cuando se traba el combate, ¿rezan los combatientes a pie o montados mediante gestos, o retrasan la oración, y deben repetirla?",
+        "uk": "Чи моляться воїни в розпалі бою пішки й верхи, позначаючи рухи знаками, чи відкладають молитву, і чи мають її повторити?"
+      },
+      "rulings": {
+        "hanafi": {
+          "text": {
+            "ar": "إذا اشتدّ الخوف وعجزوا عن النزول صلّوا ركباناً فرادى بالإيماء إلى الجهة التي يقدرون عليها، إلا الرديف فيقتدي بإمامه، ولا تصحّ من راكبٍ طالبٍ للعدوّ بل من المطلوب، ولا تصحّ صلاة الماشي ولا الضارب بالسيف، وتفسد بالمشي لغير الاصطفاف وبالقتال الكثير، فإن كانوا في القتال أخّروا الصلاة حتى يفرغوا منه وإن خشوا خروج الوقت، فإن صلّوا صلاة الخوف لسوادٍ ظنّوه عدوّاً فبان غيره أعادوا، ولا تُشرع لمن قاتل عاصياً كالبغاة.",
+            "en": "When fear becomes intense and they are unable to dismount, they pray mounted, each individually, by gestures, towards whatever direction they are able to face, except one riding behind the imam on the same mount, who may follow him. It is valid for a rider being pursued, not for one pursuing the enemy. The prayer of one walking or striking with the sword is not valid, and the prayer is invalidated by walking other than to take up position and by much fighting. If they are engaged in fighting, they delay the prayer until they finish, even if they fear the time will run out. If they prayed it because of a dark shape they took for an enemy and it turned out to be something else, they repeat it. It is not prescribed for one fighting in disobedience, such as rebels (bughāh).",
+            "ru": "Если страх усилился и они не могут спешиться, они молятся верхом, каждый по отдельности, знаками, в ту сторону, в какую могут, кроме сидящего на одном животном позади имама: он может следовать за ним. Молитва действительна у всадника, которого преследуют, но не у преследующего врага. Недействительна молитва идущего пешком и рубящего мечом, и она нарушается ходьбой не ради построения в ряд и многочисленными боевыми действиями. Если они ведут бой, то откладывают молитву, пока не закончат его, даже если опасаются истечения времени. Если же они совершили её так из-за тёмного силуэта, приняв его за врага, а оказалось иное, они её повторяют. Такая молитва не установлена для того, кто ведёт греховный бой, например для мятежников.",
+            "es": "Cuando el temor se intensifica y no pueden desmontar, rezan montados, cada uno por separado, mediante gestos, hacia la dirección que puedan, salvo quien va a la grupa del imam en la misma montura, que puede seguirle. Es válida para el jinete perseguido, no para el que persigue al enemigo. No es válida la oración de quien camina ni de quien golpea con la espada, y la invalidan el caminar que no sea para formar filas y el combate abundante. Si están combatiendo, retrasan la oración hasta terminar, aunque teman que salga el tiempo. Si la rezaron así por una silueta oscura que creyeron enemiga y resultó ser otra cosa, la repiten. No está prescrita para quien combate en desobediencia, como los rebeldes (al-bughāh).",
+            "uk": "Якщо страх посилився і вони не можуть спішитися, вони моляться верхи, кожен окремо, знаками, у той бік, у який можуть, окрім того, хто сидить на одній тварині позаду імама: він може йти за ним. Молитва дійсна у вершника, якого переслідують, але не в того, хто переслідує ворога. Недійсна молитва того, хто йде пішки, і того, хто рубає мечем, і її порушують ходьба не для того, щоб стати в ряд, і численні бойові дії. Якщо вони ведуть бій, то відкладають молитву, доки не завершать його, навіть якщо побоюються, що час мине. Якщо ж вони здійснили її так через темний силует, вважаючи його ворогом, а виявилося інше, вони її повторюють. Така молитва не встановлена для того, хто веде гріховний бій, як-от для заколотників."
+          },
+          "sources": [
+            {
+              "ar": "الدر المختار",
+              "en": "Al-Durr al-Mukhtār",
+              "ru": "«Ад-Дурр аль-Мухтар»",
+              "es": "Al-Durr al-Mukhtār",
+              "uk": "«Ад-Дурр аль-Мухтар»"
+            },
+            {
+              "ar": "رد المحتار",
+              "en": "Radd al-Muḥtār",
+              "ru": "«Радд аль-Мухтар»",
+              "es": "Radd al-Muḥtār",
+              "uk": "«Радд аль-Мухтар»"
+            },
+            {
+              "ar": "مراقي الفلاح",
+              "en": "Marāqī al-Falāḥ",
+              "ru": "«Мараки аль-Фалях»",
+              "es": "Marāqī al-Falāḥ",
+              "uk": "«Маракі аль-Фалях»"
+            }
+          ]
+        },
+        "maliki": {
+          "text": {
+            "ar": "في القتال الجائز، إن لم يمكن أن يترك بعضهم القتال لتُقسم الصلاة بينهم أخّروها ندباً إلى آخر الوقت المختار رجاءَ انكشاف العدوّ، فإن لم ينكشف صلّوا أفذاذاً ركباناً ومشاةً، بالإيماء إن لم يمكنهم الركوع والسجود، والسجود أخفض، وحلّ لهم للضرورة المشي والركض والطعن وترك القبلة والكلام المحتاج إليه وإمساك الملطَّخ بالدم، وكذلك إن دهمهم العدوّ وهم فيها، فإن أمنوا فيها أتمّوها صلاة أمن، ولا إعادة بعدها ولو بان أن لا عدوّ.",
+            "en": "In permissible fighting, if it is not possible for some of them to leave the fighting so that the prayer can be divided between groups, they delay it, as a recommendation, to the end of the chosen time (al-waqt al-mukhtār) in the hope that the enemy will withdraw. If it does not withdraw, they pray individually, mounted or on foot, by gestures if they cannot bow and prostrate, making the prostration lower than the bowing. Out of necessity they are permitted to walk, gallop, thrust with spears, turn away from the qiblah, speak as needed, and hold something stained with blood. The same applies if the enemy takes them by surprise while they are praying. If safety comes during the prayer, they complete it as a prayer of security. There is no repetition afterwards, even if it turns out there was no enemy.",
+            "ru": "В дозволенном бою, если невозможно, чтобы часть воинов оставила бой и молитва была разделена между группами, они откладывают её — это желательно — до конца избранного времени (аль-вакт аль-мухтар) в надежде, что враг отступит. Если он не отступит, они молятся по отдельности, верхом и пешком, знаками, если не могут совершить поясной и земной поклоны, делая земной поклон ниже поясного. По необходимости им дозволены ходьба, скачка, удары копьём, отклонение от киблы, необходимая речь и удержание того, что запачкано кровью; так же поступают, если враг внезапно нападёт, когда они уже молятся. Если безопасность наступит во время молитвы, её завершают как молитву безопасного времени. Повторять её после не нужно, даже если выяснится, что врага не было.",
+            "es": "En un combate lícito, si no es posible que una parte de ellos deje el combate para repartir la oración entre grupos, la retrasan, de forma recomendada, hasta el final del tiempo escogido (al-waqt al-mukhtār) con la esperanza de que el enemigo se retire. Si no se retira, rezan cada uno por separado, montados o a pie, mediante gestos si no pueden hacer la inclinación y la postración, siendo la postración más baja que la inclinación. Por necesidad se les permite caminar, correr, alancear, apartarse de la alquibla, hablar lo necesario y sostener algo manchado de sangre; y lo mismo si el enemigo los sorprende estando ya en la oración. Si llega la seguridad durante la oración, la completan como oración de seguridad. No se repite después, aunque resulte que no había enemigo.",
+            "uk": "У дозволеному бою, якщо неможливо, щоб частина воїнів залишила бій і молитву було розділено між групами, вони відкладають її — це бажано — до кінця обраного часу (аль-вакт аль-мухтар) у надії, що ворог відступить. Якщо він не відступить, вони моляться кожен окремо, верхи й пішки, знаками, якщо не можуть здійснити поясний і земний уклони, роблячи земний уклін нижчим за поясний. З необхідності їм дозволено ходити, скакати, бити списом, відвертатися від кібли, говорити потрібне й тримати те, що забруднене кров'ю; так само чинять, якщо ворог раптово нападе, коли вони вже моляться. Якщо безпека настане під час молитви, її завершують як молитву безпечного часу. Повторювати її потім не треба, навіть якщо з'ясується, що ворога не було."
+          },
+          "sources": [
+            {
+              "ar": "الشرح الكبير",
+              "en": "Al-Sharḥ al-Kabīr",
+              "ru": "«Аш-Шарх аль-Кабир»",
+              "es": "Al-Sharḥ al-Kabīr",
+              "uk": "«Аш-Шарх аль-Кабір»"
+            },
+            {
+              "ar": "حاشية الدسوقي",
+              "en": "Ḥāshiyat al-Dasūqī",
+              "ru": "«Хашият ад-Дасуки»",
+              "es": "Ḥāshiyat al-Dasūqī",
+              "uk": "«Хашіят ад-Дасукі»"
+            },
+            {
+              "ar": "الخرشي على خليل",
+              "en": "Al-Kharashī ʿalā Khalīl",
+              "ru": "«Аль-Хараши аля Халиль»",
+              "es": "Al-Kharashī ʿalā Khalīl",
+              "uk": "«Аль-Хараші аля Халіль»"
+            }
+          ]
+        },
+        "shafii": {
+          "text": {
+            "ar": "إذا التحم القتال أو اشتدّ الخوف في قتال أو هزيمة مباحين صلّى كلٌّ منهم كيف أمكن راكباً وماشياً، ولا يؤخّرها عن وقتها، ويُعذر في ترك القبلة وفي الأعمال الكثيرة لحاجة كالضربات المتوالية، لا في الصياح، ويومئ إن عجز عن الركوع والسجود والسجود أخفض، والجماعة أفضل، ويلقي السلاح إذا تنجّس بدم لا يُعفى عنه، فإن احتاج إليه أمسكه وقضى، ولا قضاء في غير ذلك، إلا إن صلّوا لسواد ظنّوه عدوّاً فبان غيره.",
+            "en": "When battle is joined or fear becomes intense in fighting or a flight that is permissible, each of them prays however he can, mounted or on foot, and does not delay it beyond its time. He is excused for not facing the qiblah and for many actions when needed, such as successive blows, but not for shouting. He uses gestures if unable to bow or prostrate, making the prostration lower, and praying in congregation is better. He must throw away his weapon if it becomes impure with blood that is not excused; if he needs it, he holds it and makes the prayer up later. Otherwise there is no making up, unless they prayed because of a dark shape they took for an enemy and it turned out to be something else.",
+            "ru": "Когда сражение завязалось или страх усилился в дозволенном бою или дозволенном отступлении, каждый из них молится как может, верхом и пешком, и не откладывает молитву за пределы её времени. Ему простительны отклонение от киблы и многочисленные действия при нужде, например удары один за другим, но не крик. Он обозначает поясной и земной поклоны знаками, если не может их совершить, делая земной поклон ниже, а коллективная молитва лучше. Оружие, осквернённое кровью, которая не прощается, он бросает; если же оно ему нужно, он держит его и потом восполняет молитву. В остальных случаях восполнять не нужно, кроме случая, когда молились из-за тёмного силуэта, приняв его за врага, а оказалось иное.",
+            "es": "Cuando se traba el combate o el temor se intensifica en un combate o una huida lícitos, cada uno reza como pueda, montado o a pie, y no la retrasa fuera de su tiempo. Se le excusa no orientarse a la alquibla y los actos abundantes cuando son necesarios, como los golpes seguidos, pero no gritar. Hace gestos si no puede inclinarse o postrarse, siendo la postración más baja, y rezar en congregación es mejor. Arroja el arma si se vuelve impura con sangre no excusada; si la necesita, la sostiene y recupera la oración después. En lo demás no hay recuperación, salvo si rezaron por una silueta oscura que creyeron enemiga y resultó ser otra cosa.",
+            "uk": "Коли бій зав'язався або страх посилився в дозволеному бою чи дозволеному відступі, кожен із них молиться як може, верхи й пішки, і не відкладає молитву поза її час. Йому пробачаються відхилення від кібли та численні дії за потреби, як-от удари один за одним, але не крик. Він позначає поясний і земний уклони знаками, якщо не може їх здійснити, роблячи земний уклін нижчим, а спільна молитва краща. Зброю, осквернену кров'ю, яка не пробачається, він кидає; якщо ж вона йому потрібна, тримає її і згодом надолужує молитву. В інших випадках надолужувати не треба, окрім випадку, коли молилися через темний силует, вважаючи його ворогом, а виявилося інше."
+          },
+          "sources": [
+            {
+              "ar": "منهاج الطالبين",
+              "en": "Minhāj al-Ṭālibīn",
+              "ru": "«Минхадж ат-Талибин»",
+              "es": "Minhāj al-Ṭālibīn",
+              "uk": "«Мінхадж ат-Талібін»"
+            },
+            {
+              "ar": "تحفة المحتاج",
+              "en": "Tuḥfat al-Muḥtāj",
+              "ru": "«Тухфат аль-Мухтадж»",
+              "es": "Tuḥfat al-Muḥtāj",
+              "uk": "«Тухфат аль-Мухтадж»"
+            },
+            {
+              "ar": "مغني المحتاج",
+              "en": "Mughnī al-Muḥtāj",
+              "ru": "«Мугни аль-Мухтадж»",
+              "es": "Mughnī al-Muḥtāj",
+              "uk": "«Мугні аль-Мухтадж»"
+            }
+          ]
+        },
+        "hanbali": {
+          "text": {
+            "ar": "إذا اشتدّ الخوف بتواصل الطعن والضرب والكرّ والفرّ ولم تمكن صلاتهم طائفتين صلّوا وجوباً ولا يؤخّرونها، رجالاً وركباناً إلى القبلة وغيرها، ولا يلزمهم افتتاحها إليها، يومئون بالركوع والسجود طاقتهم والسجود أخفض، ولا يضرّ الكرّ والفرّ والضرب والطعن لمصلحة ولو طال، ولا تلويث السلاح بالدم، وتبطل بالصياح، وتجب الجماعة إن أمكنت المتابعة، ولا إعادة إلا إن صلّوها لسواد ظنّوه عدوّاً فبان غيره؛ ولا يصلّيها كذلك من كان هربه محرّماً.",
+            "en": "When fear becomes intense, with continuous thrusting, striking, charging and retreating, and they cannot pray in two groups, they must pray and may not delay it, on foot or mounted, facing the qiblah or otherwise, and they are not required to begin it facing the qiblah. They bow and prostrate by gestures as far as they can, making the prostration lower. Charging, retreating, striking and thrusting for a purpose do no harm even if prolonged, nor does a weapon stained with blood, but shouting invalidates the prayer. Congregation is obligatory if following the imam is possible. There is no repetition, unless they prayed because of a dark shape they took for an enemy and it turned out to be something else. One whose flight is forbidden may not pray it in this way.",
+            "ru": "Если страх усилился, удары копьём и мечом, атаки и отходы не прекращаются, и они не могут молиться двумя группами, они обязаны молиться и не откладывают молитву, пешими и верхом, к кибле и в иную сторону, и им не обязательно начинать её лицом к кибле. Они обозначают поясной и земной поклоны знаками по мере сил, делая земной поклон ниже. Не вредят атаки, отходы, удары мечом и копьём ради пользы, даже если затянутся, и не вредит оружие, запачканное кровью, но крик нарушает молитву. Коллективная молитва обязательна, если можно следовать за имамом. Повторять её не нужно, кроме случая, когда молились из-за тёмного силуэта, приняв его за врага, а оказалось иное. Тот, чьё бегство запретно, так не молится.",
+            "es": "Cuando el temor se intensifica, con lanzazos, golpes, cargas y retiradas continuos, y no pueden rezar en dos grupos, deben rezar y no la retrasan, a pie o montados, hacia la alquibla o en otra dirección, y no están obligados a comenzarla orientados a la alquibla. Hacen la inclinación y la postración mediante gestos en la medida de sus fuerzas, siendo la postración más baja. No perjudican las cargas, las retiradas, los golpes y los lanzazos con un fin útil, aunque se prolonguen, ni el arma manchada de sangre, pero gritar invalida la oración. La congregación es obligatoria si es posible seguir al imam. No se repite, salvo si rezaron por una silueta oscura que creyeron enemiga y resultó ser otra cosa; y no reza de este modo aquel cuya huida es ilícita.",
+            "uk": "Якщо страх посилився, удари списом і мечем, атаки й відходи не припиняються, і вони не можуть молитися двома групами, вони зобов'язані молитися й не відкладають молитву, пішки й верхи, до кібли та в інший бік, і їм не обов'язково починати її обличчям до кібли. Вони позначають поясний і земний уклони знаками в міру сил, роблячи земний уклін нижчим. Не шкодять атаки, відходи, удари мечем і списом задля користі, навіть якщо затягнуться, і не шкодить зброя, забруднена кров'ю, але крик порушує молитву. Спільна молитва обов'язкова, якщо можна йти за імамом. Повторювати її не треба, окрім випадку, коли молилися через темний силует, вважаючи його ворогом, а виявилося інше. Той, чия втеча заборонена, так не молиться."
+          },
+          "sources": [
+            {
+              "ar": "كشاف القناع",
+              "en": "Kashshāf al-Qināʿ",
+              "ru": "«Кашшаф аль-Кина»",
+              "es": "Kashshāf al-Qināʿ",
+              "uk": "«Кашшаф аль-Кіна»"
+            },
+            {
+              "ar": "شرح منتهى الإرادات",
+              "en": "Sharḥ Muntahā al-Irādāt",
+              "ru": "«Шарх Мунтаха аль-Ирадат»",
+              "es": "Sharḥ Muntahā al-Irādāt",
+              "uk": "«Шарх Мунтаха аль-Ірадат»"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "salah-42",
+      "ref": "F139",
+      "bookId": "salah",
+      "number": 41,
+      "addedAt": "2026-12-15",
+      "chapter": {
+        "ar": "باب صلاة أهل الأعذار",
+        "en": "Chapter of the Prayer of Those with Excuses",
+        "ru": "Раздел о молитве людей с уважительными причинами",
+        "es": "Capítulo de la oración de quienes tienen excusa",
+        "uk": "Розділ про молитву людей з поважними причинами"
+      },
+      "title": {
+        "ar": "قضاء الصلاة المتروكة عمداً بلا عذر",
+        "en": "Making Up a Prayer Left Deliberately Without an Excuse",
+        "ru": "Восполнение молитвы, оставленной намеренно без уважительной причины",
+        "es": "Recuperar la oración dejada deliberadamente sin excusa",
+        "uk": "Надолуження молитви, залишеної навмисно без поважної причини"
+      },
+      "summary": {
+        "ar": "هل يجب قضاء الصلاة المتروكة عمداً بلا عذر، وهل يصحّ قضاؤها وتبرأ به الذمّة؟",
+        "en": "Must a prayer left deliberately without an excuse be made up, and is the make-up valid, discharging the obligation?",
+        "ru": "Обязательно ли восполнять молитву, оставленную намеренно без уважительной причины, и действительно ли такое восполнение, снимающее с него обязанность?",
+        "es": "¿Debe recuperarse la oración dejada deliberadamente sin excusa, y es válida esa recuperación, de modo que quede cumplida la obligación?",
+        "uk": "Чи обов'язково надолужувати молитву, залишену навмисно без поважної причини, і чи дійсне таке надолуження, що знімає з нього обов'язок?"
+      },
+      "rulings": {
+        "hanafi": {
+          "grade": "fard",
+          "text": {
+            "ar": "قضاء الصلاة المفروضة فرض ولو تركها عمداً بلا عذر، فإذا قضاها زال إثم تركها فلا يُعاقب عليها، أمّا تأخيرها عن وقتها بلا عذر فكبيرة لا تزول بالقضاء، بل بالتوبة بعده أو بالحجّ المبرور.",
+            "en": "Making up an obligatory prayer is obligatory (farḍ) even if he left it deliberately without an excuse; once he makes it up, the sin of leaving it is removed and he is not punished for it, but delaying it past its time without an excuse is a major sin that making up does not remove; rather, it is removed by repentance after making it up, or by a ḥajj free of sin (mabrūr).",
+            "ru": "Восполнение обязательной молитвы является фардом, даже если он оставил её намеренно без уважительной причины; когда он восполнит её, грех её оставления снимается и он не наказывается за неё, но откладывание её за пределы времени без уважительной причины — тяжкий грех, который восполнением не снимается, а снимается покаянием после восполнения или праведным хаджем.",
+            "es": "Recuperar la oración obligatoria es farḍ aunque la haya dejado deliberadamente sin excusa; al recuperarla desaparece el pecado de haberla dejado y no se le castiga por ella, pero retrasarla fuera de su tiempo sin excusa es un pecado mayor que la recuperación no borra, sino el arrepentimiento posterior a ella o un ḥajj libre de pecado (mabrūr).",
+            "uk": "Надолуження обов'язкової молитви є фардом, навіть якщо він залишив її навмисно без поважної причини; коли він надолужить її, гріх її залишення знімається і він не карається за неї, але відкладання її за межі часу без поважної причини — тяжкий гріх, який надолуженням не знімається, а знімається покаянням після надолуження або праведним хаджем."
+          },
+          "sources": [
+            {
+              "ar": "الدر المختار",
+              "en": "Al-Durr al-Mukhtār",
+              "ru": "«Ад-Дурр аль-Мухтар»",
+              "es": "Al-Durr al-Mukhtār",
+              "uk": "«Ад-Дурр аль-Мухтар»"
+            },
+            {
+              "ar": "رد المحتار",
+              "en": "Radd al-Muḥtār",
+              "ru": "«Радд аль-Мухтар»",
+              "es": "Radd al-Muḥtār",
+              "uk": "«Радд аль-Мухтар»"
+            }
+          ]
+        },
+        "maliki": {
+          "grade": "fard",
+          "text": {
+            "ar": "يجب على المكلّف قضاء الصلاة الفائتة سواء تركها عمداً أو سهواً، ولا يُسقط القضاءَ تعمّدُ تركها، ويجب قضاؤها فوراً، فيحرم تأخيره إلا قدر ما يشغله تحصيل الضروريات.",
+            "en": "The legally responsible person must make up a missed prayer whether he left it deliberately or through forgetfulness; leaving it deliberately does not cancel the duty to make it up, and it must be made up immediately, so delaying it is forbidden except for the time taken up in securing necessities.",
+            "ru": "Совершеннолетний и вменяемый обязан восполнить пропущенную молитву, оставил ли он её намеренно или по забывчивости; намеренное оставление не отменяет обязанности восполнения. Восполнять её обязательно безотлагательно, поэтому откладывать восполнение запрещено, кроме времени, уходящего на обеспечение необходимого.",
+            "es": "La persona legalmente responsable debe recuperar la oración perdida tanto si la dejó deliberadamente como por olvido; dejarla deliberadamente no anula la obligación de recuperarla, y debe recuperarla de inmediato, por lo que está prohibido aplazarla, salvo el tiempo que le ocupe procurarse lo necesario.",
+            "uk": "Повнолітній і осудний зобов'язаний надолужити пропущену молитву, чи залишив він її навмисно, чи через забудькуватість; навмисне залишення не скасовує обов'язку надолуження. Надолужувати її обов'язково невідкладно, тож відкладати надолуження заборонено, крім часу, що йде на забезпечення необхідного."
+          },
+          "sources": [
+            {
+              "ar": "الشرح الكبير",
+              "en": "Al-Sharḥ al-Kabīr",
+              "ru": "«Аш-Шарх аль-Кабир»",
+              "es": "Al-Sharḥ al-Kabīr",
+              "uk": "«Аш-Шарх аль-Кабір»"
+            },
+            {
+              "ar": "حاشية الدسوقي",
+              "en": "Ḥāshiyat al-Dasūqī",
+              "ru": "«Хашият ад-Дасуки»",
+              "es": "Ḥāshiyat al-Dasūqī",
+              "uk": "«Хашіят ад-Дасукі»"
+            },
+            {
+              "ar": "الخرشي على خليل",
+              "en": "Al-Kharashī ʿalā Khalīl",
+              "ru": "«Аль-Хараши аля Халиль»",
+              "es": "Al-Kharashī ʿalā Khalīl",
+              "uk": "«Аль-Хараші аля Халіль»"
+            }
+          ]
+        },
+        "shafii": {
+          "grade": "fard",
+          "text": {
+            "ar": "من ترك صلاة عمداً بلا عذر لزمه قضاؤها، فإذا وجب القضاء على الناسي فالعامد أولى، ويصحّ منه القضاء وتبرأ به ذمّته.",
+            "en": "Whoever leaves a prayer deliberately without an excuse must make it up, for if making up is obligatory for one who forgot, it is all the more so for one who left it deliberately; the make-up is valid from him and discharges his obligation.",
+            "ru": "Кто оставил молитву намеренно без уважительной причины, обязан её восполнить: если восполнение обязательно для забывшего, то для оставившего намеренно — тем более; восполнение от него действительно и снимает с него обязанность.",
+            "es": "Quien deja una oración deliberadamente sin excusa debe recuperarla, pues si la recuperación es obligatoria para quien la olvidó, con más razón lo es para quien la dejó a propósito; la recuperación es válida de su parte y con ella cumple su obligación.",
+            "uk": "Хто залишив молитву навмисно без поважної причини, зобов'язаний її надолужити: якщо надолуження обов'язкове для того, хто забув, то для того, хто залишив навмисно, — тим паче; надолуження від нього дійсне і знімає з нього обов'язок."
+          },
+          "sources": [
+            {
+              "ar": "منهاج الطالبين",
+              "en": "Minhāj al-Ṭālibīn",
+              "ru": "«Минхадж ат-Талибин»",
+              "es": "Minhāj al-Ṭālibīn",
+              "uk": "«Мінхадж ат-Талібін»"
+            },
+            {
+              "ar": "مغني المحتاج",
+              "en": "Mughnī al-Muḥtāj",
+              "ru": "«Мугни аль-Мухтадж»",
+              "es": "Mughnī al-Muḥtāj",
+              "uk": "«Мугні аль-Мухтадж»"
+            },
+            {
+              "ar": "المجموع",
+              "en": "Al-Majmūʿ",
+              "ru": "«Аль-Маджму»",
+              "es": "Al-Majmūʿ",
+              "uk": "«Аль-Маджму»"
+            }
+          ]
+        },
+        "hanbali": {
+          "grade": "fard",
+          "text": {
+            "ar": "من فاتته صلاة مفروضة لزمه قضاؤها ولو تركها عمداً، ولا تسقط عنه بحجّ ولا بتضعيف الصلاة في المساجد الثلاثة ولا بغير ذلك سوى قضائها.",
+            "en": "Whoever has missed an obligatory prayer must make it up, even if he left it deliberately; it is not cancelled for him by ḥajj, nor by the multiplied reward of prayer in the three mosques, nor by anything else except making it up.",
+            "ru": "Кто пропустил обязательную молитву, обязан её восполнить, даже если оставил её намеренно; она не снимается с него ни хаджем, ни умноженной наградой за молитву в трёх мечетях, ни чем-либо иным, кроме её восполнения.",
+            "es": "Quien ha perdido una oración obligatoria debe recuperarla, aunque la haya dejado deliberadamente; no se le cancela por el ḥajj, ni por la recompensa multiplicada de la oración en las tres mezquitas, ni por ninguna otra cosa salvo recuperarla.",
+            "uk": "Хто пропустив обов'язкову молитву, зобов'язаний її надолужити, навіть якщо залишив її навмисно; вона не знімається з нього ні хаджем, ні помноженою нагородою за молитву в трьох мечетях, ні чимось іншим, крім її надолуження."
+          },
+          "sources": [
+            {
+              "ar": "كشاف القناع",
+              "en": "Kashshāf al-Qināʿ",
+              "ru": "«Кашшаф аль-Кина»",
+              "es": "Kashshāf al-Qināʿ",
+              "uk": "«Кашшаф аль-Кіна»"
+            },
+            {
+              "ar": "شرح منتهى الإرادات",
+              "en": "Sharḥ Muntahā al-Irādāt",
+              "ru": "«Шарх Мунтаха аль-Ирадат»",
+              "es": "Sharḥ Muntahā al-Irādāt",
+              "uk": "«Шарх Мунтаха аль-Ірадат»"
+            },
+            {
+              "ar": "الإنصاف",
+              "en": "Al-Inṣāf",
+              "ru": "«Аль-Инсаф»",
+              "es": "Al-Inṣāf",
+              "uk": "«Аль-Інсаф»"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "salah-43",
+      "ref": "F140",
+      "bookId": "salah",
+      "number": 42,
+      "addedAt": "2026-12-15",
+      "chapter": {
+        "ar": "باب صلاة أهل الأعذار",
+        "en": "Chapter of the Prayer of Those with Excuses",
+        "ru": "Раздел о молитве людей с уважительными причинами",
+        "es": "Capítulo de la oración de quienes tienen excusa",
+        "uk": "Розділ про молитву людей з поважними причинами"
+      },
+      "title": {
+        "ar": "ترتيب الفوائت وما يُسقطه والفور في قضائها",
+        "en": "Order in Making Up Missed Prayers, What Waives It, and Making Them Up Promptly",
+        "ru": "Порядок восполнения пропущенных молитв, что его отменяет, и безотлагательность их восполнения",
+        "es": "El orden al recuperar las oraciones perdidas, lo que lo suprime y la prontitud en recuperarlas",
+        "uk": "Порядок надолуження пропущених молитов, що його скасовує, і невідкладність їх надолуження"
+      },
+      "summary": {
+        "ar": "هل يجب ترتيب الفوائت فيما بينها ومع الحاضرة، وما الذي يُسقطه، وهل يجب قضاؤها على الفور؟",
+        "en": "Must missed prayers be made up in order among themselves and before the current prayer, what waives this, and must they be made up at once?",
+        "ru": "Обязателен ли порядок между пропущенными молитвами и по отношению к текущей молитве, что его отменяет, и нужно ли восполнять их безотлагательно?",
+        "es": "¿Es obligatorio el orden entre las oraciones perdidas y respecto de la oración del momento, qué lo suprime, y deben recuperarse de inmediato?",
+        "uk": "Чи обов'язковий порядок між пропущеними молитвами та щодо поточної молитви, що його скасовує, і чи треба надолужувати їх невідкладно?"
+      },
+      "rulings": {
+        "hanafi": {
+          "grade": "fard",
+          "nature": "shart",
+          "text": {
+            "ar": "الترتيب بين الفائتة والحاضرة وبين الفوائت أنفسها، والوترُ منها، فرضٌ عمليّ لازم يفوت الجواز بفوته، ويسقط بضيق الوقت المستحب للحاضرة، وبالنسيان، وبالظنّ المعتبر، وبصيرورة الفوائت ستّاً غير الوتر بخروج وقت السادسة، ولا يعود بعودها إلى القلّة بقضاء بعضها، والقضاء على الفور، ويجوز تأخير الكثيرة منها لعذر السعي على العيال وقضاء الحوائج.",
+            "en": "Order between a missed prayer and the current prayer, and among the missed prayers themselves, witr included, is a binding practical obligation (farḍ ʿamalī), and without it the prayer is not valid; it is waived when the preferred time of the current prayer becomes too short, by forgetfulness, by a valid assumption (al-ẓann al-muʿtabar), and when the missed prayers reach six, not counting witr, once the time of the sixth has ended, and it does not return when they fall back below that by making some of them up; making up is to be done promptly, though many missed prayers may be delayed for the excuse of earning for one's dependants and attending to one's needs.",
+            "ru": "Порядок между пропущенной молитвой и текущей, а также между самими пропущенными, включая витр, — практический фард (фард амали), обязательный: без него молитва недействительна; он отменяется, когда предпочтительное время текущей молитвы становится слишком коротким, при забывчивости, при обоснованном предположении, а также когда пропущенных становится шесть, не считая витра, по истечении времени шестой, и он не возвращается, когда их снова становится меньше из-за восполнения части; восполнять следует безотлагательно, но многочисленные пропущенные можно отложить по уважительной причине — заработка на иждивенцев и удовлетворения своих нужд.",
+            "es": "El orden entre la oración perdida y la del momento, y entre las perdidas entre sí —incluido el witr (oración impar de la noche)—, es una obligación práctica (farḍ ʿamalī) ineludible, y sin él la oración no es válida; queda suprimido cuando el tiempo preferible de la oración del momento se vuelve demasiado corto, por olvido, por una suposición admisible (al-ẓann al-muʿtabar) y cuando las perdidas llegan a seis, sin contar el witr, al terminar el tiempo de la sexta, y no vuelve cuando bajan de nuevo de ese número al recuperar algunas; la recuperación es inmediata, aunque las perdidas numerosas pueden aplazarse por la excusa de ganar el sustento de los dependientes y atender a las propias necesidades.",
+            "uk": "Порядок між пропущеною молитвою і поточною, а також між самими пропущеними, включно з молитвою вітр, — практичний фард (фард амалі), обов'язковий: без нього молитва недійсна; він скасовується, коли бажаний час поточної молитви стає надто коротким, через забудькуватість, через обґрунтоване припущення, а також коли пропущених стає шість, не враховуючи молитви вітр, після закінчення часу шостої, і він не повертається, коли їх знову стає менше через надолуження частини; надолужувати слід невідкладно, але численні пропущені можна відкласти з поважної причини — заробітку на утриманців і задоволення власних потреб."
+          },
+          "sources": [
+            {
+              "ar": "الدر المختار",
+              "en": "Al-Durr al-Mukhtār",
+              "ru": "«Ад-Дурр аль-Мухтар»",
+              "es": "Al-Durr al-Mukhtār",
+              "uk": "«Ад-Дурр аль-Мухтар»"
+            },
+            {
+              "ar": "الهداية",
+              "en": "Al-Hidāyah",
+              "ru": "«Аль-Хидая»",
+              "es": "Al-Hidāyah",
+              "uk": "«Аль-Хідая»"
+            },
+            {
+              "ar": "مراقي الفلاح",
+              "en": "Marāqī al-Falāḥ",
+              "ru": "«Мараки аль-Фалях»",
+              "es": "Marāqī al-Falāḥ",
+              "uk": "«Маракі аль-Фалях»"
+            }
+          ]
+        },
+        "maliki": {
+          "grade": "wajib",
+          "text": {
+            "ar": "يجب مع الذكر، وجوباً غير شرط، ترتيب الفوائت في أنفسها وتقديم يسيرها على الحاضرة وإن خرج بذلك وقت الحاضرة، فإن قدّم الحاضرة ولو عمداً صحّت وأعادها ندباً في الوقت الضروري، والأربع يسيرة والستّ كثيرة اتفاقاً وفي الخمس خلاف، ويُندب تقديم الحاضرة على الكثيرة ويجب إن خاف خروج وقتها، والقضاء على الفور فيحرم تأخيره إلا وقت تحصيل الضروريات.",
+            "en": "When he remembers, it is obligatory, though not a condition of validity, to make up missed prayers in order among themselves and to put a small number of them before the current prayer even if its time thereby ends; if he puts the current prayer first, even deliberately, it is valid, and it is recommended that he repeat it within the necessary time (al-waqt al-ḍarūrī); four are a small number and six a large number by agreement, and there is disagreement about five; with a large number it is recommended to put the current prayer first, and obligatory if he fears its time will end; making up is to be done promptly, so delaying it is forbidden except for the time spent securing necessities.",
+            "ru": "Если он помнит, обязательно — но не как условие действительности — соблюдать порядок между самими пропущенными молитвами и ставить их малое число прежде текущей молитвы, даже если из-за этого выйдет её время; если он поставит текущую молитву первой, даже намеренно, она действительна, и желательно повторить её в пределах вынужденного времени; четыре — это малое число, а шесть — большое по единому мнению, о пяти же есть разногласие; при большом числе желательно ставить текущую молитву первой, а если он опасается, что её время выйдет, — обязательно; восполнять следует безотлагательно, поэтому откладывать запрещено, кроме времени, уходящего на обеспечение необходимого.",
+            "es": "Si lo recuerda, es obligatorio, aunque no condición de validez, recuperar las oraciones perdidas en orden entre sí y anteponer un número pequeño de ellas a la oración del momento aunque con ello termine su tiempo; si antepone la oración del momento, aun deliberadamente, es válida, y se recomienda repetirla dentro del tiempo de necesidad; cuatro son un número pequeño y seis un número grande por acuerdo, y sobre cinco hay discrepancia; con un número grande se recomienda anteponer la oración del momento, y es obligatorio si teme que termine su tiempo; la recuperación es inmediata, por lo que aplazarla está prohibido salvo el tiempo dedicado a procurarse lo necesario.",
+            "uk": "Якщо він пам'ятає, обов'язково — але не як умова дійсності — дотримуватися порядку між самими пропущеними молитвами і ставити їх мале число перед поточною молитвою, навіть якщо через це мине її час; якщо він поставить поточну молитву першою, навіть навмисно, вона дійсна, і бажано повторити її в межах вимушеного часу; чотири — це мале число, а шість — велике за одностайною думкою, щодо п'яти ж є розбіжність; за великого числа бажано ставити поточну молитву першою, а якщо він побоюється, що її час мине, — обов'язково; надолужувати слід невідкладно, тож відкладати заборонено, крім часу, що йде на забезпечення необхідного."
+          },
+          "sources": [
+            {
+              "ar": "الشرح الكبير",
+              "en": "Al-Sharḥ al-Kabīr",
+              "ru": "«Аш-Шарх аль-Кабир»",
+              "es": "Al-Sharḥ al-Kabīr",
+              "uk": "«Аш-Шарх аль-Кабір»"
+            },
+            {
+              "ar": "حاشية الدسوقي",
+              "en": "Ḥāshiyat al-Dasūqī",
+              "ru": "«Хашият ад-Дасуки»",
+              "es": "Ḥāshiyat al-Dasūqī",
+              "uk": "«Хашіят ад-Дасукі»"
+            },
+            {
+              "ar": "الخرشي على خليل",
+              "en": "Al-Kharashī ʿalā Khalīl",
+              "ru": "«Аль-Хараши аля Халиль»",
+              "es": "Al-Kharashī ʿalā Khalīl",
+              "uk": "«Аль-Хараші аля Халіль»"
+            }
+          ]
+        },
+        "shafii": {
+          "grade": "sunnah",
+          "text": {
+            "ar": "يُسنّ ترتيب الفوائت وتقديم ما فات منها بعذر على الحاضرة التي لا يخاف فوتها وإن خشي فوت جماعتها، فإن خاف فوتها لزمه البداءة بها، ولو ترك الترتيب صحّ، ويجب قضاء ما فات بغير عذر على الفور، فيُقدَّم على ما فات بعذر وعلى الحاضرة إن اتّسع وقتها، ولا يصرف زمناً لغيره إلا لضرورة كنوم ومؤنة من تلزمه مؤنته، ويُندب الفور فيما فات بعذر كنوم ونسيان.",
+            "en": "It is sunnah to make up missed prayers in order and to put those missed with an excuse before the current prayer when he does not fear missing it, even if he fears missing its congregation; if he fears missing it, he must begin with it, and if he leaves the order the prayer is still valid; what was missed without an excuse must be made up promptly, so it comes before what was missed with an excuse and before the current prayer if its time is ample, and he may not spend time on anything else except out of necessity, such as sleep and providing for those he must support; making up promptly is recommended for what was missed with an excuse, such as sleep or forgetfulness.",
+            "ru": "Сунной является соблюдать порядок пропущенных молитв и ставить пропущенные по уважительной причине прежде текущей молитвы, если он не опасается её упустить, даже если опасается упустить коллективное её совершение; если же опасается упустить саму молитву, он обязан начать с неё, а если он не соблюдёт порядок, молитва всё равно действительна; пропущенное без уважительной причины обязательно восполнять безотлагательно, поэтому оно ставится прежде пропущенного по уважительной причине и прежде текущей молитвы, если её время просторно, и нельзя тратить время на что-либо иное, кроме необходимого, например сна и содержания тех, кого он обязан содержать; безотлагательное восполнение желательно для пропущенного по уважительной причине, например из-за сна или забывчивости.",
+            "es": "Es sunnah recuperar las oraciones perdidas en orden y anteponer las que perdió con excusa a la oración del momento cuando no teme perderla, aunque tema perder su congregación; si teme perderla, debe comenzar por ella, y si deja el orden la oración sigue siendo válida; lo perdido sin excusa debe recuperarse de inmediato, por lo que va antes de lo perdido con excusa y antes de la oración del momento si su tiempo es holgado, y no puede dedicar tiempo a otra cosa salvo por necesidad, como el sueño y el sustento de quienes debe mantener; la recuperación inmediata se recomienda para lo perdido con excusa, como el sueño o el olvido.",
+            "uk": "Сунною є дотримуватися порядку пропущених молитов і ставити пропущені з поважної причини перед поточною молитвою, якщо він не побоюється її пропустити, навіть якщо побоюється пропустити спільне її виконання; якщо ж побоюється пропустити саму молитву, він зобов'язаний почати з неї, а якщо він не дотримається порядку, молитва все одно дійсна; пропущене без поважної причини обов'язково надолужувати невідкладно, тож воно ставиться перед пропущеним з поважної причини і перед поточною молитвою, якщо її час просторий, і не можна витрачати час на щось інше, крім необхідного, як-от сну та утримання тих, кого він зобов'язаний утримувати; невідкладне надолуження бажане для пропущеного з поважної причини, як-от через сон чи забудькуватість."
+          },
+          "sources": [
+            {
+              "ar": "منهاج الطالبين",
+              "en": "Minhāj al-Ṭālibīn",
+              "ru": "«Минхадж ат-Талибин»",
+              "es": "Minhāj al-Ṭālibīn",
+              "uk": "«Мінхадж ат-Талібін»"
+            },
+            {
+              "ar": "تحفة المحتاج",
+              "en": "Tuḥfat al-Muḥtāj",
+              "ru": "«Тухфат аль-Мухтадж»",
+              "es": "Tuḥfat al-Muḥtāj",
+              "uk": "«Тухфат аль-Мухтадж»"
+            },
+            {
+              "ar": "مغني المحتاج",
+              "en": "Mughnī al-Muḥtāj",
+              "ru": "«Мугни аль-Мухтадж»",
+              "es": "Mughnī al-Muḥtāj",
+              "uk": "«Мугні аль-Мухтадж»"
+            }
+          ]
+        },
+        "hanbali": {
+          "grade": "wajib",
+          "nature": "shart",
+          "text": {
+            "ar": "يجب قضاء الفوائت مرتّبةً ولو كثرت، والترتيب شرط فإن قدّم المتأخرة بلا عذر لم تصحّ، ويسقط بالنسيان إن لم يذكر حتى فرغ، وبخشية خروج وقت الحاضرة أو وقت اختيارها، لا بالجهل ولا بخشية فوت الجماعة، والقضاء على الفور ما لم يتضرّر في بدنه أو معيشة يحتاجها، ويجوز تأخيره لغرض صحيح كانتظار رفقة أو جماعة.",
+            "en": "Missed prayers must be made up in order, however many they are, and order is a condition: if he puts a later one first without an excuse, it is not valid; it is waived by forgetfulness if he does not remember until he has finished, and by fearing that the time of the current prayer, or its preferred time, will end, but not by ignorance nor by fearing to miss the congregation; making up is to be done promptly unless this harms his body or a livelihood he needs, and it may be delayed for a sound purpose, such as waiting for companions or for a congregation.",
+            "ru": "Пропущенные молитвы обязательно восполнять по порядку, сколько бы их ни было, и порядок является условием: если он без уважительной причины поставит более позднюю первой, она недействительна; порядок отменяется забывчивостью, если он не вспомнил до окончания, и опасением, что выйдет время текущей молитвы или её избранное время, но не незнанием и не опасением упустить коллективную молитву; восполнять следует безотлагательно, если это не вредит его телу или средствам к существованию, в которых он нуждается, и можно отложить ради обоснованной цели, например ожидая спутников или коллективную молитву.",
+            "es": "Las oraciones perdidas deben recuperarse en orden, por muchas que sean, y el orden es condición: si antepone una posterior sin excusa, no es válida; queda suprimido por el olvido si no lo recuerda hasta terminar, y por temer que termine el tiempo de la oración del momento o su tiempo preferible, pero no por la ignorancia ni por temer perder la oración en congregación; la recuperación es inmediata salvo que perjudique su cuerpo o un sustento que necesita, y puede aplazarse por un propósito válido, como esperar a los compañeros o a una congregación.",
+            "uk": "Пропущені молитви обов'язково надолужувати по порядку, скільки б їх не було, і порядок є умовою: якщо він без поважної причини поставить пізнішу першою, вона недійсна; порядок скасовується забудькуватістю, якщо він не згадав до закінчення, і побоюванням, що мине час поточної молитви або її обраний час, але не незнанням і не побоюванням пропустити спільну молитву; надолужувати слід невідкладно, якщо це не шкодить його тілу чи засобам до існування, яких він потребує, і можна відкласти заради обґрунтованої мети, як-от чекаючи супутників чи спільну молитву."
+          },
+          "sources": [
+            {
+              "ar": "زاد المستقنع",
+              "en": "Zād al-Mustaqniʿ",
+              "ru": "«Зад аль-Мустакни»",
+              "es": "Zād al-Mustaqniʿ",
+              "uk": "«Зад аль-Мустакні»"
+            },
+            {
+              "ar": "شرح منتهى الإرادات",
+              "en": "Sharḥ Muntahā al-Irādāt",
+              "ru": "«Шарх Мунтаха аль-Ирадат»",
+              "es": "Sharḥ Muntahā al-Irādāt",
+              "uk": "«Шарх Мунтаха аль-Ірадат»"
+            },
+            {
+              "ar": "كشاف القناع",
+              "en": "Kashshāf al-Qināʿ",
+              "ru": "«Кашшаф аль-Кина»",
+              "es": "Kashshāf al-Qināʿ",
+              "uk": "«Кашшаф аль-Кіна»"
+            }
+          ]
+        }
+      }
+    },
+    {
       "id": "salah-8",
       "ref": "F19",
       "bookId": "salah",
-      "number": 37,
+      "number": 43,
       "chapter": {
         "ar": "باب صلاة الجمعة",
         "en": "Chapter of Friday Prayer",
