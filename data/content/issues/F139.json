@@ -1,0 +1,155 @@
+{
+  "ref": "F139",
+  "addedAt": "2026-12-15",
+  "id": "salah-42",
+  "bookId": "salah",
+  "seq": 12,
+  "chapter": {
+    "ar": "باب صلاة أهل الأعذار",
+    "en": "Chapter of the Prayer of Those with Excuses",
+    "ru": "Раздел о молитве людей с уважительными причинами",
+    "es": "Capítulo de la oración de quienes tienen excusa",
+    "uk": "Розділ про молитву людей з поважними причинами"
+  },
+  "title": {
+    "ar": "قضاء الصلاة المتروكة عمداً بلا عذر",
+    "en": "Making Up a Prayer Left Deliberately Without an Excuse",
+    "ru": "Восполнение молитвы, оставленной намеренно без уважительной причины",
+    "es": "Recuperar la oración dejada deliberadamente sin excusa",
+    "uk": "Надолуження молитви, залишеної навмисно без поважної причини"
+  },
+  "summary": {
+    "ar": "هل يجب قضاء الصلاة المتروكة عمداً بلا عذر، وهل يصحّ قضاؤها وتبرأ به الذمّة؟",
+    "en": "Must a prayer left deliberately without an excuse be made up, and is the make-up valid, discharging the obligation?",
+    "ru": "Обязательно ли восполнять молитву, оставленную намеренно без уважительной причины, и действительно ли такое восполнение, снимающее с него обязанность?",
+    "es": "¿Debe recuperarse la oración dejada deliberadamente sin excusa, y es válida esa recuperación, de modo que quede cumplida la obligación?",
+    "uk": "Чи обов'язково надолужувати молитву, залишену навмисно без поважної причини, і чи дійсне таке надолуження, що знімає з нього обов'язок?"
+  },
+  "rulings": {
+    "hanafi": {
+      "grade": "fard",
+      "text": {
+        "ar": "قضاء الصلاة المفروضة فرض ولو تركها عمداً بلا عذر، فإذا قضاها زال إثم تركها فلا يُعاقب عليها، أمّا تأخيرها عن وقتها بلا عذر فكبيرة لا تزول بالقضاء، بل بالتوبة بعده أو بالحجّ المبرور.",
+        "en": "Making up an obligatory prayer is obligatory (farḍ) even if he left it deliberately without an excuse; once he makes it up, the sin of leaving it is removed and he is not punished for it, but delaying it past its time without an excuse is a major sin that making up does not remove; rather, it is removed by repentance after making it up, or by a ḥajj free of sin (mabrūr).",
+        "ru": "Восполнение обязательной молитвы является фардом, даже если он оставил её намеренно без уважительной причины; когда он восполнит её, грех её оставления снимается и он не наказывается за неё, но откладывание её за пределы времени без уважительной причины — тяжкий грех, который восполнением не снимается, а снимается покаянием после восполнения или праведным хаджем.",
+        "es": "Recuperar la oración obligatoria es farḍ aunque la haya dejado deliberadamente sin excusa; al recuperarla desaparece el pecado de haberla dejado y no se le castiga por ella, pero retrasarla fuera de su tiempo sin excusa es un pecado mayor que la recuperación no borra, sino el arrepentimiento posterior a ella o un ḥajj libre de pecado (mabrūr).",
+        "uk": "Надолуження обов'язкової молитви є фардом, навіть якщо він залишив її навмисно без поважної причини; коли він надолужить її, гріх її залишення знімається і він не карається за неї, але відкладання її за межі часу без поважної причини — тяжкий гріх, який надолуженням не знімається, а знімається покаянням після надолуження або праведним хаджем."
+      },
+      "sources": [
+        {
+          "ar": "الدر المختار",
+          "en": "Al-Durr al-Mukhtār",
+          "ru": "«Ад-Дурр аль-Мухтар»",
+          "es": "Al-Durr al-Mukhtār",
+          "uk": "«Ад-Дурр аль-Мухтар»"
+        },
+        {
+          "ar": "رد المحتار",
+          "en": "Radd al-Muḥtār",
+          "ru": "«Радд аль-Мухтар»",
+          "es": "Radd al-Muḥtār",
+          "uk": "«Радд аль-Мухтар»"
+        }
+      ]
+    },
+    "maliki": {
+      "grade": "fard",
+      "text": {
+        "ar": "يجب على المكلّف قضاء الصلاة الفائتة سواء تركها عمداً أو سهواً، ولا يُسقط القضاءَ تعمّدُ تركها، ويجب قضاؤها فوراً، فيحرم تأخيره إلا قدر ما يشغله تحصيل الضروريات.",
+        "en": "The legally responsible person must make up a missed prayer whether he left it deliberately or through forgetfulness; leaving it deliberately does not cancel the duty to make it up, and it must be made up immediately, so delaying it is forbidden except for the time taken up in securing necessities.",
+        "ru": "Совершеннолетний и вменяемый обязан восполнить пропущенную молитву, оставил ли он её намеренно или по забывчивости; намеренное оставление не отменяет обязанности восполнения. Восполнять её обязательно безотлагательно, поэтому откладывать восполнение запрещено, кроме времени, уходящего на обеспечение необходимого.",
+        "es": "La persona legalmente responsable debe recuperar la oración perdida tanto si la dejó deliberadamente como por olvido; dejarla deliberadamente no anula la obligación de recuperarla, y debe recuperarla de inmediato, por lo que está prohibido aplazarla, salvo el tiempo que le ocupe procurarse lo necesario.",
+        "uk": "Повнолітній і осудний зобов'язаний надолужити пропущену молитву, чи залишив він її навмисно, чи через забудькуватість; навмисне залишення не скасовує обов'язку надолуження. Надолужувати її обов'язково невідкладно, тож відкладати надолуження заборонено, крім часу, що йде на забезпечення необхідного."
+      },
+      "sources": [
+        {
+          "ar": "الشرح الكبير",
+          "en": "Al-Sharḥ al-Kabīr",
+          "ru": "«Аш-Шарх аль-Кабир»",
+          "es": "Al-Sharḥ al-Kabīr",
+          "uk": "«Аш-Шарх аль-Кабір»"
+        },
+        {
+          "ar": "حاشية الدسوقي",
+          "en": "Ḥāshiyat al-Dasūqī",
+          "ru": "«Хашият ад-Дасуки»",
+          "es": "Ḥāshiyat al-Dasūqī",
+          "uk": "«Хашіят ад-Дасукі»"
+        },
+        {
+          "ar": "الخرشي على خليل",
+          "en": "Al-Kharashī ʿalā Khalīl",
+          "ru": "«Аль-Хараши аля Халиль»",
+          "es": "Al-Kharashī ʿalā Khalīl",
+          "uk": "«Аль-Хараші аля Халіль»"
+        }
+      ]
+    },
+    "shafii": {
+      "grade": "fard",
+      "text": {
+        "ar": "من ترك صلاة عمداً بلا عذر لزمه قضاؤها، فإذا وجب القضاء على الناسي فالعامد أولى، ويصحّ منه القضاء وتبرأ به ذمّته.",
+        "en": "Whoever leaves a prayer deliberately without an excuse must make it up, for if making up is obligatory for one who forgot, it is all the more so for one who left it deliberately; the make-up is valid from him and discharges his obligation.",
+        "ru": "Кто оставил молитву намеренно без уважительной причины, обязан её восполнить: если восполнение обязательно для забывшего, то для оставившего намеренно — тем более; восполнение от него действительно и снимает с него обязанность.",
+        "es": "Quien deja una oración deliberadamente sin excusa debe recuperarla, pues si la recuperación es obligatoria para quien la olvidó, con más razón lo es para quien la dejó a propósito; la recuperación es válida de su parte y con ella cumple su obligación.",
+        "uk": "Хто залишив молитву навмисно без поважної причини, зобов'язаний її надолужити: якщо надолуження обов'язкове для того, хто забув, то для того, хто залишив навмисно, — тим паче; надолуження від нього дійсне і знімає з нього обов'язок."
+      },
+      "sources": [
+        {
+          "ar": "منهاج الطالبين",
+          "en": "Minhāj al-Ṭālibīn",
+          "ru": "«Минхадж ат-Талибин»",
+          "es": "Minhāj al-Ṭālibīn",
+          "uk": "«Мінхадж ат-Талібін»"
+        },
+        {
+          "ar": "مغني المحتاج",
+          "en": "Mughnī al-Muḥtāj",
+          "ru": "«Мугни аль-Мухтадж»",
+          "es": "Mughnī al-Muḥtāj",
+          "uk": "«Мугні аль-Мухтадж»"
+        },
+        {
+          "ar": "المجموع",
+          "en": "Al-Majmūʿ",
+          "ru": "«Аль-Маджму»",
+          "es": "Al-Majmūʿ",
+          "uk": "«Аль-Маджму»"
+        }
+      ]
+    },
+    "hanbali": {
+      "grade": "fard",
+      "text": {
+        "ar": "من فاتته صلاة مفروضة لزمه قضاؤها ولو تركها عمداً، ولا تسقط عنه بحجّ ولا بتضعيف الصلاة في المساجد الثلاثة ولا بغير ذلك سوى قضائها.",
+        "en": "Whoever has missed an obligatory prayer must make it up, even if he left it deliberately; it is not cancelled for him by ḥajj, nor by the multiplied reward of prayer in the three mosques, nor by anything else except making it up.",
+        "ru": "Кто пропустил обязательную молитву, обязан её восполнить, даже если оставил её намеренно; она не снимается с него ни хаджем, ни умноженной наградой за молитву в трёх мечетях, ни чем-либо иным, кроме её восполнения.",
+        "es": "Quien ha perdido una oración obligatoria debe recuperarla, aunque la haya dejado deliberadamente; no se le cancela por el ḥajj, ni por la recompensa multiplicada de la oración en las tres mezquitas, ni por ninguna otra cosa salvo recuperarla.",
+        "uk": "Хто пропустив обов'язкову молитву, зобов'язаний її надолужити, навіть якщо залишив її навмисно; вона не знімається з нього ні хаджем, ні помноженою нагородою за молитву в трьох мечетях, ні чимось іншим, крім її надолуження."
+      },
+      "sources": [
+        {
+          "ar": "كشاف القناع",
+          "en": "Kashshāf al-Qināʿ",
+          "ru": "«Кашшаф аль-Кина»",
+          "es": "Kashshāf al-Qināʿ",
+          "uk": "«Кашшаф аль-Кіна»"
+        },
+        {
+          "ar": "شرح منتهى الإرادات",
+          "en": "Sharḥ Muntahā al-Irādāt",
+          "ru": "«Шарх Мунтаха аль-Ирадат»",
+          "es": "Sharḥ Muntahā al-Irādāt",
+          "uk": "«Шарх Мунтаха аль-Ірадат»"
+        },
+        {
+          "ar": "الإنصاف",
+          "en": "Al-Inṣāf",
+          "ru": "«Аль-Инсаф»",
+          "es": "Al-Inṣāf",
+          "uk": "«Аль-Інсаф»"
+        }
+      ]
+    }
+  }
+}

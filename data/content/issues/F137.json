@@ -1,0 +1,151 @@
+{
+  "ref": "F137",
+  "addedAt": "2026-12-15",
+  "id": "salah-40",
+  "bookId": "salah",
+  "seq": 10,
+  "chapter": {
+    "ar": "باب صلاة أهل الأعذار",
+    "en": "Chapter of the Prayer of Those with Excuses",
+    "ru": "Раздел о молитве людей с уважительными причинами",
+    "es": "Capítulo de la oración de quienes tienen excusa",
+    "uk": "Розділ про молитву людей з поважними причинами"
+  },
+  "title": {
+    "ar": "صلاة العاجز عن الإيماء برأسه وقضاؤها",
+    "en": "The Prayer of One Unable to Gesture with His Head, and Making It Up",
+    "ru": "Молитва того, кто не способен делать знаки головой, и её восполнение",
+    "es": "La oración de quien no puede hacer gestos con la cabeza y su recuperación",
+    "uk": "Молитва того, хто не здатен робити знаки головою, та її надолуження"
+  },
+  "summary": {
+    "ar": "هل تسقط الصلاة عمّن عجز عن الإيماء برأسه، أم يومئ بعينه أو يصلّي بقلبه، وهل يقضي؟",
+    "en": "Does the prayer lapse for one unable to gesture with his head, or does he gesture with his eyes or pray with his heart, and must he make it up?",
+    "ru": "Снимается ли молитва с того, кто не способен делать знаки головой, или он делает знаки глазами либо молится сердцем, и должен ли он восполнить её?",
+    "es": "¿Queda eximido de la oración quien no puede hacer gestos con la cabeza, o hace gestos con los ojos o reza con el corazón, y debe recuperarla?",
+    "uk": "Чи знімається молитва з того, хто не здатен робити знаки головою, чи він робить знаки очима або молиться серцем, і чи має він її надолужити?"
+  },
+  "rulings": {
+    "hanafi": {
+      "text": {
+        "ar": "من عجز عن الإيماء برأسه أُخّرت عنه الصلاة، ولا يومئ بعينه ولا بقلبه ولا بحاجبه؛ فإن زادت الفوائت على يوم وليلة سقط عنه قضاؤها وإن كان يفهم الخطاب، وإن كانت يوماً وليلة فأقلّ قضاها إذا قدر.",
+        "en": "Whoever is unable to gesture with his head has the prayer deferred for him, and he does not gesture with his eyes, his heart or his eyebrows; if the missed prayers exceed a day and a night, making them up lapses for him even if he understands what is addressed to him, and if they are a day and a night or fewer he makes them up once he is able.",
+        "ru": "Тому, кто не способен делать знаки головой, молитва откладывается, и он не делает знаков ни глазами, ни сердцем, ни бровями; если пропущенные молитвы превысят сутки, их восполнение с него снимается, даже если он понимает обращённое к нему, а если их сутки или меньше, он восполняет их, когда станет способен.",
+        "es": "A quien no puede hacer gestos con la cabeza se le aplaza la oración, y no hace gestos con los ojos, ni con el corazón, ni con las cejas; si las oraciones perdidas superan un día y una noche, queda eximido de recuperarlas aunque entienda lo que se le dirige, y si son un día y una noche o menos, las recupera cuando pueda.",
+        "uk": "Тому, хто не здатен робити знаки головою, молитва відкладається, і він не робить знаків ні очима, ні серцем, ні бровами; якщо пропущені молитви перевищать добу, їх надолуження з нього знімається, навіть якщо він розуміє звернене до нього, а якщо їх доба чи менше, він надолужує їх, коли стане здатен."
+      },
+      "sources": [
+        {
+          "ar": "الدر المختار",
+          "en": "Al-Durr al-Mukhtār",
+          "ru": "«Ад-Дурр аль-Мухтар»",
+          "es": "Al-Durr al-Mukhtār",
+          "uk": "«Ад-Дурр аль-Мухтар»"
+        },
+        {
+          "ar": "رد المحتار",
+          "en": "Radd al-Muḥtār",
+          "ru": "«Радд аль-Мухтар»",
+          "es": "Radd al-Muḥtār",
+          "uk": "«Радд аль-Мухтар»"
+        },
+        {
+          "ar": "مراقي الفلاح",
+          "en": "Marāqī al-Falāḥ",
+          "ru": "«Мараки аль-Фалях»",
+          "es": "Marāqī al-Falāḥ",
+          "uk": "«Маракі аль-Фалях»"
+        }
+      ]
+    },
+    "maliki": {
+      "text": {
+        "ar": "من عجز عن الإيماء برأسه وقدر على تحريك عضو كطرفه أو حاجبه أو يده صلّى وأومأ بما قدر على تحريكه بلا خلاف، ومن لم يقدر إلا على النية، بأن يقصد الصلاة ويلاحظ أجزاءها بقلبه، وجبت عليه الصلاة بها ولم تسقط عنه، وهو مقتضى المذهب ولا نصّ فيه صريحاً.",
+        "en": "Whoever is unable to gesture with his head but can move a limb, such as his eye, eyebrow or hand, prays and gestures with whatever he can move, without disagreement. Whoever can do nothing but intend, that is, direct himself to the prayer and keep its parts in mind with his heart, is obliged to pray by that means and the prayer does not lapse for him; this is what the school's principles entail, there being no explicit text on it.",
+        "ru": "Кто не способен делать знаки головой, но может двигать каким-либо органом — глазом, бровью или рукой, — молится и делает знаки тем, чем может двигать, и в этом нет разногласия. А кто способен лишь на намерение, то есть устремиться к молитве и держать в сердце её части, обязан молиться так, и молитва с него не снимается; таково следствие из положений мазхаба, хотя прямого текста об этом нет.",
+        "es": "Quien no puede hacer gestos con la cabeza pero puede mover algún miembro, como el ojo, la ceja o la mano, reza y hace los gestos con lo que pueda mover, sin discrepancia. Quien solo puede tener la intención, es decir, dirigirse a la oración y tener presentes sus partes en el corazón, está obligado a rezar con ella y no queda eximido de la oración; esto es lo que exigen los principios de la escuela, aunque no hay un texto explícito al respecto.",
+        "uk": "Хто не здатен робити знаки головою, але може рухати якимось органом — оком, бровою чи рукою, — молиться й робить знаки тим, чим може рухати, і в цьому немає розбіжності. А хто здатен лише на намір, тобто спрямуватися до молитви й тримати в серці її частини, зобов'язаний молитися так, і молитва з нього не знімається; таким є висновок із засад мазгабу, хоча прямого тексту про це немає."
+      },
+      "sources": [
+        {
+          "ar": "الشرح الكبير",
+          "en": "Al-Sharḥ al-Kabīr",
+          "ru": "«Аш-Шарх аль-Кабир»",
+          "es": "Al-Sharḥ al-Kabīr",
+          "uk": "«Аш-Шарх аль-Кабір»"
+        },
+        {
+          "ar": "حاشية الدسوقي",
+          "en": "Ḥāshiyat al-Dasūqī",
+          "ru": "«Хашият ад-Дасуки»",
+          "es": "Ḥāshiyat al-Dasūqī",
+          "uk": "«Хашіят ад-Дасукі»"
+        },
+        {
+          "ar": "الخرشي على خليل",
+          "en": "Al-Kharashī ʿalā Khalīl",
+          "ru": "«Аль-Хараши аля Халиль»",
+          "es": "Al-Kharashī ʿalā Khalīl",
+          "uk": "«Аль-Хараші аля Халіль»"
+        }
+      ]
+    },
+    "shafii": {
+      "text": {
+        "ar": "من عجز عن الإيماء برأسه أومأ بأجفانه، فإن عجز أجرى أفعال الصلاة بسننها على قلبه كالأقوال إن اعتقل لسانه، ولا إعادة عليه، ولا تسقط عنه الصلاة ما دام عقله ثابتاً.",
+        "en": "Whoever is unable to gesture with his head gestures with his eyelids; if he cannot, he runs the acts of the prayer, with its sunnahs, through his heart, as he does the spoken parts if his tongue is tied; he does not repeat it, and the prayer does not lapse for him as long as his mind remains sound.",
+        "ru": "Кто не способен делать знаки головой, делает знаки веками; если не может и этого, проводит действия молитвы вместе с её сунной в сердце, как и произносимое, если у него отнялся язык; повторять он не обязан, и молитва с него не снимается, пока его разум в сохранности.",
+        "es": "Quien no puede hacer gestos con la cabeza los hace con los párpados; si tampoco puede, recorre en su corazón los actos de la oración con sus sunnas, como las palabras si se le ha trabado la lengua; no la repite, y no queda eximido de la oración mientras conserve el juicio.",
+        "uk": "Хто не здатен робити знаки головою, робить знаки повіками; якщо не може й цього, проводить дії молитви разом з її сунною в серці, як і вимовлене, якщо в нього відняло мову; повторювати він не зобов'язаний, і молитва з нього не знімається, доки його розум при ньому."
+      },
+      "sources": [
+        {
+          "ar": "تحفة المحتاج",
+          "en": "Tuḥfat al-Muḥtāj",
+          "ru": "«Тухфат аль-Мухтадж»",
+          "es": "Tuḥfat al-Muḥtāj",
+          "uk": "«Тухфат аль-Мухтадж»"
+        },
+        {
+          "ar": "مغني المحتاج",
+          "en": "Mughnī al-Muḥtāj",
+          "ru": "«Мугни аль-Мухтадж»",
+          "es": "Mughnī al-Muḥtāj",
+          "uk": "«Мугні аль-Мухтадж»"
+        }
+      ]
+    },
+    "hanbali": {
+      "text": {
+        "ar": "من عجز عن الإيماء برأسه أومأ بطرفه، أي عينه، ناوياً بقلبه الفعل عند إيمائه، ومستحضراً القول بقلبه إن عجز عنه بلسانه، فإن عجز عن الطرف صلّى بقلبه، ولا تسقط عنه الصلاة ما دام عقله ثابتاً.",
+        "en": "Whoever is unable to gesture with his head gestures with his eye, intending in his heart each act as he gestures for it, and calling the spoken parts to mind in his heart if he cannot say them; if he cannot gesture with his eye, he prays with his heart, and the prayer does not lapse for him as long as his mind remains sound.",
+        "ru": "Кто не способен делать знаки головой, делает знаки глазом, намереваясь в сердце каждое действие, когда указывает на него, и представляя произносимое в сердце, если не может произнести его языком; если не способен и на знак глазом, молится сердцем, и молитва с него не снимается, пока его разум в сохранности.",
+        "es": "Quien no puede hacer gestos con la cabeza los hace con el ojo, teniendo en su corazón la intención de cada acto al señalarlo y evocando en su corazón las palabras si no puede pronunciarlas; si tampoco puede con el ojo, reza con el corazón, y no queda eximido de la oración mientras conserve el juicio.",
+        "uk": "Хто не здатен робити знаки головою, робить знаки оком, наміряючись у серці на кожну дію, коли вказує на неї, і уявляючи вимовлене в серці, якщо не може вимовити його язиком; якщо не здатен і на знак оком, молиться серцем, і молитва з нього не знімається, доки його розум при ньому."
+      },
+      "sources": [
+        {
+          "ar": "زاد المستقنع",
+          "en": "Zād al-Mustaqniʿ",
+          "ru": "«Зад аль-Мустакни»",
+          "es": "Zād al-Mustaqniʿ",
+          "uk": "«Зад аль-Мустакні»"
+        },
+        {
+          "ar": "كشاف القناع",
+          "en": "Kashshāf al-Qināʿ",
+          "ru": "«Кашшаф аль-Кина»",
+          "es": "Kashshāf al-Qināʿ",
+          "uk": "«Кашшаф аль-Кіна»"
+        },
+        {
+          "ar": "شرح منتهى الإرادات",
+          "en": "Sharḥ Muntahā al-Irādāt",
+          "ru": "«Шарх Мунтаха аль-Ирадат»",
+          "es": "Sharḥ Muntahā al-Irādāt",
+          "uk": "«Шарх Мунтаха аль-Ірадат»"
+        }
+      ]
+    }
+  }
+}

@@ -3680,10 +3680,44 @@
       }
     },
     {
+      "id": "salah-38",
+      "ref": "F135",
+      "bookId": "salah",
+      "number": 36,
+      "addedAt": "2026-12-15",
+      "chapter": {
+        "ar": "باب صلاة أهل الأعذار",
+        "en": "Chapter of the Prayer of Those with Excuses",
+        "ru": "Раздел о молитве людей с уважительными причинами",
+        "es": "Capítulo de la oración de quienes tienen excusa",
+        "uk": "Розділ про молитву людей з поважними причинами"
+      },
+      "title": {
+        "ar": "حكم الجمع بين الصلاتين للمطر وما في معناه",
+        "en": "Ruling on Combining Two Prayers Due to Rain and Similar Causes",
+        "ru": "Постановление об объединении двух молитв из-за дождя и подобного ему",
+        "es": "La norma sobre combinar dos oraciones por la lluvia y lo que se le asemeja",
+        "uk": "Постанова про об'єднання двох молитов через дощ і подібне до нього"
+      },
+      "summary": {
+        "ar": "هل يجوز الجمع بين الصلاتين للمطر والثلج والوحل والريح، وأيّ الصلوات تُجمع، وما شروطه؟",
+        "en": "May two prayers be combined because of rain, snow, mud or wind, which prayers may be combined, and what are the conditions?",
+        "ru": "Можно ли объединять две молитвы из-за дождя, снега, грязи или ветра, какие молитвы объединяются и каковы условия?",
+        "es": "¿Se pueden combinar dos oraciones por la lluvia, la nieve, el barro o el viento, qué oraciones se combinan y cuáles son las condiciones?",
+        "uk": "Чи можна об'єднувати дві молитви через дощ, сніг, багнюку чи вітер, які молитви об'єднуються і які умови?"
+      },
+      "grades": {
+        "hanafi": "haram",
+        "maliki": "mandub",
+        "shafii": "mubah",
+        "hanbali": "mubah"
+      }
+    },
+    {
       "id": "salah-37",
       "ref": "F134",
       "bookId": "salah",
-      "number": 36,
+      "number": 37,
       "addedAt": "2026-12-12",
       "chapter": {
         "ar": "باب صلاة أهل الأعذار",
@@ -3714,10 +3748,162 @@
       }
     },
     {
+      "id": "salah-39",
+      "ref": "F136",
+      "bookId": "salah",
+      "number": 38,
+      "addedAt": "2026-12-15",
+      "chapter": {
+        "ar": "باب صلاة أهل الأعذار",
+        "en": "Chapter of the Prayer of Those with Excuses",
+        "ru": "Раздел о молитве людей с уважительными причинами",
+        "es": "Capítulo de la oración de quienes tienen excusa",
+        "uk": "Розділ про молитву людей з поважними причинами"
+      },
+      "title": {
+        "ar": "صفة صلاة المريض العاجز عن القيام والقعود",
+        "en": "How a Sick Person Unable to Stand or Sit Prays",
+        "ru": "Как молится больной, не способный стоять или сидеть",
+        "es": "Cómo reza el enfermo que no puede estar de pie ni sentado",
+        "uk": "Як молиться хворий, нездатний стояти чи сидіти"
+      },
+      "summary": {
+        "ar": "متى يُعدّ المريض عاجزاً عن القيام، وكيف يجلس ويضطجع، وكيف يركع ويسجد؟",
+        "en": "When is a sick person deemed unable to stand, how does he sit and lie down, and how does he bow and prostrate?",
+        "ru": "Когда больной считается неспособным стоять, как он сидит и лежит и как совершает поясной и земной поклоны?",
+        "es": "¿Cuándo se considera al enfermo incapaz de estar de pie, cómo se sienta y se acuesta, y cómo hace la inclinación y la postración?",
+        "uk": "Коли хворий вважається нездатним стояти, як він сидить і лежить і як здійснює поясний і земний уклони?"
+      }
+    },
+    {
+      "id": "salah-40",
+      "ref": "F137",
+      "bookId": "salah",
+      "number": 39,
+      "addedAt": "2026-12-15",
+      "chapter": {
+        "ar": "باب صلاة أهل الأعذار",
+        "en": "Chapter of the Prayer of Those with Excuses",
+        "ru": "Раздел о молитве людей с уважительными причинами",
+        "es": "Capítulo de la oración de quienes tienen excusa",
+        "uk": "Розділ про молитву людей з поважними причинами"
+      },
+      "title": {
+        "ar": "صلاة العاجز عن الإيماء برأسه وقضاؤها",
+        "en": "The Prayer of One Unable to Gesture with His Head, and Making It Up",
+        "ru": "Молитва того, кто не способен делать знаки головой, и её восполнение",
+        "es": "La oración de quien no puede hacer gestos con la cabeza y su recuperación",
+        "uk": "Молитва того, хто не здатен робити знаки головою, та її надолуження"
+      },
+      "summary": {
+        "ar": "هل تسقط الصلاة عمّن عجز عن الإيماء برأسه، أم يومئ بعينه أو يصلّي بقلبه، وهل يقضي؟",
+        "en": "Does the prayer lapse for one unable to gesture with his head, or does he gesture with his eyes or pray with his heart, and must he make it up?",
+        "ru": "Снимается ли молитва с того, кто не способен делать знаки головой, или он делает знаки глазами либо молится сердцем, и должен ли он восполнить её?",
+        "es": "¿Queda eximido de la oración quien no puede hacer gestos con la cabeza, o hace gestos con los ojos o reza con el corazón, y debe recuperarla?",
+        "uk": "Чи знімається молитва з того, хто не здатен робити знаки головою, чи він робить знаки очима або молиться серцем, і чи має він її надолужити?"
+      }
+    },
+    {
+      "id": "salah-41",
+      "ref": "F138",
+      "bookId": "salah",
+      "number": 40,
+      "addedAt": "2026-12-15",
+      "chapter": {
+        "ar": "باب صلاة أهل الأعذار",
+        "en": "Chapter of the Prayer of Those with Excuses",
+        "ru": "Раздел о молитве людей с уважительными причинами",
+        "es": "Capítulo de la oración de quienes tienen excusa",
+        "uk": "Розділ про молитву людей з поважними причинами"
+      },
+      "title": {
+        "ar": "صفة الصلاة عند اشتداد الخوف والتحام القتال",
+        "en": "How to Pray When Fear Becomes Intense and Battle Is Joined",
+        "ru": "Порядок молитвы при сильном страхе и в разгар сражения",
+        "es": "La forma de la oración cuando el temor se intensifica y se traba el combate",
+        "uk": "Порядок молитви за сильного страху та в розпалі бою"
+      },
+      "summary": {
+        "ar": "هل يصلّي المقاتلون عند التحام القتال ماشين وراكبين بالإيماء، أم يؤخّرون الصلاة، وهل يعيدونها؟",
+        "en": "When battle is joined, do fighters pray on foot or mounted by gestures, or do they delay the prayer, and must they repeat it?",
+        "ru": "Молятся ли воины в разгар сражения пешими и верхом, обозначая движения знаками, или откладывают молитву, и должны ли они её повторить?",
+        "es": "Cuando se traba el combate, ¿rezan los combatientes a pie o montados mediante gestos, o retrasan la oración, y deben repetirla?",
+        "uk": "Чи моляться воїни в розпалі бою пішки й верхи, позначаючи рухи знаками, чи відкладають молитву, і чи мають її повторити?"
+      }
+    },
+    {
+      "id": "salah-42",
+      "ref": "F139",
+      "bookId": "salah",
+      "number": 41,
+      "addedAt": "2026-12-15",
+      "chapter": {
+        "ar": "باب صلاة أهل الأعذار",
+        "en": "Chapter of the Prayer of Those with Excuses",
+        "ru": "Раздел о молитве людей с уважительными причинами",
+        "es": "Capítulo de la oración de quienes tienen excusa",
+        "uk": "Розділ про молитву людей з поважними причинами"
+      },
+      "title": {
+        "ar": "قضاء الصلاة المتروكة عمداً بلا عذر",
+        "en": "Making Up a Prayer Left Deliberately Without an Excuse",
+        "ru": "Восполнение молитвы, оставленной намеренно без уважительной причины",
+        "es": "Recuperar la oración dejada deliberadamente sin excusa",
+        "uk": "Надолуження молитви, залишеної навмисно без поважної причини"
+      },
+      "summary": {
+        "ar": "هل يجب قضاء الصلاة المتروكة عمداً بلا عذر، وهل يصحّ قضاؤها وتبرأ به الذمّة؟",
+        "en": "Must a prayer left deliberately without an excuse be made up, and is the make-up valid, discharging the obligation?",
+        "ru": "Обязательно ли восполнять молитву, оставленную намеренно без уважительной причины, и действительно ли такое восполнение, снимающее с него обязанность?",
+        "es": "¿Debe recuperarse la oración dejada deliberadamente sin excusa, y es válida esa recuperación, de modo que quede cumplida la obligación?",
+        "uk": "Чи обов'язково надолужувати молитву, залишену навмисно без поважної причини, і чи дійсне таке надолуження, що знімає з нього обов'язок?"
+      },
+      "grades": {
+        "hanafi": "fard",
+        "maliki": "fard",
+        "shafii": "fard",
+        "hanbali": "fard"
+      }
+    },
+    {
+      "id": "salah-43",
+      "ref": "F140",
+      "bookId": "salah",
+      "number": 42,
+      "addedAt": "2026-12-15",
+      "chapter": {
+        "ar": "باب صلاة أهل الأعذار",
+        "en": "Chapter of the Prayer of Those with Excuses",
+        "ru": "Раздел о молитве людей с уважительными причинами",
+        "es": "Capítulo de la oración de quienes tienen excusa",
+        "uk": "Розділ про молитву людей з поважними причинами"
+      },
+      "title": {
+        "ar": "ترتيب الفوائت وما يُسقطه والفور في قضائها",
+        "en": "Order in Making Up Missed Prayers, What Waives It, and Making Them Up Promptly",
+        "ru": "Порядок восполнения пропущенных молитв, что его отменяет, и безотлагательность их восполнения",
+        "es": "El orden al recuperar las oraciones perdidas, lo que lo suprime y la prontitud en recuperarlas",
+        "uk": "Порядок надолуження пропущених молитов, що його скасовує, і невідкладність їх надолуження"
+      },
+      "summary": {
+        "ar": "هل يجب ترتيب الفوائت فيما بينها ومع الحاضرة، وما الذي يُسقطه، وهل يجب قضاؤها على الفور؟",
+        "en": "Must missed prayers be made up in order among themselves and before the current prayer, what waives this, and must they be made up at once?",
+        "ru": "Обязателен ли порядок между пропущенными молитвами и по отношению к текущей молитве, что его отменяет, и нужно ли восполнять их безотлагательно?",
+        "es": "¿Es obligatorio el orden entre las oraciones perdidas y respecto de la oración del momento, qué lo suprime, y deben recuperarse de inmediato?",
+        "uk": "Чи обов'язковий порядок між пропущеними молитвами та щодо поточної молитви, що його скасовує, і чи треба надолужувати їх невідкладно?"
+      },
+      "grades": {
+        "hanafi": "fard",
+        "maliki": "wajib",
+        "shafii": "sunnah",
+        "hanbali": "wajib"
+      }
+    },
+    {
       "id": "salah-8",
       "ref": "F19",
       "bookId": "salah",
-      "number": 37,
+      "number": 43,
       "chapter": {
         "ar": "باب صلاة الجمعة",
         "en": "Chapter of Friday Prayer",

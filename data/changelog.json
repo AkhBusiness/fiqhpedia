@@ -1,6 +1,78 @@
 {
   "days": [
     {
+      "date": "2026-12-15",
+      "added": [
+        {
+          "kind": "issue",
+          "ref": "F135",
+          "title": {
+            "ar": "حكم الجمع بين الصلاتين للمطر وما في معناه",
+            "en": "Ruling on Combining Two Prayers Due to Rain and Similar Causes",
+            "ru": "Постановление об объединении двух молитв из-за дождя и подобного ему",
+            "es": "La norma sobre combinar dos oraciones por la lluvia y lo que se le asemeja",
+            "uk": "Постанова про об'єднання двох молитов через дощ і подібне до нього"
+          }
+        },
+        {
+          "kind": "issue",
+          "ref": "F136",
+          "title": {
+            "ar": "صفة صلاة المريض العاجز عن القيام والقعود",
+            "en": "How a Sick Person Unable to Stand or Sit Prays",
+            "ru": "Как молится больной, не способный стоять или сидеть",
+            "es": "Cómo reza el enfermo que no puede estar de pie ni sentado",
+            "uk": "Як молиться хворий, нездатний стояти чи сидіти"
+          }
+        },
+        {
+          "kind": "issue",
+          "ref": "F137",
+          "title": {
+            "ar": "صلاة العاجز عن الإيماء برأسه وقضاؤها",
+            "en": "The Prayer of One Unable to Gesture with His Head, and Making It Up",
+            "ru": "Молитва того, кто не способен делать знаки головой, и её восполнение",
+            "es": "La oración de quien no puede hacer gestos con la cabeza y su recuperación",
+            "uk": "Молитва того, хто не здатен робити знаки головою, та її надолуження"
+          }
+        },
+        {
+          "kind": "issue",
+          "ref": "F138",
+          "title": {
+            "ar": "صفة الصلاة عند اشتداد الخوف والتحام القتال",
+            "en": "How to Pray When Fear Becomes Intense and Battle Is Joined",
+            "ru": "Порядок молитвы при сильном страхе и в разгар сражения",
+            "es": "La forma de la oración cuando el temor se intensifica y se traba el combate",
+            "uk": "Порядок молитви за сильного страху та в розпалі бою"
+          }
+        },
+        {
+          "kind": "issue",
+          "ref": "F139",
+          "title": {
+            "ar": "قضاء الصلاة المتروكة عمداً بلا عذر",
+            "en": "Making Up a Prayer Left Deliberately Without an Excuse",
+            "ru": "Восполнение молитвы, оставленной намеренно без уважительной причины",
+            "es": "Recuperar la oración dejada deliberadamente sin excusa",
+            "uk": "Надолуження молитви, залишеної навмисно без поважної причини"
+          }
+        },
+        {
+          "kind": "issue",
+          "ref": "F140",
+          "title": {
+            "ar": "ترتيب الفوائت وما يُسقطه والفور في قضائها",
+            "en": "Order in Making Up Missed Prayers, What Waives It, and Making Them Up Promptly",
+            "ru": "Порядок восполнения пропущенных молитв, что его отменяет, и безотлагательность их восполнения",
+            "es": "El orden al recuperar las oraciones perdidas, lo que lo suprime y la prontitud en recuperarlas",
+            "uk": "Порядок надолуження пропущених молитов, що його скасовує, і невідкладність їх надолуження"
+          }
+        }
+      ],
+      "revised": []
+    },
+    {
       "date": "2026-12-12",
       "added": [
         {
@@ -2841,7 +2913,7 @@
     }
   ],
   "totals": {
-    "issues": 132,
+    "issues": 138,
     "articles": 11
   }
 }
