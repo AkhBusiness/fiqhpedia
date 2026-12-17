@@ -1,0 +1,162 @@
+{
+  "ref": "F141",
+  "addedAt": "2026-12-15",
+  "id": "salah-44",
+  "bookId": "salah",
+  "seq": 2,
+  "chapter": {
+    "ar": "باب صلاة الجمعة",
+    "en": "Chapter of Friday Prayer",
+    "ru": "Раздел о пятничной молитве",
+    "es": "Capítulo de la oración del viernes",
+    "uk": "Розділ про п'ятничну молитву"
+  },
+  "title": {
+    "ar": "العدد الذي تنعقد به الجمعة",
+    "en": "The Number Required for the Friday Prayer to Be Valid",
+    "ru": "Число молящихся, необходимое для действительности пятничной молитвы",
+    "es": "El número de asistentes con el que se celebra válidamente la oración del viernes",
+    "uk": "Кількість молільників, потрібна для дійсності п'ятничної молитви"
+  },
+  "summary": {
+    "ar": "كم العدد الذي تصحّ به الجمعة، ومن يُحسب فيه، وهل يُعدّ الإمام منهم، وما الحكم إن نقص العدد في أثنائها؟",
+    "en": "How many people are required for the Friday prayer (jumuʿah) to be valid, who counts towards that number, is the imam one of them, and what happens if the number falls short during it?",
+    "ru": "Сколько человек необходимо для действительности пятничной молитвы (джума), кто засчитывается в это число, считается ли среди них имам и каково решение, если число уменьшится во время неё?",
+    "es": "¿Cuántas personas se requieren para que la oración del viernes (yumuʿa) sea válida, quiénes cuentan en ese número, se incluye en él al imam y qué ocurre si el número disminuye durante ella?",
+    "uk": "Скільки людей потрібно для дійсності п'ятничної молитви (джума), хто зараховується до цього числа, чи враховується серед них імам і яке рішення, якщо число зменшиться під час неї?"
+  },
+  "rulings": {
+    "hanafi": {
+      "nature": "shart",
+      "text": {
+        "ar": "أقلّ الجماعة فيها ثلاثة رجال سوى الإمام ولو لم يحضروا الخطبة، ويُحسب فيهم العبيد والمسافرون والمرضى لصلاحيتهم للإمامة فيها، ولا تُحسب النساء والصبيان. ويُشترط بقاؤهم حتى يسجد الإمام في الركعة الأولى: فإن انصرفوا قبل سجوده ولم يبق ثلاثة رجال ولم يعودوا فيدركوه راكعاً بطلت واستأنف الظهر، وإن انصرفوا بعد سجوده أتمّها جمعة ولو وحده.",
+        "en": "The minimum congregation for it is three men besides the imam, even if they did not attend the sermon (khuṭbah). Slaves, travelers and the sick count among them because they are fit to lead it, while women and children do not count. They must remain until the imam prostrates in the first rakʿah: if they leave before he prostrates, with fewer than three men remaining and without returning to join him while he is still bowing, the prayer is invalid and he starts the noon prayer (ẓuhr) anew; if they leave after he prostrates, he completes it as the Friday prayer, even alone.",
+        "ru": "Наименьшее число общины для неё — трое мужчин помимо имама, даже если они не присутствовали на хутбе. В их число засчитываются рабы, путники и больные, поскольку они пригодны быть в ней имамом, а женщины и дети не засчитываются. Требуется, чтобы они оставались, пока имам не совершит земной поклон в первом ракаате: если они уйдут до его земного поклона, не осталось троих мужчин и они не вернулись, застав его в поясном поклоне, молитва недействительна и он заново совершает полуденную молитву (зухр); если же они уйдут после его земного поклона, он завершает её как пятничную молитву, даже в одиночку.",
+        "es": "La congregación mínima para ella es de tres hombres además del imam, aunque no hayan asistido al sermón (jutba). Cuentan entre ellos los esclavos, los viajeros y los enfermos, porque son aptos para dirigirla, y no cuentan las mujeres ni los niños. Se exige que permanezcan hasta que el imam se postre en la primera rakʿah: si se marchan antes de su postración, sin que queden tres hombres y sin regresar para alcanzarlo mientras está inclinado, la oración es inválida y él comienza de nuevo la oración del mediodía (ẓuhr); si se marchan después de su postración, la completa como oración del viernes, aunque sea solo.",
+        "uk": "Найменша кількість громади для неї — троє чоловіків окрім імама, навіть якщо вони не були присутні на хутбі. До їх числа зараховуються раби, подорожні та хворі, бо вони придатні бути в ній імамом, а жінки й діти не зараховуються. Вимагається, щоб вони залишалися, доки імам не здійснить земний уклін у першому ракааті: якщо вони підуть до його земного уклону, не залишилося трьох чоловіків і вони не повернулися, заставши його в поясному уклоні, молитва недійсна і він заново здійснює полуденну молитву (зухр); якщо ж вони підуть після його земного уклону, він завершує її як п'ятничну молитву, навіть сам."
+      },
+      "sources": [
+        {
+          "ar": "الدر المختار",
+          "en": "Al-Durr al-Mukhtār",
+          "ru": "«Ад-Дурр аль-Мухтар»",
+          "es": "Al-Durr al-Mukhtār",
+          "uk": "«Ад-Дурр аль-Мухтар»"
+        },
+        {
+          "ar": "رد المحتار",
+          "en": "Radd al-Muḥtār",
+          "ru": "«Радд аль-Мухтар»",
+          "es": "Radd al-Muḥtār",
+          "uk": "«Радд аль-Мухтар»"
+        },
+        {
+          "ar": "مراقي الفلاح",
+          "en": "Marāqī al-Falāḥ",
+          "ru": "«Мараки аль-Фалях»",
+          "es": "Marāqī al-Falāḥ",
+          "uk": "«Маракі аль-Фалях»"
+        }
+      ]
+    },
+    "maliki": {
+      "nature": "shart",
+      "text": {
+        "ar": "تصحّ باثني عشر رجلاً أحراراً متوطّنين غير الإمام، بشرط أن يكون في البلد جماعةٌ تستغني بهم القرية وتأمن وإن لم يحضروا، ولا يُحسب فيهم غير المتوطّن ولو وجبت عليه. والإمام مقيمٌ، وهو الخطيب إلا لعذر، ويصحّ أن يكون غير متوطّن إذا نوى إقامة تقطع حكم السفر. ويُشترط بقاء الاثني عشر بصلاة صحيحة إلى سلامها، فإن فسدت صلاة واحد منهم ولو بعد سلام الإمام بطلت على الجميع.",
+        "en": "It is valid with twelve free, permanently settled men besides the imam, provided that the town has a community large enough for the village to be self-sufficient and secure, even if they do not attend; anyone not permanently settled there does not count, even if the prayer is obligatory on him. The imam must be a resident, and he must be the preacher unless there is an excuse; he may be someone not permanently settled there if he intends a stay that ends the rules of travel. The twelve must remain with a valid prayer until its closing salutation (salām): if the prayer of even one of them is invalidated, even after the imam's salām, it is invalid for all.",
+        "ru": "Она действительна с двенадцатью свободными мужчинами, постоянно проживающими там, помимо имама, при условии что в поселении есть община, с которой селение самодостаточно и находится в безопасности, даже если они не присутствуют; не засчитывается тот, кто не проживает там постоянно, даже если молитва для него обязательна. Имам должен быть пребывающим на месте, и он же произносит хутбу, если нет уважительной причины; он может и не проживать там постоянно, если намерен пребывать столько, что прекращаются правила пути. Требуется, чтобы двенадцать оставались в действительной молитве до её заключительного приветствия (салам): если молитва хотя бы одного из них нарушится, даже после салама имама, она недействительна для всех.",
+        "es": "Es válida con doce hombres libres y asentados de forma permanente, además del imam, siempre que en la población haya una comunidad con la que la aldea se baste a sí misma y esté a salvo, aunque no asistan; no cuenta quien no esté asentado allí de forma permanente, aunque la oración le sea obligatoria. El imam debe ser residente y ha de ser quien pronunció el sermón, salvo por excusa; puede no estar asentado allí de forma permanente si tiene intención de una estancia que anule las normas del viaje. Los doce deben permanecer con una oración válida hasta su saludo final (salām): si se invalida la oración de uno solo de ellos, aunque sea después del salām del imam, es inválida para todos.",
+        "uk": "Вона дійсна з дванадцятьма вільними чоловіками, які постійно там проживають, окрім імама, за умови що в поселенні є громада, з якою село самодостатнє й перебуває в безпеці, навіть якщо вони не присутні; не зараховується той, хто не проживає там постійно, навіть якщо молитва для нього обов'язкова. Імам має бути осілим на місці, і він же виголошує хутбу, якщо немає поважної причини; він може й не проживати там постійно, якщо має намір перебувати стільки, що припиняються правила подорожі. Вимагається, щоб дванадцятеро залишалися в дійсній молитві до її завершального привітання (салам): якщо молитва хоча б одного з них порушиться, навіть після саламу імама, вона недійсна для всіх."
+      },
+      "sources": [
+        {
+          "ar": "الشرح الكبير",
+          "en": "Al-Sharḥ al-Kabīr",
+          "ru": "«Аш-Шарх аль-Кабир»",
+          "es": "Al-Sharḥ al-Kabīr",
+          "uk": "«Аш-Шарх аль-Кабір»"
+        },
+        {
+          "ar": "حاشية الدسوقي",
+          "en": "Ḥāshiyat al-Dasūqī",
+          "ru": "«Хашият ад-Дасуки»",
+          "es": "Ḥāshiyat al-Dasūqī",
+          "uk": "«Хашіят ад-Дасукі»"
+        },
+        {
+          "ar": "الخرشي على خليل",
+          "en": "Al-Kharashī ʿalā Khalīl",
+          "ru": "«Аль-Хараши аля Халиль»",
+          "es": "Al-Kharashī ʿalā Khalīl",
+          "uk": "«Аль-Хараші аля Халіль»"
+        }
+      ]
+    },
+    "shafii": {
+      "nature": "shart",
+      "text": {
+        "ar": "تنعقد بأربعين منهم الإمام إن كان بصفتهم، كلٌّ منهم مكلّف حرّ ذكر مستوطن بمحلّها لا يرحل عنه صيفاً ولا شتاءً إلا لحاجة، فلا تنعقد بالمسافر ولا المقيم غير المستوطن ولا العبد ولا الصبي ولا المرأة، وتنعقد بالمرضى. ويُشترط العدد من أوّل أركان الخطبة إلى آخر الصلاة: فإن نقصوا في الخطبة لم يُحسب ما فُعل في غيبتهم، ويُبنى عليه إن عادوا قبل طول الفصل، وإن نقصوا في الصلاة بطلت جمعتهم وأتمّوها ظهراً، إلا أن يُحرم عقب انفضاضهم في الركعة الأولى أربعون سمعوا الخطبة.",
+        "en": "It is valid with forty, the imam included if he has their qualifications, each of them legally responsible, free, male and permanently settled in its locality, not leaving it in summer or winter except for a need. So it is not valid with travelers, residents who are not permanently settled, slaves, boys or women, but it is valid with the sick. The number is required from the first integral of the sermon to the end of the prayer: if they fall short during the sermon, what was done in their absence does not count, and it is resumed from there if they return before a long interval; if they fall short during the prayer, their Friday prayer is invalid and they complete it as ẓuhr, unless forty who heard the sermon begin the prayer straight after the others leave in the first rakʿah.",
+        "ru": "Она действительна с сорока, включая имама, если он обладает их качествами; каждый из них — совершеннолетний и вменяемый, свободный мужчина, постоянно проживающий в её месте и не покидающий его ни летом, ни зимой, кроме как по нужде. Поэтому она недействительна с путниками, пребывающими на месте без постоянного проживания, рабами, мальчиками и женщинами, но действительна с больными. Число требуется с первого столпа хутбы до конца молитвы: если их станет меньше во время хутбы, сделанное в их отсутствие не засчитывается, а если они вернутся до долгого перерыва, продолжают с того места; если их станет меньше во время молитвы, их пятничная молитва недействительна и они завершают её как зухр, если только сразу после ухода других в первом ракаате не вступят в молитву сорок, слышавших хутбу.",
+        "es": "Es válida con cuarenta, incluido el imam si reúne sus cualidades, cada uno de ellos responsable legalmente, libre, varón y asentado de forma permanente en su localidad, sin abandonarla ni en verano ni en invierno salvo por necesidad. Por ello no es válida con los viajeros, los residentes no asentados de forma permanente, los esclavos, los niños ni las mujeres, pero sí con los enfermos. El número se exige desde el primer pilar del sermón hasta el final de la oración: si disminuyen durante el sermón, no cuenta lo hecho en su ausencia, y se continúa desde ahí si regresan antes de una interrupción larga; si disminuyen durante la oración, su oración del viernes es inválida y la completan como ẓuhr, salvo que, justo después de que los otros se marchen en la primera rakʿah, comiencen la oración cuarenta que escucharon el sermón.",
+        "uk": "Вона дійсна з сорока, включно з імамом, якщо він має їхні якості; кожен із них — повнолітній і при здоровому розумі, вільний чоловік, який постійно проживає в її місці й не покидає його ні влітку, ні взимку, хіба що з потреби. Тому вона недійсна з подорожніми, осілими без постійного проживання, рабами, хлопчиками й жінками, але дійсна з хворими. Число вимагається від першого стовпа хутби до кінця молитви: якщо їх стане менше під час хутби, зроблене за їхньої відсутності не зараховується, а якщо вони повернуться до тривалої перерви, продовжують із того місця; якщо їх стане менше під час молитви, їхня п'ятнична молитва недійсна і вони завершують її як зухр, хіба що одразу після відходу інших у першому ракааті до молитви вступлять сорок, які чули хутбу."
+      },
+      "sources": [
+        {
+          "ar": "منهاج الطالبين",
+          "en": "Minhāj al-Ṭālibīn",
+          "ru": "«Минхадж ат-Талибин»",
+          "es": "Minhāj al-Ṭālibīn",
+          "uk": "«Мінхадж ат-Талібін»"
+        },
+        {
+          "ar": "تحفة المحتاج",
+          "en": "Tuḥfat al-Muḥtāj",
+          "ru": "«Тухфат аль-Мухтадж»",
+          "es": "Tuḥfat al-Muḥtāj",
+          "uk": "«Тухфат аль-Мухтадж»"
+        },
+        {
+          "ar": "مغني المحتاج",
+          "en": "Mughnī al-Muḥtāj",
+          "ru": "«Мугни аль-Мухтадж»",
+          "es": "Mughnī al-Muḥtāj",
+          "uk": "«Мугні аль-Мухтадж»"
+        }
+      ]
+    },
+    "hanbali": {
+      "nature": "shart",
+      "text": {
+        "ar": "يُشترط حضور أربعين رجلاً الخطبةَ والصلاة، والإمام منهم، من أهل وجوبها: ذكور أحرار مكلّفون مستوطنون بقرية، فلا تنعقد بالمسافر والعبد والمرأة وإن أجزأتهم، وتنعقد بمن سقطت عنه لعذر غير السفر كالمريض إذا حضرها. فإن نقصوا عن الأربعين قبل إتمامها أعادوها جمعة إن أمكن وإلا استأنفوا ظهراً، وإن بقي أربعون ولو ممّن لحق بهم قبل النقص أتمّوها جمعة.",
+        "en": "It requires the attendance at the sermon and the prayer of forty men, the imam among them, from those on whom it is obligatory: males who are free, legally responsible and permanently settled in a village. So it is not valid with travelers, slaves or women, even though it suffices for them, but it is valid with someone excused for a reason other than travel, such as the sick, if he attends. If they fall below forty before completing it, they repeat it as the Friday prayer if possible, and otherwise start ẓuhr anew; if forty remain, even including those who joined them before the decrease, they complete it as the Friday prayer.",
+        "ru": "Требуется присутствие на хутбе и молитве сорока мужчин, включая имама, из тех, для кого она обязательна: мужчин свободных, совершеннолетних и вменяемых, постоянно проживающих в селении. Поэтому она недействительна с путниками, рабами и женщинами, хотя им она засчитывается, но действительна с тем, кто освобождён от неё по причине иной, чем путь, например с больным, если он придёт. Если их станет меньше сорока до её завершения, они повторяют её как пятничную молитву, если это возможно, а иначе заново совершают зухр; если же сорок остаются, даже с теми, кто присоединился к ним до уменьшения числа, они завершают её как пятничную молитву.",
+        "es": "Se exige la asistencia al sermón y a la oración de cuarenta hombres, incluido el imam, de entre aquellos para quienes es obligatoria: varones libres, responsables legalmente y asentados de forma permanente en una aldea. Por ello no es válida con los viajeros, los esclavos ni las mujeres, aunque a ellos les sea suficiente, pero sí con quien está dispensado por un motivo distinto del viaje, como el enfermo, si asiste. Si bajan de cuarenta antes de completarla, la repiten como oración del viernes si es posible y, si no, comienzan de nuevo el ẓuhr; si quedan cuarenta, aunque sea con quienes se les unieron antes de la disminución, la completan como oración del viernes.",
+        "uk": "Вимагається присутність на хутбі й молитві сорока чоловіків, включно з імамом, із тих, для кого вона обов'язкова: чоловіків вільних, повнолітніх і при здоровому розумі, які постійно проживають у селі. Тому вона недійсна з подорожніми, рабами й жінками, хоч їм вона зараховується, але дійсна з тим, хто звільнений від неї з причини іншої, ніж подорож, наприклад із хворим, якщо він прийде. Якщо їх стане менше сорока до її завершення, вони повторюють її як п'ятничну молитву, якщо це можливо, а інакше заново здійснюють зухр; якщо ж сорок залишаються, навіть із тими, хто приєднався до них до зменшення числа, вони завершують її як п'ятничну молитву."
+      },
+      "sources": [
+        {
+          "ar": "زاد المستقنع",
+          "en": "Zād al-Mustaqniʿ",
+          "ru": "«Зад аль-Мустакни»",
+          "es": "Zād al-Mustaqniʿ",
+          "uk": "«Зад аль-Мустакні»"
+        },
+        {
+          "ar": "كشاف القناع",
+          "en": "Kashshāf al-Qināʿ",
+          "ru": "«Кашшаф аль-Кина»",
+          "es": "Kashshāf al-Qināʿ",
+          "uk": "«Кашшаф аль-Кіна»"
+        },
+        {
+          "ar": "شرح منتهى الإرادات",
+          "en": "Sharḥ Muntahā al-Irādāt",
+          "ru": "«Шарх Мунтаха аль-Ирадат»",
+          "es": "Sharḥ Muntahā al-Irādāt",
+          "uk": "«Шарх Мунтаха аль-Ірадат»"
+        }
+      ]
+    }
+  }
+}

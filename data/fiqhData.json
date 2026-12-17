@@ -26159,6 +26159,1753 @@
       "addedAt": "2026-09-01"
     },
     {
+      "id": "salah-44",
+      "ref": "F141",
+      "bookId": "salah",
+      "number": 44,
+      "addedAt": "2026-12-15",
+      "chapter": {
+        "ar": "باب صلاة الجمعة",
+        "en": "Chapter of Friday Prayer",
+        "ru": "Раздел о пятничной молитве",
+        "es": "Capítulo de la oración del viernes",
+        "uk": "Розділ про п'ятничну молитву"
+      },
+      "title": {
+        "ar": "العدد الذي تنعقد به الجمعة",
+        "en": "The Number Required for the Friday Prayer to Be Valid",
+        "ru": "Число молящихся, необходимое для действительности пятничной молитвы",
+        "es": "El número de asistentes con el que se celebra válidamente la oración del viernes",
+        "uk": "Кількість молільників, потрібна для дійсності п'ятничної молитви"
+      },
+      "summary": {
+        "ar": "كم العدد الذي تصحّ به الجمعة، ومن يُحسب فيه، وهل يُعدّ الإمام منهم، وما الحكم إن نقص العدد في أثنائها؟",
+        "en": "How many people are required for the Friday prayer (jumuʿah) to be valid, who counts towards that number, is the imam one of them, and what happens if the number falls short during it?",
+        "ru": "Сколько человек необходимо для действительности пятничной молитвы (джума), кто засчитывается в это число, считается ли среди них имам и каково решение, если число уменьшится во время неё?",
+        "es": "¿Cuántas personas se requieren para que la oración del viernes (yumuʿa) sea válida, quiénes cuentan en ese número, se incluye en él al imam y qué ocurre si el número disminuye durante ella?",
+        "uk": "Скільки людей потрібно для дійсності п'ятничної молитви (джума), хто зараховується до цього числа, чи враховується серед них імам і яке рішення, якщо число зменшиться під час неї?"
+      },
+      "rulings": {
+        "hanafi": {
+          "nature": "shart",
+          "text": {
+            "ar": "أقلّ الجماعة فيها ثلاثة رجال سوى الإمام ولو لم يحضروا الخطبة، ويُحسب فيهم العبيد والمسافرون والمرضى لصلاحيتهم للإمامة فيها، ولا تُحسب النساء والصبيان. ويُشترط بقاؤهم حتى يسجد الإمام في الركعة الأولى: فإن انصرفوا قبل سجوده ولم يبق ثلاثة رجال ولم يعودوا فيدركوه راكعاً بطلت واستأنف الظهر، وإن انصرفوا بعد سجوده أتمّها جمعة ولو وحده.",
+            "en": "The minimum congregation for it is three men besides the imam, even if they did not attend the sermon (khuṭbah). Slaves, travelers and the sick count among them because they are fit to lead it, while women and children do not count. They must remain until the imam prostrates in the first rakʿah: if they leave before he prostrates, with fewer than three men remaining and without returning to join him while he is still bowing, the prayer is invalid and he starts the noon prayer (ẓuhr) anew; if they leave after he prostrates, he completes it as the Friday prayer, even alone.",
+            "ru": "Наименьшее число общины для неё — трое мужчин помимо имама, даже если они не присутствовали на хутбе. В их число засчитываются рабы, путники и больные, поскольку они пригодны быть в ней имамом, а женщины и дети не засчитываются. Требуется, чтобы они оставались, пока имам не совершит земной поклон в первом ракаате: если они уйдут до его земного поклона, не осталось троих мужчин и они не вернулись, застав его в поясном поклоне, молитва недействительна и он заново совершает полуденную молитву (зухр); если же они уйдут после его земного поклона, он завершает её как пятничную молитву, даже в одиночку.",
+            "es": "La congregación mínima para ella es de tres hombres además del imam, aunque no hayan asistido al sermón (jutba). Cuentan entre ellos los esclavos, los viajeros y los enfermos, porque son aptos para dirigirla, y no cuentan las mujeres ni los niños. Se exige que permanezcan hasta que el imam se postre en la primera rakʿah: si se marchan antes de su postración, sin que queden tres hombres y sin regresar para alcanzarlo mientras está inclinado, la oración es inválida y él comienza de nuevo la oración del mediodía (ẓuhr); si se marchan después de su postración, la completa como oración del viernes, aunque sea solo.",
+            "uk": "Найменша кількість громади для неї — троє чоловіків окрім імама, навіть якщо вони не були присутні на хутбі. До їх числа зараховуються раби, подорожні та хворі, бо вони придатні бути в ній імамом, а жінки й діти не зараховуються. Вимагається, щоб вони залишалися, доки імам не здійснить земний уклін у першому ракааті: якщо вони підуть до його земного уклону, не залишилося трьох чоловіків і вони не повернулися, заставши його в поясному уклоні, молитва недійсна і він заново здійснює полуденну молитву (зухр); якщо ж вони підуть після його земного уклону, він завершує її як п'ятничну молитву, навіть сам."
+          },
+          "sources": [
+            {
+              "ar": "الدر المختار",
+              "en": "Al-Durr al-Mukhtār",
+              "ru": "«Ад-Дурр аль-Мухтар»",
+              "es": "Al-Durr al-Mukhtār",
+              "uk": "«Ад-Дурр аль-Мухтар»"
+            },
+            {
+              "ar": "رد المحتار",
+              "en": "Radd al-Muḥtār",
+              "ru": "«Радд аль-Мухтар»",
+              "es": "Radd al-Muḥtār",
+              "uk": "«Радд аль-Мухтар»"
+            },
+            {
+              "ar": "مراقي الفلاح",
+              "en": "Marāqī al-Falāḥ",
+              "ru": "«Мараки аль-Фалях»",
+              "es": "Marāqī al-Falāḥ",
+              "uk": "«Маракі аль-Фалях»"
+            }
+          ]
+        },
+        "maliki": {
+          "nature": "shart",
+          "text": {
+            "ar": "تصحّ باثني عشر رجلاً أحراراً متوطّنين غير الإمام، بشرط أن يكون في البلد جماعةٌ تستغني بهم القرية وتأمن وإن لم يحضروا، ولا يُحسب فيهم غير المتوطّن ولو وجبت عليه. والإمام مقيمٌ، وهو الخطيب إلا لعذر، ويصحّ أن يكون غير متوطّن إذا نوى إقامة تقطع حكم السفر. ويُشترط بقاء الاثني عشر بصلاة صحيحة إلى سلامها، فإن فسدت صلاة واحد منهم ولو بعد سلام الإمام بطلت على الجميع.",
+            "en": "It is valid with twelve free, permanently settled men besides the imam, provided that the town has a community large enough for the village to be self-sufficient and secure, even if they do not attend; anyone not permanently settled there does not count, even if the prayer is obligatory on him. The imam must be a resident, and he must be the preacher unless there is an excuse; he may be someone not permanently settled there if he intends a stay that ends the rules of travel. The twelve must remain with a valid prayer until its closing salutation (salām): if the prayer of even one of them is invalidated, even after the imam's salām, it is invalid for all.",
+            "ru": "Она действительна с двенадцатью свободными мужчинами, постоянно проживающими там, помимо имама, при условии что в поселении есть община, с которой селение самодостаточно и находится в безопасности, даже если они не присутствуют; не засчитывается тот, кто не проживает там постоянно, даже если молитва для него обязательна. Имам должен быть пребывающим на месте, и он же произносит хутбу, если нет уважительной причины; он может и не проживать там постоянно, если намерен пребывать столько, что прекращаются правила пути. Требуется, чтобы двенадцать оставались в действительной молитве до её заключительного приветствия (салам): если молитва хотя бы одного из них нарушится, даже после салама имама, она недействительна для всех.",
+            "es": "Es válida con doce hombres libres y asentados de forma permanente, además del imam, siempre que en la población haya una comunidad con la que la aldea se baste a sí misma y esté a salvo, aunque no asistan; no cuenta quien no esté asentado allí de forma permanente, aunque la oración le sea obligatoria. El imam debe ser residente y ha de ser quien pronunció el sermón, salvo por excusa; puede no estar asentado allí de forma permanente si tiene intención de una estancia que anule las normas del viaje. Los doce deben permanecer con una oración válida hasta su saludo final (salām): si se invalida la oración de uno solo de ellos, aunque sea después del salām del imam, es inválida para todos.",
+            "uk": "Вона дійсна з дванадцятьма вільними чоловіками, які постійно там проживають, окрім імама, за умови що в поселенні є громада, з якою село самодостатнє й перебуває в безпеці, навіть якщо вони не присутні; не зараховується той, хто не проживає там постійно, навіть якщо молитва для нього обов'язкова. Імам має бути осілим на місці, і він же виголошує хутбу, якщо немає поважної причини; він може й не проживати там постійно, якщо має намір перебувати стільки, що припиняються правила подорожі. Вимагається, щоб дванадцятеро залишалися в дійсній молитві до її завершального привітання (салам): якщо молитва хоча б одного з них порушиться, навіть після саламу імама, вона недійсна для всіх."
+          },
+          "sources": [
+            {
+              "ar": "الشرح الكبير",
+              "en": "Al-Sharḥ al-Kabīr",
+              "ru": "«Аш-Шарх аль-Кабир»",
+              "es": "Al-Sharḥ al-Kabīr",
+              "uk": "«Аш-Шарх аль-Кабір»"
+            },
+            {
+              "ar": "حاشية الدسوقي",
+              "en": "Ḥāshiyat al-Dasūqī",
+              "ru": "«Хашият ад-Дасуки»",
+              "es": "Ḥāshiyat al-Dasūqī",
+              "uk": "«Хашіят ад-Дасукі»"
+            },
+            {
+              "ar": "الخرشي على خليل",
+              "en": "Al-Kharashī ʿalā Khalīl",
+              "ru": "«Аль-Хараши аля Халиль»",
+              "es": "Al-Kharashī ʿalā Khalīl",
+              "uk": "«Аль-Хараші аля Халіль»"
+            }
+          ]
+        },
+        "shafii": {
+          "nature": "shart",
+          "text": {
+            "ar": "تنعقد بأربعين منهم الإمام إن كان بصفتهم، كلٌّ منهم مكلّف حرّ ذكر مستوطن بمحلّها لا يرحل عنه صيفاً ولا شتاءً إلا لحاجة، فلا تنعقد بالمسافر ولا المقيم غير المستوطن ولا العبد ولا الصبي ولا المرأة، وتنعقد بالمرضى. ويُشترط العدد من أوّل أركان الخطبة إلى آخر الصلاة: فإن نقصوا في الخطبة لم يُحسب ما فُعل في غيبتهم، ويُبنى عليه إن عادوا قبل طول الفصل، وإن نقصوا في الصلاة بطلت جمعتهم وأتمّوها ظهراً، إلا أن يُحرم عقب انفضاضهم في الركعة الأولى أربعون سمعوا الخطبة.",
+            "en": "It is valid with forty, the imam included if he has their qualifications, each of them legally responsible, free, male and permanently settled in its locality, not leaving it in summer or winter except for a need. So it is not valid with travelers, residents who are not permanently settled, slaves, boys or women, but it is valid with the sick. The number is required from the first integral of the sermon to the end of the prayer: if they fall short during the sermon, what was done in their absence does not count, and it is resumed from there if they return before a long interval; if they fall short during the prayer, their Friday prayer is invalid and they complete it as ẓuhr, unless forty who heard the sermon begin the prayer straight after the others leave in the first rakʿah.",
+            "ru": "Она действительна с сорока, включая имама, если он обладает их качествами; каждый из них — совершеннолетний и вменяемый, свободный мужчина, постоянно проживающий в её месте и не покидающий его ни летом, ни зимой, кроме как по нужде. Поэтому она недействительна с путниками, пребывающими на месте без постоянного проживания, рабами, мальчиками и женщинами, но действительна с больными. Число требуется с первого столпа хутбы до конца молитвы: если их станет меньше во время хутбы, сделанное в их отсутствие не засчитывается, а если они вернутся до долгого перерыва, продолжают с того места; если их станет меньше во время молитвы, их пятничная молитва недействительна и они завершают её как зухр, если только сразу после ухода других в первом ракаате не вступят в молитву сорок, слышавших хутбу.",
+            "es": "Es válida con cuarenta, incluido el imam si reúne sus cualidades, cada uno de ellos responsable legalmente, libre, varón y asentado de forma permanente en su localidad, sin abandonarla ni en verano ni en invierno salvo por necesidad. Por ello no es válida con los viajeros, los residentes no asentados de forma permanente, los esclavos, los niños ni las mujeres, pero sí con los enfermos. El número se exige desde el primer pilar del sermón hasta el final de la oración: si disminuyen durante el sermón, no cuenta lo hecho en su ausencia, y se continúa desde ahí si regresan antes de una interrupción larga; si disminuyen durante la oración, su oración del viernes es inválida y la completan como ẓuhr, salvo que, justo después de que los otros se marchen en la primera rakʿah, comiencen la oración cuarenta que escucharon el sermón.",
+            "uk": "Вона дійсна з сорока, включно з імамом, якщо він має їхні якості; кожен із них — повнолітній і при здоровому розумі, вільний чоловік, який постійно проживає в її місці й не покидає його ні влітку, ні взимку, хіба що з потреби. Тому вона недійсна з подорожніми, осілими без постійного проживання, рабами, хлопчиками й жінками, але дійсна з хворими. Число вимагається від першого стовпа хутби до кінця молитви: якщо їх стане менше під час хутби, зроблене за їхньої відсутності не зараховується, а якщо вони повернуться до тривалої перерви, продовжують із того місця; якщо їх стане менше під час молитви, їхня п'ятнична молитва недійсна і вони завершують її як зухр, хіба що одразу після відходу інших у першому ракааті до молитви вступлять сорок, які чули хутбу."
+          },
+          "sources": [
+            {
+              "ar": "منهاج الطالبين",
+              "en": "Minhāj al-Ṭālibīn",
+              "ru": "«Минхадж ат-Талибин»",
+              "es": "Minhāj al-Ṭālibīn",
+              "uk": "«Мінхадж ат-Талібін»"
+            },
+            {
+              "ar": "تحفة المحتاج",
+              "en": "Tuḥfat al-Muḥtāj",
+              "ru": "«Тухфат аль-Мухтадж»",
+              "es": "Tuḥfat al-Muḥtāj",
+              "uk": "«Тухфат аль-Мухтадж»"
+            },
+            {
+              "ar": "مغني المحتاج",
+              "en": "Mughnī al-Muḥtāj",
+              "ru": "«Мугни аль-Мухтадж»",
+              "es": "Mughnī al-Muḥtāj",
+              "uk": "«Мугні аль-Мухтадж»"
+            }
+          ]
+        },
+        "hanbali": {
+          "nature": "shart",
+          "text": {
+            "ar": "يُشترط حضور أربعين رجلاً الخطبةَ والصلاة، والإمام منهم، من أهل وجوبها: ذكور أحرار مكلّفون مستوطنون بقرية، فلا تنعقد بالمسافر والعبد والمرأة وإن أجزأتهم، وتنعقد بمن سقطت عنه لعذر غير السفر كالمريض إذا حضرها. فإن نقصوا عن الأربعين قبل إتمامها أعادوها جمعة إن أمكن وإلا استأنفوا ظهراً، وإن بقي أربعون ولو ممّن لحق بهم قبل النقص أتمّوها جمعة.",
+            "en": "It requires the attendance at the sermon and the prayer of forty men, the imam among them, from those on whom it is obligatory: males who are free, legally responsible and permanently settled in a village. So it is not valid with travelers, slaves or women, even though it suffices for them, but it is valid with someone excused for a reason other than travel, such as the sick, if he attends. If they fall below forty before completing it, they repeat it as the Friday prayer if possible, and otherwise start ẓuhr anew; if forty remain, even including those who joined them before the decrease, they complete it as the Friday prayer.",
+            "ru": "Требуется присутствие на хутбе и молитве сорока мужчин, включая имама, из тех, для кого она обязательна: мужчин свободных, совершеннолетних и вменяемых, постоянно проживающих в селении. Поэтому она недействительна с путниками, рабами и женщинами, хотя им она засчитывается, но действительна с тем, кто освобождён от неё по причине иной, чем путь, например с больным, если он придёт. Если их станет меньше сорока до её завершения, они повторяют её как пятничную молитву, если это возможно, а иначе заново совершают зухр; если же сорок остаются, даже с теми, кто присоединился к ним до уменьшения числа, они завершают её как пятничную молитву.",
+            "es": "Se exige la asistencia al sermón y a la oración de cuarenta hombres, incluido el imam, de entre aquellos para quienes es obligatoria: varones libres, responsables legalmente y asentados de forma permanente en una aldea. Por ello no es válida con los viajeros, los esclavos ni las mujeres, aunque a ellos les sea suficiente, pero sí con quien está dispensado por un motivo distinto del viaje, como el enfermo, si asiste. Si bajan de cuarenta antes de completarla, la repiten como oración del viernes si es posible y, si no, comienzan de nuevo el ẓuhr; si quedan cuarenta, aunque sea con quienes se les unieron antes de la disminución, la completan como oración del viernes.",
+            "uk": "Вимагається присутність на хутбі й молитві сорока чоловіків, включно з імамом, із тих, для кого вона обов'язкова: чоловіків вільних, повнолітніх і при здоровому розумі, які постійно проживають у селі. Тому вона недійсна з подорожніми, рабами й жінками, хоч їм вона зараховується, але дійсна з тим, хто звільнений від неї з причини іншої, ніж подорож, наприклад із хворим, якщо він прийде. Якщо їх стане менше сорока до її завершення, вони повторюють її як п'ятничну молитву, якщо це можливо, а інакше заново здійснюють зухр; якщо ж сорок залишаються, навіть із тими, хто приєднався до них до зменшення числа, вони завершують її як п'ятничну молитву."
+          },
+          "sources": [
+            {
+              "ar": "زاد المستقنع",
+              "en": "Zād al-Mustaqniʿ",
+              "ru": "«Зад аль-Мустакни»",
+              "es": "Zād al-Mustaqniʿ",
+              "uk": "«Зад аль-Мустакні»"
+            },
+            {
+              "ar": "كشاف القناع",
+              "en": "Kashshāf al-Qināʿ",
+              "ru": "«Кашшаф аль-Кина»",
+              "es": "Kashshāf al-Qināʿ",
+              "uk": "«Кашшаф аль-Кіна»"
+            },
+            {
+              "ar": "شرح منتهى الإرادات",
+              "en": "Sharḥ Muntahā al-Irādāt",
+              "ru": "«Шарх Мунтаха аль-Ирадат»",
+              "es": "Sharḥ Muntahā al-Irādāt",
+              "uk": "«Шарх Мунтаха аль-Ірадат»"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "salah-45",
+      "ref": "F142",
+      "bookId": "salah",
+      "number": 45,
+      "addedAt": "2026-12-15",
+      "chapter": {
+        "ar": "باب صلاة الجمعة",
+        "en": "Chapter of Friday Prayer",
+        "ru": "Раздел о пятничной молитве",
+        "es": "Capítulo de la oración del viernes",
+        "uk": "Розділ про п'ятничну молитву"
+      },
+      "title": {
+        "ar": "اشتراط إذن الإمام لإقامة صلاة الجمعة",
+        "en": "The Condition of the Ruler's Permission for Holding the Friday Prayer",
+        "ru": "Условие разрешения правителя для проведения пятничной молитвы",
+        "es": "La condición del permiso del gobernante para celebrar la oración del viernes",
+        "uk": "Умова дозволу правителя для проведення п'ятничної молитви"
+      },
+      "summary": {
+        "ar": "هل يُشترط لصحّة الجمعة أن يقيمها وليّ الأمر أو مَن أذن له، وما الحكم إذا تعذّر ذلك؟",
+        "en": "Is it a condition for the validity of the Friday prayer (jumuʿah) that the ruler or someone he authorises should hold it, and what is the ruling if that is not possible?",
+        "ru": "Является ли условием действительности пятничной молитвы (джума), чтобы её проводил правитель или тот, кому он разрешил, и каково решение, если это невозможно?",
+        "es": "¿Es condición para la validez de la oración del viernes (yumuʿa) que la celebre el gobernante o alguien a quien él autorice, y cuál es el juicio si eso no es posible?",
+        "uk": "Чи є умовою дійсності п'ятничної молитви (джума), щоб її проводив правитель або той, кому він дозволив, і яке рішення, якщо це неможливо?"
+      },
+      "rulings": {
+        "hanafi": {
+          "nature": "shart",
+          "text": {
+            "ar": "يُشترط لصحّة الجمعة أن يقيمها السلطانُ ولو متغلّباً، أو مَن أمره بإقامتها صريحاً أو دلالةً كمن فُوِّض إليه أمرُ العامّة، فإن مات الوالي أقامها خليفتُه أو صاحبُ الشرطة أو القاضي المأذون له، ولا يُعتبر نصبُ العامّة خطيباً مع وجود هؤلاء، فإن عُدموا، أو منع السلطانُ الناسَ منها تعنّتاً، أو كان الولاة غير مسلمين، جاز أن يقيمها مَن يتراضى عليه الناس للضرورة.",
+            "en": "For the Friday prayer to be valid it must be held by the ruler (sulṭān), even one who has seized power by force, or by someone he has ordered to hold it, explicitly or by implication, such as one entrusted with the public affairs. If the governor dies, his deputy, the chief of police or the judge authorised for it holds it. The people's appointing a preacher is not recognised while any of these exists. If there are none, or the ruler forbids the people from it out of obstinacy, or the authorities are not Muslims, it may be held, out of necessity, by someone the people agree upon.",
+            "ru": "Для действительности пятничной молитвы требуется, чтобы её проводил правитель (султан), пусть даже захвативший власть силой, или тот, кому он велел её проводить, явно или подразумеваемо, например тот, кому поручены общественные дела. Если наместник умер, её проводит его заместитель, начальник полиции или уполномоченный на это судья. Назначение проповедника самими людьми не признаётся, пока есть кто-либо из них. Если же их нет, или правитель запрещает людям её из упрямства, или власти не мусульмане, то по необходимости её может проводить тот, на ком люди сойдутся.",
+            "es": "Para que la oración del viernes sea válida debe celebrarla el gobernante (sulṭān), aunque haya tomado el poder por la fuerza, o alguien a quien él haya ordenado celebrarla, de forma explícita o implícita, como aquel a quien se han confiado los asuntos públicos. Si muere el gobernador, la celebra su lugarteniente, el jefe de la policía o el juez autorizado para ello. No se reconoce que la gente nombre a un predicador mientras exista alguno de ellos. Si no hay ninguno, o el gobernante prohíbe a la gente celebrarla por obstinación, o las autoridades no son musulmanas, puede celebrarla, por necesidad, alguien en quien la gente se ponga de acuerdo.",
+            "uk": "Для дійсності п'ятничної молитви вимагається, щоб її проводив правитель (султан), навіть той, хто захопив владу силою, або той, кому він звелів її проводити, явно чи опосередковано, як-от той, кому доручено громадські справи. Якщо намісник помер, її проводить його заступник, начальник поліції або уповноважений на це суддя. Призначення проповідника самими людьми не визнається, доки є хтось із них. Якщо ж їх немає, або правитель забороняє людям її через упертість, або влада не мусульманська, то з необхідності її може проводити той, на кому люди зійдуться."
+          },
+          "sources": [
+            {
+              "ar": "الدر المختار",
+              "en": "Al-Durr al-Mukhtār",
+              "ru": "«Ад-Дурр аль-Мухтар»",
+              "es": "Al-Durr al-Mukhtār",
+              "uk": "«Ад-Дурр аль-Мухтар»"
+            },
+            {
+              "ar": "رد المحتار",
+              "en": "Radd al-Muḥtār",
+              "ru": "«Радд аль-Мухтар»",
+              "es": "Radd al-Muḥtār",
+              "uk": "«Радд аль-Мухтар»"
+            },
+            {
+              "ar": "الهداية",
+              "en": "Al-Hidāyah",
+              "ru": "«Аль-Хидая»",
+              "es": "Al-Hidāyah",
+              "uk": "«Аль-Хідая»"
+            }
+          ]
+        },
+        "maliki": {
+          "text": {
+            "ar": "ليس إذنُ الإمام شرطاً في صحّة الجمعة، وإنما يُندب استئذانه في ابتداء إقامتها في البلد، فإن أذن أو سكت وجبت إقامتها، وإن منع منها وأمنوا على أنفسهم منه وجبت عليهم إقامتها، وإن لم يأمنوا لم تصحّ منهم إن أقاموها وأعادوا الصلاة.",
+            "en": "The ruler's permission is not a condition for the validity of the Friday prayer; it is only recommended to seek his permission when it is first established in a town. If he permits it or remains silent, it must be held. If he forbids it and they feel safe from him, they are still obliged to hold it; if they do not feel safe, it is not valid for them if they hold it, and they repeat the prayer.",
+            "ru": "Разрешение правителя не является условием действительности пятничной молитвы; лишь желательно испросить его, когда её впервые учреждают в населённом пункте. Если он разрешил или промолчал, её проведение обязательно. Если он запретил её, а люди не опасаются его, они всё равно обязаны её проводить; если же опасаются, то, если они её проведут, она для них недействительна, и они повторяют молитву.",
+            "es": "El permiso del gobernante no es condición para la validez de la oración del viernes; solo es recomendable pedírselo cuando se establece por primera vez en una población. Si la autoriza o calla, es obligatorio celebrarla. Si la prohíbe y ellos se sienten a salvo de él, siguen obligados a celebrarla; si no se sienten a salvo, no les es válida si la celebran, y repiten la oración.",
+            "uk": "Дозвіл правителя не є умовою дійсності п'ятничної молитви; лише бажано попросити його, коли її вперше запроваджують у населеному пункті. Якщо він дозволив або промовчав, її проведення обов'язкове. Якщо він заборонив її, а люди не побоюються його, вони все одно зобов'язані її проводити; якщо ж побоюються, то, якщо вони її проведуть, вона для них недійсна, і вони повторюють молитву."
+          },
+          "sources": [
+            {
+              "ar": "الشرح الكبير",
+              "en": "Al-Sharḥ al-Kabīr",
+              "ru": "«Аш-Шарх аль-Кабир»",
+              "es": "Al-Sharḥ al-Kabīr",
+              "uk": "«Аш-Шарх аль-Кабір»"
+            },
+            {
+              "ar": "حاشية الدسوقي",
+              "en": "Ḥāshiyat al-Dasūqī",
+              "ru": "«Хашият ад-Дасуки»",
+              "es": "Ḥāshiyat al-Dasūqī",
+              "uk": "«Хашіят ад-Дасукі»"
+            },
+            {
+              "ar": "الخرشي على خليل",
+              "en": "Al-Kharashī ʿalā Khalīl",
+              "ru": "«Аль-Хараши аля Халиль»",
+              "es": "Al-Kharashī ʿalā Khalīl",
+              "uk": "«Аль-Хараші аля Халіль»"
+            }
+          ]
+        },
+        "shafii": {
+          "text": {
+            "ar": "لا يُشترط لصحّة الجمعة حضورُ السلطان ولا إذنُه، سواء كان في البلد أم لا، ويُستحبّ ألّا تُقام إلا بإذنه أو إذن نائبه لأن في إقامتها بغير إذنه افتئاتاً عليه، فإن أُقيمت بغير إذنه صحّت.",
+            "en": "Neither the ruler's presence nor his permission is a condition for the validity of the Friday prayer, whether he is in the town or not. It is recommended that it be held only with his permission or that of his deputy, since holding it without his permission oversteps his authority; but if it is held without his permission, it is valid.",
+            "ru": "Ни присутствие правителя, ни его разрешение не являются условием действительности пятничной молитвы, находится ли он в городе или нет. Желательно проводить её только с его разрешения или с разрешения его заместителя, так как проведение её без его разрешения — это посягательство на его власть; но если её провели без его разрешения, она действительна.",
+            "es": "Ni la presencia del gobernante ni su permiso son condición para la validez de la oración del viernes, esté él en la ciudad o no. Es recomendable que solo se celebre con su permiso o el de su lugarteniente, pues celebrarla sin su permiso es usurpar su autoridad; pero si se celebra sin su permiso, es válida.",
+            "uk": "Ні присутність правителя, ні його дозвіл не є умовою дійсності п'ятничної молитви, чи перебуває він у місті, чи ні. Бажано проводити її лише з його дозволу або з дозволу його заступника, бо проведення її без його дозволу — це посягання на його владу; але якщо її провели без його дозволу, вона дійсна."
+          },
+          "sources": [
+            {
+              "ar": "المجموع",
+              "en": "Al-Majmūʿ",
+              "ru": "«Аль-Маджму»",
+              "es": "Al-Majmūʿ",
+              "uk": "«Аль-Маджму»"
+            },
+            {
+              "ar": "روضة الطالبين",
+              "en": "Rawḍat al-Ṭālibīn",
+              "ru": "«Равдат ат-Талибин»",
+              "es": "Rawḍat al-Ṭālibīn",
+              "uk": "«Равдат ат-Талібін»"
+            }
+          ]
+        },
+        "hanbali": {
+          "text": {
+            "ar": "لا يُشترط لصحّة الجمعة إذنُ الإمام، فتصحّ إذا أقامها الناس بشروطها بغير إذنه.",
+            "en": "The ruler's permission is not a condition for the validity of the Friday prayer, so it is valid if the people hold it, fulfilling its conditions, without his permission.",
+            "ru": "Разрешение правителя не является условием действительности пятничной молитвы, поэтому она действительна, если люди провели её с соблюдением её условий без его разрешения.",
+            "es": "El permiso del gobernante no es condición para la validez de la oración del viernes, por lo que es válida si la gente la celebra cumpliendo sus condiciones sin su permiso.",
+            "uk": "Дозвіл правителя не є умовою дійсності п'ятничної молитви, тому вона дійсна, якщо люди провели її з дотриманням її умов без його дозволу."
+          },
+          "sources": [
+            {
+              "ar": "كشاف القناع",
+              "en": "Kashshāf al-Qināʿ",
+              "ru": "«Кашшаф аль-Кина»",
+              "es": "Kashshāf al-Qināʿ",
+              "uk": "«Кашшаф аль-Кіна»"
+            },
+            {
+              "ar": "شرح منتهى الإرادات",
+              "en": "Sharḥ Muntahā al-Irādāt",
+              "ru": "«Шарх Мунтаха аль-Ирадат»",
+              "es": "Sharḥ Muntahā al-Irādāt",
+              "uk": "«Шарх Мунтаха аль-Ірадат»"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "salah-46",
+      "ref": "F143",
+      "bookId": "salah",
+      "number": 46,
+      "addedAt": "2026-12-15",
+      "chapter": {
+        "ar": "باب صلاة الجمعة",
+        "en": "Chapter of Friday Prayer",
+        "ru": "Раздел о пятничной молитве",
+        "es": "Capítulo de la oración del viernes",
+        "uk": "Розділ про п'ятничну молитву"
+      },
+      "title": {
+        "ar": "تعدّد الجمعة في البلد الواحد وأيّ الجمعتين تصحّ",
+        "en": "Holding More Than One Friday Prayer in a Single Town, and Which of Two Is Valid",
+        "ru": "Совершение нескольких пятничных молитв в одном городе и какая из двух действительна",
+        "es": "Celebrar más de una oración del viernes en una misma ciudad y cuál de dos es válida",
+        "uk": "Здійснення кількох п'ятничних молитов в одному місті і яка з двох дійсна"
+      },
+      "summary": {
+        "ar": "هل تجوز إقامة الجمعة في أكثر من مسجد في البلد، وأيّ الجمعتين تصحّ إن تعدّدت بلا حاجة؟",
+        "en": "May the Friday prayer (jumuʿah) be held in more than one mosque in a town, and which of two is valid if they are multiplied without need?",
+        "ru": "Можно ли совершать пятничную молитву (джума) более чем в одной мечети города, и какая из двух действительна, если их умножили без нужды?",
+        "es": "¿Se puede celebrar la oración del viernes (yumuʿa) en más de una mezquita de la ciudad, y cuál de dos es válida si se multiplican sin necesidad?",
+        "uk": "Чи можна здійснювати п'ятничну молитву (джума) більш ніж в одній мечеті міста, і яка з двох дійсна, якщо їх помножили без потреби?"
+      },
+      "rulings": {
+        "hanafi": {
+          "text": {
+            "ar": "تجوز إقامة الجمعة في مواضع كثيرة من المصر الواحد وفنائه مطلقاً، كبيراً كان المصر أو صغيراً، فصل بين جانبيه نهر أو لا، ولا يُشترط كون التعدّد بقدر الحاجة، فتصحّ كلّها ولا يُعتبر فيها السبق، ولا يُفتى بصلاة أربع بعدها بنيّة آخر ظهر إلا للخواصّ في منازلهم.",
+            "en": "The Friday prayer may be held in many places within a single town and its outskirts without restriction, whether the town is large or small and whether or not a river divides its two sides, and the number need not be limited to what is needed; all of them are valid and which came first is not considered, and praying four rakʿahs after it with the intention of the last ẓuhr owed is not given as a fatwa except to the learned few, who pray them in their homes.",
+            "ru": "Пятничную молитву можно совершать во многих местах одного города и его окрестностей без ограничений — будь город большим или малым, разделяет ли его две части река или нет, — и не требуется, чтобы их число соответствовало нужде; все они действительны, и то, какая была раньше, не учитывается, а фетву о совершении после неё четырёх ракаатов с намерением последней полуденной молитвы, которую он должен, дают лишь избранным знающим, чтобы они совершали их у себя дома.",
+            "es": "La oración del viernes puede celebrarse en muchos lugares de una misma ciudad y sus afueras sin restricción, sea la ciudad grande o pequeña y la divida o no un río en dos partes, y no se exige que su número se limite a la necesidad; todas son válidas y no se tiene en cuenta cuál fue primero, y rezar después cuatro rakʿahs con la intención del último ẓuhr debido no se dictamina sino a los entendidos, que las rezan en sus casas.",
+            "uk": "П'ятничну молитву можна здійснювати в багатьох місцях одного міста та його околиць без обмежень — чи місто велике, чи мале, чи розділяє його дві частини річка, чи ні, — і не вимагається, щоб їх кількість відповідала потребі; усі вони дійсні, і те, яка була раніше, не враховується, а фетву про здійснення після неї чотирьох ракаатів з наміром останньої полуденної молитви, яку він винен, дають лише обраним знавцям, щоб вони здійснювали їх у себе вдома."
+          },
+          "sources": [
+            {
+              "ar": "الدر المختار",
+              "en": "Al-Durr al-Mukhtār",
+              "ru": "«Ад-Дурр аль-Мухтар»",
+              "es": "Al-Durr al-Mukhtār",
+              "uk": "«Ад-Дурр аль-Мухтар»"
+            },
+            {
+              "ar": "رد المحتار",
+              "en": "Radd al-Muḥtār",
+              "ru": "«Радд аль-Мухтар»",
+              "es": "Radd al-Muḥtār",
+              "uk": "«Радд аль-Мухтар»"
+            },
+            {
+              "ar": "مراقي الفلاح",
+              "en": "Marāqī al-Falāḥ",
+              "ru": "«Мараки аль-Фалях»",
+              "es": "Marāqī al-Falāḥ",
+              "uk": "«Маракі аль-Фалях»"
+            }
+          ]
+        },
+        "maliki": {
+          "text": {
+            "ar": "لا يجوز تعدّد الجامع في البلد ولو كان كبيراً، والجمعة للعتيق، وهو ما أقيمت فيه أوّلاً وإن تأخّر بناؤه أو تأخّرت صلاته، وتبطل في الجديد ولو صلّى فيه السلطان، ما لم يُهجر العتيق أو يُحتج إلى الجديد لضيق العتيق وتعذّر توسعته، فإن أُحدث جامعان معاً فالجمعة لما أقيمت فيه بإذن السلطان ثم للسابق بالإحرام، فإن تقارنتا أو جُهل السابق بطلتا وأعادوها جمعة إن بقي وقتها وإلا ظهراً.",
+            "en": "It is not permitted to have more than one congregational mosque for the Friday prayer in a town, even a large one; the Friday prayer belongs to the old mosque, meaning the one where it was first held, even if it was built later or its prayer is held later, and it is invalid in the new mosque, even if the ruler prays there, unless the old one has been abandoned or the new one is needed because the old one is too small and cannot be enlarged; if two mosques were founded together, it belongs to the one where it is held with the ruler's permission, then to the one that is first in the opening takbīr, and if they coincide or which came first is unknown, both are invalid and they repeat it as a Friday prayer if its time remains, otherwise as ẓuhr.",
+            "ru": "Не дозволено иметь в городе более одной соборной мечети для пятничной молитвы, даже если город большой; пятничная молитва принадлежит старой мечети, то есть той, где её стали совершать первой, даже если она построена позже или молитву в ней совершают позже, а в новой мечети она недействительна, даже если там молится правитель, — если только старую не оставили или новая не нужна из-за того, что старая тесна и её невозможно расширить; если две мечети основаны одновременно, молитва принадлежит той, где её совершают с разрешения правителя, затем той, что первой в начальном такбире, а если они совпали или неизвестно, какая была первой, обе недействительны, и её повторяют как пятничную, если её время не вышло, а иначе как полуденную.",
+            "es": "No está permitido que haya más de una mezquita congregacional para la oración del viernes en una ciudad, aunque sea grande; la oración del viernes pertenece a la mezquita antigua, es decir, aquella donde se celebró primero, aunque se construyera después o su oración se celebre más tarde, y es inválida en la nueva, aunque rece en ella el gobernante, salvo que la antigua haya sido abandonada o la nueva sea necesaria porque la antigua es estrecha y no puede ampliarse; si se fundaron dos mezquitas a la vez, pertenece a aquella donde se celebra con permiso del gobernante, y luego a la que se adelanta en el takbīr de apertura, y si coinciden o se ignora cuál fue primero, ambas son inválidas y se repite como oración del viernes si queda su tiempo, y si no, como ẓuhr.",
+            "uk": "Не дозволено мати в місті більше однієї соборної мечеті для п'ятничної молитви, навіть якщо місто велике; п'ятнична молитва належить старій мечеті, тобто тій, де її почали здійснювати першою, навіть якщо її збудовано пізніше чи молитву в ній здійснюють пізніше, а в новій мечеті вона недійсна, навіть якщо там молиться правитель, — хіба що стару покинули або нова потрібна через те, що стара тісна і її неможливо розширити; якщо дві мечеті засновано одночасно, молитва належить тій, де її здійснюють з дозволу правителя, потім тій, що перша в початковому такбірі, а якщо вони збіглися чи невідомо, яка була першою, обидві недійсні, і її повторюють як п'ятничну, якщо її час не минув, а інакше як полуденну."
+          },
+          "sources": [
+            {
+              "ar": "الشرح الكبير",
+              "en": "Al-Sharḥ al-Kabīr",
+              "ru": "«Аш-Шарх аль-Кабир»",
+              "es": "Al-Sharḥ al-Kabīr",
+              "uk": "«Аш-Шарх аль-Кабір»"
+            },
+            {
+              "ar": "حاشية الدسوقي",
+              "en": "Ḥāshiyat al-Dasūqī",
+              "ru": "«Хашият ад-Дасуки»",
+              "es": "Ḥāshiyat al-Dasūqī",
+              "uk": "«Хашіят ад-Дасукі»"
+            },
+            {
+              "ar": "الخرشي على خليل",
+              "en": "Al-Kharashī ʿalā Khalīl",
+              "ru": "«Аль-Хараши аля Халиль»",
+              "es": "Al-Kharashī ʿalā Khalīl",
+              "uk": "«Аль-Хараші аля Халіль»"
+            }
+          ]
+        },
+        "shafii": {
+          "text": {
+            "ar": "لا تتعدّد الجمعة في البلد وإن عظم إلا إذا عسر اجتماع مَن يصلّونها في مكان واحد ولو غير مسجد، بمشقّة لا تُحتمل عادة، فتجوز الزيادة بقدر الحاجة لا غير، وفيما زاد عليها تصحّ السابقة بتمام تكبيرة الإحرام وتبطل اللاحقة، ومن أُخبر في صلاته أنه مسبوق أتمّها ظهراً والاستئناف أفضل، فإن وقعتا معاً أو شُكّ في المعيّة استُؤنفت الجمعة، وإن سبقت إحداهما ولم تتعيّن أو نُسيت صلّوا ظهراً.",
+            "en": "The Friday prayer is not multiplied in a town, however large, unless it is difficult for those who attend it to gather in one place, even one that is not a mosque, with a hardship not ordinarily borne; then more may be held as far as needed and no further, and beyond that the one that is first in completing the opening takbīr is valid and the later one is invalid; whoever is told during the prayer that his congregation was preceded completes it as ẓuhr, though starting ẓuhr afresh is better; if they coincide, or it is doubtful whether they coincided, the Friday prayer is held anew, and if one preceded but cannot be identified or was forgotten, they pray ẓuhr.",
+            "ru": "Пятничная молитва не умножается в городе, каким бы большим он ни был, если только тем, кто её посещает, не трудно собраться в одном месте, пусть даже не в мечети, — с тяготой, которую обычно не выносят; тогда можно добавлять по мере нужды и не более, а сверх этого действительна та, что первой завершила начальный такбир, а более поздняя недействительна; тот, кому во время молитвы сообщили, что его общину опередили, завершает её как полуденную, хотя лучше начать полуденную заново; если они совпали или есть сомнение, совпали ли они, пятничную молитву совершают заново, а если одна опередила, но её нельзя определить или о ней забыли, совершают полуденную молитву.",
+            "es": "La oración del viernes no se multiplica en una ciudad, por grande que sea, salvo que a quienes asisten les resulte difícil reunirse en un solo lugar, aunque no sea una mezquita, con una dificultad que normalmente no se soporta; entonces pueden añadirse según la necesidad y no más, y por encima de ella es válida la que se adelanta en completar el takbīr de apertura y la posterior es inválida; a quien se le informa durante la oración de que su congregación fue precedida la completa como ẓuhr, aunque es mejor comenzar el ẓuhr de nuevo; si coinciden, o hay duda de si coincidieron, la oración del viernes se celebra de nuevo, y si una precedió pero no puede identificarse o se olvidó, rezan el ẓuhr.",
+            "uk": "П'ятнична молитва не множиться в місті, яким би великим воно не було, хіба що тим, хто її відвідує, важко зібратися в одному місці, нехай навіть не в мечеті, — з тяготою, якої зазвичай не зносять; тоді можна додавати в міру потреби і не більше, а понад це дійсна та, що першою завершила початковий такбір, а пізніша недійсна; той, кому під час молитви повідомили, що його громаду випередили, завершує її як полуденну, хоча краще почати полуденну заново; якщо вони збіглися або є сумнів, чи збіглися вони, п'ятничну молитву здійснюють заново, а якщо одна випередила, але її не можна визначити або про неї забули, здійснюють полуденну молитву."
+          },
+          "sources": [
+            {
+              "ar": "منهاج الطالبين",
+              "en": "Minhāj al-Ṭālibīn",
+              "ru": "«Минхадж ат-Талибин»",
+              "es": "Minhāj al-Ṭālibīn",
+              "uk": "«Мінхадж ат-Талібін»"
+            },
+            {
+              "ar": "تحفة المحتاج",
+              "en": "Tuḥfat al-Muḥtāj",
+              "ru": "«Тухфат аль-Мухтадж»",
+              "es": "Tuḥfat al-Muḥtāj",
+              "uk": "«Тухфат аль-Мухтадж»"
+            },
+            {
+              "ar": "مغني المحتاج",
+              "en": "Mughnī al-Muḥtāj",
+              "ru": "«Мугни аль-Мухтадж»",
+              "es": "Mughnī al-Muḥtāj",
+              "uk": "«Мугні аль-Мухтадж»"
+            }
+          ]
+        },
+        "hanbali": {
+          "text": {
+            "ar": "تحرم إقامتها في أكثر من موضع من البلد إلا لحاجة، كضيق المسجد عن أهله وتباعد أطراف البلد وخوف الفتنة، فتجوز بقدرها وتصحّ السابقة واللاحقة، فإن تعدّدت بلا حاجة فالصحيحة ما باشرها الإمام أو أذن فيها ولو مسبوقة، فإن استوتا في الإذن أو عدمه فالسابقة بتكبيرة الإحرام ولو كانت الأخرى في المسجد الأعظم، فإن وقعتا معاً بطلتا وصلّوا جمعة إن أمكن، وإن جُهلت الأولى أو جُهل الحال صلّوا ظهراً ولو أمكنت الجمعة.",
+            "en": "Holding it in more than one place in a town is forbidden except for a need, such as the mosque being too small for the people, the town's parts being far apart, or fear of strife; then it is permitted to the extent of the need, and both the earlier and the later are valid; if they are multiplied without need, the valid one is the one the ruler leads or permits, even if it came later; if they are equal in having his permission or lacking it, the valid one is the one first in the opening takbīr, even if the other is in the main mosque; if they coincide, both are invalid and they pray the Friday prayer if possible, and if which came first is unknown, or how they occurred is unknown, they pray ẓuhr even if the Friday prayer is still possible.",
+            "ru": "Совершать её более чем в одном месте города запрещено, кроме как по нужде, например когда мечеть тесна для жителей, части города далеко друг от друга или есть опасение смуты; тогда это дозволено в меру нужды, и действительны и более ранняя, и более поздняя; если же их умножили без нужды, действительна та, которую возглавил правитель (имам) или на которую он дал разрешение, даже если она была позже; если они равны в наличии или отсутствии его разрешения, действительна та, что первой в начальном такбире, даже если другая — в главной мечети; если они совпали, обе недействительны, и совершают пятничную молитву, если это возможно, а если неизвестно, какая была первой, или неизвестно, как всё произошло, совершают полуденную молитву, даже если пятничную ещё можно совершить.",
+            "es": "Está prohibido celebrarla en más de un lugar de la ciudad salvo por necesidad, como que la mezquita sea estrecha para sus habitantes, que las partes de la ciudad estén alejadas o que se tema la discordia; entonces se permite en la medida de la necesidad, y son válidas tanto la anterior como la posterior; si se multiplican sin necesidad, la válida es la que dirige el gobernante (imam) o la que él autoriza, aunque sea posterior; si son iguales en tener su autorización o carecer de ella, la válida es la que se adelanta en el takbīr de apertura, aunque la otra esté en la mezquita mayor; si coinciden, ambas son inválidas y rezan la oración del viernes si es posible, y si se ignora cuál fue primero, o cómo ocurrió, rezan el ẓuhr aunque sea posible celebrar la oración del viernes.",
+            "uk": "Здійснювати її більш ніж в одному місці міста заборонено, крім як через потребу, наприклад коли мечеть тісна для мешканців, частини міста далеко одна від одної або є побоювання смути; тоді це дозволено в міру потреби, і дійсні і раніша, і пізніша; якщо ж їх помножили без потреби, дійсна та, яку очолив правитель (імам) або на яку він дав дозвіл, навіть якщо вона була пізніше; якщо вони рівні в наявності чи відсутності його дозволу, дійсна та, що перша в початковому такбірі, навіть якщо інша — в головній мечеті; якщо вони збіглися, обидві недійсні, і здійснюють п'ятничну молитву, якщо це можливо, а якщо невідомо, яка була першою, або невідомо, як усе відбулося, здійснюють полуденну молитву, навіть якщо п'ятничну ще можна здійснити."
+          },
+          "sources": [
+            {
+              "ar": "زاد المستقنع",
+              "en": "Zād al-Mustaqniʿ",
+              "ru": "«Зад аль-Мустакни»",
+              "es": "Zād al-Mustaqniʿ",
+              "uk": "«Зад аль-Мустакні»"
+            },
+            {
+              "ar": "شرح منتهى الإرادات",
+              "en": "Sharḥ Muntahā al-Irādāt",
+              "ru": "«Шарх Мунтаха аль-Ирадат»",
+              "es": "Sharḥ Muntahā al-Irādāt",
+              "uk": "«Шарх Мунтаха аль-Ірадат»"
+            },
+            {
+              "ar": "كشاف القناع",
+              "en": "Kashshāf al-Qināʿ",
+              "ru": "«Кашшаф аль-Кина»",
+              "es": "Kashshāf al-Qināʿ",
+              "uk": "«Кашшаф аль-Кіна»"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "salah-47",
+      "ref": "F144",
+      "bookId": "salah",
+      "number": 47,
+      "addedAt": "2026-12-15",
+      "chapter": {
+        "ar": "باب صلاة الجمعة",
+        "en": "Chapter of Friday Prayer",
+        "ru": "Раздел о пятничной молитве",
+        "es": "Capítulo de la oración del viernes",
+        "uk": "Розділ про п'ятничну молитву"
+      },
+      "title": {
+        "ar": "وقت الجمعة وهل تصحّ قبل زوال الشمس",
+        "en": "The Time of the Friday Prayer and Whether It Is Valid Before the Sun Passes Its Zenith",
+        "ru": "Время пятничной молитвы и действительна ли она до прохождения солнцем зенита",
+        "es": "El tiempo de la oración del viernes y si es válida antes de que el sol pase el cenit",
+        "uk": "Час п'ятничної молитви та чи дійсна вона до проходження сонцем зеніту"
+      },
+      "summary": {
+        "ar": "متى يبدأ وقت الجمعة ومتى ينتهي، وهل تصحّ هي أو خطبتها قبل الزوال، وما الحكم إن خرج الوقت وهم فيها؟",
+        "en": "When does the time of the Friday prayer (jumuʿah) begin and end, is it or its sermon (khuṭbah) valid before the zenith, and what is the ruling if the time ends while they are praying it?",
+        "ru": "Когда начинается и заканчивается время пятничной молитвы (джума), действительны ли она или её хутба до зенита, и каково решение, если время истекло во время молитвы?",
+        "es": "¿Cuándo empieza y termina el tiempo de la oración del viernes (yumuʿa), es válida ella o su sermón (jutba) antes del cenit, y cuál es el juicio si el tiempo sale mientras la están rezando?",
+        "uk": "Коли починається й закінчується час п'ятничної молитви (джума), чи дійсні вона або її хутба до зеніту, і яке рішення, якщо час минув під час молитви?"
+      },
+      "rulings": {
+        "hanafi": {
+          "nature": "shart",
+          "text": {
+            "ar": "وقتها وقت الظهر، فلا تصحّ قبل الزوال ولا بعد خروج وقت الظهر، ويُشترط أن تكون الخطبة في الوقت، فلو خطب قبل الزوال وصلّى بعده لم تصحّ، وإن خرج الوقت وهم فيها بطلت ولو بعد القعود قدر التشهد، فيستأنفون الظهر ولا يبنونها عليها.",
+            "en": "Its time is the time of ẓuhr, so it is not valid before the sun passes its zenith (zawāl) nor after the time of ẓuhr has ended. The sermon must be within the time, so if the imam gives the sermon before zawāl and prays after it, the prayer is not valid. If the time ends while they are in it, it is invalidated, even after sitting for the length of the tashahhud, and they begin ẓuhr anew rather than building it on what they prayed.",
+            "ru": "Её время — время полуденной молитвы, поэтому она недействительна до прохождения солнцем зенита и после окончания времени полуденной молитвы. Хутба должна быть произнесена в это время: если имам произнёс хутбу до зенита, а молился после него, молитва недействительна. Если время истекло во время молитвы, она нарушается, даже после того как сидели столько, сколько длится ташаххуд, и полуденную молитву совершают заново, не достраивая её на совершённом.",
+            "es": "Su tiempo es el del ẓuhr, por lo que no es válida antes de que el sol pase el cenit ni después de que termine el tiempo del ẓuhr. El sermón debe estar dentro del tiempo: si el imam pronuncia el sermón antes del cenit y reza después, no es válida. Si el tiempo sale mientras están en ella, se invalida, aunque sea después de sentarse lo que dura el tashahhud, y comienzan el ẓuhr de nuevo sin construirlo sobre lo rezado.",
+            "uk": "Її час — час полуденної молитви, тож вона недійсна до проходження сонцем зеніту й після закінчення часу полуденної молитви. Хутба має бути виголошена в цей час: якщо імам виголосив хутбу до зеніту, а молився після нього, молитва недійсна. Якщо час минув під час молитви, вона порушується, навіть після того як сиділи стільки, скільки триває ташаххуд, і полуденну молитву здійснюють наново, не добудовуючи її на здійсненому."
+          },
+          "sources": [
+            {
+              "ar": "الدر المختار",
+              "en": "Al-Durr al-Mukhtār",
+              "ru": "«Ад-Дурр аль-Мухтар»",
+              "es": "Al-Durr al-Mukhtār",
+              "uk": "«Ад-Дурр аль-Мухтар»"
+            },
+            {
+              "ar": "رد المحتار",
+              "en": "Radd al-Muḥtār",
+              "ru": "«Радд аль-Мухтар»",
+              "es": "Radd al-Muḥtār",
+              "uk": "«Радд аль-Мухтар»"
+            },
+            {
+              "ar": "الهداية",
+              "en": "Al-Hidāyah",
+              "ru": "«Аль-Хидая»",
+              "es": "Al-Hidāyah",
+              "uk": "«Аль-Хідая»"
+            }
+          ]
+        },
+        "maliki": {
+          "nature": "shart",
+          "text": {
+            "ar": "أوّل وقتها الزوال، فلا يصحّ قبله شيءٌ منها ولا من خطبتيها، ويُشترط وقوعها كلّها بخطبتيها في الوقت، ويمتدّ إلى الغروب وإن لم يبقَ بعدها ما يُدرك به العصر، وما بعد مختار الظهر ضروريٌّ لها كالظهر، فإن غربت الشمس وهم فيها وقد صلّوا ركعةً بسجدتيها أتمّوها جمعة، وإلا بنوا عليها وأتمّوها ظهراً، ما لم يدخلوها عالمين أن الوقت لا يسع بعد الخطبة إلا ركعة.",
+            "en": "Its time begins at zawāl, so no part of it or of its two sermons is valid before that. All of it, together with its two sermons, must fall within the time, which extends until sunset even if no time remains afterwards to catch ʿaṣr; what comes after the chosen time of ẓuhr is a time of necessity for it, as it is for ẓuhr. If the sun sets while they are in it and they have prayed one rakʿah with its two prostrations, they complete it as the Friday prayer; otherwise they build on it and complete it as ẓuhr, unless they entered it knowing that the time after the sermon would only allow one rakʿah.",
+            "ru": "Её время начинается с прохождения солнцем зенита, поэтому никакая её часть и никакая часть двух её хутб недействительны до этого. Вся она вместе с двумя хутбами должна прийтись на это время, которое длится до заката, даже если после неё не останется времени, чтобы успеть совершить послеполуденную молитву; а то, что после избранного времени полуденной молитвы, — для неё время необходимости, как и для полуденной. Если солнце зашло во время молитвы, а они уже совершили ракаат с двумя его земными поклонами, они завершают её как пятничную; иначе они достраивают её и завершают как полуденную, если только не начали её, зная, что после хутбы времени хватит лишь на один ракаат.",
+            "es": "Su tiempo comienza con el paso del sol por el cenit, por lo que ninguna parte de ella ni de sus dos sermones es válida antes. Toda ella, junto con sus dos sermones, debe caer dentro del tiempo, que se extiende hasta la puesta del sol aunque después no quede tiempo para alcanzar el ʿaṣr; lo que sigue al tiempo escogido del ẓuhr es para ella tiempo de necesidad, como para el ẓuhr. Si el sol se pone estando en ella y ya han rezado una rakʿah con sus dos postraciones, la completan como oración del viernes; si no, construyen sobre ella y la completan como ẓuhr, salvo que hayan entrado sabiendo que después del sermón el tiempo solo alcanzaba para una rakʿah.",
+            "uk": "Її час починається з проходження сонцем зеніту, тож жодна її частина й жодна частина двох її хутб недійсні до цього. Уся вона разом із двома хутбами має припасти на цей час, який триває до заходу сонця, навіть якщо після неї не залишиться часу, щоб устигнути здійснити післяполуденну молитву; а те, що після обраного часу полуденної молитви, — для неї час необхідності, як і для полуденної. Якщо сонце зайшло під час молитви, а вони вже здійснили ракаат із двома його земними уклонами, вони завершують її як п'ятничну; інакше добудовують її і завершують як полуденну, якщо тільки не почали її, знаючи, що після хутби часу вистачить лише на один ракаат."
+          },
+          "sources": [
+            {
+              "ar": "الشرح الكبير",
+              "en": "Al-Sharḥ al-Kabīr",
+              "ru": "«Аш-Шарх аль-Кабир»",
+              "es": "Al-Sharḥ al-Kabīr",
+              "uk": "«Аш-Шарх аль-Кабір»"
+            },
+            {
+              "ar": "حاشية الدسوقي",
+              "en": "Ḥāshiyat al-Dasūqī",
+              "ru": "«Хашият ад-Дасуки»",
+              "es": "Ḥāshiyat al-Dasūqī",
+              "uk": "«Хашіят ад-Дасукі»"
+            },
+            {
+              "ar": "مواهب الجليل",
+              "en": "Mawāhib al-Jalīl",
+              "ru": "«Мавахиб аль-Джалиль»",
+              "es": "Mawāhib al-Jalīl",
+              "uk": "«Мавагіб аль-Джаліль»"
+            }
+          ]
+        },
+        "shafii": {
+          "nature": "shart",
+          "text": {
+            "ar": "وقتها وقت الظهر، فلا تصحّ قبل الزوال، ويُشترط كون الخطبتين بعده، ولا تُقضى جمعةً، فإن ضاق الوقت عن خطبتين وركعتين صلّوا ظهراً، وإن خرج الوقت وهم فيها ولو قبيل السلام فاتت الجمعة وإن صلّوا ركعة، ووجب إتمامها ظهراً بناءً على ما مضى، والمسبوق كغيره.",
+            "en": "Its time is the time of ẓuhr, so it is not valid before zawāl, and the two sermons must come after zawāl. It is not made up as a Friday prayer. If the time is too short for two sermons and two rakʿahs, they pray ẓuhr. If the time ends while they are in it, even just before the salām, the Friday prayer is lost even if they have prayed one rakʿah, and they must complete it as ẓuhr, building on what they have prayed; the latecomer (masbūq) is like the others.",
+            "ru": "Её время — время полуденной молитвы, поэтому она недействительна до прохождения солнцем зенита, а две хутбы должны быть после него. Как пятничная она не восполняется. Если времени не хватает на две хутбы и два ракаата, совершают полуденную молитву. Если время истекло во время молитвы, даже незадолго до таслима, пятничная упущена, даже если совершили один ракаат, и её обязательно завершают как полуденную, достраивая на совершённом; опоздавший (масбук) — как остальные.",
+            "es": "Su tiempo es el del ẓuhr, por lo que no es válida antes del cenit, y los dos sermones deben ser después de él. No se recupera como oración del viernes. Si el tiempo no alcanza para dos sermones y dos rakʿahs, rezan el ẓuhr. Si el tiempo sale mientras están en ella, aunque sea justo antes del salām, se pierde la oración del viernes aunque hayan rezado una rakʿah, y deben completarla como ẓuhr construyendo sobre lo rezado; el rezagado (masbūq) es como los demás.",
+            "uk": "Її час — час полуденної молитви, тож вона недійсна до проходження сонцем зеніту, а дві хутби мають бути після нього. Як п'ятнична вона не надолужується. Якщо часу не вистачає на дві хутби й два ракаати, здійснюють полуденну молитву. Якщо час минув під час молитви, навіть незадовго до таслиму, п'ятничну втрачено, навіть якщо здійснили один ракаат, і її обов'язково завершують як полуденну, добудовуючи на здійсненому; той, хто запізнився (масбук), — як інші."
+          },
+          "sources": [
+            {
+              "ar": "منهاج الطالبين",
+              "en": "Minhāj al-Ṭālibīn",
+              "ru": "«Минхадж ат-Талибин»",
+              "es": "Minhāj al-Ṭālibīn",
+              "uk": "«Мінхадж ат-Талібін»"
+            },
+            {
+              "ar": "تحفة المحتاج",
+              "en": "Tuḥfat al-Muḥtāj",
+              "ru": "«Тухфат аль-Мухтадж»",
+              "es": "Tuḥfat al-Muḥtāj",
+              "uk": "«Тухфат аль-Мухтадж»"
+            },
+            {
+              "ar": "مغني المحتاج",
+              "en": "Mughnī al-Muḥtāj",
+              "ru": "«Мугни аль-Мухтадж»",
+              "es": "Mughnī al-Muḥtāj",
+              "uk": "«Мугні аль-Мухтадж»"
+            }
+          ]
+        },
+        "hanbali": {
+          "nature": "shart",
+          "text": {
+            "ar": "أوّل وقتها أوّل وقت صلاة العيد، فتصحّ هي وخطبتاها قبل الزوال جوازاً، وتجب بالزوال، وفعلها بعده أفضل، وآخره آخر وقت الظهر، ويُشترط كون الخطبتين في وقتها، فإن خرج الوقت قبل التحريمة صلّوا ظهراً، وإن خرج بعدها أتمّوها جمعة.",
+            "en": "Its time begins with the beginning of the time of the ʿĪd prayer, so it and its two sermons may validly be held before zawāl. It becomes obligatory at zawāl, and performing it after zawāl is better. Its time ends at the end of the time of ẓuhr, and the two sermons must be within its time. If the time ends before the opening takbīr (al-taḥrīmah), they pray ẓuhr; if it ends after it, they complete it as the Friday prayer.",
+            "ru": "Её время начинается с начала времени праздничной молитвы, поэтому она и две её хутбы действительны до прохождения солнцем зенита — это дозволено. Обязательной она становится с прохождением зенита, и совершать её после него лучше. Её время заканчивается с окончанием времени полуденной молитвы, а две хутбы должны быть в её время. Если время истекло до вступительного такбира (тахрима), совершают полуденную молитву; если после него — завершают её как пятничную.",
+            "es": "Su tiempo comienza con el inicio del tiempo de la oración del ʿīd, por lo que ella y sus dos sermones son válidos antes del cenit como algo permitido. Se vuelve obligatoria con el paso del sol por el cenit, y rezarla después es mejor. Su tiempo termina al final del tiempo del ẓuhr, y los dos sermones deben estar dentro de su tiempo. Si el tiempo sale antes del takbīr de apertura (al-taḥrīma), rezan el ẓuhr; si sale después, la completan como oración del viernes.",
+            "uk": "Її час починається з початку часу святкової молитви, тож вона та дві її хутби дійсні до проходження сонцем зеніту — це дозволено. Обов'язковою вона стає з проходженням зеніту, і здійснювати її після нього краще. Її час закінчується з закінченням часу полуденної молитви, а дві хутби мають бути в її час. Якщо час минув до вступного такбіру (тахріма), здійснюють полуденну молитву; якщо після нього — завершують її як п'ятничну."
+          },
+          "sources": [
+            {
+              "ar": "زاد المستقنع",
+              "en": "Zād al-Mustaqniʿ",
+              "ru": "«Зад аль-Мустакни»",
+              "es": "Zād al-Mustaqniʿ",
+              "uk": "«Зад аль-Мустакні»"
+            },
+            {
+              "ar": "كشاف القناع",
+              "en": "Kashshāf al-Qināʿ",
+              "ru": "«Кашшаф аль-Кина»",
+              "es": "Kashshāf al-Qināʿ",
+              "uk": "«Кашшаф аль-Кіна»"
+            },
+            {
+              "ar": "شرح منتهى الإرادات",
+              "en": "Sharḥ Muntahā al-Irādāt",
+              "ru": "«Шарх Мунтаха аль-Ирадат»",
+              "es": "Sharḥ Muntahā al-Irādāt",
+              "uk": "«Шарх Мунтаха аль-Ірадат»"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "salah-48",
+      "ref": "F145",
+      "bookId": "salah",
+      "number": 48,
+      "addedAt": "2026-12-15",
+      "chapter": {
+        "ar": "باب صلاة الجمعة",
+        "en": "Chapter of Friday Prayer",
+        "ru": "Раздел о пятничной молитве",
+        "es": "Capítulo de la oración del viernes",
+        "uk": "Розділ про п'ятничну молитву"
+      },
+      "title": {
+        "ar": "أقلّ ما يُجزئ من خطبة الجمعة",
+        "en": "The Minimum That Suffices for the Friday Sermon",
+        "ru": "Минимум, достаточный для пятничной хутбы",
+        "es": "Lo mínimo que basta en el sermón del viernes",
+        "uk": "Мінімум, достатній для п'ятничної хутби"
+      },
+      "summary": {
+        "ar": "ما أقلّ ما يُجزئ من خطبة الجمعة، وهل تُشترط خطبتان والعربية والقيام والطهارة؟",
+        "en": "What is the minimum that suffices for the sermon (khuṭbah) of the Friday prayer (jumuʿah), and are two sermons, Arabic, standing and ritual purity required?",
+        "ru": "Каков минимум, достаточный для хутбы пятничной молитвы (джума) и обязательны ли две хутбы, арабский язык, стояние и ритуальная чистота?",
+        "es": "¿Qué es lo mínimo que basta en el sermón (jutba) de la oración del viernes (yumuʿa), y se exigen dos sermones, el árabe, estar de pie y la pureza ritual?",
+        "uk": "Який мінімум достатній для хутби п'ятничної молитви (джума) і чи обов'язкові дві хутби, арабська мова, стояння та ритуальна чистота?"
+      },
+      "rulings": {
+        "hanafi": {
+          "nature": "shart",
+          "text": {
+            "ar": "الخطبة شرطٌ لصحّة الجمعة، وتكفي خطبةٌ واحدة، ويُجزئ فيها ذكرُ الله بنيّة الخطبة ولو تحميدةً أو تسبيحةً مع الكراهة، فلو حمد لعطاسه لم يُجزئه، ويُشترط أن تكون قبل الصلاة بحضرة مَن تنعقد بهم الجمعة ولو غير الذين يصلّونها، والخطبتان والطهارة وستر العورة والقيام سنّة، ولا تُشترط العربية ولو قدر عليها.",
+            "en": "The sermon is a condition for the validity of the Friday prayer, and a single sermon suffices; any remembrance of Allah made with the intention of the sermon is sufficient, even a single “al-ḥamdu lillāh” or “subḥān Allāh”, though this is disliked (makrūh); if he praises Allah because he sneezed, it does not suffice; it must take place before the prayer, in the presence of those through whom the Friday prayer is established, even if they are not the ones who then pray it; two sermons, ritual purity, covering the ʿawrah and standing are sunnah, and Arabic is not required even for one able to speak it.",
+            "ru": "Хутба является условием действительности пятничной молитвы, и достаточно одной хутбы; достаточно любого поминания Аллаха с намерением хутбы, даже одного «аль-хамду лилЛях» или «субхана Ллах», хотя это нежелательно (макрух); если он восхвалил Аллаха из-за того, что чихнул, этого недостаточно. Требуется, чтобы она была произнесена до молитвы в присутствии тех, с чьим участием устанавливается пятничная молитва, даже если это не те, кто затем её совершает; две хутбы, ритуальная чистота, покрытие аурата и стояние — сунна, а арабский язык не обязателен, даже если он им владеет.",
+            "es": "El sermón es condición de validez de la oración del viernes, y basta un solo sermón; basta cualquier mención de Allah hecha con la intención del sermón, aunque sea un solo «al-ḥamdu lillāh» o «subḥān Allāh», si bien es reprobable (makrūh); si alaba a Allah por haber estornudado, no basta; debe pronunciarse antes de la oración y en presencia de aquellos con quienes se constituye la oración del viernes, aunque no sean los mismos que luego la rezan; los dos sermones, la pureza ritual, cubrir la ʿawrah y estar de pie son sunnah, y no se exige el árabe aunque pueda hablarlo.",
+            "uk": "Хутба є умовою дійсності п'ятничної молитви, і достатньо однієї хутби; достатньо будь-якого згадування Аллаха з наміром хутби, навіть одного «аль-хамду ліЛлях» або «субхана Ллах», хоча це небажано (макрух); якщо він прославив Аллаха через те, що чхнув, цього недостатньо. Вимагається, щоб вона була виголошена перед молитвою в присутності тих, з чиєю участю встановлюється п'ятнична молитва, навіть якщо це не ті, хто потім її здійснює; дві хутби, ритуальна чистота, покриття аурату і стояння — сунна, а арабська мова не вимагається, навіть якщо він нею володіє."
+          },
+          "sources": [
+            {
+              "ar": "الدر المختار",
+              "en": "Al-Durr al-Mukhtār",
+              "ru": "«Ад-Дурр аль-Мухтар»",
+              "es": "Al-Durr al-Mukhtār",
+              "uk": "«Ад-Дурр аль-Мухтар»"
+            },
+            {
+              "ar": "رد المحتار",
+              "en": "Radd al-Muḥtār",
+              "ru": "«Радд аль-Мухтар»",
+              "es": "Radd al-Muḥtār",
+              "uk": "«Радд аль-Мухтар»"
+            },
+            {
+              "ar": "مراقي الفلاح",
+              "en": "Marāqī al-Falāḥ",
+              "ru": "«Мараки аль-Фалях»",
+              "es": "Marāqī al-Falāḥ",
+              "uk": "«Маракі аль-Фалях»"
+            }
+          ]
+        },
+        "maliki": {
+          "nature": "shart",
+          "text": {
+            "ar": "الخطبتان كلتاهما شرطٌ لصحّة الجمعة، قبل الصلاة داخل المسجد، يحضرهما الاثنا عشر من أوّلهما، وأقلّ كلٍّ منهما ما تسمّيه العرب خطبةً من كلامٍ فيه وعظ، فلا يُجزئ تهليلٌ أو تكبيرٌ وحده، ويُشترط أن تكونا بالعربية ولو كان الحاضرون عجماً، فإن لم يُحسنها أحدٌ منهم لم تلزمهم الجمعة، وأن يجهر بهما، والثناء على الله والصلاة على النبي ﷺ والأمر بالتقوى وقراءة شيءٍ من القرآن والدعاء مندوبة، والقيام واجبٌ غير شرط فإن خطب جالساً أثم وصحّت، والطهارة ليست شرطاً ويُكره تركها.",
+            "en": "Both sermons are a condition for the validity of the Friday prayer, delivered before the prayer inside the mosque, with the twelve present from the beginning of the first; the minimum of each is what the Arabs call a sermon: speech containing exhortation, so saying only “lā ilāha illā Allāh” or “Allāhu akbar” does not suffice; they must be in Arabic even if those present are non-Arabs — if none of them can deliver it in Arabic, the Friday prayer is not binding on them — and delivered aloud; praising Allah, invoking blessings on the Prophet ﷺ, enjoining piety (taqwā), reciting some of the Qurʾān and supplication are recommended (mandūb); standing is obligatory but not a condition, so if he delivers it seated he is sinful but it is valid; ritual purity is not a condition, but omitting it is disliked.",
+            "ru": "Обе хутбы являются условием действительности пятничной молитвы: они должны быть до молитвы, внутри мечети, и с самого их начала на них должны присутствовать те двенадцать. Минимум каждой — то, что арабы называют хутбой: речь, содержащая назидание, поэтому одних слов «ля иляха илля Ллах» или «Аллаху акбар» недостаточно; они должны быть на арабском языке, даже если присутствующие не арабы, — а если никто из них не может произнести её по-арабски, пятничная молитва для них не обязательна, — и произноситься вслух; восхваление Аллаха, благословение Пророка ﷺ, призыв к богобоязненности (таква), чтение чего-либо из Корана и мольба желательны (мандуб); стояние обязательно, но не является условием: если он произнёс хутбу сидя, он согрешил, но хутба действительна; ритуальная чистота не является условием, но её оставление нежелательно.",
+            "es": "Ambos sermones son condición de validez de la oración del viernes, antes de la oración y dentro de la mezquita, y deben asistir a ellos los doce desde su comienzo; lo mínimo de cada uno es lo que los árabes llaman sermón: un discurso que contenga exhortación, por lo que no basta decir solo «lā ilāha illā Allāh» o «Allāhu akbar»; deben pronunciarse en árabe aunque los presentes no sean árabes —si ninguno de ellos sabe pronunciarlo en árabe, la oración del viernes no les es obligatoria— y en voz alta; alabar a Allah, pedir bendiciones por el Profeta ﷺ, exhortar al temor de Allah (taqwā), recitar algo del Corán y la súplica son recomendables (mandūb); estar de pie es obligatorio pero no condición, de modo que, si lo pronuncia sentado, peca, pero el sermón es válido; la pureza ritual no es condición, pero omitirla es reprobable.",
+            "uk": "Обидві хутби є умовою дійсності п'ятничної молитви: вони мають бути перед молитвою, усередині мечеті, і з самого їх початку на них мають бути присутні ті дванадцятеро. Мінімум кожної — те, що араби називають хутбою: промова, яка містить повчання, тож самих лише слів «ля іляха ілля Ллах» або «Аллаху акбар» недостатньо; вони мають бути арабською мовою, навіть якщо присутні не араби, — а якщо ніхто з них не може виголосити її арабською, п'ятнична молитва для них не обов'язкова, — і виголошуватися вголос; прославлення Аллаха, благословення Пророка ﷺ, заклик до богобоязливості (таква), читання чогось із Корану і благання бажані (мандуб); стояння обов'язкове, але не є умовою: якщо він виголосив хутбу сидячи, він згрішив, але хутба дійсна; ритуальна чистота не є умовою, але її залишення небажане."
+          },
+          "sources": [
+            {
+              "ar": "الشرح الكبير",
+              "en": "Al-Sharḥ al-Kabīr",
+              "ru": "«Аш-Шарх аль-Кабир»",
+              "es": "Al-Sharḥ al-Kabīr",
+              "uk": "«Аш-Шарх аль-Кабір»"
+            },
+            {
+              "ar": "حاشية الدسوقي",
+              "en": "Ḥāshiyat al-Dasūqī",
+              "ru": "«Хашият ад-Дасуки»",
+              "es": "Ḥāshiyat al-Dasūqī",
+              "uk": "«Хашіят ад-Дасукі»"
+            },
+            {
+              "ar": "الشرح الصغير",
+              "en": "Al-Sharḥ al-Ṣaghīr",
+              "ru": "«Аш-Шарх ас-Сагир»",
+              "es": "Al-Sharḥ al-Ṣaghīr",
+              "uk": "«Аш-Шарх ас-Сагір»"
+            }
+          ]
+        },
+        "shafii": {
+          "nature": "shart",
+          "text": {
+            "ar": "تُشترط خطبتان قبل الصلاة، وأركانهما: حمد الله والصلاة على رسول الله ﷺ بلفظَي الحمد والصلاة، والوصية بالتقوى، وهذه الثلاثة في كلٍّ منهما، وقراءة آيةٍ في إحداهما، والدعاء للمؤمنين في الثانية، ويُشترط كون الأركان بالعربية، فإن لم يمكن تعلّمها خطب بلغته، والقيام فيهما إن قدر، وإسماع الأركان أربعين، والموالاة، والطهارة من الحدث والخبث، وستر العورة.",
+            "en": "Two sermons before the prayer are required, and their pillars are: praising Allah and invoking blessings on the Messenger of Allah ﷺ, using the words “ḥamd” (praise) and “ṣalāh” (blessing), and enjoining piety (taqwā) — these three in each of the two; reciting a verse in one of them; and supplicating for the believers in the second; the pillars must be in Arabic — if it cannot be learned, he delivers them in his own language — and he must stand in both if able, make the pillars audible to forty, observe continuity (muwālāh) between their parts, be free of ritual impurity and of filth, and have his ʿawrah covered.",
+            "ru": "Требуются две хутбы перед молитвой, и их столпы: восхваление Аллаха и благословение Посланника Аллаха ﷺ словами «хамд» (хвала) и «салят» (благословение) и призыв к богобоязненности (таква) — эти три в каждой из двух; чтение аята в одной из них и мольба за верующих во второй; столпы должны быть на арабском языке — если выучить его невозможно, он произносит их на своём языке, — и требуются стояние в обеих при возможности, произнесение столпов так, чтобы их слышали сорок человек, непрерывность, чистота от осквернения (хадас) и от нечистоты и покрытие аурата.",
+            "es": "Se exigen dos sermones antes de la oración, y sus pilares son: alabar a Allah y pedir bendiciones por el Mensajero de Allah ﷺ con las palabras «ḥamd» (alabanza) y «ṣalāh» (bendición), y exhortar al temor de Allah (taqwā), estos tres en cada uno de los dos; recitar una aleya en uno de ellos; y suplicar por los creyentes en el segundo; los pilares deben ser en árabe —si no es posible aprenderlo, los pronuncia en su lengua—, y se exige estar de pie en ambos si puede, hacer oír los pilares a cuarenta, la continuidad entre sus partes, estar libre de impureza ritual (hadath) y de impureza material, y cubrir la ʿawrah.",
+            "uk": "Вимагаються дві хутби перед молитвою, і їхні стовпи: прославлення Аллаха і благословення Посланника Аллаха ﷺ словами «хамд» (хвала) і «салят» (благословення) та заклик до богобоязливості (таква) — ці три в кожній із двох; читання аяту в одній із них і благання за віруючих у другій; стовпи мають бути арабською мовою — якщо вивчити її неможливо, він виголошує їх своєю мовою, — і вимагаються стояння в обох за змоги, виголошення стовпів так, щоб їх чули сорок осіб, безперервність, чистота від осквернення (хадас) і від нечистоти та покриття аурату."
+          },
+          "sources": [
+            {
+              "ar": "منهاج الطالبين",
+              "en": "Minhāj al-Ṭālibīn",
+              "ru": "«Минхадж ат-Талибин»",
+              "es": "Minhāj al-Ṭālibīn",
+              "uk": "«Мінхадж ат-Талібін»"
+            },
+            {
+              "ar": "مغني المحتاج",
+              "en": "Mughnī al-Muḥtāj",
+              "ru": "«Мугни аль-Мухтадж»",
+              "es": "Mughnī al-Muḥtāj",
+              "uk": "«Мугні аль-Мухтадж»"
+            },
+            {
+              "ar": "تحفة المحتاج",
+              "en": "Tuḥfat al-Muḥtāj",
+              "ru": "«Тухфат аль-Мухтадж»",
+              "es": "Tuḥfat al-Muḥtāj",
+              "uk": "«Тухфат аль-Мухтадж»"
+            }
+          ]
+        },
+        "hanbali": {
+          "nature": "shart",
+          "text": {
+            "ar": "تُشترط خطبتان قبل الصلاة، ولا تصحّ كلٌّ منهما إلا بحمد الله بلفظ «الحمد لله»، والصلاة على رسول الله ﷺ بلفظ الصلاة، وقراءة آيةٍ كاملة، والوصية بتقوى الله، مع النية والموالاة والجهر بحيث يسمع العدد المعتبر، ولا تصحّ بغير العربية مع القدرة عليها، ولا تُشترط لهما الطهارة ولا ستر العورة، والقيام والدعاء للمسلمين سنّة.",
+            "en": "Two sermons before the prayer are required, and neither is valid without praising Allah with the words “al-ḥamdu lillāh”, invoking blessings on the Messenger of Allah ﷺ with the word “ṣalāh”, reciting a complete verse and enjoining fear of Allah (taqwā), together with intention, continuity and speaking loudly enough for the required number to hear; they are not valid in a language other than Arabic for one able to use it; ritual purity and covering the ʿawrah are not conditions for them, and standing and supplicating for the Muslims are sunnah.",
+            "ru": "Требуются две хутбы перед молитвой, и ни одна из них не действительна без восхваления Аллаха словами «аль-хамду лилЛях», благословения Посланника Аллаха ﷺ словом «салят», чтения полного аята и призыва к богобоязненности (таква), при наличии намерения, непрерывности и произнесения вслух так, чтобы их слышало требуемое число людей; они недействительны не на арабском языке, если он может говорить по-арабски; ритуальная чистота и покрытие аурата для них не являются условием, а стояние и мольба за мусульман — сунна.",
+            "es": "Se exigen dos sermones antes de la oración, y ninguno es válido sin alabar a Allah con las palabras «al-ḥamdu lillāh», pedir bendiciones por el Mensajero de Allah ﷺ con la palabra «ṣalāh», recitar una aleya completa y exhortar al temor de Allah (taqwā), junto con la intención, la continuidad y pronunciarlos en voz alta de modo que los oiga el número requerido; no son válidos en una lengua distinta del árabe si puede usarlo; la pureza ritual y cubrir la ʿawrah no son condición para ellos, y estar de pie y suplicar por los musulmanes son sunnah.",
+            "uk": "Вимагаються дві хутби перед молитвою, і жодна з них не дійсна без прославлення Аллаха словами «аль-хамду ліЛлях», благословення Посланника Аллаха ﷺ словом «салят», читання повного аяту і заклику до богобоязливості (таква), за наявності наміру, безперервності та виголошення вголос так, щоб їх чула потрібна кількість людей; вони недійсні не арабською мовою, якщо він здатен говорити арабською; ритуальна чистота і покриття аурату для них не є умовою, а стояння і благання за мусульман — сунна."
+          },
+          "sources": [
+            {
+              "ar": "زاد المستقنع",
+              "en": "Zād al-Mustaqniʿ",
+              "ru": "«Зад аль-Мустакни»",
+              "es": "Zād al-Mustaqniʿ",
+              "uk": "«Зад аль-Мустакні»"
+            },
+            {
+              "ar": "كشاف القناع",
+              "en": "Kashshāf al-Qināʿ",
+              "ru": "«Кашшаф аль-Кина»",
+              "es": "Kashshāf al-Qināʿ",
+              "uk": "«Кашшаф аль-Кіна»"
+            },
+            {
+              "ar": "شرح منتهى الإرادات",
+              "en": "Sharḥ Muntahā al-Irādāt",
+              "ru": "«Шарх Мунтаха аль-Ирадат»",
+              "es": "Sharḥ Muntahā al-Irādāt",
+              "uk": "«Шарх Мунтаха аль-Ірадат»"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "salah-49",
+      "ref": "F146",
+      "bookId": "salah",
+      "number": 49,
+      "addedAt": "2026-12-15",
+      "chapter": {
+        "ar": "باب صلاة الجمعة",
+        "en": "Chapter of Friday Prayer",
+        "ru": "Раздел о пятничной молитве",
+        "es": "Capítulo de la oración del viernes",
+        "uk": "Розділ про п'ятничну молитву"
+      },
+      "title": {
+        "ar": "حكم الجلوس بين خطبتي الجمعة وقدره",
+        "en": "Sitting Between the Two Sermons of the Friday Prayer and Its Length",
+        "ru": "Сидение между двумя хутбами пятничной молитвы и его продолжительность",
+        "es": "La sentada entre los dos sermones de la oración del viernes y su duración",
+        "uk": "Сидіння між двома хутбами п'ятничної молитви та його тривалість"
+      },
+      "summary": {
+        "ar": "هل يجب الجلوس بين خطبتي الجمعة، وما قدره، وكيف يفصل من خطب جالساً؟",
+        "en": "Is sitting between the two sermons of the Friday prayer (jumuʿah) obligatory, how long is it, and how does one who preaches seated separate them?",
+        "ru": "Обязательно ли сидение между двумя хутбами пятничной молитвы (джума), какова его продолжительность и как разделяет их тот, кто произносит хутбу сидя?",
+        "es": "¿Es obligatorio sentarse entre los dos sermones (jutba) de la oración del viernes (yumuʿa), cuánto dura y cómo los separa quien predica sentado?",
+        "uk": "Чи обов'язкове сидіння між двома хутбами п'ятничної молитви (джума), яка його тривалість і як розділяє їх той, хто виголошує хутбу сидячи?"
+      },
+      "rulings": {
+        "hanafi": {
+          "grade": "sunnah",
+          "text": {
+            "ar": "يُسنّ أن يفصل الخطيب بين الخطبتين بجلسة قدر ثلاث آيات، وتاركها مسيء، ولو خطب قاعداً أجزأه، ويُكره ذلك من غير عذر.",
+            "en": "It is sunnah for the preacher to separate the two sermons with a sitting the length of three verses, and whoever omits it has done wrong; if he preaches seated, it suffices, but this is disliked without an excuse.",
+            "ru": "Сунна — чтобы проповедник разделял две хутбы сидением длительностью в три аята, и оставивший его поступает дурно; если он произнёс хутбу сидя, этого достаточно, но без уважительной причины это нежелательно.",
+            "es": "Es sunnah que el predicador separe los dos sermones con una sentada de la duración de tres aleyas, y quien la omite obra mal; si predica sentado, le basta, pero sin excusa esto es reprobable (makrūh).",
+            "uk": "Сунна — щоб проповідник розділяв дві хутби сидінням тривалістю в три аяти, і той, хто його залишає, чинить погано; якщо він виголосив хутбу сидячи, цього достатньо, але без поважної причини це небажано."
+          },
+          "sources": [
+            {
+              "ar": "الدر المختار",
+              "en": "Al-Durr al-Mukhtār",
+              "ru": "«Ад-Дурр аль-Мухтар»",
+              "es": "Al-Durr al-Mukhtār",
+              "uk": "«Ад-Дурр аль-Мухтар»"
+            },
+            {
+              "ar": "الهداية",
+              "en": "Al-Hidāyah",
+              "ru": "«Аль-Хидая»",
+              "es": "Al-Hidāyah",
+              "uk": "«Аль-Хідая»"
+            },
+            {
+              "ar": "مراقي الفلاح",
+              "en": "Marāqī al-Falāḥ",
+              "ru": "«Мараки аль-Фалях»",
+              "es": "Marāqī al-Falāḥ",
+              "uk": "«Маракі аль-Фалях»"
+            }
+          ]
+        },
+        "maliki": {
+          "grade": "sunnah",
+          "text": {
+            "ar": "يُسنّ جلوس الخطيب بين الخطبتين للفصل بينهما والاستراحة من تعب القيام، وقدره قدر الجلوس بين السجدتين.",
+            "en": "It is sunnah for the preacher to sit between the two sermons, to separate them and to rest from the fatigue of standing, and its length is that of the sitting between the two prostrations.",
+            "ru": "Сунна — чтобы проповедник сидел между двумя хутбами для их разделения и отдыха от утомления стоянием, и продолжительность его — как у сидения между двумя земными поклонами.",
+            "es": "Es sunnah que el predicador se siente entre los dos sermones para separarlos y descansar del cansancio de estar de pie, y su duración es la de la sentada entre las dos postraciones.",
+            "uk": "Сунна — щоб проповідник сидів між двома хутбами для їх розділення та відпочинку від утоми стояння, і тривалість його — як у сидіння між двома земними уклонами."
+          },
+          "sources": [
+            {
+              "ar": "الشرح الكبير",
+              "en": "Al-Sharḥ al-Kabīr",
+              "ru": "«Аш-Шарх аль-Кабир»",
+              "es": "Al-Sharḥ al-Kabīr",
+              "uk": "«Аш-Шарх аль-Кабір»"
+            },
+            {
+              "ar": "الخرشي على خليل",
+              "en": "Al-Kharashī ʿalā Khalīl",
+              "ru": "«Аль-Хараши аля Халиль»",
+              "es": "Al-Kharashī ʿalā Khalīl",
+              "uk": "«Аль-Хараші аля Халіль»"
+            },
+            {
+              "ar": "مواهب الجليل",
+              "en": "Mawāhib al-Jalīl",
+              "ru": "«Мавахиб аль-Джалиль»",
+              "es": "Mawāhib al-Jalīl",
+              "uk": "«Мавагіб аль-Джаліль»"
+            }
+          ]
+        },
+        "shafii": {
+          "grade": "fard",
+          "nature": "shart",
+          "text": {
+            "ar": "الجلوس بين الخطبتين شرط لصحتهما، وتجب فيه الطمأنينة، ويُسنّ أن يكون خفيفاً قدر سورة الإخلاص، ومن خطب قاعداً لعجزه وجب أن يفصل بينهما بسكتة، ولا يكفيه الاضطجاع.",
+            "en": "Sitting between the two sermons is a condition for their validity, and stillness (ṭumaʾnīnah) in it is obligatory; it is sunnah that it be brief, about the length of Sūrat al-Ikhlāṣ. Whoever preaches seated because he is unable to stand must separate them with a pause of silence, and lying down does not suffice for him.",
+            "ru": "Сидение между двумя хутбами — условие их действительности, и в нём обязательно спокойствие (тумания); сунна — чтобы оно было коротким, длительностью примерно в суру «аль-Ихлас». Тот, кто произносит хутбу сидя из-за неспособности стоять, обязан разделить их паузой молчания, и лечь для этого ему недостаточно.",
+            "es": "Sentarse entre los dos sermones es condición de su validez, y en ello es obligatoria la quietud (ṭumaʾnīnah); es sunnah que sea breve, de la duración aproximada de la sura al-Ijlāṣ. Quien predica sentado por no poder estar de pie debe separarlos con una pausa de silencio, y no le basta con tumbarse.",
+            "uk": "Сидіння між двома хутбами — умова їхньої дійсності, і в ньому обов'язковий спокій (туманіна); сунна — щоб воно було коротким, тривалістю приблизно в суру «аль-Іхлас». Той, хто виголошує хутбу сидячи через нездатність стояти, мусить розділити їх паузою мовчання, і лягти для цього йому недостатньо."
+          },
+          "sources": [
+            {
+              "ar": "منهاج الطالبين",
+              "en": "Minhāj al-Ṭālibīn",
+              "ru": "«Минхадж ат-Талибин»",
+              "es": "Minhāj al-Ṭālibīn",
+              "uk": "«Мінхадж ат-Талібін»"
+            },
+            {
+              "ar": "مغني المحتاج",
+              "en": "Mughnī al-Muḥtāj",
+              "ru": "«Мугни аль-Мухтадж»",
+              "es": "Mughnī al-Muḥtāj",
+              "uk": "«Мугні аль-Мухтадж»"
+            },
+            {
+              "ar": "المجموع",
+              "en": "Al-Majmūʿ",
+              "ru": "«Аль-Маджму»",
+              "es": "Al-Majmūʿ",
+              "uk": "«Аль-Маджму»"
+            }
+          ]
+        },
+        "hanbali": {
+          "grade": "sunnah",
+          "text": {
+            "ar": "يُسنّ أن يجلس الخطيب بين الخطبتين جلسة خفيفة جداً بقدر سورة الإخلاص ولا تجب، فإن لم يجلس أو خطب جالساً لعذر أو غيره فصل بينهما بسكتة.",
+            "en": "It is sunnah for the preacher to sit between the two sermons for a very brief sitting the length of Sūrat al-Ikhlāṣ, and it is not obligatory; if he does not sit, or preaches seated whether for an excuse or otherwise, he separates them with a pause of silence.",
+            "ru": "Сунна — чтобы проповедник садился между двумя хутбами очень коротко, на длительность суры «аль-Ихлас», и это не обязательно; если он не сел или произносит хутбу сидя — по уважительной причине или без неё, — он разделяет их паузой молчания.",
+            "es": "Es sunnah que el predicador se siente entre los dos sermones una sentada muy breve, de la duración de la sura al-Ijlāṣ, y no es obligatorio; si no se sienta, o predica sentado, con excusa o sin ella, los separa con una pausa de silencio.",
+            "uk": "Сунна — щоб проповідник сідав між двома хутбами дуже коротко, на тривалість сури «аль-Іхлас», і це не обов'язково; якщо він не сів або виголошує хутбу сидячи — з поважною причиною чи без неї, — він розділяє їх паузою мовчання."
+          },
+          "sources": [
+            {
+              "ar": "زاد المستقنع",
+              "en": "Zād al-Mustaqniʿ",
+              "ru": "«Зад аль-Мустакни»",
+              "es": "Zād al-Mustaqniʿ",
+              "uk": "«Зад аль-Мустакні»"
+            },
+            {
+              "ar": "كشاف القناع",
+              "en": "Kashshāf al-Qināʿ",
+              "ru": "«Кашшаф аль-Кина»",
+              "es": "Kashshāf al-Qināʿ",
+              "uk": "«Кашшаф аль-Кіна»"
+            },
+            {
+              "ar": "شرح منتهى الإرادات",
+              "en": "Sharḥ Muntahā al-Irādāt",
+              "ru": "«Шарх Мунтаха аль-Ирадат»",
+              "es": "Sharḥ Muntahā al-Irādāt",
+              "uk": "«Шарх Мунтаха аль-Ірадат»"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "salah-50",
+      "ref": "F147",
+      "bookId": "salah",
+      "number": 50,
+      "addedAt": "2026-12-15",
+      "chapter": {
+        "ar": "باب صلاة الجمعة",
+        "en": "Chapter of Friday Prayer",
+        "ru": "Раздел о пятничной молитве",
+        "es": "Capítulo de la oración del viernes",
+        "uk": "Розділ про п'ятничну молитву"
+      },
+      "title": {
+        "ar": "حكم الإنصات للخطبة والكلام أثناءها",
+        "en": "Listening Silently to the Friday Sermon and Speaking During It",
+        "ru": "Безмолвное слушание пятничной хутбы и разговоры во время неё",
+        "es": "Escuchar en silencio el sermón del viernes y hablar durante él",
+        "uk": "Мовчазне слухання п'ятничної хутби та розмови під час неї"
+      },
+      "summary": {
+        "ar": "هل يحرم الكلام والخطيب يخطب، وهل يشمل من لا يسمع، وما الذي يُستثنى منه كردّ السلام وتشميت العاطس، ومتى يبدأ المنع وينتهي؟",
+        "en": "Is speaking forbidden while the preacher delivers the sermon (khuṭbah) of the Friday prayer (jumuʿah), does this include one who cannot hear, what is excepted, such as returning a greeting or answering a sneezer, and when does the prohibition begin and end?",
+        "ru": "Запрещено ли разговаривать, пока проповедник произносит хутбу пятничной молитвы (джума), касается ли это того, кто её не слышит, что из этого исключено — например, ответ на приветствие и пожелание чихнувшему, — и когда запрет начинается и заканчивается?",
+        "es": "¿Está prohibido hablar mientras el predicador pronuncia el sermón (jutba) de la oración del viernes (yumuʿa), incluye esto a quien no lo oye, qué se exceptúa, como devolver el saludo o responder al que estornuda, y cuándo empieza y termina la prohibición?",
+        "uk": "Чи заборонено розмовляти, поки проповідник виголошує хутбу п'ятничної молитви (джума), чи стосується це того, хто її не чує, що з цього виключено — наприклад, відповідь на привітання та побажання тому, хто чхнув, — і коли заборона починається й закінчується?"
+      },
+      "rulings": {
+        "hanafi": {
+          "grade": "makruh",
+          "text": {
+            "ar": "يحرم الكلام من خروج الإمام للخطبة إلى أن يفرغ من الصلاة، ولو بين الخطبتين، على القريب والبعيد الذي لا يسمع، وفي الخطبة يحرم كلّ كلام ولو تسبيحاً أو أمراً بمعروف، ويجب الاستماع والسكوت؛ فلا يردّ السلام ولا يشمّت العاطس، ويصلّي على النبي ﷺ في نفسه عند سماع اسمه، ويحمد العاطسُ في نفسه، ويجب الكلام لتحذير من يُخاف هلاكه كأعمى يُخشى تردّيه في بئر.",
+            "en": "Speaking is forbidden from when the imam comes out for the sermon until he finishes the prayer, even between the two sermons, for those near and those far who cannot hear. During the sermon all speech is forbidden, even glorifying Allah or enjoining good, and listening and silence are obligatory. So one does not return a greeting or answer a sneezer with “may Allah have mercy on you” (tashmīt); one blesses the Prophet ﷺ inwardly on hearing his name, and one who sneezes praises Allah inwardly. Speaking is obligatory to warn someone feared to perish, such as a blind man who may fall into a well.",
+            "ru": "Разговаривать запрещено с момента, когда имам выходит для хутбы, и до окончания им молитвы, даже между двумя хутбами, — и находящемуся близко, и далёкому, который не слышит. Во время хутбы запрещена любая речь, даже прославление Аллаха или призыв к одобряемому, и обязательно слушать и молчать. Поэтому не отвечают на приветствие и не говорят чихнувшему «да помилует тебя Аллах» (ташмит); благословляют Пророка ﷺ про себя, услышав его имя, а чихнувший восхваляет Аллаха про себя. Говорить обязательно, чтобы предостеречь того, кому грозит гибель, например слепого, который может упасть в колодец.",
+            "es": "Hablar está prohibido desde que el imam sale para el sermón hasta que termina la oración, incluso entre los dos sermones, tanto para quien está cerca como para quien está lejos y no oye. Durante el sermón está prohibida toda palabra, aunque sea glorificar a Allah u ordenar el bien, y es obligatorio escuchar y callar. Por eso no se devuelve el saludo ni se responde al que estornuda con «que Allah tenga misericordia de ti» (tashmīt); se bendice al Profeta ﷺ en el interior al oír su nombre, y quien estornuda alaba a Allah en su interior. Es obligatorio hablar para advertir a quien se teme que perezca, como un ciego del que se teme que caiga en un pozo.",
+            "uk": "Розмовляти заборонено з моменту, коли імам виходить для хутби, і до завершення ним молитви, навіть між двома хутбами, — і тому, хто поруч, і тому, хто далеко й не чує. Під час хутби заборонене будь-яке мовлення, навіть прославлення Аллаха чи заклик до схвалюваного, і обов'язково слухати й мовчати. Тому не відповідають на привітання і не кажуть тому, хто чхнув, «нехай помилує тебе Аллах» (ташміт); благословляють Пророка ﷺ подумки, почувши його ім'я, а той, хто чхнув, прославляє Аллаха подумки. Говорити обов'язково, щоб застерегти того, кому загрожує загибель, як-от сліпого, який може впасти в криницю."
+          },
+          "sources": [
+            {
+              "ar": "الدر المختار",
+              "en": "Al-Durr al-Mukhtār",
+              "ru": "«Ад-Дурр аль-Мухтар»",
+              "es": "Al-Durr al-Mukhtār",
+              "uk": "«Ад-Дурр аль-Мухтар»"
+            },
+            {
+              "ar": "رد المحتار",
+              "en": "Radd al-Muḥtār",
+              "ru": "«Радд аль-Мухтар»",
+              "es": "Radd al-Muḥtār",
+              "uk": "«Радд аль-Мухтар»"
+            },
+            {
+              "ar": "مراقي الفلاح",
+              "en": "Marāqī al-Falāḥ",
+              "ru": "«Мараки аль-Фалях»",
+              "es": "Marāqī al-Falāḥ",
+              "uk": "«Маракі аль-Фалях»"
+            }
+          ]
+        },
+        "maliki": {
+          "grade": "haram",
+          "text": {
+            "ar": "يحرم الكلام من شروع الخطيب في الخطبة لا قبله ولو كان جالساً على المنبر، وفي جلوسه بين الخطبتين، إلى فراغه منهما، ولو على من لا يسمع لبعدٍ أو صمم، إلا أن يلغو الخطيب بما يخرج عن الخطبة؛ ويحرم السلام وردّه ولو بالإشارة، وتشميت العاطس، ونهي المتكلّم ولو بالإشارة، ويُندب سرّاً حمد العاطس والتأمين والتعوّذ والصلاة على النبي ﷺ عند ذكر سببها، ويجوز ذكرٌ قليل سرّاً.",
+            "en": "Speaking is forbidden from when the preacher begins the sermon, not before, even if he is already seated on the pulpit, and also while he sits between the two sermons, until he finishes them, even for one who cannot hear because of distance or deafness, unless the preacher strays into speech outside the sermon. Greeting and returning a greeting are forbidden, even by gesture, as are answering a sneezer (tashmīt) and telling a speaker to be quiet, even by gesture. It is recommended, silently, for one who sneezes to praise Allah, and for those present to say āmīn, seek refuge with Allah and bless the Prophet ﷺ when the occasion for each is mentioned; a little silent remembrance of Allah (dhikr) is permitted.",
+            "ru": "Разговаривать запрещено с момента, когда проповедник начинает хутбу, но не раньше, даже если он уже сидит на минбаре, а также пока он сидит между двумя хутбами, и до их окончания, даже тому, кто не слышит из-за удалённости или глухоты, — если только проповедник не отвлечётся на речь, не относящуюся к хутбе. Запрещены приветствие и ответ на него, даже жестом, пожелание чихнувшему (ташмит) и призыв говорящего к молчанию, даже жестом. Желательно про себя: чихнувшему — восхвалить Аллаха, а также сказать «амин», попросить защиты у Аллаха и благословить Пророка ﷺ, когда упоминается то, что к этому побуждает; немного поминания Аллаха (зикр) про себя дозволено.",
+            "es": "Hablar está prohibido desde que el predicador comienza el sermón, no antes, aunque ya esté sentado en el almimbar, y también mientras se sienta entre los dos sermones, hasta que los termina, incluso para quien no oye por la distancia o por sordera, salvo que el predicador se desvíe a palabras ajenas al sermón. Están prohibidos saludar y devolver el saludo, aunque sea con un gesto, responder al que estornuda (tashmīt) y mandar callar al que habla, aunque sea con un gesto. Es recomendable, en silencio, que quien estornuda alabe a Allah, y decir amín, pedir refugio en Allah y bendecir al Profeta ﷺ cuando se menciona lo que lo motiva; se permite un poco de recuerdo de Allah (dhikr) en silencio.",
+            "uk": "Розмовляти заборонено з моменту, коли проповідник починає хутбу, але не раніше, навіть якщо він уже сидить на мінбарі, а також поки він сидить між двома хутбами, і до їх завершення, навіть тому, хто не чує через віддаленість чи глухоту, — хіба що проповідник відволічеться на мовлення, що не стосується хутби. Заборонені привітання й відповідь на нього, навіть жестом, побажання тому, хто чхнув (ташміт), і закликання того, хто говорить, до мовчання, навіть жестом. Бажано подумки: тому, хто чхнув, — прославити Аллаха, а також сказати «амін», попросити захисту в Аллаха й благословити Пророка ﷺ, коли згадується те, що до цього спонукає; трохи поминання Аллаха (зікр) подумки дозволено."
+          },
+          "sources": [
+            {
+              "ar": "الشرح الكبير",
+              "en": "Al-Sharḥ al-Kabīr",
+              "ru": "«Аш-Шарх аль-Кабир»",
+              "es": "Al-Sharḥ al-Kabīr",
+              "uk": "«Аш-Шарх аль-Кабір»"
+            },
+            {
+              "ar": "حاشية الدسوقي",
+              "en": "Ḥāshiyat al-Dasūqī",
+              "ru": "«Хашият ад-Дасуки»",
+              "es": "Ḥāshiyat al-Dasūqī",
+              "uk": "«Хашіят ад-Дасукі»"
+            },
+            {
+              "ar": "الشرح الصغير",
+              "en": "Al-Sharḥ al-Ṣaghīr",
+              "ru": "«Аш-Шарх ас-Сагир»",
+              "es": "Al-Sharḥ al-Ṣaghīr",
+              "uk": "«Аш-Шарх ас-Сагір»"
+            }
+          ]
+        },
+        "shafii": {
+          "grade": "makruh",
+          "text": {
+            "ar": "يُكره الكلام في الخطبتين ولا يحرم، ويُسنّ الإنصات للسامع وغيره، والأولى لمن لا يسمع أن يشتغل بالتلاوة والذكر سرّاً، إلا إذا لم يحضر إلا أربعون فيحرم على أحدهم كلامٌ يفوّته سماع ركن؛ ولا يُكره قبل الخطبة ولا بعدها ولا بين الخطبتين، ولا لتحذير من يُخشى عليه كأعمى يقع في بئر بل قد يجب، ويُكره السلام ويجب ردّه، ويُسنّ تشميت العاطس، ورفع الصوت بلا مبالغة بالصلاة على النبي ﷺ عند ذكر الخطيب له.",
+            "en": "Speaking during the two sermons is disliked but not forbidden, and listening silently is recommended (sunnah) both for those who hear and for others; for one who cannot hear it is better to busy himself silently with recitation and remembrance of Allah. However, if only forty are present, it is forbidden for any of them to speak in a way that makes him miss hearing an integral part of the sermon. It is not disliked before the sermon, after it or between the two sermons, nor to warn someone in danger, such as a blind man about to fall into a well; this may even be obligatory. Greeting is disliked, but returning a greeting is obligatory; answering a sneezer (tashmīt) is recommended, as is raising the voice without excess to bless the Prophet ﷺ when the preacher mentions him.",
+            "ru": "Разговаривать во время двух хутб нежелательно, но не запрещено, и молча слушать — сунна как для слышащих, так и для остальных; тому, кто не слышит, лучше заниматься про себя чтением Корана и поминанием Аллаха. Однако если присутствуют только сорок человек, любому из них запрещена речь, из-за которой он не услышит один из столпов хутбы. Не нежелательно говорить до хутбы, после неё и между двумя хутбами, а также чтобы предостеречь того, кому грозит опасность, например слепого, который вот-вот упадёт в колодец, — это может быть даже обязательно. Приветствовать нежелательно, но ответить на приветствие обязательно; пожелание чихнувшему (ташмит) — сунна, как и умеренное повышение голоса при благословении Пророка ﷺ, когда проповедник упоминает его.",
+            "es": "Hablar durante los dos sermones es reprobable pero no está prohibido, y escuchar en silencio es sunnah tanto para quien oye como para los demás; para quien no oye es mejor ocuparse en silencio con la recitación y el recuerdo de Allah. No obstante, si solo están presentes cuarenta, a cualquiera de ellos le está prohibido hablar de modo que deje de oír una parte esencial del sermón. No es reprobable antes del sermón, después de él ni entre los dos sermones, ni para advertir a quien corre peligro, como un ciego a punto de caer en un pozo; esto incluso puede ser obligatorio. Saludar es reprobable, pero devolver el saludo es obligatorio; responder al que estornuda (tashmīt) es sunnah, así como alzar la voz sin exceso para bendecir al Profeta ﷺ cuando el predicador lo menciona.",
+            "uk": "Розмовляти під час двох хутб небажано, але не заборонено, і мовчки слухати — сунна як для тих, хто чує, так і для інших; тому, хто не чує, краще займатися подумки читанням Корану та поминанням Аллаха. Проте якщо присутні лише сорок осіб, кожному з них заборонено мовлення, через яке він не почує один зі стовпів хутби. Не небажано говорити до хутби, після неї та між двома хутбами, а також щоб застерегти того, кому загрожує небезпека, як-от сліпого, який ось-ось упаде в криницю, — це може бути навіть обов'язковим. Вітатися небажано, але відповісти на привітання обов'язково; побажання тому, хто чхнув (ташміт), — сунна, як і помірне підвищення голосу під час благословення Пророка ﷺ, коли проповідник згадує його."
+          },
+          "sources": [
+            {
+              "ar": "منهاج الطالبين",
+              "en": "Minhāj al-Ṭālibīn",
+              "ru": "«Минхадж ат-Талибин»",
+              "es": "Minhāj al-Ṭālibīn",
+              "uk": "«Мінхадж ат-Талібін»"
+            },
+            {
+              "ar": "تحفة المحتاج",
+              "en": "Tuḥfat al-Muḥtāj",
+              "ru": "«Тухфат аль-Мухтадж»",
+              "es": "Tuḥfat al-Muḥtāj",
+              "uk": "«Тухфат аль-Мухтадж»"
+            },
+            {
+              "ar": "مغني المحتاج",
+              "en": "Mughnī al-Muḥtāj",
+              "ru": "«Мугни аль-Мухтадж»",
+              "es": "Mughnī al-Muḥtāj",
+              "uk": "«Мугні аль-Мухтадж»"
+            }
+          ]
+        },
+        "hanbali": {
+          "grade": "haram",
+          "text": {
+            "ar": "يحرم الكلام والإمام يخطب على من يسمعه، ولو في حال تنفّسه، إلا للخطيب ولمن كلّمه لمصلحة، ولا يحرم على البعيد الذي لا يسمعه، ويُستحبّ له الذكر والقراءة سرّاً؛ ويباح قبل الخطبتين وبعدهما، وبينهما إذا سكت، وإذا شرع في الدعاء، ويجوز ردّ السلام وتشميت العاطس نطقاً، وتُسنّ الصلاة على النبي ﷺ سرّاً إذا سمعها، ويجب الكلام لتحذير ضرير أو غافل من هلكة.",
+            "en": "Speaking while the imam delivers the sermon is forbidden for one who can hear him, even while he pauses for breath, except for the preacher himself and one whom he addresses for a valid purpose. It is not forbidden for one far away who cannot hear him; for him silent remembrance of Allah and recitation are recommended. It is permitted before and after the two sermons, between them while the preacher is silent, and once he begins the supplication. Returning a greeting and answering a sneezer (tashmīt) aloud are permitted, blessing the Prophet ﷺ silently on hearing it is recommended (sunnah), and speaking is obligatory to warn a blind or heedless person of mortal danger.",
+            "ru": "Разговаривать, пока имам произносит хутбу, запрещено тому, кто его слышит, даже когда он переводит дыхание, — кроме самого проповедника и того, к кому он обратился ради пользы. Тому, кто далеко и не слышит его, это не запрещено, и ему желательно поминание Аллаха и чтение Корана про себя. Говорить дозволено до и после двух хутб, между ними, пока проповедник молчит, и когда он начинает мольбу. Дозволено вслух ответить на приветствие и пожелать чихнувшему (ташмит); благословлять Пророка ﷺ про себя, услышав упоминание о нём, — сунна; а предостеречь слепого или беспечного от гибели обязательно.",
+            "es": "Hablar mientras el imam pronuncia el sermón está prohibido para quien lo oye, incluso cuando hace una pausa para respirar, salvo para el propio predicador y para aquel a quien se dirige por un motivo legítimo. No está prohibido para quien está lejos y no lo oye; para él es recomendable el recuerdo de Allah y la recitación en silencio. Se permite hablar antes y después de los dos sermones, entre ellos mientras el predicador calla, y cuando comienza la súplica. Se permite devolver el saludo y responder al que estornuda (tashmīt) de palabra; bendecir al Profeta ﷺ en silencio al oír su mención es sunnah; y es obligatorio hablar para advertir a un ciego o a un distraído de un peligro mortal.",
+            "uk": "Розмовляти, поки імам виголошує хутбу, заборонено тому, хто його чує, навіть коли той переводить подих, — окрім самого проповідника й того, до кого він звернувся задля користі. Тому, хто далеко й не чує його, це не заборонено, і йому бажане поминання Аллаха й читання Корану подумки. Говорити дозволено до й після двох хутб, між ними, поки проповідник мовчить, і коли він починає благання. Дозволено вголос відповісти на привітання й побажати тому, хто чхнув (ташміт); благословляти Пророка ﷺ подумки, почувши згадку про нього, — сунна; а застерегти сліпого чи неуважного від загибелі обов'язково."
+          },
+          "sources": [
+            {
+              "ar": "زاد المستقنع",
+              "en": "Zād al-Mustaqniʿ",
+              "ru": "«Зад аль-Мустакни»",
+              "es": "Zād al-Mustaqniʿ",
+              "uk": "«Зад аль-Мустакні»"
+            },
+            {
+              "ar": "كشاف القناع",
+              "en": "Kashshāf al-Qināʿ",
+              "ru": "«Кашшаф аль-Кина»",
+              "es": "Kashshāf al-Qināʿ",
+              "uk": "«Кашшаф аль-Кіна»"
+            },
+            {
+              "ar": "شرح منتهى الإرادات",
+              "en": "Sharḥ Muntahā al-Irādāt",
+              "ru": "«Шарх Мунтаха аль-Ирадат»",
+              "es": "Sharḥ Muntahā al-Irādāt",
+              "uk": "«Шарх Мунтаха аль-Ірадат»"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "salah-51",
+      "ref": "F148",
+      "bookId": "salah",
+      "number": 51,
+      "addedAt": "2026-12-15",
+      "chapter": {
+        "ar": "باب صلاة الجمعة",
+        "en": "Chapter of Friday Prayer",
+        "ru": "Раздел о пятничной молитве",
+        "es": "Capítulo de la oración del viernes",
+        "uk": "Розділ про п'ятничну молитву"
+      },
+      "title": {
+        "ar": "حكم تحية المسجد والإمام يخطب",
+        "en": "Praying the Greeting of the Mosque While the Imam Delivers the Sermon",
+        "ru": "Приветствие мечети во время хутбы имама",
+        "es": "El saludo de la mezquita mientras el imam pronuncia el sermón",
+        "uk": "Привітання мечеті під час хутби імама"
+      },
+      "summary": {
+        "ar": "هل يصلّي الداخل تحية المسجد والإمام يخطب يوم الجمعة أم يجلس، وكيف يصلّيها، وما حكم من كان في نافلة حين خرج الإمام؟",
+        "en": "Does one who enters while the imam is delivering the sermon (khuṭbah) of the Friday prayer (jumuʿah) pray the greeting of the mosque or sit down, how does he pray it, and what of one who is already in a voluntary prayer when the imam comes out?",
+        "ru": "Совершает ли входящий приветствие мечети во время пятничной хутбы имама или садится, как он его совершает и как быть тому, кто уже в добровольной молитве, когда выходит имам?",
+        "es": "¿Reza quien entra el saludo de la mezquita mientras el imam pronuncia el sermón (jutba) del viernes, o se sienta? ¿Cómo lo reza, y qué hace quien ya está en una oración voluntaria cuando sale el imam?",
+        "uk": "Чи здійснює той, хто входить, привітання мечеті під час п'ятничної хутби імама, чи сідає, як він його здійснює і як бути тому, хто вже в добровільній молитві, коли виходить імам?"
+      },
+      "rulings": {
+        "hanafi": {
+          "grade": "makruh",
+          "text": {
+            "ar": "إذا خرج الإمام للخطبة كُره التنفّل كراهة تحريم حتى يفرغ من الصلاة، ولو كان تحيةَ المسجد أو سنّة، فالداخل والإمام يخطب يجلس ولا يصلّيها، والكراهة لا تمنع الانعقاد؛ ومن خرج الإمام وهو في نافلة لم يقطعها، فإن كان في سنّة الجمعة أو قد قام إلى ثالثة النفل أتمّها أربعاً، ويخفّف القراءة مقتصراً على الواجب.",
+            "en": "Once the imam comes out for the sermon, voluntary prayer is prohibitively disliked (makrūh taḥrīman) until he finishes the prayer, even if it is the greeting of the mosque (taḥiyyat al-masjid) or a sunnah prayer. So one who enters while the imam is delivering the sermon sits and does not pray it; the dislike does not prevent the prayer from being valid. One who is in a voluntary prayer when the imam comes out does not break it off; if it is the sunnah of the Friday prayer, or he has already stood up for the third rakʿah of the voluntary prayer, he completes it as four rakʿahs; and he shortens the recitation, limiting it to what is obligatory (wājib).",
+            "ru": "Когда имам выходит для хутбы, добровольная молитва крайне нежелательна (макрух тахриман), пока он не завершит молитву, даже если это приветствие мечети (тахийят аль-масджид) или сунна. Поэтому входящий во время хутбы имама садится и не совершает её; эта нежелательность не мешает действительности молитвы. Тот, кто находится в добровольной молитве, когда выходит имам, не прерывает её, а если это сунна пятничной молитвы (джума) или он уже встал на третий ракаат добровольной молитвы, завершает её в четыре ракаата, сокращая чтение до обязательного (ваджиб).",
+            "es": "Cuando el imam sale para el sermón, la oración voluntaria es reprobable con carácter prohibitivo (makrūh taḥrīman) hasta que termine la oración, aunque sea el saludo de la mezquita (taḥiyyat al-masŷid) o una sunnah. Así, quien entra mientras el imam pronuncia el sermón se sienta y no la reza; ese carácter reprobable no impide que la oración sea válida. Quien está en una oración voluntaria cuando sale el imam no la interrumpe; si se trata de la sunnah de la oración del viernes (yumuʿa), o ya se había levantado para la tercera rakʿah de la voluntaria, la completa en cuatro rakʿahs, abreviando la recitación a lo obligatorio (wājib).",
+            "uk": "Коли імам виходить для хутби, добровільна молитва вкрай небажана (макрух тахріман), доки він не завершить молитву, навіть якщо це привітання мечеті (тахійят аль-масджид) чи сунна. Тому той, хто входить під час хутби імама, сідає і не здійснює її; ця небажаність не заважає дійсності молитви. Той, хто перебуває в добровільній молитві, коли виходить імам, не перериває її, а якщо це сунна п'ятничної молитви (джума) або він уже встав на третій ракаат добровільної молитви, завершує її в чотири ракаати, скорочуючи читання до обов'язкового (ваджиб)."
+          },
+          "sources": [
+            {
+              "ar": "الدر المختار",
+              "en": "Al-Durr al-Mukhtār",
+              "ru": "«Ад-Дурр аль-Мухтар»",
+              "es": "Al-Durr al-Mukhtār",
+              "uk": "«Ад-Дурр аль-Мухтар»"
+            },
+            {
+              "ar": "رد المحتار",
+              "en": "Radd al-Muḥtār",
+              "ru": "«Радд аль-Мухтар»",
+              "es": "Radd al-Muḥtār",
+              "uk": "«Радд аль-Мухтар»"
+            },
+            {
+              "ar": "مراقي الفلاح",
+              "en": "Marāqī al-Falāḥ",
+              "ru": "«Мараки аль-Фалях»",
+              "es": "Marāqī al-Falāḥ",
+              "uk": "«Маракі аль-Фалях»"
+            }
+          ]
+        },
+        "maliki": {
+          "grade": "haram",
+          "text": {
+            "ar": "يحرم ابتداء النافلة بعد خروج الخطيب للخطبة ولو تحيةَ المسجد لمن دخل حينئذ، فيجلس ولا يصلّي؛ فإن أحرم بها الداخل عامداً قطعها، عقد ركعة أم لا، وإن أحرم جاهلاً بخروجه أو ناسياً لم يقطع وخفّف مقتصراً على الأركان والسنن، وأمّا الجالس في المسجد فيقطع مطلقاً؛ ومن كان في نافلة قبل خروج الخطيب وجب عليه إتمامها.",
+            "en": "It is forbidden to begin a voluntary prayer after the preacher has come out for the sermon, even the greeting of the mosque (taḥiyyat al-masjid) for one entering at that time, so he sits and does not pray. If the one entering begins it deliberately, he breaks it off, whether or not he has completed a rakʿah; if he began it unaware that the preacher had come out, or forgetting, he does not break it off but shortens it, limiting himself to the pillars and the sunnahs. One already sitting in the mosque who begins it breaks it off in every case. One who was in a voluntary prayer before the preacher came out must complete it.",
+            "ru": "Запрещено начинать добровольную молитву после того, как проповедник вышел для хутбы, даже приветствие мечети (тахийят аль-масджид) для входящего в это время, поэтому он садится и не молится. Если входящий начал её намеренно, он прерывает её, совершил ли он ракаат или нет; если же начал, не зная о выходе проповедника, или по забывчивости, он не прерывает её, а сокращает, ограничиваясь столпами и суннами. Тот же, кто уже сидел в мечети и начал её, прерывает в любом случае. Тот, кто был в добровольной молитве до выхода проповедника, обязан её завершить.",
+            "es": "Está prohibido comenzar una oración voluntaria después de que el predicador haya salido para el sermón, incluso el saludo de la mezquita (taḥiyyat al-masŷid) para quien entra en ese momento, de modo que se sienta y no reza. Si quien entra la comienza deliberadamente, la interrumpe, haya completado una rakʿah o no; si la comenzó sin saber que el predicador había salido, o por olvido, no la interrumpe, sino que la abrevia limitándose a los pilares y las sunnahs. Quien ya estaba sentado en la mezquita y la comienza la interrumpe en todo caso. Quien estaba en una oración voluntaria antes de que saliera el predicador debe completarla.",
+            "uk": "Заборонено починати добровільну молитву після того, як проповідник вийшов для хутби, навіть привітання мечеті (тахійят аль-масджид) для того, хто входить у цей час, тому він сідає і не молиться. Якщо той, хто входить, почав її навмисно, він її перериває, здійснив він ракаат чи ні; якщо ж почав, не знаючи про вихід проповідника, або через забудькуватість, він її не перериває, а скорочує, обмежуючись стовпами та суннами. Той же, хто вже сидів у мечеті й почав її, перериває в будь-якому разі. Той, хто був у добровільній молитві до виходу проповідника, зобов'язаний її завершити."
+          },
+          "sources": [
+            {
+              "ar": "الشرح الكبير",
+              "en": "Al-Sharḥ al-Kabīr",
+              "ru": "«Аш-Шарх аль-Кабир»",
+              "es": "Al-Sharḥ al-Kabīr",
+              "uk": "«Аш-Шарх аль-Кабір»"
+            },
+            {
+              "ar": "الشرح الصغير",
+              "en": "Al-Sharḥ al-Ṣaghīr",
+              "ru": "«Аш-Шарх ас-Сагир»",
+              "es": "Al-Sharḥ al-Ṣaghīr",
+              "uk": "«Аш-Шарх ас-Сагір»"
+            },
+            {
+              "ar": "مواهب الجليل",
+              "en": "Mawāhib al-Jalīl",
+              "ru": "«Мавахиб аль-Джалиль»",
+              "es": "Mawāhib al-Jalīl",
+              "uk": "«Мавагіб аль-Джаліль»"
+            }
+          ]
+        },
+        "shafii": {
+          "grade": "sunnah",
+          "text": {
+            "ar": "يُسنّ لمن دخل المسجد والخطيب على المنبر أن يصلّي تحية المسجد ركعتين لا يزيد عليهما، ويجب تخفيفهما بالاقتصار على أقلّ المجزئ، فإن كانت الخطبة في غير مسجد لم يصلِّ شيئاً، وإن ظنّ في آخر الخطبة أنه إن صلّاها فاتته تكبيرة الإحرام مع الإمام لم يصلِّها ووقف حتى تقام الصلاة؛ ويحرم على غيره من الحاضرين بعد جلوس الخطيب على المنبر ابتداءُ صلاة فرضاً أو نفلاً ولا تنعقد، ومن كان في صلاة حينئذ وجب عليه تخفيفها.",
+            "en": "It is sunnah for one who enters the mosque while the preacher is on the pulpit to pray the greeting of the mosque (taḥiyyat al-masjid), two rakʿahs and no more, and he must keep them short by limiting himself to the minimum that suffices. If the sermon is held somewhere other than a mosque, he prays nothing. If, towards the end of the sermon, he thinks that praying it would make him miss the opening takbīr with the imam, he does not pray it but stands until the prayer begins. For everyone else present, once the preacher has sat on the pulpit, it is forbidden to begin any prayer, obligatory or voluntary, and it does not take effect. One who is in a prayer at that moment must shorten it.",
+            "ru": "Входящему в мечеть, когда проповедник на минбаре, сунна совершить приветствие мечети (тахийят аль-масджид) в два ракаата, не больше, и он обязан их сократить, ограничившись минимально достаточным. Если хутба проходит не в мечети, он ничего не совершает. Если же в конце хутбы он полагает, что, совершив её, упустит начальный такбир вместе с имамом, он не совершает её, а стоит, пока не начнётся молитва. Всем остальным присутствующим после того, как проповедник сел на минбар, запрещено начинать какую-либо молитву, обязательную или добровольную, и она недействительна. Тот, кто в этот момент находится в молитве, обязан её сократить.",
+            "es": "Es sunnah para quien entra en la mezquita estando el predicador en el almimbar rezar el saludo de la mezquita (taḥiyyat al-masŷid), dos rakʿahs y no más, y debe abreviarlas limitándose a lo mínimo suficiente. Si el sermón se pronuncia fuera de una mezquita, no reza nada. Si al final del sermón cree que, rezándola, perdería el takbīr de apertura con el imam, no la reza, sino que permanece de pie hasta que comience la oración. A los demás presentes, una vez que el predicador se ha sentado en el almimbar, les está prohibido comenzar cualquier oración, obligatoria o voluntaria, y no es válida. Quien está en una oración en ese momento debe abreviarla.",
+            "uk": "Тому, хто входить до мечеті, коли проповідник на мінбарі, сунна здійснити привітання мечеті (тахійят аль-масджид) у два ракаати, не більше, і він зобов'язаний їх скоротити, обмежившись мінімально достатнім. Якщо хутба відбувається не в мечеті, він нічого не здійснює. Якщо ж наприкінці хутби він вважає, що, здійснивши її, пропустить початковий такбір разом з імамом, він не здійснює її, а стоїть, доки не почнеться молитва. Усім іншим присутнім після того, як проповідник сів на мінбар, заборонено починати будь-яку молитву, обов'язкову чи добровільну, і вона недійсна. Той, хто в цю мить перебуває в молитві, зобов'язаний її скоротити."
+          },
+          "sources": [
+            {
+              "ar": "تحفة المحتاج",
+              "en": "Tuḥfat al-Muḥtāj",
+              "ru": "«Тухфат аль-Мухтадж»",
+              "es": "Tuḥfat al-Muḥtāj",
+              "uk": "«Тухфат аль-Мухтадж»"
+            },
+            {
+              "ar": "مغني المحتاج",
+              "en": "Mughnī al-Muḥtāj",
+              "ru": "«Мугни аль-Мухтадж»",
+              "es": "Mughnī al-Muḥtāj",
+              "uk": "«Мугні аль-Мухтадж»"
+            }
+          ]
+        },
+        "hanbali": {
+          "grade": "sunnah",
+          "text": {
+            "ar": "من دخل والإمام يخطب في مسجد لم يجلس حتى يصلّي تحية المسجد ركعتين خفيفتين ولو في وقت نهي، وتحرم الزيادة عليهما، ومحلّه ما لم يخف فوت تكبيرة الإحرام مع الإمام، فإن كانت الخطبة في غير مسجد لم يصلِّ شيئاً؛ ويحرم بعد خروج الإمام للخطبة ابتداء نافلة غير التحية، ومن خرج الإمام وهو في نافلة خفّفها، وإن كان نوى أربعاً صلّى ركعتين.",
+            "en": "One who enters while the imam is delivering the sermon in a mosque does not sit until he has prayed the greeting of the mosque (taḥiyyat al-masjid), two short rakʿahs, even at a time when prayer is prohibited, and adding to them is forbidden. This applies as long as he does not fear missing the opening takbīr with the imam. If the sermon is held somewhere other than a mosque, he prays nothing. After the imam comes out for the sermon, it is forbidden to begin any voluntary prayer other than the greeting. One who is in a voluntary prayer when the imam comes out shortens it, and if he had intended four rakʿahs, he prays two.",
+            "ru": "Тот, кто вошёл, когда имам произносит хутбу в мечети, не садится, пока не совершит приветствие мечети (тахийят аль-масджид) в два коротких ракаата, даже во время, когда молитва запрещена, и прибавлять к ним запрещено. Это так, пока он не опасается упустить начальный такбир вместе с имамом. Если хутба проходит не в мечети, он ничего не совершает. После выхода имама для хутбы запрещено начинать любую добровольную молитву, кроме приветствия. Тот, кто находится в добровольной молитве, когда выходит имам, сокращает её, а если намеревался совершить четыре ракаата, совершает два.",
+            "es": "Quien entra mientras el imam pronuncia el sermón en una mezquita no se sienta hasta haber rezado el saludo de la mezquita (taḥiyyat al-masŷid), dos rakʿahs breves, aunque sea en un tiempo en que la oración está prohibida, y está prohibido añadirles algo. Esto rige mientras no tema perder el takbīr de apertura con el imam. Si el sermón se pronuncia fuera de una mezquita, no reza nada. Después de que el imam salga para el sermón, está prohibido comenzar cualquier oración voluntaria que no sea el saludo. Quien está en una oración voluntaria cuando sale el imam la abrevia, y si tenía intención de rezar cuatro rakʿahs, reza dos.",
+            "uk": "Той, хто ввійшов, коли імам виголошує хутбу в мечеті, не сідає, доки не здійснить привітання мечеті (тахійят аль-масджид) у два короткі ракаати, навіть у час, коли молитва заборонена, і додавати до них заборонено. Це так, доки він не побоюється пропустити початковий такбір разом з імамом. Якщо хутба відбувається не в мечеті, він нічого не здійснює. Після виходу імама для хутби заборонено починати будь-яку добровільну молитву, окрім привітання. Той, хто перебуває в добровільній молитві, коли виходить імам, скорочує її, а якщо мав намір здійснити чотири ракаати, здійснює два."
+          },
+          "sources": [
+            {
+              "ar": "زاد المستقنع",
+              "en": "Zād al-Mustaqniʿ",
+              "ru": "«Зад аль-Мустакни»",
+              "es": "Zād al-Mustaqniʿ",
+              "uk": "«Зад аль-Мустакні»"
+            },
+            {
+              "ar": "كشاف القناع",
+              "en": "Kashshāf al-Qināʿ",
+              "ru": "«Кашшаф аль-Кина»",
+              "es": "Kashshāf al-Qināʿ",
+              "uk": "«Кашшаф аль-Кіна»"
+            },
+            {
+              "ar": "شرح منتهى الإرادات",
+              "en": "Sharḥ Muntahā al-Irādāt",
+              "ru": "«Шарх Мунтаха аль-Ирадат»",
+              "es": "Sharḥ Muntahā al-Irādāt",
+              "uk": "«Шарх Мунтаха аль-Ірадат»"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "salah-52",
+      "ref": "F149",
+      "bookId": "salah",
+      "number": 52,
+      "addedAt": "2026-12-15",
+      "chapter": {
+        "ar": "باب صلاة الجمعة",
+        "en": "Chapter of Friday Prayer",
+        "ru": "Раздел о пятничной молитве",
+        "es": "Capítulo de la oración del viernes",
+        "uk": "Розділ про п'ятничну молитву"
+      },
+      "title": {
+        "ar": "ما تُدرك به الجمعة",
+        "en": "What Counts as Catching the Friday Prayer",
+        "ru": "Чем опоздавший застаёт пятничную молитву (джума)",
+        "es": "Con qué se alcanza la oración del viernes",
+        "uk": "Чим той, хто запізнився, застає п'ятничну молитву (джума)"
+      },
+      "summary": {
+        "ar": "بماذا يُدرك المسبوق الجمعة: بركعة أم بالتشهد؟ وإن أدرك أقلّ من ذلك فماذا يصلّي وبأيّ نية يدخل؟ ومتى تُدرك الركعة بالركوع؟",
+        "en": "By what does a latecomer (masbūq) catch the Friday prayer (jumuʿah): a rakʿah or the tashahhud? If he catches less than that, what does he pray and with what intention does he join? And when is a rakʿah caught through the bowing?",
+        "ru": "Чем опоздавший застаёт пятничную молитву: ракаатом или ташаххудом? Если он застал меньше этого, что он совершает и с каким намерением вступает? И когда ракаат считается застигнутым в поясном поклоне?",
+        "es": "¿Con qué alcanza el que llega tarde la oración del viernes (yumuʿa): con una rakʿah o con el tashahhud? Si alcanza menos que eso, ¿qué reza y con qué intención se une? ¿Y cuándo se alcanza la rakʿah con la inclinación?",
+        "uk": "Чим той, хто запізнився, застає п'ятничну молитву: ракаатом чи ташаххудом? Якщо він застав менше цього, що він здійснює і з яким наміром вступає? І коли ракаат вважається застаним у поясному уклоні?"
+      },
+      "rulings": {
+        "hanafi": {
+          "text": {
+            "ar": "من أدرك الإمام في أيّ جزء من صلاة الجمعة، ولو في التشهد أو سجود السهو، أتمّها جمعة ركعتين، وينوي الجمعة لا الظهر، فإن نوى الظهر لم يصحّ اقتداؤه. ويدرك الركعة بمشاركة الإمام في الركوع، فإن كبّر والإمام راكع فلم يركع حتى رفع الإمام رأسه لم يدركها.",
+            "en": "Whoever joins the imam at any point of the Friday prayer, even in the tashahhud or in the prostration of forgetfulness, completes it as a Friday prayer of two rakʿahs, and he intends the Friday prayer, not ẓuhr; if he intends ẓuhr, his following of the imam is not valid. He catches a rakʿah by sharing the bowing with the imam; if he says the opening takbīr while the imam is bowing and does not bow until the imam has raised his head, he has not caught it.",
+            "ru": "Кто застал имама в любой части пятничной молитвы, даже в ташаххуде или в земном поклоне за забывчивость, завершает её как пятничную молитву из двух ракаатов, и намеревается совершить пятничную молитву, а не полуденную; если же он намерился совершить полуденную, его следование за имамом недействительно. Ракаат он застаёт, если участвует вместе с имамом в поясном поклоне; если он произнёс начальный такбир, когда имам был в поясном поклоне, и не склонился, пока имам не поднял голову, то ракаат он не застал.",
+            "es": "Quien alcanza al imam en cualquier parte de la oración del viernes, aunque sea en el tashahhud o en la postración por olvido, la completa como oración del viernes de dos rakʿahs, y tiene la intención de la oración del viernes, no del ẓuhr; si tiene la intención del ẓuhr, su seguimiento del imam no es válido. Alcanza la rakʿah participando con el imam en la inclinación; si pronuncia el takbīr de apertura mientras el imam está inclinado y no se inclina hasta que el imam levanta la cabeza, no la ha alcanzado.",
+            "uk": "Хто застав імама в будь-якій частині п'ятничної молитви, навіть у ташаххуді чи в земному уклоні за забудькуватість, завершує її як п'ятничну молитву з двох ракаатів, і має намір здійснити п'ятничну молитву, а не полуденну; якщо ж він мав намір здійснити полуденну, його слідування за імамом недійсне. Ракаат він застає, якщо бере участь разом з імамом у поясному уклоні; якщо він вимовив початковий такбір, коли імам був у поясному уклоні, і не схилився, доки імам не підвів голову, то ракаат він не застав."
+          },
+          "sources": [
+            {
+              "ar": "الدر المختار",
+              "en": "Al-Durr al-Mukhtār",
+              "ru": "«Ад-Дурр аль-Мухтар»",
+              "es": "Al-Durr al-Mukhtār",
+              "uk": "«Ад-Дурр аль-Мухтар»"
+            },
+            {
+              "ar": "الهداية",
+              "en": "Al-Hidāyah",
+              "ru": "«Аль-Хидая»",
+              "es": "Al-Hidāyah",
+              "uk": "«Аль-Хідая»"
+            },
+            {
+              "ar": "مراقي الفلاح",
+              "en": "Marāqī al-Falāḥ",
+              "ru": "«Мараки аль-Фалях»",
+              "es": "Marāqī al-Falāḥ",
+              "uk": "«Маракі аль-Фалях»"
+            }
+          ]
+        },
+        "maliki": {
+          "text": {
+            "ar": "من أدرك مع الإمام ركعة كاملة بسجدتيها أتمّها جمعة، ومن أدرك دونها، كمن أدرك الإمام بعد رفعه من ركوع الثانية، صلّى ظهراً أربعاً، ويُحرم بنية الظهر. ويدرك الركعة بأن يمكّن يديه من ركبتيه أو ممّا قاربهما قبل رفع الإمام، وإن لم يطمئنّ إلا بعد رفعه.",
+            "en": "Whoever catches with the imam a complete rakʿah with its two prostrations completes it as a Friday prayer; whoever catches less than that, such as one who reaches the imam after he has risen from the bowing of the second rakʿah, prays ẓuhr as four rakʿahs and enters it with the intention of ẓuhr. He catches the rakʿah by placing his hands firmly on his knees, or near them, before the imam rises, even if he only becomes still after the imam has risen.",
+            "ru": "Кто застал с имамом полный ракаат с двумя земными поклонами, завершает её как пятничную молитву; а кто застал меньше этого — например, догнал имама после того, как тот поднялся из поясного поклона второго ракаата, — совершает полуденную молитву в четыре ракаата и вступает в неё с намерением полуденной. Ракаат он застаёт, если упёр руки в колени или близко к ним до того, как имам поднялся, даже если обрёл покой лишь после его подъёма.",
+            "es": "Quien alcanza con el imam una rakʿah completa con sus dos postraciones la completa como oración del viernes; quien alcanza menos que eso, como quien llega al imam después de que se ha levantado de la inclinación de la segunda rakʿah, reza el ẓuhr de cuatro rakʿahs y entra en él con la intención del ẓuhr. Alcanza la rakʿah apoyando firmemente las manos en las rodillas, o cerca de ellas, antes de que el imam se levante, aunque solo quede quieto después de que se haya levantado.",
+            "uk": "Хто застав з імамом повний ракаат із двома земними уклонами, завершує її як п'ятничну молитву; а хто застав менше цього — наприклад, наздогнав імама після того, як той піднявся з поясного уклону другого ракаату, — здійснює полуденну молитву в чотири ракаати й вступає в неї з наміром полуденної. Ракаат він застає, якщо уперся руками в коліна або близько до них до того, як імам піднявся, навіть якщо набув спокою лише після його підйому."
+          },
+          "sources": [
+            {
+              "ar": "الشرح الكبير",
+              "en": "Al-Sharḥ al-Kabīr",
+              "ru": "«Аш-Шарх аль-Кабир»",
+              "es": "Al-Sharḥ al-Kabīr",
+              "uk": "«Аш-Шарх аль-Кабір»"
+            },
+            {
+              "ar": "حاشية الدسوقي",
+              "en": "Ḥāshiyat al-Dasūqī",
+              "ru": "«Хашият ад-Дасуки»",
+              "es": "Ḥāshiyat al-Dasūqī",
+              "uk": "«Хашіят ад-Дасукі»"
+            },
+            {
+              "ar": "مواهب الجليل",
+              "en": "Mawāhib al-Jalīl",
+              "ru": "«Мавахиб аль-Джалиль»",
+              "es": "Mawāhib al-Jalīl",
+              "uk": "«Мавагіб аль-Джаліль»"
+            }
+          ]
+        },
+        "shafii": {
+          "text": {
+            "ar": "من أدرك مع الإمام ركوع الركعة الثانية وأتمّ معه تلك الركعة أدرك الجمعة، فيصلّي بعد سلام الإمام ركعة. وإن أدركه بعد الركوع فاتته الجمعة، فيتمّ بعد سلامه ظهراً أربعاً، وينوي عند اقتدائه الجمعة لا الظهر. ويدرك الركعة بالركوع بشرط أن يطمئنّ فيه قبل ارتفاع الإمام عن أقلّ الركوع.",
+            "en": "Whoever catches with the imam the bowing of the second rakʿah and completes that rakʿah with him has caught the Friday prayer, so after the imam's salām he prays one rakʿah. If he reaches him after the bowing, he has missed the Friday prayer, so after the imam's salām he completes ẓuhr as four rakʿahs, and when joining the imam he intends the Friday prayer, not ẓuhr. He catches the rakʿah through the bowing on condition that he becomes still in it before the imam rises above the minimum of the bowing.",
+            "ru": "Кто застал с имамом поясной поклон второго ракаата и завершил с ним этот ракаат, тот застал пятничную молитву и после салама имама совершает один ракаат. Если же он догнал имама после поясного поклона, пятничная молитва им упущена, и после салама имама он завершает полуденную молитву в четыре ракаата, а вступая за имамом, намеревается совершить пятничную молитву, а не полуденную. Ракаат он застаёт в поясном поклоне при условии, что обрёл в нём покой прежде, чем имам поднялся выше минимальной меры поклона.",
+            "es": "Quien alcanza con el imam la inclinación de la segunda rakʿah y completa esa rakʿah con él ha alcanzado la oración del viernes, y tras el salām del imam reza una rakʿah. Si llega a él después de la inclinación, se le ha pasado la oración del viernes, y tras el salām del imam completa el ẓuhr de cuatro rakʿahs, y al unirse al imam tiene la intención de la oración del viernes, no del ẓuhr. Alcanza la rakʿah con la inclinación a condición de quedar quieto en ella antes de que el imam se eleve por encima del mínimo de la inclinación.",
+            "uk": "Хто застав з імамом поясний уклін другого ракаату й завершив з ним цей ракаат, той застав п'ятничну молитву і після саламу імама здійснює один ракаат. Якщо ж він наздогнав імама після поясного уклону, п'ятничну молитву він пропустив, і після саламу імама завершує полуденну молитву в чотири ракаати, а вступаючи за імамом, має намір здійснити п'ятничну молитву, а не полуденну. Ракаат він застає в поясному уклоні за умови, що набув у ньому спокою раніше, ніж імам піднявся вище мінімальної міри уклону."
+          },
+          "sources": [
+            {
+              "ar": "منهاج الطالبين",
+              "en": "Minhāj al-Ṭālibīn",
+              "ru": "«Минхадж ат-Талибин»",
+              "es": "Minhāj al-Ṭālibīn",
+              "uk": "«Мінхадж ат-Талібін»"
+            },
+            {
+              "ar": "تحفة المحتاج",
+              "en": "Tuḥfat al-Muḥtāj",
+              "ru": "«Тухфат аль-Мухтадж»",
+              "es": "Tuḥfat al-Muḥtāj",
+              "uk": "«Тухфат аль-Мухтадж»"
+            },
+            {
+              "ar": "مغني المحتاج",
+              "en": "Mughnī al-Muḥtāj",
+              "ru": "«Мугни аль-Мухтадж»",
+              "es": "Mughnī al-Muḥtāj",
+              "uk": "«Мугні аль-Мухтадж»"
+            }
+          ]
+        },
+        "hanbali": {
+          "text": {
+            "ar": "من أدرك مع الإمام ركعة بسجدتيها أتمّها جمعة، وإن أدرك أقلّ من ركعة أتمّها ظهراً إن كان نوى الظهر عند إحرامه وقد دخل وقته، فإن نوى الجمعة انعقدت نفلاً. ويدرك الركعة إذا أدرك الإمام راكعاً قبل أن يزول عن قدر الإجزاء من الركوع غير شاكّ في ذلك، ولو لم يطمئنّ معه إذا اطمأنّ هو.",
+            "en": "Whoever catches with the imam a rakʿah with its two prostrations completes it as a Friday prayer; if he catches less than a rakʿah, he completes it as ẓuhr provided he intended ẓuhr at his opening takbīr and its time had begun; if he intended the Friday prayer, it is valid only as a voluntary prayer. He catches the rakʿah if he reaches the imam bowing before the imam leaves the sufficient extent of the bowing, without doubt about it, even if he does not become still together with him, provided he himself becomes still.",
+            "ru": "Кто застал с имамом ракаат с двумя земными поклонами, завершает её как пятничную молитву; если же он застал меньше ракаата, то завершает её как полуденную при условии, что при начальном такбире намеревался совершить полуденную и её время уже наступило; если же он намеревался совершить пятничную, его молитва действительна лишь как добровольная. Ракаат он застаёт, если без сомнения застал имама в поясном поклоне прежде, чем тот вышел из достаточной меры поклона, даже если не обрёл покой вместе с ним, при условии, что сам обрёл покой.",
+            "es": "Quien alcanza con el imam una rakʿah con sus dos postraciones la completa como oración del viernes; si alcanza menos de una rakʿah, la completa como ẓuhr siempre que haya tenido la intención del ẓuhr en su takbīr de apertura y haya comenzado su tiempo; si tuvo la intención de la oración del viernes, solo vale como oración voluntaria. Alcanza la rakʿah si llega al imam inclinado antes de que este salga de la medida suficiente de la inclinación, sin dudar de ello, aunque no quede quieto junto con él, siempre que él mismo quede quieto.",
+            "uk": "Хто застав з імамом ракаат із двома земними уклонами, завершує її як п'ятничну молитву; якщо ж він застав менше ракаату, то завершує її як полуденну за умови, що під час початкового такбіру мав намір здійснити полуденну і її час уже настав; якщо ж він мав намір здійснити п'ятничну, його молитва дійсна лише як добровільна. Ракаат він застає, якщо без сумніву застав імама в поясному уклоні раніше, ніж той вийшов із достатньої міри уклону, навіть якщо не набув спокою разом із ним, за умови, що сам набув спокою."
+          },
+          "sources": [
+            {
+              "ar": "زاد المستقنع",
+              "en": "Zād al-Mustaqniʿ",
+              "ru": "«Зад аль-Мустакни»",
+              "es": "Zād al-Mustaqniʿ",
+              "uk": "«Зад аль-Мустакні»"
+            },
+            {
+              "ar": "كشاف القناع",
+              "en": "Kashshāf al-Qināʿ",
+              "ru": "«Кашшаф аль-Кина»",
+              "es": "Kashshāf al-Qināʿ",
+              "uk": "«Кашшаф аль-Кіна»"
+            },
+            {
+              "ar": "شرح منتهى الإرادات",
+              "en": "Sharḥ Muntahā al-Irādāt",
+              "ru": "«Шарх Мунтаха аль-Ирадат»",
+              "es": "Sharḥ Muntahā al-Irādāt",
+              "uk": "«Шарх Мунтаха аль-Ірадат»"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "salah-53",
+      "ref": "F150",
+      "bookId": "salah",
+      "number": 53,
+      "addedAt": "2026-12-15",
+      "chapter": {
+        "ar": "باب صلاة الجمعة",
+        "en": "Chapter of Friday Prayer",
+        "ru": "Раздел о пятничной молитве",
+        "es": "Capítulo de la oración del viernes",
+        "uk": "Розділ про п'ятничну молитву"
+      },
+      "title": {
+        "ar": "السفر يوم الجمعة قبل الزوال وبعده",
+        "en": "Travelling on Friday Before and After Midday",
+        "ru": "Поездка в пятницу до и после полудня",
+        "es": "Viajar el viernes antes y después del mediodía",
+        "uk": "Подорож у п'ятницю до і після полудня"
+      },
+      "summary": {
+        "ar": "هل يجوز لمن تلزمه الجمعة أن يسافر يومها قبل الزوال أو بعده، وهل يُستثنى من يدركها في طريقه أو يخاف فوت رفقته؟ والمنع فيها لمن تلزمه الجمعة دون غيره.",
+        "en": "May someone obliged to attend the Friday prayer (jumuʿah) travel on that day before or after midday, and is an exception made for one who will catch it on his way or fears losing his travel companions? The restriction concerns only those obliged to attend it.",
+        "ru": "Можно ли тому, кто обязан совершать пятничную молитву (джума), отправиться в путь в этот день до или после полудня, и делается ли исключение для того, кто успеет на неё по дороге или боится отстать от попутчиков? Ограничение касается только тех, кто обязан её совершать.",
+        "es": "¿Puede quien está obligado a la oración del viernes (yumuʿa) viajar ese día antes o después del mediodía, y se exceptúa a quien la alcanzará en su camino o teme perder a sus compañeros de viaje? La restricción afecta solo a quien está obligado a ella.",
+        "uk": "Чи можна тому, хто зобов'язаний здійснювати п'ятничну молитву (джума), вирушити в дорогу цього дня до або після полудня, і чи робиться виняток для того, хто встигне на неї в дорозі або боїться відстати від супутників? Обмеження стосується лише тих, хто зобов'язаний її здійснювати."
+      },
+      "rulings": {
+        "hanafi": {
+          "grade": "makruh",
+          "text": {
+            "ar": "يُكره لمن تلزمه الجمعة أن يسافر يومها بعد الزوال ما لم يصلّها، لتوجّه الأمر بالسعي إليها، ولا بأس بالسفر قبل الزوال ولا بعد صلاتها، وينبغي أن يُستثنى من تفوته رفقته لو صلّاها ولا يمكنه السفر وحده.",
+            "en": "It is disliked (makrūh) for someone obliged to attend the Friday prayer to travel on that day after midday as long as he has not prayed it, since the command to hasten to it has become directed at him; there is no harm in travelling before midday or after praying it, and an exception should be made for one whose companions would leave without him if he prayed it and who cannot travel alone.",
+            "ru": "Тому, кто обязан совершать пятничную молитву, нежелательно отправляться в путь в этот день после полудня, пока он её не совершил, поскольку к нему уже обращено повеление спешить к ней; нет ничего плохого в поездке до полудня или после её совершения, а исключение следует сделать для того, от кого уйдут попутчики, если он её совершит, и кто не может ехать один.",
+            "es": "Es reprobable (makrūh) que quien está obligado a la oración del viernes viaje ese día después del mediodía mientras no la haya rezado, pues ya se le dirige la orden de acudir a ella; no hay inconveniente en viajar antes del mediodía ni después de rezarla, y conviene exceptuar a quien perdería a sus compañeros de viaje si la rezara y no puede viajar solo.",
+            "uk": "Тому, хто зобов'язаний здійснювати п'ятничну молитву, небажано вирушати в дорогу цього дня після полудня, доки він її не здійснив, оскільки до нього вже звернено веління поспішати до неї; немає нічого поганого в подорожі до полудня або після її здійснення, а виняток слід зробити для того, від кого підуть супутники, якщо він її здійснить, і хто не може їхати сам."
+          },
+          "sources": [
+            {
+              "ar": "الدر المختار",
+              "en": "Al-Durr al-Mukhtār",
+              "ru": "«Ад-Дурр аль-Мухтар»",
+              "es": "Al-Durr al-Mukhtār",
+              "uk": "«Ад-Дурр аль-Мухтар»"
+            },
+            {
+              "ar": "رد المحتار",
+              "en": "Radd al-Muḥtār",
+              "ru": "«Радд аль-Мухтар»",
+              "es": "Radd al-Muḥtār",
+              "uk": "«Радд аль-Мухтар»"
+            },
+            {
+              "ar": "مراقي الفلاح",
+              "en": "Marāqī al-Falāḥ",
+              "ru": "«Мараки аль-Фалях»",
+              "es": "Marāqī al-Falāḥ",
+              "uk": "«Маракі аль-Фалях»"
+            }
+          ]
+        },
+        "maliki": {
+          "grade": "haram",
+          "text": {
+            "ar": "يجوز لمن تلزمه الجمعة السفر يومها قبل الفجر، ويُكره بعد الفجر، ويحرم بالزوال، إلا أن يعلم أنه يدركها في بلد في طريقه، أو يخشى إن جلس لها أن تذهب رفقته دونه فيخاف على نفسه أو ماله إن سافر وحده.",
+            "en": "For someone obliged to attend the Friday prayer, travelling on that day is permitted before dawn, disliked after dawn, and forbidden once midday arrives, unless he knows he will catch it in a town on his way, or fears that if he stays for it his companions will leave without him and he would fear for his life or property travelling alone.",
+            "ru": "Тому, кто обязан совершать пятничную молитву, поездка в этот день дозволена до рассвета, нежелательна после рассвета и запрещена с наступлением полудня, кроме случая, когда он знает, что успеет на неё в населённом пункте по пути, или опасается, что если останется ради неё, то попутчики уйдут без него и он будет бояться за свою жизнь или имущество, путешествуя один.",
+            "es": "Para quien está obligado a la oración del viernes, viajar ese día es lícito antes del alba, reprobable después del alba y prohibido al llegar el mediodía, salvo que sepa que la alcanzará en una población de su camino, o tema que, si se queda para ella, sus compañeros partan sin él y tema por su vida o sus bienes viajando solo.",
+            "uk": "Тому, хто зобов'язаний здійснювати п'ятничну молитву, подорож цього дня дозволена до світанку, небажана після світанку і заборонена з настанням полудня, крім випадку, коли він знає, що встигне на неї в населеному пункті по дорозі, або побоюється, що якщо залишиться заради неї, то супутники підуть без нього і він боятиметься за своє життя чи майно, подорожуючи сам."
+          },
+          "sources": [
+            {
+              "ar": "الشرح الكبير",
+              "en": "Al-Sharḥ al-Kabīr",
+              "ru": "«Аш-Шарх аль-Кабир»",
+              "es": "Al-Sharḥ al-Kabīr",
+              "uk": "«Аш-Шарх аль-Кабір»"
+            },
+            {
+              "ar": "حاشية الدسوقي",
+              "en": "Ḥāshiyat al-Dasūqī",
+              "ru": "«Хашият ад-Дасуки»",
+              "es": "Ḥāshiyat al-Dasūqī",
+              "uk": "«Хашіят ад-Дасукі»"
+            },
+            {
+              "ar": "الخرشي على خليل",
+              "en": "Al-Kharashī ʿalā Khalīl",
+              "ru": "«Аль-Хараши аля Халиль»",
+              "es": "Al-Kharashī ʿalā Khalīl",
+              "uk": "«Аль-Хараші аля Халіль»"
+            }
+          ]
+        },
+        "shafii": {
+          "grade": "haram",
+          "text": {
+            "ar": "يحرم على من تلزمه الجمعة السفر يومها بعد الزوال، وكذا قبله من الفجر ولو كان السفر طاعة، إلا أن يغلب على ظنّه إدراكها في طريقه أو مقصده، أو يتضرّر بتخلّفه عن رفقته في غير سفر معصية، أو يحتاج إلى السفر لإدراك الوقوف بعرفة أو إنقاذ مال أو أسير فيجوز، بل يجب لإنقاذ الأسير.",
+            "en": "It is forbidden for someone obliged to attend the Friday prayer to travel on that day after midday, and likewise before it from dawn onward, even if the journey is an act of obedience, unless he thinks it most likely that he will catch it on his way or at his destination, or he would be harmed by staying behind his companions, provided the journey is not a sinful one, or he needs to travel to reach the standing at ʿArafah or to rescue property or a captive, in which case it is permitted, and indeed obligatory to rescue a captive.",
+            "ru": "Тому, кто обязан совершать пятничную молитву, запрещено отправляться в путь в этот день после полудня, а также до него начиная с рассвета, даже если поездка является делом послушания, кроме случая, когда он с большой вероятностью полагает, что успеет на неё по дороге или в месте назначения, или ему будет причинён вред, если он отстанет от попутчиков, когда поездка не греховна, или ему нужно отправиться в путь, чтобы успеть на стояние в Арафате либо спасти имущество или пленника: тогда это дозволено, а ради спасения пленника даже обязательно.",
+            "es": "Está prohibido a quien está obligado a la oración del viernes viajar ese día después del mediodía, y también antes desde el alba, aunque el viaje sea un acto de obediencia, salvo que considere lo más probable alcanzarla en su camino o en su destino, o que quedarse atrás de sus compañeros de viaje le cause perjuicio, siempre que no se trate de un viaje de desobediencia, o que necesite viajar para alcanzar la estancia en ʿArafah o para salvar bienes o a un cautivo; en esos casos le está permitido, e incluso es obligatorio para salvar al cautivo.",
+            "uk": "Тому, хто зобов'язаний здійснювати п'ятничну молитву, заборонено вирушати в дорогу цього дня після полудня, а також до нього починаючи зі світанку, навіть якщо подорож є справою послуху, крім випадку, коли він з великою ймовірністю вважає, що встигне на неї по дорозі або в місці призначення, або йому буде завдано шкоди, якщо він відстане від супутників, коли подорож не гріховна, або йому потрібно вирушити в дорогу, щоб устигнути на стояння в Арафаті чи врятувати майно або полоненого: тоді це дозволено, а заради порятунку полоненого навіть обов'язково."
+          },
+          "sources": [
+            {
+              "ar": "منهاج الطالبين",
+              "en": "Minhāj al-Ṭālibīn",
+              "ru": "«Минхадж ат-Талибин»",
+              "es": "Minhāj al-Ṭālibīn",
+              "uk": "«Мінхадж ат-Талібін»"
+            },
+            {
+              "ar": "تحفة المحتاج",
+              "en": "Tuḥfat al-Muḥtāj",
+              "ru": "«Тухфат аль-Мухтадж»",
+              "es": "Tuḥfat al-Muḥtāj",
+              "uk": "«Тухфат аль-Мухтадж»"
+            },
+            {
+              "ar": "مغني المحتاج",
+              "en": "Mughnī al-Muḥtāj",
+              "ru": "«Мугни аль-Мухтадж»",
+              "es": "Mughnī al-Muḥtāj",
+              "uk": "«Мугні аль-Мухтадж»"
+            }
+          ]
+        },
+        "hanbali": {
+          "grade": "haram",
+          "text": {
+            "ar": "يحرم على من تلزمه الجمعة السفر يومها بعد الزوال حتى يصلّيها، إلا أن يخاف فوت رفقته في سفر مباح، ويُكره قبل الزوال بعد الفجر، ولا يحرم ولا يُكره في الحالين إن كان يأتي بها في طريقه.",
+            "en": "It is forbidden for someone obliged to attend the Friday prayer to travel on that day after midday until he has prayed it, unless he fears losing his companions on a permissible journey; it is disliked before midday after dawn, and in neither case is it forbidden or disliked if he will perform it on his way.",
+            "ru": "Тому, кто обязан совершать пятничную молитву, запрещено отправляться в путь в этот день после полудня, пока он её не совершит, кроме случая, когда он боится отстать от попутчиков в дозволенной поездке; до полудня после рассвета это нежелательно, и ни в том ни в другом случае это не запрещено и не нежелательно, если он совершит её по дороге.",
+            "es": "Está prohibido a quien está obligado a la oración del viernes viajar ese día después del mediodía hasta que la haya rezado, salvo que tema perder a sus compañeros en un viaje lícito; antes del mediodía, después del alba, es reprobable, y en ninguno de los dos casos es prohibido ni reprobable si la va a rezar en su camino.",
+            "uk": "Тому, хто зобов'язаний здійснювати п'ятничну молитву, заборонено вирушати в дорогу цього дня після полудня, доки він її не здійснить, крім випадку, коли він боїться відстати від супутників у дозволеній подорожі; до полудня після світанку це небажано, і в жодному з двох випадків це не заборонено і не небажано, якщо він здійснить її по дорозі."
+          },
+          "sources": [
+            {
+              "ar": "زاد المستقنع",
+              "en": "Zād al-Mustaqniʿ",
+              "ru": "«Зад аль-Мустакни»",
+              "es": "Zād al-Mustaqniʿ",
+              "uk": "«Зад аль-Мустакні»"
+            },
+            {
+              "ar": "كشاف القناع",
+              "en": "Kashshāf al-Qināʿ",
+              "ru": "«Кашшаф аль-Кина»",
+              "es": "Kashshāf al-Qināʿ",
+              "uk": "«Кашшаф аль-Кіна»"
+            },
+            {
+              "ar": "شرح منتهى الإرادات",
+              "en": "Sharḥ Muntahā al-Irādāt",
+              "ru": "«Шарх Мунтаха аль-Ирадат»",
+              "es": "Sharḥ Muntahā al-Irādāt",
+              "uk": "«Шарх Мунтаха аль-Ірадат»"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "salah-54",
+      "ref": "F151",
+      "bookId": "salah",
+      "number": 54,
+      "addedAt": "2026-12-15",
+      "chapter": {
+        "ar": "باب صلاة الجمعة",
+        "en": "Chapter of Friday Prayer",
+        "ru": "Раздел о пятничной молитве",
+        "es": "Capítulo de la oración del viernes",
+        "uk": "Розділ про п'ятничну молитву"
+      },
+      "title": {
+        "ar": "حكم الجمعة على المسافر والمرأة والعبد",
+        "en": "The Friday Prayer for the Traveler, the Woman and the Slave",
+        "ru": "Пятничная молитва для путника, женщины и раба",
+        "es": "La oración del viernes para el viajero, la mujer y el esclavo",
+        "uk": "П'ятнична молитва для подорожнього, жінки та раба"
+      },
+      "summary": {
+        "ar": "هل تجب الجمعة على المسافر والمرأة والعبد والمقيم غير المستوطن، وإن صلّوها هل تُجزئهم عن الظهر، وهل يُحسبون في العدد ويؤمّون فيها؟",
+        "en": "Is the Friday prayer (jumuʿah) obligatory for the traveler, the woman, the slave and the resident who has not settled permanently; if they pray it, does it replace ẓuhr for them; and are they counted in the required number and may they lead it?",
+        "ru": "Обязательна ли пятничная молитва (джума) для путника, женщины, раба и временно проживающего, не поселившегося постоянно; заменяет ли она им полуденную молитву (зухр), если они её совершили; засчитываются ли они в требуемое число и могут ли быть в ней имамом?",
+        "es": "¿Es obligatoria la oración del viernes (yumuʿa) para el viajero, la mujer, el esclavo y el residente que no se ha establecido de forma permanente? Si la rezan, ¿les sustituye el ẓuhr? ¿Se cuentan en el número requerido y pueden dirigirla como imam?",
+        "uk": "Чи обов'язкова п'ятнична молитва (джума) для подорожнього, жінки, раба та тимчасового мешканця, який не оселився назавжди; чи замінює вона їм полуденну молитву (зухр), якщо вони її здійснили; чи зараховуються вони до потрібного числа і чи можуть бути в ній імамом?"
+      },
+      "rulings": {
+        "hanafi": {
+          "text": {
+            "ar": "لا تجب الجمعة على المسافر ولا المرأة ولا العبد، وإنما تجب على المقيم بالمصر، والأصحّ وجوبها على المكاتب والمبعّض؛ فإن صلّاها أحدهم وقعت فرضاً وأجزأته عن الظهر، وهي أفضل له إلا المرأة فصلاتها في بيتها أفضل؛ ويصحّ أن يؤمّ فيها المسافر والعبد، وتنعقد بهما فيُحسبان في العدد، أمّا المرأة فلا تؤمّ الرجال ولا تنعقد بها الجمعة.",
+            "en": "The Friday prayer is not obligatory for the traveler, the woman or the slave; it is obligatory only for one residing in the town (miṣr), and the sounder view (al-aṣaḥḥ) is that it is obligatory for the mukātab (a slave contracted to buy his freedom) and the partly freed slave. If one of them prays it, it counts as the obligatory prayer and replaces ẓuhr for him, and it is better for him, except for the woman, for whom praying at home is better. The traveler and the slave may lead it as imam, and it is validly established with them, so they are counted in the number; the woman, however, does not lead men, and the Friday prayer is not established through her.",
+            "ru": "Пятничная молитва не обязательна для путника, женщины и раба: она обязательна лишь для проживающего в городе, а согласно наиболее верному мнению — также для мукатаба (раба, выкупающего себя по договору) и для частично освобождённого раба. Если кто-то из них совершил её, она засчитывается как обязательная и заменяет ему полуденную молитву (зухр), и для него это лучше, кроме женщины: ей лучше молиться дома. Путник и раб могут быть в ней имамом, и она устанавливается с их участием, то есть они засчитываются в число; женщина же не бывает имамом для мужчин, и пятничная молитва с её участием не устанавливается.",
+            "es": "La oración del viernes no es obligatoria para el viajero, la mujer ni el esclavo; solo lo es para quien reside en la ciudad (miṣr), y, según la opinión más correcta, también para el esclavo con contrato de manumisión (mukātab) y para el esclavo parcialmente liberado. Si alguno de ellos la reza, cuenta como obligatoria y le sustituye el ẓuhr, y es mejor para él, salvo para la mujer, para quien rezar en casa es mejor. El viajero y el esclavo pueden dirigirla como imam, y la oración se constituye con ellos, de modo que se cuentan en el número; la mujer, en cambio, no dirige a los hombres, y la oración del viernes no se constituye con ella.",
+            "uk": "П'ятнична молитва не обов'язкова для подорожнього, жінки та раба: вона обов'язкова лише для того, хто проживає в місті, а згідно з найправильнішою думкою — також для мукатаба (раба, який викуповує себе за договором) і для частково звільненого раба. Якщо хтось із них її здійснив, вона зараховується як обов'язкова і замінює йому полуденну молитву (зухр), і для нього це краще, окрім жінки: їй краще молитися вдома. Подорожній і раб можуть бути в ній імамом, і вона встановлюється з їхньою участю, тобто вони зараховуються до числа; жінка ж не буває імамом для чоловіків, і п'ятнична молитва з її участю не встановлюється."
+          },
+          "sources": [
+            {
+              "ar": "الدر المختار",
+              "en": "Al-Durr al-Mukhtār",
+              "ru": "«Ад-Дурр аль-Мухтар»",
+              "es": "Al-Durr al-Mukhtār",
+              "uk": "«Ад-Дурр аль-Мухтар»"
+            },
+            {
+              "ar": "رد المحتار",
+              "en": "Radd al-Muḥtār",
+              "ru": "«Радд аль-Мухтар»",
+              "es": "Radd al-Muḥtār",
+              "uk": "«Радд аль-Мухтар»"
+            },
+            {
+              "ar": "الهداية",
+              "en": "Al-Hidāyah",
+              "ru": "«Аль-Хидая»",
+              "es": "Al-Hidāyah",
+              "uk": "«Аль-Хідая»"
+            }
+          ]
+        },
+        "maliki": {
+          "text": {
+            "ar": "لا تجب الجمعة على المسافر ولا المرأة ولا العبد، ولا يلزمهم الدخول فيها وإن حضروها، فإن صلّوها مع الإمام أجزأتهم عن الظهر؛ ولا يُحسبون في العدد الذي تنعقد به، إذ يُشترط فيه أن يكونوا رجالاً أحراراً مستوطنين، ولا تصحّ إمامة المرأة ولا العبد فيها، ولا المسافر إلا الخليفة أو نائبه يمرّ بقرية جمعة من عمله؛ أمّا المقيم غير المستوطن، كمن نوى إقامة أربعة أيام فأكثر، فتلزمه تبعاً لأهل البلد، ولا يُحسب في العدد، وتصحّ إمامته فيها.",
+            "en": "The Friday prayer is not obligatory for the traveler, the woman or the slave, and they need not join it even if present; if they pray it with the imam, it replaces ẓuhr for them. They are not counted in the number by which it is established, since that number must be free men who are permanently settled. A woman or a slave may not lead it as imam, nor may a traveler, except the caliph or his deputy passing through a village of his province where the Friday prayer is held. As for the resident who has not settled permanently, such as one who intends to stay four days or more, it is binding on him as a follower of the town's people; he is not counted in the number, but he may lead it as imam.",
+            "ru": "Пятничная молитва не обязательна для путника, женщины и раба, и они не обязаны присоединяться к ней, даже если присутствуют; если же они совершили её с имамом, она заменяет им полуденную молитву (зухр). Они не засчитываются в число, которым она устанавливается, поскольку это должны быть свободные мужчины, постоянно проживающие в этом месте. Женщина и раб не могут быть в ней имамом, как и путник, кроме халифа или его наместника, проезжающего через селение своей области, где совершается пятничная молитва. Что же касается временно проживающего, не поселившегося постоянно, например того, кто намерен пробыть четыре дня или больше, то она обязательна для него вслед за жителями города; он не засчитывается в число, но может быть в ней имамом.",
+            "es": "La oración del viernes no es obligatoria para el viajero, la mujer ni el esclavo, y no están obligados a unirse a ella aunque estén presentes; si la rezan con el imam, les sustituye el ẓuhr. No se cuentan en el número con el que se constituye, pues este debe estar formado por hombres libres que residan permanentemente en el lugar. No es válido que la dirijan como imam la mujer ni el esclavo, ni tampoco el viajero, salvo el califa o su delegado que pasa por una aldea de su jurisdicción donde se celebra la oración del viernes. En cuanto al residente que no se ha establecido de forma permanente, como quien tiene intención de quedarse cuatro días o más, le es obligatoria como seguidor de la gente del lugar; no se cuenta en el número, pero es válido que la dirija como imam.",
+            "uk": "П'ятнична молитва не обов'язкова для подорожнього, жінки та раба, і вони не зобов'язані приєднуватися до неї, навіть якщо присутні; якщо ж вони здійснили її з імамом, вона замінює їм полуденну молитву (зухр). Вони не зараховуються до числа, яким вона встановлюється, оскільки це мають бути вільні чоловіки, що постійно проживають у цьому місці. Жінка і раб не можуть бути в ній імамом, як і подорожній, окрім халіфа або його намісника, який проїжджає через селище своєї області, де здійснюється п'ятнична молитва. Що ж до тимчасового мешканця, який не оселився назавжди, наприклад того, хто має намір пробути чотири дні або більше, то вона обов'язкова для нього слідом за жителями міста; він не зараховується до числа, але може бути в ній імамом."
+          },
+          "sources": [
+            {
+              "ar": "الشرح الكبير",
+              "en": "Al-Sharḥ al-Kabīr",
+              "ru": "«Аш-Шарх аль-Кабир»",
+              "es": "Al-Sharḥ al-Kabīr",
+              "uk": "«Аш-Шарх аль-Кабір»"
+            },
+            {
+              "ar": "حاشية الدسوقي",
+              "en": "Ḥāshiyat al-Dasūqī",
+              "ru": "«Хашият ад-Дасуки»",
+              "es": "Ḥāshiyat al-Dasūqī",
+              "uk": "«Хашіят ад-Дасукі»"
+            },
+            {
+              "ar": "الخرشي على خليل",
+              "en": "Al-Kharashī ʿalā Khalīl",
+              "ru": "«Аль-Хараши аля Халиль»",
+              "es": "Al-Kharashī ʿalā Khalīl",
+              "uk": "«Аль-Хараші аля Халіль»"
+            }
+          ]
+        },
+        "shafii": {
+          "text": {
+            "ar": "لا تجب الجمعة على المسافر سفراً مباحاً ولو قصيراً، ولا على المرأة ولا من فيه رقّ، فإن صلّوها صحّت وأجزأتهم عن الظهر؛ ولا تنعقد بهم فلا يُحسبون في العدد، وتصحّ الجمعة خلف العبد والمسافر إذا تمّ العدد بغيره، ولا تصحّ قدوة الرجل بالمرأة؛ وتجب على المقيم بمحلّها وإن لم يكن مستوطناً، كمن أقام على عزم العود إلى وطنه ولو مدة طويلة، ولا يُحسب في العدد.",
+            "en": "The Friday prayer is not obligatory for one travelling on a permissible journey, even a short one, nor for the woman or anyone who is wholly or partly a slave; if they pray it, it is valid and replaces ẓuhr for them. It is not established through them, so they are not counted in the number. The Friday prayer is valid behind a slave or a traveler as imam if the number is complete without him, while a man may not follow a woman as imam. It is obligatory for one residing in its locality even if he has not settled there permanently, such as one staying with the intention of returning to his homeland, even after a long period, but he is not counted in the number.",
+            "ru": "Пятничная молитва не обязательна для того, кто находится в дозволенной поездке, даже короткой, а также для женщины и для того, кто полностью или частично является рабом; если они совершили её, она действительна и заменяет им полуденную молитву (зухр). Она не устанавливается с их участием, поэтому они не засчитываются в число. Пятничная молитва действительна за рабом или путником в качестве имама, если число набирается без него, а мужчине нельзя следовать за женщиной как за имамом. Она обязательна для проживающего в месте её совершения, даже если он не поселился там постоянно, например для того, кто живёт там с намерением вернуться на родину, пусть и через долгий срок, но он не засчитывается в число.",
+            "es": "La oración del viernes no es obligatoria para quien está en un viaje lícito, aunque sea corto, ni para la mujer ni para quien es esclavo total o parcialmente; si la rezan, es válida y les sustituye el ẓuhr. No se constituye con ellos, de modo que no se cuentan en el número. La oración del viernes es válida detrás de un esclavo o un viajero como imam si el número se completa sin él, y no es válido que un hombre siga a una mujer como imam. Es obligatoria para quien reside en la localidad donde se celebra aunque no se haya establecido allí de forma permanente, como quien se queda con intención de volver a su tierra, aunque sea tras mucho tiempo, pero no se cuenta en el número.",
+            "uk": "П'ятнична молитва не обов'язкова для того, хто перебуває в дозволеній подорожі, навіть короткій, а також для жінки і для того, хто повністю або частково є рабом; якщо вони її здійснили, вона дійсна і замінює їм полуденну молитву (зухр). Вона не встановлюється з їхньою участю, тому вони не зараховуються до числа. П'ятнична молитва дійсна за рабом або подорожнім як імамом, якщо число набирається без нього, а чоловікові не можна слідувати за жінкою як за імамом. Вона обов'язкова для того, хто проживає в місці її здійснення, навіть якщо він не оселився там назавжди, наприклад для того, хто живе там із наміром повернутися на батьківщину, хай і через довгий час, але він не зараховується до числа."
+          },
+          "sources": [
+            {
+              "ar": "منهاج الطالبين",
+              "en": "Minhāj al-Ṭālibīn",
+              "ru": "«Минхадж ат-Талибин»",
+              "es": "Minhāj al-Ṭālibīn",
+              "uk": "«Мінхадж ат-Талібін»"
+            },
+            {
+              "ar": "تحفة المحتاج",
+              "en": "Tuḥfat al-Muḥtāj",
+              "ru": "«Тухфат аль-Мухтадж»",
+              "es": "Tuḥfat al-Muḥtāj",
+              "uk": "«Тухфат аль-Мухтадж»"
+            },
+            {
+              "ar": "مغني المحتاج",
+              "en": "Mughnī al-Muḥtāj",
+              "ru": "«Мугни аль-Мухтадж»",
+              "es": "Mughnī al-Muḥtāj",
+              "uk": "«Мугні аль-Мухтадж»"
+            }
+          ]
+        },
+        "hanbali": {
+          "text": {
+            "ar": "لا تجب الجمعة على المسافر سفرَ قصرٍ ما لم يكن سفره معصية، ولا على المرأة ولا العبد، ومن حضرها منهم أجزأته عن الظهر، ولا تنعقد به فلا يُحسب في العدد، ولا يصحّ أن يؤمّ فيها؛ أمّا المسافر إذا أقام فوق أربعة أيام لشغل أو طلب علم ولم ينوِ الاستيطان فتلزمه بغيره، ولا يُحسب في العدد ولا يؤمّ فيها.",
+            "en": "The Friday prayer is not obligatory for one on a journey long enough to shorten the prayer, unless his journey is sinful, nor for the woman or the slave. Whoever of them attends it, it replaces ẓuhr for him, but it is not established through him, so he is not counted in the number, and he may not lead it as imam. As for the traveler who stays more than four days for work or study without intending to settle, it is binding on him through others: he is not counted in the number and does not lead it as imam.",
+            "ru": "Пятничная молитва не обязательна для того, кто находится в поездке, при которой сокращают молитву, если только его поездка не греховна, а также для женщины и раба. Если кто-то из них присутствовал на ней, она заменяет ему полуденную молитву (зухр), но не устанавливается с его участием, поэтому он не засчитывается в число и не может быть в ней имамом. Что же касается путника, остановившегося более чем на четыре дня ради работы или учёбы без намерения поселиться, то она обязательна для него благодаря другим: он не засчитывается в число и не бывает в ней имамом.",
+            "es": "La oración del viernes no es obligatoria para quien está en un viaje que permite acortar la oración, salvo que su viaje sea pecaminoso, ni para la mujer ni para el esclavo. A quien de ellos asista, le sustituye el ẓuhr, pero no se constituye con él, de modo que no se cuenta en el número, y no es válido que la dirija como imam. En cuanto al viajero que se queda más de cuatro días por trabajo o estudio sin intención de establecerse, le es obligatoria como seguidor de otros: no se cuenta en el número ni la dirige como imam.",
+            "uk": "П'ятнична молитва не обов'язкова для того, хто перебуває в подорожі, під час якої скорочують молитву, якщо тільки його подорож не гріховна, а також для жінки й раба. Якщо хтось із них був присутній на ній, вона замінює йому полуденну молитву (зухр), але не встановлюється з його участю, тому він не зараховується до числа і не може бути в ній імамом. Що ж до подорожнього, який зупинився більш ніж на чотири дні заради роботи чи навчання без наміру оселитися, то вона обов'язкова для нього завдяки іншим: він не зараховується до числа і не буває в ній імамом."
+          },
+          "sources": [
+            {
+              "ar": "زاد المستقنع",
+              "en": "Zād al-Mustaqniʿ",
+              "ru": "«Зад аль-Мустакни»",
+              "es": "Zād al-Mustaqniʿ",
+              "uk": "«Зад аль-Мустакні»"
+            },
+            {
+              "ar": "كشاف القناع",
+              "en": "Kashshāf al-Qināʿ",
+              "ru": "«Кашшаф аль-Кина»",
+              "es": "Kashshāf al-Qināʿ",
+              "uk": "«Кашшаф аль-Кіна»"
+            },
+            {
+              "ar": "شرح منتهى الإرادات",
+              "en": "Sharḥ Muntahā al-Irādāt",
+              "ru": "«Шарх Мунтаха аль-Ирадат»",
+              "es": "Sharḥ Muntahā al-Irādāt",
+              "uk": "«Шарх Мунтаха аль-Ірадат»"
+            }
+          ]
+        }
+      }
+    },
+    {
       "id": "sawm-7",
       "ref": "F57",
       "bookId": "sawm",

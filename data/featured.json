@@ -1,68 +1,68 @@
 {
   "featured": {
-    "ref": "F14",
-    "id": "salah-3",
+    "ref": "F66",
+    "id": "salah-20",
     "bookId": "salah",
     "chapter": {
-      "ar": "باب صفة الصلاة",
-      "en": "Chapter of the Description of the Prayer",
-      "ru": "Раздел об описании молитвы",
-      "es": "Capítulo de la descripción de la oración",
-      "uk": "Розділ про опис молитви"
+      "ar": "باب الأذان والإقامة",
+      "en": "Chapter on the Adhān and the Iqāmah",
+      "ru": "Раздел об азане и икаме",
+      "es": "Capítulo sobre el adhān y la iqāmah",
+      "uk": "Розділ про азан та ікаму"
     },
     "title": {
-      "ar": "حكم قراءة الفاتحة للمأموم خلف الإمام في السرية والجهرية",
-      "en": "Ruling on the Follower Reciting al-Fātiḥah Behind the imam in the Silent and the Audible Prayer",
-      "ru": "Постановление о чтении аль-Фатихи тем, кто молится за имамом, в тихой и громкой молитве",
-      "es": "La norma sobre la recitación de al-Fátiha por el seguidor detrás del imam en la oración silenciosa y en la audible",
-      "uk": "Постанова про читання аль-Фатіха тим, хто молиться за імамом, у тихій і голосній молитві"
+      "ar": "صيغة الإقامة وحكم إفراد كلماتها",
+      "en": "The Wording of the Iqāmah and the Ruling on Saying Its Phrases Once",
+      "ru": "Формулировка икамы и постановление о произнесении её фраз по одному разу",
+      "es": "La fórmula de la iqāmah y la norma sobre decir sus frases una sola vez",
+      "uk": "Формулювання іками та постанова про виголошення її фраз по одному разу"
     },
     "summary": {
-      "ar": "اختلفت المذاهب الأربعة في وجوب أو كراهة قراءة المأموم للفاتحة خلف الإمام بحسب نوع الصلاة (سرية أم جهرية).",
-      "en": "The four schools differ over whether the follower's recitation of al-Fātiḥah behind the imam is obligatory or disliked, according to the type of prayer — silent or audible.",
-      "ru": "Четыре мазхаба разошлись относительно обязательности или нежелательности чтения аль-Фатихи тем, кто молится за имамом, в зависимости от вида молитвы — тихой или громкой.",
-      "es": "Las cuatro escuelas difieren sobre la obligatoriedad o el carácter desaconsejable de que el seguidor recite al-Fátiha detrás del imam según el tipo de oración (silenciosa o audible).",
-      "uk": "Чотири мазгаби розійшлися щодо обов'язковості чи небажаності читання аль-Фатіха за імамом залежно від виду молитви (тихої чи голосної)."
+      "ar": "ما صيغة الإقامة عند المذاهب الأربعة، وهل تُفرَد كلماتها أم تُثنّى؟",
+      "en": "What is the wording of the iqāmah in the four schools, and are its phrases said once or twice?",
+      "ru": "Какова формулировка икамы у четырёх мазхабов, и произносятся ли её фразы один раз или дважды?",
+      "es": "¿Cuál es la fórmula de la iqāmah en las cuatro escuelas, y sus frases se dicen una vez o dos?",
+      "uk": "Яке формулювання іками у чотирьох мазгабах, і чи виголошуються її фрази один раз чи двічі?"
     },
     "rulings": {
       "hanafi": {
-        "grade": "makruh",
+        "grade": "sunnah",
         "lead": {
-          "ar": "تكره قراءة المأموم للفاتحة خلف الإمام تحريماً في السرية والجهرية",
-          "en": "Prohibitively disliked (makrūh taḥrīman) for the follower to recite Fatiha behind imam in both silent and loud prayers",
-          "ru": "Крайне нежелательно (макрух тахриман) молящемуся за имамом читать Аль-Фатиху в тихих и громких молитвах",
-          "es": "Es desaconsejable con desaconsejo prohibitivo que el seguidor recite al-Fátiha detrás del imam, en la silenciosa y en la audible",
-          "uk": "Читання аль-Фатіха за імамом небажане з небажаністю, близькою до заборони, у тихій і голосній молитві"
+          "ar": "الإقامة مثنى مثنى كالأذان مع زيادة «قد قامت الصلاة» مرّتين",
+          "en": "The iqāmah is said twice over, like the adhān, with “qad qāmat al-ṣalāh” added twice, making seventeen phrases",
+          "ru": "Икама произносится по два раза, как и азан, с добавлением «кад камати-с-салях» дважды, что составляет семнадцать фраз",
+          "es": "La iqāmah se dice dos veces, como el adhān, añadiendo «qad qāmat al-ṣalāh» dos veces, lo que suma diecisiete frases",
+          "uk": "Ікама виголошується по два рази, як і азан, з додаванням «кад каматі-с-салях» двічі, що складає сімнадцять фраз"
         }
       },
       "maliki": {
-        "grade": "makruh",
+        "grade": "sunnah",
         "lead": {
-          "ar": "تُندب قراءة الفاتحة للمأموم في الصلاة السرية",
-          "en": "It is recommended for the follower to recite al-Fātiḥah in the silent prayer",
-          "ru": "Тому",
-          "es": "Es recomendable que el seguidor recite al-Fátiha en la oración silenciosa",
-          "uk": "Читання аль-Фатіха тим"
+          "ar": "تُفرَد كلمات الإقامة كلّها فتكون عشر كلمات",
+          "en": "All the phrases of the iqāmah are said once, making ten phrases, including “qad qāmat al-ṣalāh” once",
+          "ru": "Все фразы икамы произносятся по одному разу, что составляет десять фраз, включая «кад камати-с-салях» один раз",
+          "es": "Todas las frases de la iqāmah se dicen una vez, sumando diez frases, incluida «qad qāmat al-ṣalāh» una sola vez",
+          "uk": "Усі фрази іками виголошуються по одному разу, що складає десять фраз, включно з «кад каматі-с-салях» один раз"
         }
       },
       "shafii": {
-        "grade": "wajib",
+        "grade": "sunnah",
         "lead": {
-          "ar": "تجب قراءة الفاتحة على المأموم في كل ركعة",
-          "en": "Recitation of Al-Fatiha is an absolute obligation upon the follower in every rakʿah",
-          "ru": "Чтение Аль-Фатихи обязательно для каждого молящегося в каждом ракаате",
-          "es": "Es obligatorio que el seguidor recite al-Fátiha en cada rakʿah",
-          "uk": "Читання аль-Фатіха обов'язкове для муктаді"
+          "ar": "تُفرَد كلمات الإقامة فتكون إحدى عشرة كلمة",
+          "en": "The phrases of the iqāmah are said once",
+          "ru": "Фразы икамы произносятся по одному разу",
+          "es": "Las frases de la iqāmah se dicen una vez",
+          "uk": "Фрази іками виголошуються по одному разу"
         }
       },
       "hanbali": {
         "grade": "sunnah",
         "lead": {
-          "ar": "تسن القراءة للمأموم في السرية وفي سكتات الإمام في الجهرية",
-          "en": "Recommended in silent prayers and during imam's pauses in loud prayers; not obligatory",
-          "ru": "Желательно читать в тихих молитвах и паузах имама в громких",
-          "es": "Es sunna que el seguidor recite en la silenciosa y en las pausas del imam en la audible, y no le es obligatorio",
-          "uk": "Читання є сунною для того, хто молиться за імамом, у тихій молитві та в паузах імама в голосній, і не обов'язкове для нього"
+          "ar": "تُفرَد كلمات الإقامة فتكون إحدى عشرة كلمة",
+          "en": "The phrases of the iqāmah are said once",
+          "ru": "Фразы икамы произносятся по одному разу",
+          "es": "Las frases de la iqāmah se dicen una vez",
+          "uk": "Фрази іками виголошуються по одному разу"
         }
       }
     }

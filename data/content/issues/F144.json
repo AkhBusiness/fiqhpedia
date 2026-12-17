@@ -1,0 +1,162 @@
+{
+  "ref": "F144",
+  "addedAt": "2026-12-15",
+  "id": "salah-47",
+  "bookId": "salah",
+  "seq": 5,
+  "chapter": {
+    "ar": "باب صلاة الجمعة",
+    "en": "Chapter of Friday Prayer",
+    "ru": "Раздел о пятничной молитве",
+    "es": "Capítulo de la oración del viernes",
+    "uk": "Розділ про п'ятничну молитву"
+  },
+  "title": {
+    "ar": "وقت الجمعة وهل تصحّ قبل زوال الشمس",
+    "en": "The Time of the Friday Prayer and Whether It Is Valid Before the Sun Passes Its Zenith",
+    "ru": "Время пятничной молитвы и действительна ли она до прохождения солнцем зенита",
+    "es": "El tiempo de la oración del viernes y si es válida antes de que el sol pase el cenit",
+    "uk": "Час п'ятничної молитви та чи дійсна вона до проходження сонцем зеніту"
+  },
+  "summary": {
+    "ar": "متى يبدأ وقت الجمعة ومتى ينتهي، وهل تصحّ هي أو خطبتها قبل الزوال، وما الحكم إن خرج الوقت وهم فيها؟",
+    "en": "When does the time of the Friday prayer (jumuʿah) begin and end, is it or its sermon (khuṭbah) valid before the zenith, and what is the ruling if the time ends while they are praying it?",
+    "ru": "Когда начинается и заканчивается время пятничной молитвы (джума), действительны ли она или её хутба до зенита, и каково решение, если время истекло во время молитвы?",
+    "es": "¿Cuándo empieza y termina el tiempo de la oración del viernes (yumuʿa), es válida ella o su sermón (jutba) antes del cenit, y cuál es el juicio si el tiempo sale mientras la están rezando?",
+    "uk": "Коли починається й закінчується час п'ятничної молитви (джума), чи дійсні вона або її хутба до зеніту, і яке рішення, якщо час минув під час молитви?"
+  },
+  "rulings": {
+    "hanafi": {
+      "nature": "shart",
+      "text": {
+        "ar": "وقتها وقت الظهر، فلا تصحّ قبل الزوال ولا بعد خروج وقت الظهر، ويُشترط أن تكون الخطبة في الوقت، فلو خطب قبل الزوال وصلّى بعده لم تصحّ، وإن خرج الوقت وهم فيها بطلت ولو بعد القعود قدر التشهد، فيستأنفون الظهر ولا يبنونها عليها.",
+        "en": "Its time is the time of ẓuhr, so it is not valid before the sun passes its zenith (zawāl) nor after the time of ẓuhr has ended. The sermon must be within the time, so if the imam gives the sermon before zawāl and prays after it, the prayer is not valid. If the time ends while they are in it, it is invalidated, even after sitting for the length of the tashahhud, and they begin ẓuhr anew rather than building it on what they prayed.",
+        "ru": "Её время — время полуденной молитвы, поэтому она недействительна до прохождения солнцем зенита и после окончания времени полуденной молитвы. Хутба должна быть произнесена в это время: если имам произнёс хутбу до зенита, а молился после него, молитва недействительна. Если время истекло во время молитвы, она нарушается, даже после того как сидели столько, сколько длится ташаххуд, и полуденную молитву совершают заново, не достраивая её на совершённом.",
+        "es": "Su tiempo es el del ẓuhr, por lo que no es válida antes de que el sol pase el cenit ni después de que termine el tiempo del ẓuhr. El sermón debe estar dentro del tiempo: si el imam pronuncia el sermón antes del cenit y reza después, no es válida. Si el tiempo sale mientras están en ella, se invalida, aunque sea después de sentarse lo que dura el tashahhud, y comienzan el ẓuhr de nuevo sin construirlo sobre lo rezado.",
+        "uk": "Її час — час полуденної молитви, тож вона недійсна до проходження сонцем зеніту й після закінчення часу полуденної молитви. Хутба має бути виголошена в цей час: якщо імам виголосив хутбу до зеніту, а молився після нього, молитва недійсна. Якщо час минув під час молитви, вона порушується, навіть після того як сиділи стільки, скільки триває ташаххуд, і полуденну молитву здійснюють наново, не добудовуючи її на здійсненому."
+      },
+      "sources": [
+        {
+          "ar": "الدر المختار",
+          "en": "Al-Durr al-Mukhtār",
+          "ru": "«Ад-Дурр аль-Мухтар»",
+          "es": "Al-Durr al-Mukhtār",
+          "uk": "«Ад-Дурр аль-Мухтар»"
+        },
+        {
+          "ar": "رد المحتار",
+          "en": "Radd al-Muḥtār",
+          "ru": "«Радд аль-Мухтар»",
+          "es": "Radd al-Muḥtār",
+          "uk": "«Радд аль-Мухтар»"
+        },
+        {
+          "ar": "الهداية",
+          "en": "Al-Hidāyah",
+          "ru": "«Аль-Хидая»",
+          "es": "Al-Hidāyah",
+          "uk": "«Аль-Хідая»"
+        }
+      ]
+    },
+    "maliki": {
+      "nature": "shart",
+      "text": {
+        "ar": "أوّل وقتها الزوال، فلا يصحّ قبله شيءٌ منها ولا من خطبتيها، ويُشترط وقوعها كلّها بخطبتيها في الوقت، ويمتدّ إلى الغروب وإن لم يبقَ بعدها ما يُدرك به العصر، وما بعد مختار الظهر ضروريٌّ لها كالظهر، فإن غربت الشمس وهم فيها وقد صلّوا ركعةً بسجدتيها أتمّوها جمعة، وإلا بنوا عليها وأتمّوها ظهراً، ما لم يدخلوها عالمين أن الوقت لا يسع بعد الخطبة إلا ركعة.",
+        "en": "Its time begins at zawāl, so no part of it or of its two sermons is valid before that. All of it, together with its two sermons, must fall within the time, which extends until sunset even if no time remains afterwards to catch ʿaṣr; what comes after the chosen time of ẓuhr is a time of necessity for it, as it is for ẓuhr. If the sun sets while they are in it and they have prayed one rakʿah with its two prostrations, they complete it as the Friday prayer; otherwise they build on it and complete it as ẓuhr, unless they entered it knowing that the time after the sermon would only allow one rakʿah.",
+        "ru": "Её время начинается с прохождения солнцем зенита, поэтому никакая её часть и никакая часть двух её хутб недействительны до этого. Вся она вместе с двумя хутбами должна прийтись на это время, которое длится до заката, даже если после неё не останется времени, чтобы успеть совершить послеполуденную молитву; а то, что после избранного времени полуденной молитвы, — для неё время необходимости, как и для полуденной. Если солнце зашло во время молитвы, а они уже совершили ракаат с двумя его земными поклонами, они завершают её как пятничную; иначе они достраивают её и завершают как полуденную, если только не начали её, зная, что после хутбы времени хватит лишь на один ракаат.",
+        "es": "Su tiempo comienza con el paso del sol por el cenit, por lo que ninguna parte de ella ni de sus dos sermones es válida antes. Toda ella, junto con sus dos sermones, debe caer dentro del tiempo, que se extiende hasta la puesta del sol aunque después no quede tiempo para alcanzar el ʿaṣr; lo que sigue al tiempo escogido del ẓuhr es para ella tiempo de necesidad, como para el ẓuhr. Si el sol se pone estando en ella y ya han rezado una rakʿah con sus dos postraciones, la completan como oración del viernes; si no, construyen sobre ella y la completan como ẓuhr, salvo que hayan entrado sabiendo que después del sermón el tiempo solo alcanzaba para una rakʿah.",
+        "uk": "Її час починається з проходження сонцем зеніту, тож жодна її частина й жодна частина двох її хутб недійсні до цього. Уся вона разом із двома хутбами має припасти на цей час, який триває до заходу сонця, навіть якщо після неї не залишиться часу, щоб устигнути здійснити післяполуденну молитву; а те, що після обраного часу полуденної молитви, — для неї час необхідності, як і для полуденної. Якщо сонце зайшло під час молитви, а вони вже здійснили ракаат із двома його земними уклонами, вони завершують її як п'ятничну; інакше добудовують її і завершують як полуденну, якщо тільки не почали її, знаючи, що після хутби часу вистачить лише на один ракаат."
+      },
+      "sources": [
+        {
+          "ar": "الشرح الكبير",
+          "en": "Al-Sharḥ al-Kabīr",
+          "ru": "«Аш-Шарх аль-Кабир»",
+          "es": "Al-Sharḥ al-Kabīr",
+          "uk": "«Аш-Шарх аль-Кабір»"
+        },
+        {
+          "ar": "حاشية الدسوقي",
+          "en": "Ḥāshiyat al-Dasūqī",
+          "ru": "«Хашият ад-Дасуки»",
+          "es": "Ḥāshiyat al-Dasūqī",
+          "uk": "«Хашіят ад-Дасукі»"
+        },
+        {
+          "ar": "مواهب الجليل",
+          "en": "Mawāhib al-Jalīl",
+          "ru": "«Мавахиб аль-Джалиль»",
+          "es": "Mawāhib al-Jalīl",
+          "uk": "«Мавагіб аль-Джаліль»"
+        }
+      ]
+    },
+    "shafii": {
+      "nature": "shart",
+      "text": {
+        "ar": "وقتها وقت الظهر، فلا تصحّ قبل الزوال، ويُشترط كون الخطبتين بعده، ولا تُقضى جمعةً، فإن ضاق الوقت عن خطبتين وركعتين صلّوا ظهراً، وإن خرج الوقت وهم فيها ولو قبيل السلام فاتت الجمعة وإن صلّوا ركعة، ووجب إتمامها ظهراً بناءً على ما مضى، والمسبوق كغيره.",
+        "en": "Its time is the time of ẓuhr, so it is not valid before zawāl, and the two sermons must come after zawāl. It is not made up as a Friday prayer. If the time is too short for two sermons and two rakʿahs, they pray ẓuhr. If the time ends while they are in it, even just before the salām, the Friday prayer is lost even if they have prayed one rakʿah, and they must complete it as ẓuhr, building on what they have prayed; the latecomer (masbūq) is like the others.",
+        "ru": "Её время — время полуденной молитвы, поэтому она недействительна до прохождения солнцем зенита, а две хутбы должны быть после него. Как пятничная она не восполняется. Если времени не хватает на две хутбы и два ракаата, совершают полуденную молитву. Если время истекло во время молитвы, даже незадолго до таслима, пятничная упущена, даже если совершили один ракаат, и её обязательно завершают как полуденную, достраивая на совершённом; опоздавший (масбук) — как остальные.",
+        "es": "Su tiempo es el del ẓuhr, por lo que no es válida antes del cenit, y los dos sermones deben ser después de él. No se recupera como oración del viernes. Si el tiempo no alcanza para dos sermones y dos rakʿahs, rezan el ẓuhr. Si el tiempo sale mientras están en ella, aunque sea justo antes del salām, se pierde la oración del viernes aunque hayan rezado una rakʿah, y deben completarla como ẓuhr construyendo sobre lo rezado; el rezagado (masbūq) es como los demás.",
+        "uk": "Її час — час полуденної молитви, тож вона недійсна до проходження сонцем зеніту, а дві хутби мають бути після нього. Як п'ятнична вона не надолужується. Якщо часу не вистачає на дві хутби й два ракаати, здійснюють полуденну молитву. Якщо час минув під час молитви, навіть незадовго до таслиму, п'ятничну втрачено, навіть якщо здійснили один ракаат, і її обов'язково завершують як полуденну, добудовуючи на здійсненому; той, хто запізнився (масбук), — як інші."
+      },
+      "sources": [
+        {
+          "ar": "منهاج الطالبين",
+          "en": "Minhāj al-Ṭālibīn",
+          "ru": "«Минхадж ат-Талибин»",
+          "es": "Minhāj al-Ṭālibīn",
+          "uk": "«Мінхадж ат-Талібін»"
+        },
+        {
+          "ar": "تحفة المحتاج",
+          "en": "Tuḥfat al-Muḥtāj",
+          "ru": "«Тухфат аль-Мухтадж»",
+          "es": "Tuḥfat al-Muḥtāj",
+          "uk": "«Тухфат аль-Мухтадж»"
+        },
+        {
+          "ar": "مغني المحتاج",
+          "en": "Mughnī al-Muḥtāj",
+          "ru": "«Мугни аль-Мухтадж»",
+          "es": "Mughnī al-Muḥtāj",
+          "uk": "«Мугні аль-Мухтадж»"
+        }
+      ]
+    },
+    "hanbali": {
+      "nature": "shart",
+      "text": {
+        "ar": "أوّل وقتها أوّل وقت صلاة العيد، فتصحّ هي وخطبتاها قبل الزوال جوازاً، وتجب بالزوال، وفعلها بعده أفضل، وآخره آخر وقت الظهر، ويُشترط كون الخطبتين في وقتها، فإن خرج الوقت قبل التحريمة صلّوا ظهراً، وإن خرج بعدها أتمّوها جمعة.",
+        "en": "Its time begins with the beginning of the time of the ʿĪd prayer, so it and its two sermons may validly be held before zawāl. It becomes obligatory at zawāl, and performing it after zawāl is better. Its time ends at the end of the time of ẓuhr, and the two sermons must be within its time. If the time ends before the opening takbīr (al-taḥrīmah), they pray ẓuhr; if it ends after it, they complete it as the Friday prayer.",
+        "ru": "Её время начинается с начала времени праздничной молитвы, поэтому она и две её хутбы действительны до прохождения солнцем зенита — это дозволено. Обязательной она становится с прохождением зенита, и совершать её после него лучше. Её время заканчивается с окончанием времени полуденной молитвы, а две хутбы должны быть в её время. Если время истекло до вступительного такбира (тахрима), совершают полуденную молитву; если после него — завершают её как пятничную.",
+        "es": "Su tiempo comienza con el inicio del tiempo de la oración del ʿīd, por lo que ella y sus dos sermones son válidos antes del cenit como algo permitido. Se vuelve obligatoria con el paso del sol por el cenit, y rezarla después es mejor. Su tiempo termina al final del tiempo del ẓuhr, y los dos sermones deben estar dentro de su tiempo. Si el tiempo sale antes del takbīr de apertura (al-taḥrīma), rezan el ẓuhr; si sale después, la completan como oración del viernes.",
+        "uk": "Її час починається з початку часу святкової молитви, тож вона та дві її хутби дійсні до проходження сонцем зеніту — це дозволено. Обов'язковою вона стає з проходженням зеніту, і здійснювати її після нього краще. Її час закінчується з закінченням часу полуденної молитви, а дві хутби мають бути в її час. Якщо час минув до вступного такбіру (тахріма), здійснюють полуденну молитву; якщо після нього — завершують її як п'ятничну."
+      },
+      "sources": [
+        {
+          "ar": "زاد المستقنع",
+          "en": "Zād al-Mustaqniʿ",
+          "ru": "«Зад аль-Мустакни»",
+          "es": "Zād al-Mustaqniʿ",
+          "uk": "«Зад аль-Мустакні»"
+        },
+        {
+          "ar": "كشاف القناع",
+          "en": "Kashshāf al-Qināʿ",
+          "ru": "«Кашшаф аль-Кина»",
+          "es": "Kashshāf al-Qināʿ",
+          "uk": "«Кашшаф аль-Кіна»"
+        },
+        {
+          "ar": "شرح منتهى الإرادات",
+          "en": "Sharḥ Muntahā al-Irādāt",
+          "ru": "«Шарх Мунтаха аль-Ирадат»",
+          "es": "Sharḥ Muntahā al-Irādāt",
+          "uk": "«Шарх Мунтаха аль-Ірадат»"
+        }
+      ]
+    }
+  }
+}

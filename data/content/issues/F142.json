@@ -1,0 +1,145 @@
+{
+  "ref": "F142",
+  "addedAt": "2026-12-15",
+  "id": "salah-45",
+  "bookId": "salah",
+  "seq": 3,
+  "chapter": {
+    "ar": "باب صلاة الجمعة",
+    "en": "Chapter of Friday Prayer",
+    "ru": "Раздел о пятничной молитве",
+    "es": "Capítulo de la oración del viernes",
+    "uk": "Розділ про п'ятничну молитву"
+  },
+  "title": {
+    "ar": "اشتراط إذن الإمام لإقامة صلاة الجمعة",
+    "en": "The Condition of the Ruler's Permission for Holding the Friday Prayer",
+    "ru": "Условие разрешения правителя для проведения пятничной молитвы",
+    "es": "La condición del permiso del gobernante para celebrar la oración del viernes",
+    "uk": "Умова дозволу правителя для проведення п'ятничної молитви"
+  },
+  "summary": {
+    "ar": "هل يُشترط لصحّة الجمعة أن يقيمها وليّ الأمر أو مَن أذن له، وما الحكم إذا تعذّر ذلك؟",
+    "en": "Is it a condition for the validity of the Friday prayer (jumuʿah) that the ruler or someone he authorises should hold it, and what is the ruling if that is not possible?",
+    "ru": "Является ли условием действительности пятничной молитвы (джума), чтобы её проводил правитель или тот, кому он разрешил, и каково решение, если это невозможно?",
+    "es": "¿Es condición para la validez de la oración del viernes (yumuʿa) que la celebre el gobernante o alguien a quien él autorice, y cuál es el juicio si eso no es posible?",
+    "uk": "Чи є умовою дійсності п'ятничної молитви (джума), щоб її проводив правитель або той, кому він дозволив, і яке рішення, якщо це неможливо?"
+  },
+  "rulings": {
+    "hanafi": {
+      "nature": "shart",
+      "text": {
+        "ar": "يُشترط لصحّة الجمعة أن يقيمها السلطانُ ولو متغلّباً، أو مَن أمره بإقامتها صريحاً أو دلالةً كمن فُوِّض إليه أمرُ العامّة، فإن مات الوالي أقامها خليفتُه أو صاحبُ الشرطة أو القاضي المأذون له، ولا يُعتبر نصبُ العامّة خطيباً مع وجود هؤلاء، فإن عُدموا، أو منع السلطانُ الناسَ منها تعنّتاً، أو كان الولاة غير مسلمين، جاز أن يقيمها مَن يتراضى عليه الناس للضرورة.",
+        "en": "For the Friday prayer to be valid it must be held by the ruler (sulṭān), even one who has seized power by force, or by someone he has ordered to hold it, explicitly or by implication, such as one entrusted with the public affairs. If the governor dies, his deputy, the chief of police or the judge authorised for it holds it. The people's appointing a preacher is not recognised while any of these exists. If there are none, or the ruler forbids the people from it out of obstinacy, or the authorities are not Muslims, it may be held, out of necessity, by someone the people agree upon.",
+        "ru": "Для действительности пятничной молитвы требуется, чтобы её проводил правитель (султан), пусть даже захвативший власть силой, или тот, кому он велел её проводить, явно или подразумеваемо, например тот, кому поручены общественные дела. Если наместник умер, её проводит его заместитель, начальник полиции или уполномоченный на это судья. Назначение проповедника самими людьми не признаётся, пока есть кто-либо из них. Если же их нет, или правитель запрещает людям её из упрямства, или власти не мусульмане, то по необходимости её может проводить тот, на ком люди сойдутся.",
+        "es": "Para que la oración del viernes sea válida debe celebrarla el gobernante (sulṭān), aunque haya tomado el poder por la fuerza, o alguien a quien él haya ordenado celebrarla, de forma explícita o implícita, como aquel a quien se han confiado los asuntos públicos. Si muere el gobernador, la celebra su lugarteniente, el jefe de la policía o el juez autorizado para ello. No se reconoce que la gente nombre a un predicador mientras exista alguno de ellos. Si no hay ninguno, o el gobernante prohíbe a la gente celebrarla por obstinación, o las autoridades no son musulmanas, puede celebrarla, por necesidad, alguien en quien la gente se ponga de acuerdo.",
+        "uk": "Для дійсності п'ятничної молитви вимагається, щоб її проводив правитель (султан), навіть той, хто захопив владу силою, або той, кому він звелів її проводити, явно чи опосередковано, як-от той, кому доручено громадські справи. Якщо намісник помер, її проводить його заступник, начальник поліції або уповноважений на це суддя. Призначення проповідника самими людьми не визнається, доки є хтось із них. Якщо ж їх немає, або правитель забороняє людям її через упертість, або влада не мусульманська, то з необхідності її може проводити той, на кому люди зійдуться."
+      },
+      "sources": [
+        {
+          "ar": "الدر المختار",
+          "en": "Al-Durr al-Mukhtār",
+          "ru": "«Ад-Дурр аль-Мухтар»",
+          "es": "Al-Durr al-Mukhtār",
+          "uk": "«Ад-Дурр аль-Мухтар»"
+        },
+        {
+          "ar": "رد المحتار",
+          "en": "Radd al-Muḥtār",
+          "ru": "«Радд аль-Мухтар»",
+          "es": "Radd al-Muḥtār",
+          "uk": "«Радд аль-Мухтар»"
+        },
+        {
+          "ar": "الهداية",
+          "en": "Al-Hidāyah",
+          "ru": "«Аль-Хидая»",
+          "es": "Al-Hidāyah",
+          "uk": "«Аль-Хідая»"
+        }
+      ]
+    },
+    "maliki": {
+      "text": {
+        "ar": "ليس إذنُ الإمام شرطاً في صحّة الجمعة، وإنما يُندب استئذانه في ابتداء إقامتها في البلد، فإن أذن أو سكت وجبت إقامتها، وإن منع منها وأمنوا على أنفسهم منه وجبت عليهم إقامتها، وإن لم يأمنوا لم تصحّ منهم إن أقاموها وأعادوا الصلاة.",
+        "en": "The ruler's permission is not a condition for the validity of the Friday prayer; it is only recommended to seek his permission when it is first established in a town. If he permits it or remains silent, it must be held. If he forbids it and they feel safe from him, they are still obliged to hold it; if they do not feel safe, it is not valid for them if they hold it, and they repeat the prayer.",
+        "ru": "Разрешение правителя не является условием действительности пятничной молитвы; лишь желательно испросить его, когда её впервые учреждают в населённом пункте. Если он разрешил или промолчал, её проведение обязательно. Если он запретил её, а люди не опасаются его, они всё равно обязаны её проводить; если же опасаются, то, если они её проведут, она для них недействительна, и они повторяют молитву.",
+        "es": "El permiso del gobernante no es condición para la validez de la oración del viernes; solo es recomendable pedírselo cuando se establece por primera vez en una población. Si la autoriza o calla, es obligatorio celebrarla. Si la prohíbe y ellos se sienten a salvo de él, siguen obligados a celebrarla; si no se sienten a salvo, no les es válida si la celebran, y repiten la oración.",
+        "uk": "Дозвіл правителя не є умовою дійсності п'ятничної молитви; лише бажано попросити його, коли її вперше запроваджують у населеному пункті. Якщо він дозволив або промовчав, її проведення обов'язкове. Якщо він заборонив її, а люди не побоюються його, вони все одно зобов'язані її проводити; якщо ж побоюються, то, якщо вони її проведуть, вона для них недійсна, і вони повторюють молитву."
+      },
+      "sources": [
+        {
+          "ar": "الشرح الكبير",
+          "en": "Al-Sharḥ al-Kabīr",
+          "ru": "«Аш-Шарх аль-Кабир»",
+          "es": "Al-Sharḥ al-Kabīr",
+          "uk": "«Аш-Шарх аль-Кабір»"
+        },
+        {
+          "ar": "حاشية الدسوقي",
+          "en": "Ḥāshiyat al-Dasūqī",
+          "ru": "«Хашият ад-Дасуки»",
+          "es": "Ḥāshiyat al-Dasūqī",
+          "uk": "«Хашіят ад-Дасукі»"
+        },
+        {
+          "ar": "الخرشي على خليل",
+          "en": "Al-Kharashī ʿalā Khalīl",
+          "ru": "«Аль-Хараши аля Халиль»",
+          "es": "Al-Kharashī ʿalā Khalīl",
+          "uk": "«Аль-Хараші аля Халіль»"
+        }
+      ]
+    },
+    "shafii": {
+      "text": {
+        "ar": "لا يُشترط لصحّة الجمعة حضورُ السلطان ولا إذنُه، سواء كان في البلد أم لا، ويُستحبّ ألّا تُقام إلا بإذنه أو إذن نائبه لأن في إقامتها بغير إذنه افتئاتاً عليه، فإن أُقيمت بغير إذنه صحّت.",
+        "en": "Neither the ruler's presence nor his permission is a condition for the validity of the Friday prayer, whether he is in the town or not. It is recommended that it be held only with his permission or that of his deputy, since holding it without his permission oversteps his authority; but if it is held without his permission, it is valid.",
+        "ru": "Ни присутствие правителя, ни его разрешение не являются условием действительности пятничной молитвы, находится ли он в городе или нет. Желательно проводить её только с его разрешения или с разрешения его заместителя, так как проведение её без его разрешения — это посягательство на его власть; но если её провели без его разрешения, она действительна.",
+        "es": "Ni la presencia del gobernante ni su permiso son condición para la validez de la oración del viernes, esté él en la ciudad o no. Es recomendable que solo se celebre con su permiso o el de su lugarteniente, pues celebrarla sin su permiso es usurpar su autoridad; pero si se celebra sin su permiso, es válida.",
+        "uk": "Ні присутність правителя, ні його дозвіл не є умовою дійсності п'ятничної молитви, чи перебуває він у місті, чи ні. Бажано проводити її лише з його дозволу або з дозволу його заступника, бо проведення її без його дозволу — це посягання на його владу; але якщо її провели без його дозволу, вона дійсна."
+      },
+      "sources": [
+        {
+          "ar": "المجموع",
+          "en": "Al-Majmūʿ",
+          "ru": "«Аль-Маджму»",
+          "es": "Al-Majmūʿ",
+          "uk": "«Аль-Маджму»"
+        },
+        {
+          "ar": "روضة الطالبين",
+          "en": "Rawḍat al-Ṭālibīn",
+          "ru": "«Равдат ат-Талибин»",
+          "es": "Rawḍat al-Ṭālibīn",
+          "uk": "«Равдат ат-Талібін»"
+        }
+      ]
+    },
+    "hanbali": {
+      "text": {
+        "ar": "لا يُشترط لصحّة الجمعة إذنُ الإمام، فتصحّ إذا أقامها الناس بشروطها بغير إذنه.",
+        "en": "The ruler's permission is not a condition for the validity of the Friday prayer, so it is valid if the people hold it, fulfilling its conditions, without his permission.",
+        "ru": "Разрешение правителя не является условием действительности пятничной молитвы, поэтому она действительна, если люди провели её с соблюдением её условий без его разрешения.",
+        "es": "El permiso del gobernante no es condición para la validez de la oración del viernes, por lo que es válida si la gente la celebra cumpliendo sus condiciones sin su permiso.",
+        "uk": "Дозвіл правителя не є умовою дійсності п'ятничної молитви, тому вона дійсна, якщо люди провели її з дотриманням її умов без його дозволу."
+      },
+      "sources": [
+        {
+          "ar": "كشاف القناع",
+          "en": "Kashshāf al-Qināʿ",
+          "ru": "«Кашшаф аль-Кина»",
+          "es": "Kashshāf al-Qināʿ",
+          "uk": "«Кашшаф аль-Кіна»"
+        },
+        {
+          "ar": "شرح منتهى الإرادات",
+          "en": "Sharḥ Muntahā al-Irādāt",
+          "ru": "«Шарх Мунтаха аль-Ирадат»",
+          "es": "Sharḥ Muntahā al-Irādāt",
+          "uk": "«Шарх Мунтаха аль-Ірадат»"
+        }
+      ]
+    }
+  }
+}
