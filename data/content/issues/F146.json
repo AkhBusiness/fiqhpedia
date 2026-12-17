@@ -1,0 +1,163 @@
+{
+  "ref": "F146",
+  "addedAt": "2026-12-15",
+  "id": "salah-49",
+  "bookId": "salah",
+  "seq": 7,
+  "chapter": {
+    "ar": "باب صلاة الجمعة",
+    "en": "Chapter of Friday Prayer",
+    "ru": "Раздел о пятничной молитве",
+    "es": "Capítulo de la oración del viernes",
+    "uk": "Розділ про п'ятничну молитву"
+  },
+  "title": {
+    "ar": "حكم الجلوس بين خطبتي الجمعة وقدره",
+    "en": "Sitting Between the Two Sermons of the Friday Prayer and Its Length",
+    "ru": "Сидение между двумя хутбами пятничной молитвы и его продолжительность",
+    "es": "La sentada entre los dos sermones de la oración del viernes y su duración",
+    "uk": "Сидіння між двома хутбами п'ятничної молитви та його тривалість"
+  },
+  "summary": {
+    "ar": "هل يجب الجلوس بين خطبتي الجمعة، وما قدره، وكيف يفصل من خطب جالساً؟",
+    "en": "Is sitting between the two sermons of the Friday prayer (jumuʿah) obligatory, how long is it, and how does one who preaches seated separate them?",
+    "ru": "Обязательно ли сидение между двумя хутбами пятничной молитвы (джума), какова его продолжительность и как разделяет их тот, кто произносит хутбу сидя?",
+    "es": "¿Es obligatorio sentarse entre los dos sermones (jutba) de la oración del viernes (yumuʿa), cuánto dura y cómo los separa quien predica sentado?",
+    "uk": "Чи обов'язкове сидіння між двома хутбами п'ятничної молитви (джума), яка його тривалість і як розділяє їх той, хто виголошує хутбу сидячи?"
+  },
+  "rulings": {
+    "hanafi": {
+      "grade": "sunnah",
+      "text": {
+        "ar": "يُسنّ أن يفصل الخطيب بين الخطبتين بجلسة قدر ثلاث آيات، وتاركها مسيء، ولو خطب قاعداً أجزأه، ويُكره ذلك من غير عذر.",
+        "en": "It is sunnah for the preacher to separate the two sermons with a sitting the length of three verses, and whoever omits it has done wrong; if he preaches seated, it suffices, but this is disliked without an excuse.",
+        "ru": "Сунна — чтобы проповедник разделял две хутбы сидением длительностью в три аята, и оставивший его поступает дурно; если он произнёс хутбу сидя, этого достаточно, но без уважительной причины это нежелательно.",
+        "es": "Es sunnah que el predicador separe los dos sermones con una sentada de la duración de tres aleyas, y quien la omite obra mal; si predica sentado, le basta, pero sin excusa esto es reprobable (makrūh).",
+        "uk": "Сунна — щоб проповідник розділяв дві хутби сидінням тривалістю в три аяти, і той, хто його залишає, чинить погано; якщо він виголосив хутбу сидячи, цього достатньо, але без поважної причини це небажано."
+      },
+      "sources": [
+        {
+          "ar": "الدر المختار",
+          "en": "Al-Durr al-Mukhtār",
+          "ru": "«Ад-Дурр аль-Мухтар»",
+          "es": "Al-Durr al-Mukhtār",
+          "uk": "«Ад-Дурр аль-Мухтар»"
+        },
+        {
+          "ar": "الهداية",
+          "en": "Al-Hidāyah",
+          "ru": "«Аль-Хидая»",
+          "es": "Al-Hidāyah",
+          "uk": "«Аль-Хідая»"
+        },
+        {
+          "ar": "مراقي الفلاح",
+          "en": "Marāqī al-Falāḥ",
+          "ru": "«Мараки аль-Фалях»",
+          "es": "Marāqī al-Falāḥ",
+          "uk": "«Маракі аль-Фалях»"
+        }
+      ]
+    },
+    "maliki": {
+      "grade": "sunnah",
+      "text": {
+        "ar": "يُسنّ جلوس الخطيب بين الخطبتين للفصل بينهما والاستراحة من تعب القيام، وقدره قدر الجلوس بين السجدتين.",
+        "en": "It is sunnah for the preacher to sit between the two sermons, to separate them and to rest from the fatigue of standing, and its length is that of the sitting between the two prostrations.",
+        "ru": "Сунна — чтобы проповедник сидел между двумя хутбами для их разделения и отдыха от утомления стоянием, и продолжительность его — как у сидения между двумя земными поклонами.",
+        "es": "Es sunnah que el predicador se siente entre los dos sermones para separarlos y descansar del cansancio de estar de pie, y su duración es la de la sentada entre las dos postraciones.",
+        "uk": "Сунна — щоб проповідник сидів між двома хутбами для їх розділення та відпочинку від утоми стояння, і тривалість його — як у сидіння між двома земними уклонами."
+      },
+      "sources": [
+        {
+          "ar": "الشرح الكبير",
+          "en": "Al-Sharḥ al-Kabīr",
+          "ru": "«Аш-Шарх аль-Кабир»",
+          "es": "Al-Sharḥ al-Kabīr",
+          "uk": "«Аш-Шарх аль-Кабір»"
+        },
+        {
+          "ar": "الخرشي على خليل",
+          "en": "Al-Kharashī ʿalā Khalīl",
+          "ru": "«Аль-Хараши аля Халиль»",
+          "es": "Al-Kharashī ʿalā Khalīl",
+          "uk": "«Аль-Хараші аля Халіль»"
+        },
+        {
+          "ar": "مواهب الجليل",
+          "en": "Mawāhib al-Jalīl",
+          "ru": "«Мавахиб аль-Джалиль»",
+          "es": "Mawāhib al-Jalīl",
+          "uk": "«Мавагіб аль-Джаліль»"
+        }
+      ]
+    },
+    "shafii": {
+      "grade": "fard",
+      "nature": "shart",
+      "text": {
+        "ar": "الجلوس بين الخطبتين شرط لصحتهما، وتجب فيه الطمأنينة، ويُسنّ أن يكون خفيفاً قدر سورة الإخلاص، ومن خطب قاعداً لعجزه وجب أن يفصل بينهما بسكتة، ولا يكفيه الاضطجاع.",
+        "en": "Sitting between the two sermons is a condition for their validity, and stillness (ṭumaʾnīnah) in it is obligatory; it is sunnah that it be brief, about the length of Sūrat al-Ikhlāṣ. Whoever preaches seated because he is unable to stand must separate them with a pause of silence, and lying down does not suffice for him.",
+        "ru": "Сидение между двумя хутбами — условие их действительности, и в нём обязательно спокойствие (тумания); сунна — чтобы оно было коротким, длительностью примерно в суру «аль-Ихлас». Тот, кто произносит хутбу сидя из-за неспособности стоять, обязан разделить их паузой молчания, и лечь для этого ему недостаточно.",
+        "es": "Sentarse entre los dos sermones es condición de su validez, y en ello es obligatoria la quietud (ṭumaʾnīnah); es sunnah que sea breve, de la duración aproximada de la sura al-Ijlāṣ. Quien predica sentado por no poder estar de pie debe separarlos con una pausa de silencio, y no le basta con tumbarse.",
+        "uk": "Сидіння між двома хутбами — умова їхньої дійсності, і в ньому обов'язковий спокій (туманіна); сунна — щоб воно було коротким, тривалістю приблизно в суру «аль-Іхлас». Той, хто виголошує хутбу сидячи через нездатність стояти, мусить розділити їх паузою мовчання, і лягти для цього йому недостатньо."
+      },
+      "sources": [
+        {
+          "ar": "منهاج الطالبين",
+          "en": "Minhāj al-Ṭālibīn",
+          "ru": "«Минхадж ат-Талибин»",
+          "es": "Minhāj al-Ṭālibīn",
+          "uk": "«Мінхадж ат-Талібін»"
+        },
+        {
+          "ar": "مغني المحتاج",
+          "en": "Mughnī al-Muḥtāj",
+          "ru": "«Мугни аль-Мухтадж»",
+          "es": "Mughnī al-Muḥtāj",
+          "uk": "«Мугні аль-Мухтадж»"
+        },
+        {
+          "ar": "المجموع",
+          "en": "Al-Majmūʿ",
+          "ru": "«Аль-Маджму»",
+          "es": "Al-Majmūʿ",
+          "uk": "«Аль-Маджму»"
+        }
+      ]
+    },
+    "hanbali": {
+      "grade": "sunnah",
+      "text": {
+        "ar": "يُسنّ أن يجلس الخطيب بين الخطبتين جلسة خفيفة جداً بقدر سورة الإخلاص ولا تجب، فإن لم يجلس أو خطب جالساً لعذر أو غيره فصل بينهما بسكتة.",
+        "en": "It is sunnah for the preacher to sit between the two sermons for a very brief sitting the length of Sūrat al-Ikhlāṣ, and it is not obligatory; if he does not sit, or preaches seated whether for an excuse or otherwise, he separates them with a pause of silence.",
+        "ru": "Сунна — чтобы проповедник садился между двумя хутбами очень коротко, на длительность суры «аль-Ихлас», и это не обязательно; если он не сел или произносит хутбу сидя — по уважительной причине или без неё, — он разделяет их паузой молчания.",
+        "es": "Es sunnah que el predicador se siente entre los dos sermones una sentada muy breve, de la duración de la sura al-Ijlāṣ, y no es obligatorio; si no se sienta, o predica sentado, con excusa o sin ella, los separa con una pausa de silencio.",
+        "uk": "Сунна — щоб проповідник сідав між двома хутбами дуже коротко, на тривалість сури «аль-Іхлас», і це не обов'язково; якщо він не сів або виголошує хутбу сидячи — з поважною причиною чи без неї, — він розділяє їх паузою мовчання."
+      },
+      "sources": [
+        {
+          "ar": "زاد المستقنع",
+          "en": "Zād al-Mustaqniʿ",
+          "ru": "«Зад аль-Мустакни»",
+          "es": "Zād al-Mustaqniʿ",
+          "uk": "«Зад аль-Мустакні»"
+        },
+        {
+          "ar": "كشاف القناع",
+          "en": "Kashshāf al-Qināʿ",
+          "ru": "«Кашшаф аль-Кина»",
+          "es": "Kashshāf al-Qināʿ",
+          "uk": "«Кашшаф аль-Кіна»"
+        },
+        {
+          "ar": "شرح منتهى الإرادات",
+          "en": "Sharḥ Muntahā al-Irādāt",
+          "ru": "«Шарх Мунтаха аль-Ирадат»",
+          "es": "Sharḥ Muntahā al-Irādāt",
+          "uk": "«Шарх Мунтаха аль-Ірадат»"
+        }
+      ]
+    }
+  }
+}

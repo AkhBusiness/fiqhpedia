@@ -1,0 +1,162 @@
+{
+  "ref": "F150",
+  "addedAt": "2026-12-15",
+  "id": "salah-53",
+  "bookId": "salah",
+  "seq": 11,
+  "chapter": {
+    "ar": "باب صلاة الجمعة",
+    "en": "Chapter of Friday Prayer",
+    "ru": "Раздел о пятничной молитве",
+    "es": "Capítulo de la oración del viernes",
+    "uk": "Розділ про п'ятничну молитву"
+  },
+  "title": {
+    "ar": "السفر يوم الجمعة قبل الزوال وبعده",
+    "en": "Travelling on Friday Before and After Midday",
+    "ru": "Поездка в пятницу до и после полудня",
+    "es": "Viajar el viernes antes y después del mediodía",
+    "uk": "Подорож у п'ятницю до і після полудня"
+  },
+  "summary": {
+    "ar": "هل يجوز لمن تلزمه الجمعة أن يسافر يومها قبل الزوال أو بعده، وهل يُستثنى من يدركها في طريقه أو يخاف فوت رفقته؟ والمنع فيها لمن تلزمه الجمعة دون غيره.",
+    "en": "May someone obliged to attend the Friday prayer (jumuʿah) travel on that day before or after midday, and is an exception made for one who will catch it on his way or fears losing his travel companions? The restriction concerns only those obliged to attend it.",
+    "ru": "Можно ли тому, кто обязан совершать пятничную молитву (джума), отправиться в путь в этот день до или после полудня, и делается ли исключение для того, кто успеет на неё по дороге или боится отстать от попутчиков? Ограничение касается только тех, кто обязан её совершать.",
+    "es": "¿Puede quien está obligado a la oración del viernes (yumuʿa) viajar ese día antes o después del mediodía, y se exceptúa a quien la alcanzará en su camino o teme perder a sus compañeros de viaje? La restricción afecta solo a quien está obligado a ella.",
+    "uk": "Чи можна тому, хто зобов'язаний здійснювати п'ятничну молитву (джума), вирушити в дорогу цього дня до або після полудня, і чи робиться виняток для того, хто встигне на неї в дорозі або боїться відстати від супутників? Обмеження стосується лише тих, хто зобов'язаний її здійснювати."
+  },
+  "rulings": {
+    "hanafi": {
+      "grade": "makruh",
+      "text": {
+        "ar": "يُكره لمن تلزمه الجمعة أن يسافر يومها بعد الزوال ما لم يصلّها، لتوجّه الأمر بالسعي إليها، ولا بأس بالسفر قبل الزوال ولا بعد صلاتها، وينبغي أن يُستثنى من تفوته رفقته لو صلّاها ولا يمكنه السفر وحده.",
+        "en": "It is disliked (makrūh) for someone obliged to attend the Friday prayer to travel on that day after midday as long as he has not prayed it, since the command to hasten to it has become directed at him; there is no harm in travelling before midday or after praying it, and an exception should be made for one whose companions would leave without him if he prayed it and who cannot travel alone.",
+        "ru": "Тому, кто обязан совершать пятничную молитву, нежелательно отправляться в путь в этот день после полудня, пока он её не совершил, поскольку к нему уже обращено повеление спешить к ней; нет ничего плохого в поездке до полудня или после её совершения, а исключение следует сделать для того, от кого уйдут попутчики, если он её совершит, и кто не может ехать один.",
+        "es": "Es reprobable (makrūh) que quien está obligado a la oración del viernes viaje ese día después del mediodía mientras no la haya rezado, pues ya se le dirige la orden de acudir a ella; no hay inconveniente en viajar antes del mediodía ni después de rezarla, y conviene exceptuar a quien perdería a sus compañeros de viaje si la rezara y no puede viajar solo.",
+        "uk": "Тому, хто зобов'язаний здійснювати п'ятничну молитву, небажано вирушати в дорогу цього дня після полудня, доки він її не здійснив, оскільки до нього вже звернено веління поспішати до неї; немає нічого поганого в подорожі до полудня або після її здійснення, а виняток слід зробити для того, від кого підуть супутники, якщо він її здійснить, і хто не може їхати сам."
+      },
+      "sources": [
+        {
+          "ar": "الدر المختار",
+          "en": "Al-Durr al-Mukhtār",
+          "ru": "«Ад-Дурр аль-Мухтар»",
+          "es": "Al-Durr al-Mukhtār",
+          "uk": "«Ад-Дурр аль-Мухтар»"
+        },
+        {
+          "ar": "رد المحتار",
+          "en": "Radd al-Muḥtār",
+          "ru": "«Радд аль-Мухтар»",
+          "es": "Radd al-Muḥtār",
+          "uk": "«Радд аль-Мухтар»"
+        },
+        {
+          "ar": "مراقي الفلاح",
+          "en": "Marāqī al-Falāḥ",
+          "ru": "«Мараки аль-Фалях»",
+          "es": "Marāqī al-Falāḥ",
+          "uk": "«Маракі аль-Фалях»"
+        }
+      ]
+    },
+    "maliki": {
+      "grade": "haram",
+      "text": {
+        "ar": "يجوز لمن تلزمه الجمعة السفر يومها قبل الفجر، ويُكره بعد الفجر، ويحرم بالزوال، إلا أن يعلم أنه يدركها في بلد في طريقه، أو يخشى إن جلس لها أن تذهب رفقته دونه فيخاف على نفسه أو ماله إن سافر وحده.",
+        "en": "For someone obliged to attend the Friday prayer, travelling on that day is permitted before dawn, disliked after dawn, and forbidden once midday arrives, unless he knows he will catch it in a town on his way, or fears that if he stays for it his companions will leave without him and he would fear for his life or property travelling alone.",
+        "ru": "Тому, кто обязан совершать пятничную молитву, поездка в этот день дозволена до рассвета, нежелательна после рассвета и запрещена с наступлением полудня, кроме случая, когда он знает, что успеет на неё в населённом пункте по пути, или опасается, что если останется ради неё, то попутчики уйдут без него и он будет бояться за свою жизнь или имущество, путешествуя один.",
+        "es": "Para quien está obligado a la oración del viernes, viajar ese día es lícito antes del alba, reprobable después del alba y prohibido al llegar el mediodía, salvo que sepa que la alcanzará en una población de su camino, o tema que, si se queda para ella, sus compañeros partan sin él y tema por su vida o sus bienes viajando solo.",
+        "uk": "Тому, хто зобов'язаний здійснювати п'ятничну молитву, подорож цього дня дозволена до світанку, небажана після світанку і заборонена з настанням полудня, крім випадку, коли він знає, що встигне на неї в населеному пункті по дорозі, або побоюється, що якщо залишиться заради неї, то супутники підуть без нього і він боятиметься за своє життя чи майно, подорожуючи сам."
+      },
+      "sources": [
+        {
+          "ar": "الشرح الكبير",
+          "en": "Al-Sharḥ al-Kabīr",
+          "ru": "«Аш-Шарх аль-Кабир»",
+          "es": "Al-Sharḥ al-Kabīr",
+          "uk": "«Аш-Шарх аль-Кабір»"
+        },
+        {
+          "ar": "حاشية الدسوقي",
+          "en": "Ḥāshiyat al-Dasūqī",
+          "ru": "«Хашият ад-Дасуки»",
+          "es": "Ḥāshiyat al-Dasūqī",
+          "uk": "«Хашіят ад-Дасукі»"
+        },
+        {
+          "ar": "الخرشي على خليل",
+          "en": "Al-Kharashī ʿalā Khalīl",
+          "ru": "«Аль-Хараши аля Халиль»",
+          "es": "Al-Kharashī ʿalā Khalīl",
+          "uk": "«Аль-Хараші аля Халіль»"
+        }
+      ]
+    },
+    "shafii": {
+      "grade": "haram",
+      "text": {
+        "ar": "يحرم على من تلزمه الجمعة السفر يومها بعد الزوال، وكذا قبله من الفجر ولو كان السفر طاعة، إلا أن يغلب على ظنّه إدراكها في طريقه أو مقصده، أو يتضرّر بتخلّفه عن رفقته في غير سفر معصية، أو يحتاج إلى السفر لإدراك الوقوف بعرفة أو إنقاذ مال أو أسير فيجوز، بل يجب لإنقاذ الأسير.",
+        "en": "It is forbidden for someone obliged to attend the Friday prayer to travel on that day after midday, and likewise before it from dawn onward, even if the journey is an act of obedience, unless he thinks it most likely that he will catch it on his way or at his destination, or he would be harmed by staying behind his companions, provided the journey is not a sinful one, or he needs to travel to reach the standing at ʿArafah or to rescue property or a captive, in which case it is permitted, and indeed obligatory to rescue a captive.",
+        "ru": "Тому, кто обязан совершать пятничную молитву, запрещено отправляться в путь в этот день после полудня, а также до него начиная с рассвета, даже если поездка является делом послушания, кроме случая, когда он с большой вероятностью полагает, что успеет на неё по дороге или в месте назначения, или ему будет причинён вред, если он отстанет от попутчиков, когда поездка не греховна, или ему нужно отправиться в путь, чтобы успеть на стояние в Арафате либо спасти имущество или пленника: тогда это дозволено, а ради спасения пленника даже обязательно.",
+        "es": "Está prohibido a quien está obligado a la oración del viernes viajar ese día después del mediodía, y también antes desde el alba, aunque el viaje sea un acto de obediencia, salvo que considere lo más probable alcanzarla en su camino o en su destino, o que quedarse atrás de sus compañeros de viaje le cause perjuicio, siempre que no se trate de un viaje de desobediencia, o que necesite viajar para alcanzar la estancia en ʿArafah o para salvar bienes o a un cautivo; en esos casos le está permitido, e incluso es obligatorio para salvar al cautivo.",
+        "uk": "Тому, хто зобов'язаний здійснювати п'ятничну молитву, заборонено вирушати в дорогу цього дня після полудня, а також до нього починаючи зі світанку, навіть якщо подорож є справою послуху, крім випадку, коли він з великою ймовірністю вважає, що встигне на неї по дорозі або в місці призначення, або йому буде завдано шкоди, якщо він відстане від супутників, коли подорож не гріховна, або йому потрібно вирушити в дорогу, щоб устигнути на стояння в Арафаті чи врятувати майно або полоненого: тоді це дозволено, а заради порятунку полоненого навіть обов'язково."
+      },
+      "sources": [
+        {
+          "ar": "منهاج الطالبين",
+          "en": "Minhāj al-Ṭālibīn",
+          "ru": "«Минхадж ат-Талибин»",
+          "es": "Minhāj al-Ṭālibīn",
+          "uk": "«Мінхадж ат-Талібін»"
+        },
+        {
+          "ar": "تحفة المحتاج",
+          "en": "Tuḥfat al-Muḥtāj",
+          "ru": "«Тухфат аль-Мухтадж»",
+          "es": "Tuḥfat al-Muḥtāj",
+          "uk": "«Тухфат аль-Мухтадж»"
+        },
+        {
+          "ar": "مغني المحتاج",
+          "en": "Mughnī al-Muḥtāj",
+          "ru": "«Мугни аль-Мухтадж»",
+          "es": "Mughnī al-Muḥtāj",
+          "uk": "«Мугні аль-Мухтадж»"
+        }
+      ]
+    },
+    "hanbali": {
+      "grade": "haram",
+      "text": {
+        "ar": "يحرم على من تلزمه الجمعة السفر يومها بعد الزوال حتى يصلّيها، إلا أن يخاف فوت رفقته في سفر مباح، ويُكره قبل الزوال بعد الفجر، ولا يحرم ولا يُكره في الحالين إن كان يأتي بها في طريقه.",
+        "en": "It is forbidden for someone obliged to attend the Friday prayer to travel on that day after midday until he has prayed it, unless he fears losing his companions on a permissible journey; it is disliked before midday after dawn, and in neither case is it forbidden or disliked if he will perform it on his way.",
+        "ru": "Тому, кто обязан совершать пятничную молитву, запрещено отправляться в путь в этот день после полудня, пока он её не совершит, кроме случая, когда он боится отстать от попутчиков в дозволенной поездке; до полудня после рассвета это нежелательно, и ни в том ни в другом случае это не запрещено и не нежелательно, если он совершит её по дороге.",
+        "es": "Está prohibido a quien está obligado a la oración del viernes viajar ese día después del mediodía hasta que la haya rezado, salvo que tema perder a sus compañeros en un viaje lícito; antes del mediodía, después del alba, es reprobable, y en ninguno de los dos casos es prohibido ni reprobable si la va a rezar en su camino.",
+        "uk": "Тому, хто зобов'язаний здійснювати п'ятничну молитву, заборонено вирушати в дорогу цього дня після полудня, доки він її не здійснить, крім випадку, коли він боїться відстати від супутників у дозволеній подорожі; до полудня після світанку це небажано, і в жодному з двох випадків це не заборонено і не небажано, якщо він здійснить її по дорозі."
+      },
+      "sources": [
+        {
+          "ar": "زاد المستقنع",
+          "en": "Zād al-Mustaqniʿ",
+          "ru": "«Зад аль-Мустакни»",
+          "es": "Zād al-Mustaqniʿ",
+          "uk": "«Зад аль-Мустакні»"
+        },
+        {
+          "ar": "كشاف القناع",
+          "en": "Kashshāf al-Qināʿ",
+          "ru": "«Кашшаф аль-Кина»",
+          "es": "Kashshāf al-Qināʿ",
+          "uk": "«Кашшаф аль-Кіна»"
+        },
+        {
+          "ar": "شرح منتهى الإرادات",
+          "en": "Sharḥ Muntahā al-Irādāt",
+          "ru": "«Шарх Мунтаха аль-Ирадат»",
+          "es": "Sharḥ Muntahā al-Irādāt",
+          "uk": "«Шарх Мунтаха аль-Ірадат»"
+        }
+      ]
+    }
+  }
+}

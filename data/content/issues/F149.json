@@ -1,0 +1,158 @@
+{
+  "ref": "F149",
+  "addedAt": "2026-12-15",
+  "id": "salah-52",
+  "bookId": "salah",
+  "seq": 10,
+  "chapter": {
+    "ar": "باب صلاة الجمعة",
+    "en": "Chapter of Friday Prayer",
+    "ru": "Раздел о пятничной молитве",
+    "es": "Capítulo de la oración del viernes",
+    "uk": "Розділ про п'ятничну молитву"
+  },
+  "title": {
+    "ar": "ما تُدرك به الجمعة",
+    "en": "What Counts as Catching the Friday Prayer",
+    "ru": "Чем опоздавший застаёт пятничную молитву (джума)",
+    "es": "Con qué se alcanza la oración del viernes",
+    "uk": "Чим той, хто запізнився, застає п'ятничну молитву (джума)"
+  },
+  "summary": {
+    "ar": "بماذا يُدرك المسبوق الجمعة: بركعة أم بالتشهد؟ وإن أدرك أقلّ من ذلك فماذا يصلّي وبأيّ نية يدخل؟ ومتى تُدرك الركعة بالركوع؟",
+    "en": "By what does a latecomer (masbūq) catch the Friday prayer (jumuʿah): a rakʿah or the tashahhud? If he catches less than that, what does he pray and with what intention does he join? And when is a rakʿah caught through the bowing?",
+    "ru": "Чем опоздавший застаёт пятничную молитву: ракаатом или ташаххудом? Если он застал меньше этого, что он совершает и с каким намерением вступает? И когда ракаат считается застигнутым в поясном поклоне?",
+    "es": "¿Con qué alcanza el que llega tarde la oración del viernes (yumuʿa): con una rakʿah o con el tashahhud? Si alcanza menos que eso, ¿qué reza y con qué intención se une? ¿Y cuándo se alcanza la rakʿah con la inclinación?",
+    "uk": "Чим той, хто запізнився, застає п'ятничну молитву: ракаатом чи ташаххудом? Якщо він застав менше цього, що він здійснює і з яким наміром вступає? І коли ракаат вважається застаним у поясному уклоні?"
+  },
+  "rulings": {
+    "hanafi": {
+      "text": {
+        "ar": "من أدرك الإمام في أيّ جزء من صلاة الجمعة، ولو في التشهد أو سجود السهو، أتمّها جمعة ركعتين، وينوي الجمعة لا الظهر، فإن نوى الظهر لم يصحّ اقتداؤه. ويدرك الركعة بمشاركة الإمام في الركوع، فإن كبّر والإمام راكع فلم يركع حتى رفع الإمام رأسه لم يدركها.",
+        "en": "Whoever joins the imam at any point of the Friday prayer, even in the tashahhud or in the prostration of forgetfulness, completes it as a Friday prayer of two rakʿahs, and he intends the Friday prayer, not ẓuhr; if he intends ẓuhr, his following of the imam is not valid. He catches a rakʿah by sharing the bowing with the imam; if he says the opening takbīr while the imam is bowing and does not bow until the imam has raised his head, he has not caught it.",
+        "ru": "Кто застал имама в любой части пятничной молитвы, даже в ташаххуде или в земном поклоне за забывчивость, завершает её как пятничную молитву из двух ракаатов, и намеревается совершить пятничную молитву, а не полуденную; если же он намерился совершить полуденную, его следование за имамом недействительно. Ракаат он застаёт, если участвует вместе с имамом в поясном поклоне; если он произнёс начальный такбир, когда имам был в поясном поклоне, и не склонился, пока имам не поднял голову, то ракаат он не застал.",
+        "es": "Quien alcanza al imam en cualquier parte de la oración del viernes, aunque sea en el tashahhud o en la postración por olvido, la completa como oración del viernes de dos rakʿahs, y tiene la intención de la oración del viernes, no del ẓuhr; si tiene la intención del ẓuhr, su seguimiento del imam no es válido. Alcanza la rakʿah participando con el imam en la inclinación; si pronuncia el takbīr de apertura mientras el imam está inclinado y no se inclina hasta que el imam levanta la cabeza, no la ha alcanzado.",
+        "uk": "Хто застав імама в будь-якій частині п'ятничної молитви, навіть у ташаххуді чи в земному уклоні за забудькуватість, завершує її як п'ятничну молитву з двох ракаатів, і має намір здійснити п'ятничну молитву, а не полуденну; якщо ж він мав намір здійснити полуденну, його слідування за імамом недійсне. Ракаат він застає, якщо бере участь разом з імамом у поясному уклоні; якщо він вимовив початковий такбір, коли імам був у поясному уклоні, і не схилився, доки імам не підвів голову, то ракаат він не застав."
+      },
+      "sources": [
+        {
+          "ar": "الدر المختار",
+          "en": "Al-Durr al-Mukhtār",
+          "ru": "«Ад-Дурр аль-Мухтар»",
+          "es": "Al-Durr al-Mukhtār",
+          "uk": "«Ад-Дурр аль-Мухтар»"
+        },
+        {
+          "ar": "الهداية",
+          "en": "Al-Hidāyah",
+          "ru": "«Аль-Хидая»",
+          "es": "Al-Hidāyah",
+          "uk": "«Аль-Хідая»"
+        },
+        {
+          "ar": "مراقي الفلاح",
+          "en": "Marāqī al-Falāḥ",
+          "ru": "«Мараки аль-Фалях»",
+          "es": "Marāqī al-Falāḥ",
+          "uk": "«Маракі аль-Фалях»"
+        }
+      ]
+    },
+    "maliki": {
+      "text": {
+        "ar": "من أدرك مع الإمام ركعة كاملة بسجدتيها أتمّها جمعة، ومن أدرك دونها، كمن أدرك الإمام بعد رفعه من ركوع الثانية، صلّى ظهراً أربعاً، ويُحرم بنية الظهر. ويدرك الركعة بأن يمكّن يديه من ركبتيه أو ممّا قاربهما قبل رفع الإمام، وإن لم يطمئنّ إلا بعد رفعه.",
+        "en": "Whoever catches with the imam a complete rakʿah with its two prostrations completes it as a Friday prayer; whoever catches less than that, such as one who reaches the imam after he has risen from the bowing of the second rakʿah, prays ẓuhr as four rakʿahs and enters it with the intention of ẓuhr. He catches the rakʿah by placing his hands firmly on his knees, or near them, before the imam rises, even if he only becomes still after the imam has risen.",
+        "ru": "Кто застал с имамом полный ракаат с двумя земными поклонами, завершает её как пятничную молитву; а кто застал меньше этого — например, догнал имама после того, как тот поднялся из поясного поклона второго ракаата, — совершает полуденную молитву в четыре ракаата и вступает в неё с намерением полуденной. Ракаат он застаёт, если упёр руки в колени или близко к ним до того, как имам поднялся, даже если обрёл покой лишь после его подъёма.",
+        "es": "Quien alcanza con el imam una rakʿah completa con sus dos postraciones la completa como oración del viernes; quien alcanza menos que eso, como quien llega al imam después de que se ha levantado de la inclinación de la segunda rakʿah, reza el ẓuhr de cuatro rakʿahs y entra en él con la intención del ẓuhr. Alcanza la rakʿah apoyando firmemente las manos en las rodillas, o cerca de ellas, antes de que el imam se levante, aunque solo quede quieto después de que se haya levantado.",
+        "uk": "Хто застав з імамом повний ракаат із двома земними уклонами, завершує її як п'ятничну молитву; а хто застав менше цього — наприклад, наздогнав імама після того, як той піднявся з поясного уклону другого ракаату, — здійснює полуденну молитву в чотири ракаати й вступає в неї з наміром полуденної. Ракаат він застає, якщо уперся руками в коліна або близько до них до того, як імам піднявся, навіть якщо набув спокою лише після його підйому."
+      },
+      "sources": [
+        {
+          "ar": "الشرح الكبير",
+          "en": "Al-Sharḥ al-Kabīr",
+          "ru": "«Аш-Шарх аль-Кабир»",
+          "es": "Al-Sharḥ al-Kabīr",
+          "uk": "«Аш-Шарх аль-Кабір»"
+        },
+        {
+          "ar": "حاشية الدسوقي",
+          "en": "Ḥāshiyat al-Dasūqī",
+          "ru": "«Хашият ад-Дасуки»",
+          "es": "Ḥāshiyat al-Dasūqī",
+          "uk": "«Хашіят ад-Дасукі»"
+        },
+        {
+          "ar": "مواهب الجليل",
+          "en": "Mawāhib al-Jalīl",
+          "ru": "«Мавахиб аль-Джалиль»",
+          "es": "Mawāhib al-Jalīl",
+          "uk": "«Мавагіб аль-Джаліль»"
+        }
+      ]
+    },
+    "shafii": {
+      "text": {
+        "ar": "من أدرك مع الإمام ركوع الركعة الثانية وأتمّ معه تلك الركعة أدرك الجمعة، فيصلّي بعد سلام الإمام ركعة. وإن أدركه بعد الركوع فاتته الجمعة، فيتمّ بعد سلامه ظهراً أربعاً، وينوي عند اقتدائه الجمعة لا الظهر. ويدرك الركعة بالركوع بشرط أن يطمئنّ فيه قبل ارتفاع الإمام عن أقلّ الركوع.",
+        "en": "Whoever catches with the imam the bowing of the second rakʿah and completes that rakʿah with him has caught the Friday prayer, so after the imam's salām he prays one rakʿah. If he reaches him after the bowing, he has missed the Friday prayer, so after the imam's salām he completes ẓuhr as four rakʿahs, and when joining the imam he intends the Friday prayer, not ẓuhr. He catches the rakʿah through the bowing on condition that he becomes still in it before the imam rises above the minimum of the bowing.",
+        "ru": "Кто застал с имамом поясной поклон второго ракаата и завершил с ним этот ракаат, тот застал пятничную молитву и после салама имама совершает один ракаат. Если же он догнал имама после поясного поклона, пятничная молитва им упущена, и после салама имама он завершает полуденную молитву в четыре ракаата, а вступая за имамом, намеревается совершить пятничную молитву, а не полуденную. Ракаат он застаёт в поясном поклоне при условии, что обрёл в нём покой прежде, чем имам поднялся выше минимальной меры поклона.",
+        "es": "Quien alcanza con el imam la inclinación de la segunda rakʿah y completa esa rakʿah con él ha alcanzado la oración del viernes, y tras el salām del imam reza una rakʿah. Si llega a él después de la inclinación, se le ha pasado la oración del viernes, y tras el salām del imam completa el ẓuhr de cuatro rakʿahs, y al unirse al imam tiene la intención de la oración del viernes, no del ẓuhr. Alcanza la rakʿah con la inclinación a condición de quedar quieto en ella antes de que el imam se eleve por encima del mínimo de la inclinación.",
+        "uk": "Хто застав з імамом поясний уклін другого ракаату й завершив з ним цей ракаат, той застав п'ятничну молитву і після саламу імама здійснює один ракаат. Якщо ж він наздогнав імама після поясного уклону, п'ятничну молитву він пропустив, і після саламу імама завершує полуденну молитву в чотири ракаати, а вступаючи за імамом, має намір здійснити п'ятничну молитву, а не полуденну. Ракаат він застає в поясному уклоні за умови, що набув у ньому спокою раніше, ніж імам піднявся вище мінімальної міри уклону."
+      },
+      "sources": [
+        {
+          "ar": "منهاج الطالبين",
+          "en": "Minhāj al-Ṭālibīn",
+          "ru": "«Минхадж ат-Талибин»",
+          "es": "Minhāj al-Ṭālibīn",
+          "uk": "«Мінхадж ат-Талібін»"
+        },
+        {
+          "ar": "تحفة المحتاج",
+          "en": "Tuḥfat al-Muḥtāj",
+          "ru": "«Тухфат аль-Мухтадж»",
+          "es": "Tuḥfat al-Muḥtāj",
+          "uk": "«Тухфат аль-Мухтадж»"
+        },
+        {
+          "ar": "مغني المحتاج",
+          "en": "Mughnī al-Muḥtāj",
+          "ru": "«Мугни аль-Мухтадж»",
+          "es": "Mughnī al-Muḥtāj",
+          "uk": "«Мугні аль-Мухтадж»"
+        }
+      ]
+    },
+    "hanbali": {
+      "text": {
+        "ar": "من أدرك مع الإمام ركعة بسجدتيها أتمّها جمعة، وإن أدرك أقلّ من ركعة أتمّها ظهراً إن كان نوى الظهر عند إحرامه وقد دخل وقته، فإن نوى الجمعة انعقدت نفلاً. ويدرك الركعة إذا أدرك الإمام راكعاً قبل أن يزول عن قدر الإجزاء من الركوع غير شاكّ في ذلك، ولو لم يطمئنّ معه إذا اطمأنّ هو.",
+        "en": "Whoever catches with the imam a rakʿah with its two prostrations completes it as a Friday prayer; if he catches less than a rakʿah, he completes it as ẓuhr provided he intended ẓuhr at his opening takbīr and its time had begun; if he intended the Friday prayer, it is valid only as a voluntary prayer. He catches the rakʿah if he reaches the imam bowing before the imam leaves the sufficient extent of the bowing, without doubt about it, even if he does not become still together with him, provided he himself becomes still.",
+        "ru": "Кто застал с имамом ракаат с двумя земными поклонами, завершает её как пятничную молитву; если же он застал меньше ракаата, то завершает её как полуденную при условии, что при начальном такбире намеревался совершить полуденную и её время уже наступило; если же он намеревался совершить пятничную, его молитва действительна лишь как добровольная. Ракаат он застаёт, если без сомнения застал имама в поясном поклоне прежде, чем тот вышел из достаточной меры поклона, даже если не обрёл покой вместе с ним, при условии, что сам обрёл покой.",
+        "es": "Quien alcanza con el imam una rakʿah con sus dos postraciones la completa como oración del viernes; si alcanza menos de una rakʿah, la completa como ẓuhr siempre que haya tenido la intención del ẓuhr en su takbīr de apertura y haya comenzado su tiempo; si tuvo la intención de la oración del viernes, solo vale como oración voluntaria. Alcanza la rakʿah si llega al imam inclinado antes de que este salga de la medida suficiente de la inclinación, sin dudar de ello, aunque no quede quieto junto con él, siempre que él mismo quede quieto.",
+        "uk": "Хто застав з імамом ракаат із двома земними уклонами, завершує її як п'ятничну молитву; якщо ж він застав менше ракаату, то завершує її як полуденну за умови, що під час початкового такбіру мав намір здійснити полуденну і її час уже настав; якщо ж він мав намір здійснити п'ятничну, його молитва дійсна лише як добровільна. Ракаат він застає, якщо без сумніву застав імама в поясному уклоні раніше, ніж той вийшов із достатньої міри уклону, навіть якщо не набув спокою разом із ним, за умови, що сам набув спокою."
+      },
+      "sources": [
+        {
+          "ar": "زاد المستقنع",
+          "en": "Zād al-Mustaqniʿ",
+          "ru": "«Зад аль-Мустакни»",
+          "es": "Zād al-Mustaqniʿ",
+          "uk": "«Зад аль-Мустакні»"
+        },
+        {
+          "ar": "كشاف القناع",
+          "en": "Kashshāf al-Qināʿ",
+          "ru": "«Кашшаф аль-Кина»",
+          "es": "Kashshāf al-Qināʿ",
+          "uk": "«Кашшаф аль-Кіна»"
+        },
+        {
+          "ar": "شرح منتهى الإرادات",
+          "en": "Sharḥ Muntahā al-Irādāt",
+          "ru": "«Шарх Мунтаха аль-Ирадат»",
+          "es": "Sharḥ Muntahā al-Irādāt",
+          "uk": "«Шарх Мунтаха аль-Ірадат»"
+        }
+      ]
+    }
+  }
+}

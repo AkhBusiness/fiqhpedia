@@ -68,6 +68,127 @@
             "es": "El orden al recuperar las oraciones perdidas, lo que lo suprime y la prontitud en recuperarlas",
             "uk": "Порядок надолуження пропущених молитов, що його скасовує, і невідкладність їх надолуження"
           }
+        },
+        {
+          "kind": "issue",
+          "ref": "F141",
+          "title": {
+            "ar": "العدد الذي تنعقد به الجمعة",
+            "en": "The Number Required for the Friday Prayer to Be Valid",
+            "ru": "Число молящихся, необходимое для действительности пятничной молитвы",
+            "es": "El número de asistentes con el que se celebra válidamente la oración del viernes",
+            "uk": "Кількість молільників, потрібна для дійсності п'ятничної молитви"
+          }
+        },
+        {
+          "kind": "issue",
+          "ref": "F142",
+          "title": {
+            "ar": "اشتراط إذن الإمام لإقامة صلاة الجمعة",
+            "en": "The Condition of the Ruler's Permission for Holding the Friday Prayer",
+            "ru": "Условие разрешения правителя для проведения пятничной молитвы",
+            "es": "La condición del permiso del gobernante para celebrar la oración del viernes",
+            "uk": "Умова дозволу правителя для проведення п'ятничної молитви"
+          }
+        },
+        {
+          "kind": "issue",
+          "ref": "F143",
+          "title": {
+            "ar": "تعدّد الجمعة في البلد الواحد وأيّ الجمعتين تصحّ",
+            "en": "Holding More Than One Friday Prayer in a Single Town, and Which of Two Is Valid",
+            "ru": "Совершение нескольких пятничных молитв в одном городе и какая из двух действительна",
+            "es": "Celebrar más de una oración del viernes en una misma ciudad y cuál de dos es válida",
+            "uk": "Здійснення кількох п'ятничних молитов в одному місті і яка з двох дійсна"
+          }
+        },
+        {
+          "kind": "issue",
+          "ref": "F144",
+          "title": {
+            "ar": "وقت الجمعة وهل تصحّ قبل زوال الشمس",
+            "en": "The Time of the Friday Prayer and Whether It Is Valid Before the Sun Passes Its Zenith",
+            "ru": "Время пятничной молитвы и действительна ли она до прохождения солнцем зенита",
+            "es": "El tiempo de la oración del viernes y si es válida antes de que el sol pase el cenit",
+            "uk": "Час п'ятничної молитви та чи дійсна вона до проходження сонцем зеніту"
+          }
+        },
+        {
+          "kind": "issue",
+          "ref": "F145",
+          "title": {
+            "ar": "أقلّ ما يُجزئ من خطبة الجمعة",
+            "en": "The Minimum That Suffices for the Friday Sermon",
+            "ru": "Минимум, достаточный для пятничной хутбы",
+            "es": "Lo mínimo que basta en el sermón del viernes",
+            "uk": "Мінімум, достатній для п'ятничної хутби"
+          }
+        },
+        {
+          "kind": "issue",
+          "ref": "F146",
+          "title": {
+            "ar": "حكم الجلوس بين خطبتي الجمعة وقدره",
+            "en": "Sitting Between the Two Sermons of the Friday Prayer and Its Length",
+            "ru": "Сидение между двумя хутбами пятничной молитвы и его продолжительность",
+            "es": "La sentada entre los dos sermones de la oración del viernes y su duración",
+            "uk": "Сидіння між двома хутбами п'ятничної молитви та його тривалість"
+          }
+        },
+        {
+          "kind": "issue",
+          "ref": "F147",
+          "title": {
+            "ar": "حكم الإنصات للخطبة والكلام أثناءها",
+            "en": "Listening Silently to the Friday Sermon and Speaking During It",
+            "ru": "Безмолвное слушание пятничной хутбы и разговоры во время неё",
+            "es": "Escuchar en silencio el sermón del viernes y hablar durante él",
+            "uk": "Мовчазне слухання п'ятничної хутби та розмови під час неї"
+          }
+        },
+        {
+          "kind": "issue",
+          "ref": "F148",
+          "title": {
+            "ar": "حكم تحية المسجد والإمام يخطب",
+            "en": "Praying the Greeting of the Mosque While the Imam Delivers the Sermon",
+            "ru": "Приветствие мечети во время хутбы имама",
+            "es": "El saludo de la mezquita mientras el imam pronuncia el sermón",
+            "uk": "Привітання мечеті під час хутби імама"
+          }
+        },
+        {
+          "kind": "issue",
+          "ref": "F149",
+          "title": {
+            "ar": "ما تُدرك به الجمعة",
+            "en": "What Counts as Catching the Friday Prayer",
+            "ru": "Чем опоздавший застаёт пятничную молитву (джума)",
+            "es": "Con qué se alcanza la oración del viernes",
+            "uk": "Чим той, хто запізнився, застає п'ятничну молитву (джума)"
+          }
+        },
+        {
+          "kind": "issue",
+          "ref": "F150",
+          "title": {
+            "ar": "السفر يوم الجمعة قبل الزوال وبعده",
+            "en": "Travelling on Friday Before and After Midday",
+            "ru": "Поездка в пятницу до и после полудня",
+            "es": "Viajar el viernes antes y después del mediodía",
+            "uk": "Подорож у п'ятницю до і після полудня"
+          }
+        },
+        {
+          "kind": "issue",
+          "ref": "F151",
+          "title": {
+            "ar": "حكم الجمعة على المسافر والمرأة والعبد",
+            "en": "The Friday Prayer for the Traveler, the Woman and the Slave",
+            "ru": "Пятничная молитва для путника, женщины и раба",
+            "es": "La oración del viernes para el viajero, la mujer y el esclavo",
+            "uk": "П'ятнична молитва для подорожнього, жінки та раба"
+          }
         }
       ],
       "revised": []
@@ -2913,7 +3034,7 @@
     }
   ],
   "totals": {
-    "issues": 138,
+    "issues": 149,
     "articles": 11
   }
 }

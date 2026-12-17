@@ -1,0 +1,162 @@
+{
+  "ref": "F145",
+  "addedAt": "2026-12-15",
+  "id": "salah-48",
+  "bookId": "salah",
+  "seq": 6,
+  "chapter": {
+    "ar": "باب صلاة الجمعة",
+    "en": "Chapter of Friday Prayer",
+    "ru": "Раздел о пятничной молитве",
+    "es": "Capítulo de la oración del viernes",
+    "uk": "Розділ про п'ятничну молитву"
+  },
+  "title": {
+    "ar": "أقلّ ما يُجزئ من خطبة الجمعة",
+    "en": "The Minimum That Suffices for the Friday Sermon",
+    "ru": "Минимум, достаточный для пятничной хутбы",
+    "es": "Lo mínimo que basta en el sermón del viernes",
+    "uk": "Мінімум, достатній для п'ятничної хутби"
+  },
+  "summary": {
+    "ar": "ما أقلّ ما يُجزئ من خطبة الجمعة، وهل تُشترط خطبتان والعربية والقيام والطهارة؟",
+    "en": "What is the minimum that suffices for the sermon (khuṭbah) of the Friday prayer (jumuʿah), and are two sermons, Arabic, standing and ritual purity required?",
+    "ru": "Каков минимум, достаточный для хутбы пятничной молитвы (джума) и обязательны ли две хутбы, арабский язык, стояние и ритуальная чистота?",
+    "es": "¿Qué es lo mínimo que basta en el sermón (jutba) de la oración del viernes (yumuʿa), y se exigen dos sermones, el árabe, estar de pie y la pureza ritual?",
+    "uk": "Який мінімум достатній для хутби п'ятничної молитви (джума) і чи обов'язкові дві хутби, арабська мова, стояння та ритуальна чистота?"
+  },
+  "rulings": {
+    "hanafi": {
+      "nature": "shart",
+      "text": {
+        "ar": "الخطبة شرطٌ لصحّة الجمعة، وتكفي خطبةٌ واحدة، ويُجزئ فيها ذكرُ الله بنيّة الخطبة ولو تحميدةً أو تسبيحةً مع الكراهة، فلو حمد لعطاسه لم يُجزئه، ويُشترط أن تكون قبل الصلاة بحضرة مَن تنعقد بهم الجمعة ولو غير الذين يصلّونها، والخطبتان والطهارة وستر العورة والقيام سنّة، ولا تُشترط العربية ولو قدر عليها.",
+        "en": "The sermon is a condition for the validity of the Friday prayer, and a single sermon suffices; any remembrance of Allah made with the intention of the sermon is sufficient, even a single “al-ḥamdu lillāh” or “subḥān Allāh”, though this is disliked (makrūh); if he praises Allah because he sneezed, it does not suffice; it must take place before the prayer, in the presence of those through whom the Friday prayer is established, even if they are not the ones who then pray it; two sermons, ritual purity, covering the ʿawrah and standing are sunnah, and Arabic is not required even for one able to speak it.",
+        "ru": "Хутба является условием действительности пятничной молитвы, и достаточно одной хутбы; достаточно любого поминания Аллаха с намерением хутбы, даже одного «аль-хамду лилЛях» или «субхана Ллах», хотя это нежелательно (макрух); если он восхвалил Аллаха из-за того, что чихнул, этого недостаточно. Требуется, чтобы она была произнесена до молитвы в присутствии тех, с чьим участием устанавливается пятничная молитва, даже если это не те, кто затем её совершает; две хутбы, ритуальная чистота, покрытие аурата и стояние — сунна, а арабский язык не обязателен, даже если он им владеет.",
+        "es": "El sermón es condición de validez de la oración del viernes, y basta un solo sermón; basta cualquier mención de Allah hecha con la intención del sermón, aunque sea un solo «al-ḥamdu lillāh» o «subḥān Allāh», si bien es reprobable (makrūh); si alaba a Allah por haber estornudado, no basta; debe pronunciarse antes de la oración y en presencia de aquellos con quienes se constituye la oración del viernes, aunque no sean los mismos que luego la rezan; los dos sermones, la pureza ritual, cubrir la ʿawrah y estar de pie son sunnah, y no se exige el árabe aunque pueda hablarlo.",
+        "uk": "Хутба є умовою дійсності п'ятничної молитви, і достатньо однієї хутби; достатньо будь-якого згадування Аллаха з наміром хутби, навіть одного «аль-хамду ліЛлях» або «субхана Ллах», хоча це небажано (макрух); якщо він прославив Аллаха через те, що чхнув, цього недостатньо. Вимагається, щоб вона була виголошена перед молитвою в присутності тих, з чиєю участю встановлюється п'ятнична молитва, навіть якщо це не ті, хто потім її здійснює; дві хутби, ритуальна чистота, покриття аурату і стояння — сунна, а арабська мова не вимагається, навіть якщо він нею володіє."
+      },
+      "sources": [
+        {
+          "ar": "الدر المختار",
+          "en": "Al-Durr al-Mukhtār",
+          "ru": "«Ад-Дурр аль-Мухтар»",
+          "es": "Al-Durr al-Mukhtār",
+          "uk": "«Ад-Дурр аль-Мухтар»"
+        },
+        {
+          "ar": "رد المحتار",
+          "en": "Radd al-Muḥtār",
+          "ru": "«Радд аль-Мухтар»",
+          "es": "Radd al-Muḥtār",
+          "uk": "«Радд аль-Мухтар»"
+        },
+        {
+          "ar": "مراقي الفلاح",
+          "en": "Marāqī al-Falāḥ",
+          "ru": "«Мараки аль-Фалях»",
+          "es": "Marāqī al-Falāḥ",
+          "uk": "«Маракі аль-Фалях»"
+        }
+      ]
+    },
+    "maliki": {
+      "nature": "shart",
+      "text": {
+        "ar": "الخطبتان كلتاهما شرطٌ لصحّة الجمعة، قبل الصلاة داخل المسجد، يحضرهما الاثنا عشر من أوّلهما، وأقلّ كلٍّ منهما ما تسمّيه العرب خطبةً من كلامٍ فيه وعظ، فلا يُجزئ تهليلٌ أو تكبيرٌ وحده، ويُشترط أن تكونا بالعربية ولو كان الحاضرون عجماً، فإن لم يُحسنها أحدٌ منهم لم تلزمهم الجمعة، وأن يجهر بهما، والثناء على الله والصلاة على النبي ﷺ والأمر بالتقوى وقراءة شيءٍ من القرآن والدعاء مندوبة، والقيام واجبٌ غير شرط فإن خطب جالساً أثم وصحّت، والطهارة ليست شرطاً ويُكره تركها.",
+        "en": "Both sermons are a condition for the validity of the Friday prayer, delivered before the prayer inside the mosque, with the twelve present from the beginning of the first; the minimum of each is what the Arabs call a sermon: speech containing exhortation, so saying only “lā ilāha illā Allāh” or “Allāhu akbar” does not suffice; they must be in Arabic even if those present are non-Arabs — if none of them can deliver it in Arabic, the Friday prayer is not binding on them — and delivered aloud; praising Allah, invoking blessings on the Prophet ﷺ, enjoining piety (taqwā), reciting some of the Qurʾān and supplication are recommended (mandūb); standing is obligatory but not a condition, so if he delivers it seated he is sinful but it is valid; ritual purity is not a condition, but omitting it is disliked.",
+        "ru": "Обе хутбы являются условием действительности пятничной молитвы: они должны быть до молитвы, внутри мечети, и с самого их начала на них должны присутствовать те двенадцать. Минимум каждой — то, что арабы называют хутбой: речь, содержащая назидание, поэтому одних слов «ля иляха илля Ллах» или «Аллаху акбар» недостаточно; они должны быть на арабском языке, даже если присутствующие не арабы, — а если никто из них не может произнести её по-арабски, пятничная молитва для них не обязательна, — и произноситься вслух; восхваление Аллаха, благословение Пророка ﷺ, призыв к богобоязненности (таква), чтение чего-либо из Корана и мольба желательны (мандуб); стояние обязательно, но не является условием: если он произнёс хутбу сидя, он согрешил, но хутба действительна; ритуальная чистота не является условием, но её оставление нежелательно.",
+        "es": "Ambos sermones son condición de validez de la oración del viernes, antes de la oración y dentro de la mezquita, y deben asistir a ellos los doce desde su comienzo; lo mínimo de cada uno es lo que los árabes llaman sermón: un discurso que contenga exhortación, por lo que no basta decir solo «lā ilāha illā Allāh» o «Allāhu akbar»; deben pronunciarse en árabe aunque los presentes no sean árabes —si ninguno de ellos sabe pronunciarlo en árabe, la oración del viernes no les es obligatoria— y en voz alta; alabar a Allah, pedir bendiciones por el Profeta ﷺ, exhortar al temor de Allah (taqwā), recitar algo del Corán y la súplica son recomendables (mandūb); estar de pie es obligatorio pero no condición, de modo que, si lo pronuncia sentado, peca, pero el sermón es válido; la pureza ritual no es condición, pero omitirla es reprobable.",
+        "uk": "Обидві хутби є умовою дійсності п'ятничної молитви: вони мають бути перед молитвою, усередині мечеті, і з самого їх початку на них мають бути присутні ті дванадцятеро. Мінімум кожної — те, що араби називають хутбою: промова, яка містить повчання, тож самих лише слів «ля іляха ілля Ллах» або «Аллаху акбар» недостатньо; вони мають бути арабською мовою, навіть якщо присутні не араби, — а якщо ніхто з них не може виголосити її арабською, п'ятнична молитва для них не обов'язкова, — і виголошуватися вголос; прославлення Аллаха, благословення Пророка ﷺ, заклик до богобоязливості (таква), читання чогось із Корану і благання бажані (мандуб); стояння обов'язкове, але не є умовою: якщо він виголосив хутбу сидячи, він згрішив, але хутба дійсна; ритуальна чистота не є умовою, але її залишення небажане."
+      },
+      "sources": [
+        {
+          "ar": "الشرح الكبير",
+          "en": "Al-Sharḥ al-Kabīr",
+          "ru": "«Аш-Шарх аль-Кабир»",
+          "es": "Al-Sharḥ al-Kabīr",
+          "uk": "«Аш-Шарх аль-Кабір»"
+        },
+        {
+          "ar": "حاشية الدسوقي",
+          "en": "Ḥāshiyat al-Dasūqī",
+          "ru": "«Хашият ад-Дасуки»",
+          "es": "Ḥāshiyat al-Dasūqī",
+          "uk": "«Хашіят ад-Дасукі»"
+        },
+        {
+          "ar": "الشرح الصغير",
+          "en": "Al-Sharḥ al-Ṣaghīr",
+          "ru": "«Аш-Шарх ас-Сагир»",
+          "es": "Al-Sharḥ al-Ṣaghīr",
+          "uk": "«Аш-Шарх ас-Сагір»"
+        }
+      ]
+    },
+    "shafii": {
+      "nature": "shart",
+      "text": {
+        "ar": "تُشترط خطبتان قبل الصلاة، وأركانهما: حمد الله والصلاة على رسول الله ﷺ بلفظَي الحمد والصلاة، والوصية بالتقوى، وهذه الثلاثة في كلٍّ منهما، وقراءة آيةٍ في إحداهما، والدعاء للمؤمنين في الثانية، ويُشترط كون الأركان بالعربية، فإن لم يمكن تعلّمها خطب بلغته، والقيام فيهما إن قدر، وإسماع الأركان أربعين، والموالاة، والطهارة من الحدث والخبث، وستر العورة.",
+        "en": "Two sermons before the prayer are required, and their pillars are: praising Allah and invoking blessings on the Messenger of Allah ﷺ, using the words “ḥamd” (praise) and “ṣalāh” (blessing), and enjoining piety (taqwā) — these three in each of the two; reciting a verse in one of them; and supplicating for the believers in the second; the pillars must be in Arabic — if it cannot be learned, he delivers them in his own language — and he must stand in both if able, make the pillars audible to forty, observe continuity (muwālāh) between their parts, be free of ritual impurity and of filth, and have his ʿawrah covered.",
+        "ru": "Требуются две хутбы перед молитвой, и их столпы: восхваление Аллаха и благословение Посланника Аллаха ﷺ словами «хамд» (хвала) и «салят» (благословение) и призыв к богобоязненности (таква) — эти три в каждой из двух; чтение аята в одной из них и мольба за верующих во второй; столпы должны быть на арабском языке — если выучить его невозможно, он произносит их на своём языке, — и требуются стояние в обеих при возможности, произнесение столпов так, чтобы их слышали сорок человек, непрерывность, чистота от осквернения (хадас) и от нечистоты и покрытие аурата.",
+        "es": "Se exigen dos sermones antes de la oración, y sus pilares son: alabar a Allah y pedir bendiciones por el Mensajero de Allah ﷺ con las palabras «ḥamd» (alabanza) y «ṣalāh» (bendición), y exhortar al temor de Allah (taqwā), estos tres en cada uno de los dos; recitar una aleya en uno de ellos; y suplicar por los creyentes en el segundo; los pilares deben ser en árabe —si no es posible aprenderlo, los pronuncia en su lengua—, y se exige estar de pie en ambos si puede, hacer oír los pilares a cuarenta, la continuidad entre sus partes, estar libre de impureza ritual (hadath) y de impureza material, y cubrir la ʿawrah.",
+        "uk": "Вимагаються дві хутби перед молитвою, і їхні стовпи: прославлення Аллаха і благословення Посланника Аллаха ﷺ словами «хамд» (хвала) і «салят» (благословення) та заклик до богобоязливості (таква) — ці три в кожній із двох; читання аяту в одній із них і благання за віруючих у другій; стовпи мають бути арабською мовою — якщо вивчити її неможливо, він виголошує їх своєю мовою, — і вимагаються стояння в обох за змоги, виголошення стовпів так, щоб їх чули сорок осіб, безперервність, чистота від осквернення (хадас) і від нечистоти та покриття аурату."
+      },
+      "sources": [
+        {
+          "ar": "منهاج الطالبين",
+          "en": "Minhāj al-Ṭālibīn",
+          "ru": "«Минхадж ат-Талибин»",
+          "es": "Minhāj al-Ṭālibīn",
+          "uk": "«Мінхадж ат-Талібін»"
+        },
+        {
+          "ar": "مغني المحتاج",
+          "en": "Mughnī al-Muḥtāj",
+          "ru": "«Мугни аль-Мухтадж»",
+          "es": "Mughnī al-Muḥtāj",
+          "uk": "«Мугні аль-Мухтадж»"
+        },
+        {
+          "ar": "تحفة المحتاج",
+          "en": "Tuḥfat al-Muḥtāj",
+          "ru": "«Тухфат аль-Мухтадж»",
+          "es": "Tuḥfat al-Muḥtāj",
+          "uk": "«Тухфат аль-Мухтадж»"
+        }
+      ]
+    },
+    "hanbali": {
+      "nature": "shart",
+      "text": {
+        "ar": "تُشترط خطبتان قبل الصلاة، ولا تصحّ كلٌّ منهما إلا بحمد الله بلفظ «الحمد لله»، والصلاة على رسول الله ﷺ بلفظ الصلاة، وقراءة آيةٍ كاملة، والوصية بتقوى الله، مع النية والموالاة والجهر بحيث يسمع العدد المعتبر، ولا تصحّ بغير العربية مع القدرة عليها، ولا تُشترط لهما الطهارة ولا ستر العورة، والقيام والدعاء للمسلمين سنّة.",
+        "en": "Two sermons before the prayer are required, and neither is valid without praising Allah with the words “al-ḥamdu lillāh”, invoking blessings on the Messenger of Allah ﷺ with the word “ṣalāh”, reciting a complete verse and enjoining fear of Allah (taqwā), together with intention, continuity and speaking loudly enough for the required number to hear; they are not valid in a language other than Arabic for one able to use it; ritual purity and covering the ʿawrah are not conditions for them, and standing and supplicating for the Muslims are sunnah.",
+        "ru": "Требуются две хутбы перед молитвой, и ни одна из них не действительна без восхваления Аллаха словами «аль-хамду лилЛях», благословения Посланника Аллаха ﷺ словом «салят», чтения полного аята и призыва к богобоязненности (таква), при наличии намерения, непрерывности и произнесения вслух так, чтобы их слышало требуемое число людей; они недействительны не на арабском языке, если он может говорить по-арабски; ритуальная чистота и покрытие аурата для них не являются условием, а стояние и мольба за мусульман — сунна.",
+        "es": "Se exigen dos sermones antes de la oración, y ninguno es válido sin alabar a Allah con las palabras «al-ḥamdu lillāh», pedir bendiciones por el Mensajero de Allah ﷺ con la palabra «ṣalāh», recitar una aleya completa y exhortar al temor de Allah (taqwā), junto con la intención, la continuidad y pronunciarlos en voz alta de modo que los oiga el número requerido; no son válidos en una lengua distinta del árabe si puede usarlo; la pureza ritual y cubrir la ʿawrah no son condición para ellos, y estar de pie y suplicar por los musulmanes son sunnah.",
+        "uk": "Вимагаються дві хутби перед молитвою, і жодна з них не дійсна без прославлення Аллаха словами «аль-хамду ліЛлях», благословення Посланника Аллаха ﷺ словом «салят», читання повного аяту і заклику до богобоязливості (таква), за наявності наміру, безперервності та виголошення вголос так, щоб їх чула потрібна кількість людей; вони недійсні не арабською мовою, якщо він здатен говорити арабською; ритуальна чистота і покриття аурату для них не є умовою, а стояння і благання за мусульман — сунна."
+      },
+      "sources": [
+        {
+          "ar": "زاد المستقنع",
+          "en": "Zād al-Mustaqniʿ",
+          "ru": "«Зад аль-Мустакни»",
+          "es": "Zād al-Mustaqniʿ",
+          "uk": "«Зад аль-Мустакні»"
+        },
+        {
+          "ar": "كشاف القناع",
+          "en": "Kashshāf al-Qināʿ",
+          "ru": "«Кашшаф аль-Кина»",
+          "es": "Kashshāf al-Qināʿ",
+          "uk": "«Кашшаф аль-Кіна»"
+        },
+        {
+          "ar": "شرح منتهى الإرادات",
+          "en": "Sharḥ Muntahā al-Irādāt",
+          "ru": "«Шарх Мунтаха аль-Ирадат»",
+          "es": "Sharḥ Muntahā al-Irādāt",
+          "uk": "«Шарх Мунтаха аль-Ірадат»"
+        }
+      ]
+    }
+  }
+}

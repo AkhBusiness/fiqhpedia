@@ -1,0 +1,158 @@
+{
+  "ref": "F143",
+  "addedAt": "2026-12-15",
+  "id": "salah-46",
+  "bookId": "salah",
+  "seq": 4,
+  "chapter": {
+    "ar": "باب صلاة الجمعة",
+    "en": "Chapter of Friday Prayer",
+    "ru": "Раздел о пятничной молитве",
+    "es": "Capítulo de la oración del viernes",
+    "uk": "Розділ про п'ятничну молитву"
+  },
+  "title": {
+    "ar": "تعدّد الجمعة في البلد الواحد وأيّ الجمعتين تصحّ",
+    "en": "Holding More Than One Friday Prayer in a Single Town, and Which of Two Is Valid",
+    "ru": "Совершение нескольких пятничных молитв в одном городе и какая из двух действительна",
+    "es": "Celebrar más de una oración del viernes en una misma ciudad y cuál de dos es válida",
+    "uk": "Здійснення кількох п'ятничних молитов в одному місті і яка з двох дійсна"
+  },
+  "summary": {
+    "ar": "هل تجوز إقامة الجمعة في أكثر من مسجد في البلد، وأيّ الجمعتين تصحّ إن تعدّدت بلا حاجة؟",
+    "en": "May the Friday prayer (jumuʿah) be held in more than one mosque in a town, and which of two is valid if they are multiplied without need?",
+    "ru": "Можно ли совершать пятничную молитву (джума) более чем в одной мечети города, и какая из двух действительна, если их умножили без нужды?",
+    "es": "¿Se puede celebrar la oración del viernes (yumuʿa) en más de una mezquita de la ciudad, y cuál de dos es válida si se multiplican sin necesidad?",
+    "uk": "Чи можна здійснювати п'ятничну молитву (джума) більш ніж в одній мечеті міста, і яка з двох дійсна, якщо їх помножили без потреби?"
+  },
+  "rulings": {
+    "hanafi": {
+      "text": {
+        "ar": "تجوز إقامة الجمعة في مواضع كثيرة من المصر الواحد وفنائه مطلقاً، كبيراً كان المصر أو صغيراً، فصل بين جانبيه نهر أو لا، ولا يُشترط كون التعدّد بقدر الحاجة، فتصحّ كلّها ولا يُعتبر فيها السبق، ولا يُفتى بصلاة أربع بعدها بنيّة آخر ظهر إلا للخواصّ في منازلهم.",
+        "en": "The Friday prayer may be held in many places within a single town and its outskirts without restriction, whether the town is large or small and whether or not a river divides its two sides, and the number need not be limited to what is needed; all of them are valid and which came first is not considered, and praying four rakʿahs after it with the intention of the last ẓuhr owed is not given as a fatwa except to the learned few, who pray them in their homes.",
+        "ru": "Пятничную молитву можно совершать во многих местах одного города и его окрестностей без ограничений — будь город большим или малым, разделяет ли его две части река или нет, — и не требуется, чтобы их число соответствовало нужде; все они действительны, и то, какая была раньше, не учитывается, а фетву о совершении после неё четырёх ракаатов с намерением последней полуденной молитвы, которую он должен, дают лишь избранным знающим, чтобы они совершали их у себя дома.",
+        "es": "La oración del viernes puede celebrarse en muchos lugares de una misma ciudad y sus afueras sin restricción, sea la ciudad grande o pequeña y la divida o no un río en dos partes, y no se exige que su número se limite a la necesidad; todas son válidas y no se tiene en cuenta cuál fue primero, y rezar después cuatro rakʿahs con la intención del último ẓuhr debido no se dictamina sino a los entendidos, que las rezan en sus casas.",
+        "uk": "П'ятничну молитву можна здійснювати в багатьох місцях одного міста та його околиць без обмежень — чи місто велике, чи мале, чи розділяє його дві частини річка, чи ні, — і не вимагається, щоб їх кількість відповідала потребі; усі вони дійсні, і те, яка була раніше, не враховується, а фетву про здійснення після неї чотирьох ракаатів з наміром останньої полуденної молитви, яку він винен, дають лише обраним знавцям, щоб вони здійснювали їх у себе вдома."
+      },
+      "sources": [
+        {
+          "ar": "الدر المختار",
+          "en": "Al-Durr al-Mukhtār",
+          "ru": "«Ад-Дурр аль-Мухтар»",
+          "es": "Al-Durr al-Mukhtār",
+          "uk": "«Ад-Дурр аль-Мухтар»"
+        },
+        {
+          "ar": "رد المحتار",
+          "en": "Radd al-Muḥtār",
+          "ru": "«Радд аль-Мухтар»",
+          "es": "Radd al-Muḥtār",
+          "uk": "«Радд аль-Мухтар»"
+        },
+        {
+          "ar": "مراقي الفلاح",
+          "en": "Marāqī al-Falāḥ",
+          "ru": "«Мараки аль-Фалях»",
+          "es": "Marāqī al-Falāḥ",
+          "uk": "«Маракі аль-Фалях»"
+        }
+      ]
+    },
+    "maliki": {
+      "text": {
+        "ar": "لا يجوز تعدّد الجامع في البلد ولو كان كبيراً، والجمعة للعتيق، وهو ما أقيمت فيه أوّلاً وإن تأخّر بناؤه أو تأخّرت صلاته، وتبطل في الجديد ولو صلّى فيه السلطان، ما لم يُهجر العتيق أو يُحتج إلى الجديد لضيق العتيق وتعذّر توسعته، فإن أُحدث جامعان معاً فالجمعة لما أقيمت فيه بإذن السلطان ثم للسابق بالإحرام، فإن تقارنتا أو جُهل السابق بطلتا وأعادوها جمعة إن بقي وقتها وإلا ظهراً.",
+        "en": "It is not permitted to have more than one congregational mosque for the Friday prayer in a town, even a large one; the Friday prayer belongs to the old mosque, meaning the one where it was first held, even if it was built later or its prayer is held later, and it is invalid in the new mosque, even if the ruler prays there, unless the old one has been abandoned or the new one is needed because the old one is too small and cannot be enlarged; if two mosques were founded together, it belongs to the one where it is held with the ruler's permission, then to the one that is first in the opening takbīr, and if they coincide or which came first is unknown, both are invalid and they repeat it as a Friday prayer if its time remains, otherwise as ẓuhr.",
+        "ru": "Не дозволено иметь в городе более одной соборной мечети для пятничной молитвы, даже если город большой; пятничная молитва принадлежит старой мечети, то есть той, где её стали совершать первой, даже если она построена позже или молитву в ней совершают позже, а в новой мечети она недействительна, даже если там молится правитель, — если только старую не оставили или новая не нужна из-за того, что старая тесна и её невозможно расширить; если две мечети основаны одновременно, молитва принадлежит той, где её совершают с разрешения правителя, затем той, что первой в начальном такбире, а если они совпали или неизвестно, какая была первой, обе недействительны, и её повторяют как пятничную, если её время не вышло, а иначе как полуденную.",
+        "es": "No está permitido que haya más de una mezquita congregacional para la oración del viernes en una ciudad, aunque sea grande; la oración del viernes pertenece a la mezquita antigua, es decir, aquella donde se celebró primero, aunque se construyera después o su oración se celebre más tarde, y es inválida en la nueva, aunque rece en ella el gobernante, salvo que la antigua haya sido abandonada o la nueva sea necesaria porque la antigua es estrecha y no puede ampliarse; si se fundaron dos mezquitas a la vez, pertenece a aquella donde se celebra con permiso del gobernante, y luego a la que se adelanta en el takbīr de apertura, y si coinciden o se ignora cuál fue primero, ambas son inválidas y se repite como oración del viernes si queda su tiempo, y si no, como ẓuhr.",
+        "uk": "Не дозволено мати в місті більше однієї соборної мечеті для п'ятничної молитви, навіть якщо місто велике; п'ятнична молитва належить старій мечеті, тобто тій, де її почали здійснювати першою, навіть якщо її збудовано пізніше чи молитву в ній здійснюють пізніше, а в новій мечеті вона недійсна, навіть якщо там молиться правитель, — хіба що стару покинули або нова потрібна через те, що стара тісна і її неможливо розширити; якщо дві мечеті засновано одночасно, молитва належить тій, де її здійснюють з дозволу правителя, потім тій, що перша в початковому такбірі, а якщо вони збіглися чи невідомо, яка була першою, обидві недійсні, і її повторюють як п'ятничну, якщо її час не минув, а інакше як полуденну."
+      },
+      "sources": [
+        {
+          "ar": "الشرح الكبير",
+          "en": "Al-Sharḥ al-Kabīr",
+          "ru": "«Аш-Шарх аль-Кабир»",
+          "es": "Al-Sharḥ al-Kabīr",
+          "uk": "«Аш-Шарх аль-Кабір»"
+        },
+        {
+          "ar": "حاشية الدسوقي",
+          "en": "Ḥāshiyat al-Dasūqī",
+          "ru": "«Хашият ад-Дасуки»",
+          "es": "Ḥāshiyat al-Dasūqī",
+          "uk": "«Хашіят ад-Дасукі»"
+        },
+        {
+          "ar": "الخرشي على خليل",
+          "en": "Al-Kharashī ʿalā Khalīl",
+          "ru": "«Аль-Хараши аля Халиль»",
+          "es": "Al-Kharashī ʿalā Khalīl",
+          "uk": "«Аль-Хараші аля Халіль»"
+        }
+      ]
+    },
+    "shafii": {
+      "text": {
+        "ar": "لا تتعدّد الجمعة في البلد وإن عظم إلا إذا عسر اجتماع مَن يصلّونها في مكان واحد ولو غير مسجد، بمشقّة لا تُحتمل عادة، فتجوز الزيادة بقدر الحاجة لا غير، وفيما زاد عليها تصحّ السابقة بتمام تكبيرة الإحرام وتبطل اللاحقة، ومن أُخبر في صلاته أنه مسبوق أتمّها ظهراً والاستئناف أفضل، فإن وقعتا معاً أو شُكّ في المعيّة استُؤنفت الجمعة، وإن سبقت إحداهما ولم تتعيّن أو نُسيت صلّوا ظهراً.",
+        "en": "The Friday prayer is not multiplied in a town, however large, unless it is difficult for those who attend it to gather in one place, even one that is not a mosque, with a hardship not ordinarily borne; then more may be held as far as needed and no further, and beyond that the one that is first in completing the opening takbīr is valid and the later one is invalid; whoever is told during the prayer that his congregation was preceded completes it as ẓuhr, though starting ẓuhr afresh is better; if they coincide, or it is doubtful whether they coincided, the Friday prayer is held anew, and if one preceded but cannot be identified or was forgotten, they pray ẓuhr.",
+        "ru": "Пятничная молитва не умножается в городе, каким бы большим он ни был, если только тем, кто её посещает, не трудно собраться в одном месте, пусть даже не в мечети, — с тяготой, которую обычно не выносят; тогда можно добавлять по мере нужды и не более, а сверх этого действительна та, что первой завершила начальный такбир, а более поздняя недействительна; тот, кому во время молитвы сообщили, что его общину опередили, завершает её как полуденную, хотя лучше начать полуденную заново; если они совпали или есть сомнение, совпали ли они, пятничную молитву совершают заново, а если одна опередила, но её нельзя определить или о ней забыли, совершают полуденную молитву.",
+        "es": "La oración del viernes no se multiplica en una ciudad, por grande que sea, salvo que a quienes asisten les resulte difícil reunirse en un solo lugar, aunque no sea una mezquita, con una dificultad que normalmente no se soporta; entonces pueden añadirse según la necesidad y no más, y por encima de ella es válida la que se adelanta en completar el takbīr de apertura y la posterior es inválida; a quien se le informa durante la oración de que su congregación fue precedida la completa como ẓuhr, aunque es mejor comenzar el ẓuhr de nuevo; si coinciden, o hay duda de si coincidieron, la oración del viernes se celebra de nuevo, y si una precedió pero no puede identificarse o se olvidó, rezan el ẓuhr.",
+        "uk": "П'ятнична молитва не множиться в місті, яким би великим воно не було, хіба що тим, хто її відвідує, важко зібратися в одному місці, нехай навіть не в мечеті, — з тяготою, якої зазвичай не зносять; тоді можна додавати в міру потреби і не більше, а понад це дійсна та, що першою завершила початковий такбір, а пізніша недійсна; той, кому під час молитви повідомили, що його громаду випередили, завершує її як полуденну, хоча краще почати полуденну заново; якщо вони збіглися або є сумнів, чи збіглися вони, п'ятничну молитву здійснюють заново, а якщо одна випередила, але її не можна визначити або про неї забули, здійснюють полуденну молитву."
+      },
+      "sources": [
+        {
+          "ar": "منهاج الطالبين",
+          "en": "Minhāj al-Ṭālibīn",
+          "ru": "«Минхадж ат-Талибин»",
+          "es": "Minhāj al-Ṭālibīn",
+          "uk": "«Мінхадж ат-Талібін»"
+        },
+        {
+          "ar": "تحفة المحتاج",
+          "en": "Tuḥfat al-Muḥtāj",
+          "ru": "«Тухфат аль-Мухтадж»",
+          "es": "Tuḥfat al-Muḥtāj",
+          "uk": "«Тухфат аль-Мухтадж»"
+        },
+        {
+          "ar": "مغني المحتاج",
+          "en": "Mughnī al-Muḥtāj",
+          "ru": "«Мугни аль-Мухтадж»",
+          "es": "Mughnī al-Muḥtāj",
+          "uk": "«Мугні аль-Мухтадж»"
+        }
+      ]
+    },
+    "hanbali": {
+      "text": {
+        "ar": "تحرم إقامتها في أكثر من موضع من البلد إلا لحاجة، كضيق المسجد عن أهله وتباعد أطراف البلد وخوف الفتنة، فتجوز بقدرها وتصحّ السابقة واللاحقة، فإن تعدّدت بلا حاجة فالصحيحة ما باشرها الإمام أو أذن فيها ولو مسبوقة، فإن استوتا في الإذن أو عدمه فالسابقة بتكبيرة الإحرام ولو كانت الأخرى في المسجد الأعظم، فإن وقعتا معاً بطلتا وصلّوا جمعة إن أمكن، وإن جُهلت الأولى أو جُهل الحال صلّوا ظهراً ولو أمكنت الجمعة.",
+        "en": "Holding it in more than one place in a town is forbidden except for a need, such as the mosque being too small for the people, the town's parts being far apart, or fear of strife; then it is permitted to the extent of the need, and both the earlier and the later are valid; if they are multiplied without need, the valid one is the one the ruler leads or permits, even if it came later; if they are equal in having his permission or lacking it, the valid one is the one first in the opening takbīr, even if the other is in the main mosque; if they coincide, both are invalid and they pray the Friday prayer if possible, and if which came first is unknown, or how they occurred is unknown, they pray ẓuhr even if the Friday prayer is still possible.",
+        "ru": "Совершать её более чем в одном месте города запрещено, кроме как по нужде, например когда мечеть тесна для жителей, части города далеко друг от друга или есть опасение смуты; тогда это дозволено в меру нужды, и действительны и более ранняя, и более поздняя; если же их умножили без нужды, действительна та, которую возглавил правитель (имам) или на которую он дал разрешение, даже если она была позже; если они равны в наличии или отсутствии его разрешения, действительна та, что первой в начальном такбире, даже если другая — в главной мечети; если они совпали, обе недействительны, и совершают пятничную молитву, если это возможно, а если неизвестно, какая была первой, или неизвестно, как всё произошло, совершают полуденную молитву, даже если пятничную ещё можно совершить.",
+        "es": "Está prohibido celebrarla en más de un lugar de la ciudad salvo por necesidad, como que la mezquita sea estrecha para sus habitantes, que las partes de la ciudad estén alejadas o que se tema la discordia; entonces se permite en la medida de la necesidad, y son válidas tanto la anterior como la posterior; si se multiplican sin necesidad, la válida es la que dirige el gobernante (imam) o la que él autoriza, aunque sea posterior; si son iguales en tener su autorización o carecer de ella, la válida es la que se adelanta en el takbīr de apertura, aunque la otra esté en la mezquita mayor; si coinciden, ambas son inválidas y rezan la oración del viernes si es posible, y si se ignora cuál fue primero, o cómo ocurrió, rezan el ẓuhr aunque sea posible celebrar la oración del viernes.",
+        "uk": "Здійснювати її більш ніж в одному місці міста заборонено, крім як через потребу, наприклад коли мечеть тісна для мешканців, частини міста далеко одна від одної або є побоювання смути; тоді це дозволено в міру потреби, і дійсні і раніша, і пізніша; якщо ж їх помножили без потреби, дійсна та, яку очолив правитель (імам) або на яку він дав дозвіл, навіть якщо вона була пізніше; якщо вони рівні в наявності чи відсутності його дозволу, дійсна та, що перша в початковому такбірі, навіть якщо інша — в головній мечеті; якщо вони збіглися, обидві недійсні, і здійснюють п'ятничну молитву, якщо це можливо, а якщо невідомо, яка була першою, або невідомо, як усе відбулося, здійснюють полуденну молитву, навіть якщо п'ятничну ще можна здійснити."
+      },
+      "sources": [
+        {
+          "ar": "زاد المستقنع",
+          "en": "Zād al-Mustaqniʿ",
+          "ru": "«Зад аль-Мустакни»",
+          "es": "Zād al-Mustaqniʿ",
+          "uk": "«Зад аль-Мустакні»"
+        },
+        {
+          "ar": "شرح منتهى الإرادات",
+          "en": "Sharḥ Muntahā al-Irādāt",
+          "ru": "«Шарх Мунтаха аль-Ирадат»",
+          "es": "Sharḥ Muntahā al-Irādāt",
+          "uk": "«Шарх Мунтаха аль-Ірадат»"
+        },
+        {
+          "ar": "كشاف القناع",
+          "en": "Kashshāf al-Qināʿ",
+          "ru": "«Кашшаф аль-Кина»",
+          "es": "Kashshāf al-Qināʿ",
+          "uk": "«Кашшаф аль-Кіна»"
+        }
+      ]
+    }
+  }
+}

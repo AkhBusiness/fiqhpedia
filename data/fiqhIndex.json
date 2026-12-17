@@ -3928,6 +3928,338 @@
       "addedAt": "2026-09-01"
     },
     {
+      "id": "salah-44",
+      "ref": "F141",
+      "bookId": "salah",
+      "number": 44,
+      "addedAt": "2026-12-15",
+      "chapter": {
+        "ar": "باب صلاة الجمعة",
+        "en": "Chapter of Friday Prayer",
+        "ru": "Раздел о пятничной молитве",
+        "es": "Capítulo de la oración del viernes",
+        "uk": "Розділ про п'ятничну молитву"
+      },
+      "title": {
+        "ar": "العدد الذي تنعقد به الجمعة",
+        "en": "The Number Required for the Friday Prayer to Be Valid",
+        "ru": "Число молящихся, необходимое для действительности пятничной молитвы",
+        "es": "El número de asistentes con el que se celebra válidamente la oración del viernes",
+        "uk": "Кількість молільників, потрібна для дійсності п'ятничної молитви"
+      },
+      "summary": {
+        "ar": "كم العدد الذي تصحّ به الجمعة، ومن يُحسب فيه، وهل يُعدّ الإمام منهم، وما الحكم إن نقص العدد في أثنائها؟",
+        "en": "How many people are required for the Friday prayer (jumuʿah) to be valid, who counts towards that number, is the imam one of them, and what happens if the number falls short during it?",
+        "ru": "Сколько человек необходимо для действительности пятничной молитвы (джума), кто засчитывается в это число, считается ли среди них имам и каково решение, если число уменьшится во время неё?",
+        "es": "¿Cuántas personas se requieren para que la oración del viernes (yumuʿa) sea válida, quiénes cuentan en ese número, se incluye en él al imam y qué ocurre si el número disminuye durante ella?",
+        "uk": "Скільки людей потрібно для дійсності п'ятничної молитви (джума), хто зараховується до цього числа, чи враховується серед них імам і яке рішення, якщо число зменшиться під час неї?"
+      }
+    },
+    {
+      "id": "salah-45",
+      "ref": "F142",
+      "bookId": "salah",
+      "number": 45,
+      "addedAt": "2026-12-15",
+      "chapter": {
+        "ar": "باب صلاة الجمعة",
+        "en": "Chapter of Friday Prayer",
+        "ru": "Раздел о пятничной молитве",
+        "es": "Capítulo de la oración del viernes",
+        "uk": "Розділ про п'ятничну молитву"
+      },
+      "title": {
+        "ar": "اشتراط إذن الإمام لإقامة صلاة الجمعة",
+        "en": "The Condition of the Ruler's Permission for Holding the Friday Prayer",
+        "ru": "Условие разрешения правителя для проведения пятничной молитвы",
+        "es": "La condición del permiso del gobernante para celebrar la oración del viernes",
+        "uk": "Умова дозволу правителя для проведення п'ятничної молитви"
+      },
+      "summary": {
+        "ar": "هل يُشترط لصحّة الجمعة أن يقيمها وليّ الأمر أو مَن أذن له، وما الحكم إذا تعذّر ذلك؟",
+        "en": "Is it a condition for the validity of the Friday prayer (jumuʿah) that the ruler or someone he authorises should hold it, and what is the ruling if that is not possible?",
+        "ru": "Является ли условием действительности пятничной молитвы (джума), чтобы её проводил правитель или тот, кому он разрешил, и каково решение, если это невозможно?",
+        "es": "¿Es condición para la validez de la oración del viernes (yumuʿa) que la celebre el gobernante o alguien a quien él autorice, y cuál es el juicio si eso no es posible?",
+        "uk": "Чи є умовою дійсності п'ятничної молитви (джума), щоб її проводив правитель або той, кому він дозволив, і яке рішення, якщо це неможливо?"
+      }
+    },
+    {
+      "id": "salah-46",
+      "ref": "F143",
+      "bookId": "salah",
+      "number": 46,
+      "addedAt": "2026-12-15",
+      "chapter": {
+        "ar": "باب صلاة الجمعة",
+        "en": "Chapter of Friday Prayer",
+        "ru": "Раздел о пятничной молитве",
+        "es": "Capítulo de la oración del viernes",
+        "uk": "Розділ про п'ятничну молитву"
+      },
+      "title": {
+        "ar": "تعدّد الجمعة في البلد الواحد وأيّ الجمعتين تصحّ",
+        "en": "Holding More Than One Friday Prayer in a Single Town, and Which of Two Is Valid",
+        "ru": "Совершение нескольких пятничных молитв в одном городе и какая из двух действительна",
+        "es": "Celebrar más de una oración del viernes en una misma ciudad y cuál de dos es válida",
+        "uk": "Здійснення кількох п'ятничних молитов в одному місті і яка з двох дійсна"
+      },
+      "summary": {
+        "ar": "هل تجوز إقامة الجمعة في أكثر من مسجد في البلد، وأيّ الجمعتين تصحّ إن تعدّدت بلا حاجة؟",
+        "en": "May the Friday prayer (jumuʿah) be held in more than one mosque in a town, and which of two is valid if they are multiplied without need?",
+        "ru": "Можно ли совершать пятничную молитву (джума) более чем в одной мечети города, и какая из двух действительна, если их умножили без нужды?",
+        "es": "¿Se puede celebrar la oración del viernes (yumuʿa) en más de una mezquita de la ciudad, y cuál de dos es válida si se multiplican sin necesidad?",
+        "uk": "Чи можна здійснювати п'ятничну молитву (джума) більш ніж в одній мечеті міста, і яка з двох дійсна, якщо їх помножили без потреби?"
+      }
+    },
+    {
+      "id": "salah-47",
+      "ref": "F144",
+      "bookId": "salah",
+      "number": 47,
+      "addedAt": "2026-12-15",
+      "chapter": {
+        "ar": "باب صلاة الجمعة",
+        "en": "Chapter of Friday Prayer",
+        "ru": "Раздел о пятничной молитве",
+        "es": "Capítulo de la oración del viernes",
+        "uk": "Розділ про п'ятничну молитву"
+      },
+      "title": {
+        "ar": "وقت الجمعة وهل تصحّ قبل زوال الشمس",
+        "en": "The Time of the Friday Prayer and Whether It Is Valid Before the Sun Passes Its Zenith",
+        "ru": "Время пятничной молитвы и действительна ли она до прохождения солнцем зенита",
+        "es": "El tiempo de la oración del viernes y si es válida antes de que el sol pase el cenit",
+        "uk": "Час п'ятничної молитви та чи дійсна вона до проходження сонцем зеніту"
+      },
+      "summary": {
+        "ar": "متى يبدأ وقت الجمعة ومتى ينتهي، وهل تصحّ هي أو خطبتها قبل الزوال، وما الحكم إن خرج الوقت وهم فيها؟",
+        "en": "When does the time of the Friday prayer (jumuʿah) begin and end, is it or its sermon (khuṭbah) valid before the zenith, and what is the ruling if the time ends while they are praying it?",
+        "ru": "Когда начинается и заканчивается время пятничной молитвы (джума), действительны ли она или её хутба до зенита, и каково решение, если время истекло во время молитвы?",
+        "es": "¿Cuándo empieza y termina el tiempo de la oración del viernes (yumuʿa), es válida ella o su sermón (jutba) antes del cenit, y cuál es el juicio si el tiempo sale mientras la están rezando?",
+        "uk": "Коли починається й закінчується час п'ятничної молитви (джума), чи дійсні вона або її хутба до зеніту, і яке рішення, якщо час минув під час молитви?"
+      }
+    },
+    {
+      "id": "salah-48",
+      "ref": "F145",
+      "bookId": "salah",
+      "number": 48,
+      "addedAt": "2026-12-15",
+      "chapter": {
+        "ar": "باب صلاة الجمعة",
+        "en": "Chapter of Friday Prayer",
+        "ru": "Раздел о пятничной молитве",
+        "es": "Capítulo de la oración del viernes",
+        "uk": "Розділ про п'ятничну молитву"
+      },
+      "title": {
+        "ar": "أقلّ ما يُجزئ من خطبة الجمعة",
+        "en": "The Minimum That Suffices for the Friday Sermon",
+        "ru": "Минимум, достаточный для пятничной хутбы",
+        "es": "Lo mínimo que basta en el sermón del viernes",
+        "uk": "Мінімум, достатній для п'ятничної хутби"
+      },
+      "summary": {
+        "ar": "ما أقلّ ما يُجزئ من خطبة الجمعة، وهل تُشترط خطبتان والعربية والقيام والطهارة؟",
+        "en": "What is the minimum that suffices for the sermon (khuṭbah) of the Friday prayer (jumuʿah), and are two sermons, Arabic, standing and ritual purity required?",
+        "ru": "Каков минимум, достаточный для хутбы пятничной молитвы (джума) и обязательны ли две хутбы, арабский язык, стояние и ритуальная чистота?",
+        "es": "¿Qué es lo mínimo que basta en el sermón (jutba) de la oración del viernes (yumuʿa), y se exigen dos sermones, el árabe, estar de pie y la pureza ritual?",
+        "uk": "Який мінімум достатній для хутби п'ятничної молитви (джума) і чи обов'язкові дві хутби, арабська мова, стояння та ритуальна чистота?"
+      }
+    },
+    {
+      "id": "salah-49",
+      "ref": "F146",
+      "bookId": "salah",
+      "number": 49,
+      "addedAt": "2026-12-15",
+      "chapter": {
+        "ar": "باب صلاة الجمعة",
+        "en": "Chapter of Friday Prayer",
+        "ru": "Раздел о пятничной молитве",
+        "es": "Capítulo de la oración del viernes",
+        "uk": "Розділ про п'ятничну молитву"
+      },
+      "title": {
+        "ar": "حكم الجلوس بين خطبتي الجمعة وقدره",
+        "en": "Sitting Between the Two Sermons of the Friday Prayer and Its Length",
+        "ru": "Сидение между двумя хутбами пятничной молитвы и его продолжительность",
+        "es": "La sentada entre los dos sermones de la oración del viernes y su duración",
+        "uk": "Сидіння між двома хутбами п'ятничної молитви та його тривалість"
+      },
+      "summary": {
+        "ar": "هل يجب الجلوس بين خطبتي الجمعة، وما قدره، وكيف يفصل من خطب جالساً؟",
+        "en": "Is sitting between the two sermons of the Friday prayer (jumuʿah) obligatory, how long is it, and how does one who preaches seated separate them?",
+        "ru": "Обязательно ли сидение между двумя хутбами пятничной молитвы (джума), какова его продолжительность и как разделяет их тот, кто произносит хутбу сидя?",
+        "es": "¿Es obligatorio sentarse entre los dos sermones (jutba) de la oración del viernes (yumuʿa), cuánto dura y cómo los separa quien predica sentado?",
+        "uk": "Чи обов'язкове сидіння між двома хутбами п'ятничної молитви (джума), яка його тривалість і як розділяє їх той, хто виголошує хутбу сидячи?"
+      },
+      "grades": {
+        "hanafi": "sunnah",
+        "maliki": "sunnah",
+        "shafii": "fard",
+        "hanbali": "sunnah"
+      }
+    },
+    {
+      "id": "salah-50",
+      "ref": "F147",
+      "bookId": "salah",
+      "number": 50,
+      "addedAt": "2026-12-15",
+      "chapter": {
+        "ar": "باب صلاة الجمعة",
+        "en": "Chapter of Friday Prayer",
+        "ru": "Раздел о пятничной молитве",
+        "es": "Capítulo de la oración del viernes",
+        "uk": "Розділ про п'ятничну молитву"
+      },
+      "title": {
+        "ar": "حكم الإنصات للخطبة والكلام أثناءها",
+        "en": "Listening Silently to the Friday Sermon and Speaking During It",
+        "ru": "Безмолвное слушание пятничной хутбы и разговоры во время неё",
+        "es": "Escuchar en silencio el sermón del viernes y hablar durante él",
+        "uk": "Мовчазне слухання п'ятничної хутби та розмови під час неї"
+      },
+      "summary": {
+        "ar": "هل يحرم الكلام والخطيب يخطب، وهل يشمل من لا يسمع، وما الذي يُستثنى منه كردّ السلام وتشميت العاطس، ومتى يبدأ المنع وينتهي؟",
+        "en": "Is speaking forbidden while the preacher delivers the sermon (khuṭbah) of the Friday prayer (jumuʿah), does this include one who cannot hear, what is excepted, such as returning a greeting or answering a sneezer, and when does the prohibition begin and end?",
+        "ru": "Запрещено ли разговаривать, пока проповедник произносит хутбу пятничной молитвы (джума), касается ли это того, кто её не слышит, что из этого исключено — например, ответ на приветствие и пожелание чихнувшему, — и когда запрет начинается и заканчивается?",
+        "es": "¿Está prohibido hablar mientras el predicador pronuncia el sermón (jutba) de la oración del viernes (yumuʿa), incluye esto a quien no lo oye, qué se exceptúa, como devolver el saludo o responder al que estornuda, y cuándo empieza y termina la prohibición?",
+        "uk": "Чи заборонено розмовляти, поки проповідник виголошує хутбу п'ятничної молитви (джума), чи стосується це того, хто її не чує, що з цього виключено — наприклад, відповідь на привітання та побажання тому, хто чхнув, — і коли заборона починається й закінчується?"
+      },
+      "grades": {
+        "hanafi": "makruh",
+        "maliki": "haram",
+        "shafii": "makruh",
+        "hanbali": "haram"
+      }
+    },
+    {
+      "id": "salah-51",
+      "ref": "F148",
+      "bookId": "salah",
+      "number": 51,
+      "addedAt": "2026-12-15",
+      "chapter": {
+        "ar": "باب صلاة الجمعة",
+        "en": "Chapter of Friday Prayer",
+        "ru": "Раздел о пятничной молитве",
+        "es": "Capítulo de la oración del viernes",
+        "uk": "Розділ про п'ятничну молитву"
+      },
+      "title": {
+        "ar": "حكم تحية المسجد والإمام يخطب",
+        "en": "Praying the Greeting of the Mosque While the Imam Delivers the Sermon",
+        "ru": "Приветствие мечети во время хутбы имама",
+        "es": "El saludo de la mezquita mientras el imam pronuncia el sermón",
+        "uk": "Привітання мечеті під час хутби імама"
+      },
+      "summary": {
+        "ar": "هل يصلّي الداخل تحية المسجد والإمام يخطب يوم الجمعة أم يجلس، وكيف يصلّيها، وما حكم من كان في نافلة حين خرج الإمام؟",
+        "en": "Does one who enters while the imam is delivering the sermon (khuṭbah) of the Friday prayer (jumuʿah) pray the greeting of the mosque or sit down, how does he pray it, and what of one who is already in a voluntary prayer when the imam comes out?",
+        "ru": "Совершает ли входящий приветствие мечети во время пятничной хутбы имама или садится, как он его совершает и как быть тому, кто уже в добровольной молитве, когда выходит имам?",
+        "es": "¿Reza quien entra el saludo de la mezquita mientras el imam pronuncia el sermón (jutba) del viernes, o se sienta? ¿Cómo lo reza, y qué hace quien ya está en una oración voluntaria cuando sale el imam?",
+        "uk": "Чи здійснює той, хто входить, привітання мечеті під час п'ятничної хутби імама, чи сідає, як він його здійснює і як бути тому, хто вже в добровільній молитві, коли виходить імам?"
+      },
+      "grades": {
+        "hanafi": "makruh",
+        "maliki": "haram",
+        "shafii": "sunnah",
+        "hanbali": "sunnah"
+      }
+    },
+    {
+      "id": "salah-52",
+      "ref": "F149",
+      "bookId": "salah",
+      "number": 52,
+      "addedAt": "2026-12-15",
+      "chapter": {
+        "ar": "باب صلاة الجمعة",
+        "en": "Chapter of Friday Prayer",
+        "ru": "Раздел о пятничной молитве",
+        "es": "Capítulo de la oración del viernes",
+        "uk": "Розділ про п'ятничну молитву"
+      },
+      "title": {
+        "ar": "ما تُدرك به الجمعة",
+        "en": "What Counts as Catching the Friday Prayer",
+        "ru": "Чем опоздавший застаёт пятничную молитву (джума)",
+        "es": "Con qué se alcanza la oración del viernes",
+        "uk": "Чим той, хто запізнився, застає п'ятничну молитву (джума)"
+      },
+      "summary": {
+        "ar": "بماذا يُدرك المسبوق الجمعة: بركعة أم بالتشهد؟ وإن أدرك أقلّ من ذلك فماذا يصلّي وبأيّ نية يدخل؟ ومتى تُدرك الركعة بالركوع؟",
+        "en": "By what does a latecomer (masbūq) catch the Friday prayer (jumuʿah): a rakʿah or the tashahhud? If he catches less than that, what does he pray and with what intention does he join? And when is a rakʿah caught through the bowing?",
+        "ru": "Чем опоздавший застаёт пятничную молитву: ракаатом или ташаххудом? Если он застал меньше этого, что он совершает и с каким намерением вступает? И когда ракаат считается застигнутым в поясном поклоне?",
+        "es": "¿Con qué alcanza el que llega tarde la oración del viernes (yumuʿa): con una rakʿah o con el tashahhud? Si alcanza menos que eso, ¿qué reza y con qué intención se une? ¿Y cuándo se alcanza la rakʿah con la inclinación?",
+        "uk": "Чим той, хто запізнився, застає п'ятничну молитву: ракаатом чи ташаххудом? Якщо він застав менше цього, що він здійснює і з яким наміром вступає? І коли ракаат вважається застаним у поясному уклоні?"
+      }
+    },
+    {
+      "id": "salah-53",
+      "ref": "F150",
+      "bookId": "salah",
+      "number": 53,
+      "addedAt": "2026-12-15",
+      "chapter": {
+        "ar": "باب صلاة الجمعة",
+        "en": "Chapter of Friday Prayer",
+        "ru": "Раздел о пятничной молитве",
+        "es": "Capítulo de la oración del viernes",
+        "uk": "Розділ про п'ятничну молитву"
+      },
+      "title": {
+        "ar": "السفر يوم الجمعة قبل الزوال وبعده",
+        "en": "Travelling on Friday Before and After Midday",
+        "ru": "Поездка в пятницу до и после полудня",
+        "es": "Viajar el viernes antes y después del mediodía",
+        "uk": "Подорож у п'ятницю до і після полудня"
+      },
+      "summary": {
+        "ar": "هل يجوز لمن تلزمه الجمعة أن يسافر يومها قبل الزوال أو بعده، وهل يُستثنى من يدركها في طريقه أو يخاف فوت رفقته؟ والمنع فيها لمن تلزمه الجمعة دون غيره.",
+        "en": "May someone obliged to attend the Friday prayer (jumuʿah) travel on that day before or after midday, and is an exception made for one who will catch it on his way or fears losing his travel companions? The restriction concerns only those obliged to attend it.",
+        "ru": "Можно ли тому, кто обязан совершать пятничную молитву (джума), отправиться в путь в этот день до или после полудня, и делается ли исключение для того, кто успеет на неё по дороге или боится отстать от попутчиков? Ограничение касается только тех, кто обязан её совершать.",
+        "es": "¿Puede quien está obligado a la oración del viernes (yumuʿa) viajar ese día antes o después del mediodía, y se exceptúa a quien la alcanzará en su camino o teme perder a sus compañeros de viaje? La restricción afecta solo a quien está obligado a ella.",
+        "uk": "Чи можна тому, хто зобов'язаний здійснювати п'ятничну молитву (джума), вирушити в дорогу цього дня до або після полудня, і чи робиться виняток для того, хто встигне на неї в дорозі або боїться відстати від супутників? Обмеження стосується лише тих, хто зобов'язаний її здійснювати."
+      },
+      "grades": {
+        "hanafi": "makruh",
+        "maliki": "haram",
+        "shafii": "haram",
+        "hanbali": "haram"
+      }
+    },
+    {
+      "id": "salah-54",
+      "ref": "F151",
+      "bookId": "salah",
+      "number": 54,
+      "addedAt": "2026-12-15",
+      "chapter": {
+        "ar": "باب صلاة الجمعة",
+        "en": "Chapter of Friday Prayer",
+        "ru": "Раздел о пятничной молитве",
+        "es": "Capítulo de la oración del viernes",
+        "uk": "Розділ про п'ятничну молитву"
+      },
+      "title": {
+        "ar": "حكم الجمعة على المسافر والمرأة والعبد",
+        "en": "The Friday Prayer for the Traveler, the Woman and the Slave",
+        "ru": "Пятничная молитва для путника, женщины и раба",
+        "es": "La oración del viernes para el viajero, la mujer y el esclavo",
+        "uk": "П'ятнична молитва для подорожнього, жінки та раба"
+      },
+      "summary": {
+        "ar": "هل تجب الجمعة على المسافر والمرأة والعبد والمقيم غير المستوطن، وإن صلّوها هل تُجزئهم عن الظهر، وهل يُحسبون في العدد ويؤمّون فيها؟",
+        "en": "Is the Friday prayer (jumuʿah) obligatory for the traveler, the woman, the slave and the resident who has not settled permanently; if they pray it, does it replace ẓuhr for them; and are they counted in the required number and may they lead it?",
+        "ru": "Обязательна ли пятничная молитва (джума) для путника, женщины, раба и временно проживающего, не поселившегося постоянно; заменяет ли она им полуденную молитву (зухр), если они её совершили; засчитываются ли они в требуемое число и могут ли быть в ней имамом?",
+        "es": "¿Es obligatoria la oración del viernes (yumuʿa) para el viajero, la mujer, el esclavo y el residente que no se ha establecido de forma permanente? Si la rezan, ¿les sustituye el ẓuhr? ¿Se cuentan en el número requerido y pueden dirigirla como imam?",
+        "uk": "Чи обов'язкова п'ятнична молитва (джума) для подорожнього, жінки, раба та тимчасового мешканця, який не оселився назавжди; чи замінює вона їм полуденну молитву (зухр), якщо вони її здійснили; чи зараховуються вони до потрібного числа і чи можуть бути в ній імамом?"
+      }
+    },
+    {
       "id": "sawm-7",
       "ref": "F57",
       "bookId": "sawm",

@@ -1,0 +1,155 @@
+{
+  "ref": "F148",
+  "addedAt": "2026-12-15",
+  "id": "salah-51",
+  "bookId": "salah",
+  "seq": 9,
+  "chapter": {
+    "ar": "باب صلاة الجمعة",
+    "en": "Chapter of Friday Prayer",
+    "ru": "Раздел о пятничной молитве",
+    "es": "Capítulo de la oración del viernes",
+    "uk": "Розділ про п'ятничну молитву"
+  },
+  "title": {
+    "ar": "حكم تحية المسجد والإمام يخطب",
+    "en": "Praying the Greeting of the Mosque While the Imam Delivers the Sermon",
+    "ru": "Приветствие мечети во время хутбы имама",
+    "es": "El saludo de la mezquita mientras el imam pronuncia el sermón",
+    "uk": "Привітання мечеті під час хутби імама"
+  },
+  "summary": {
+    "ar": "هل يصلّي الداخل تحية المسجد والإمام يخطب يوم الجمعة أم يجلس، وكيف يصلّيها، وما حكم من كان في نافلة حين خرج الإمام؟",
+    "en": "Does one who enters while the imam is delivering the sermon (khuṭbah) of the Friday prayer (jumuʿah) pray the greeting of the mosque or sit down, how does he pray it, and what of one who is already in a voluntary prayer when the imam comes out?",
+    "ru": "Совершает ли входящий приветствие мечети во время пятничной хутбы имама или садится, как он его совершает и как быть тому, кто уже в добровольной молитве, когда выходит имам?",
+    "es": "¿Reza quien entra el saludo de la mezquita mientras el imam pronuncia el sermón (jutba) del viernes, o se sienta? ¿Cómo lo reza, y qué hace quien ya está en una oración voluntaria cuando sale el imam?",
+    "uk": "Чи здійснює той, хто входить, привітання мечеті під час п'ятничної хутби імама, чи сідає, як він його здійснює і як бути тому, хто вже в добровільній молитві, коли виходить імам?"
+  },
+  "rulings": {
+    "hanafi": {
+      "grade": "makruh",
+      "text": {
+        "ar": "إذا خرج الإمام للخطبة كُره التنفّل كراهة تحريم حتى يفرغ من الصلاة، ولو كان تحيةَ المسجد أو سنّة، فالداخل والإمام يخطب يجلس ولا يصلّيها، والكراهة لا تمنع الانعقاد؛ ومن خرج الإمام وهو في نافلة لم يقطعها، فإن كان في سنّة الجمعة أو قد قام إلى ثالثة النفل أتمّها أربعاً، ويخفّف القراءة مقتصراً على الواجب.",
+        "en": "Once the imam comes out for the sermon, voluntary prayer is prohibitively disliked (makrūh taḥrīman) until he finishes the prayer, even if it is the greeting of the mosque (taḥiyyat al-masjid) or a sunnah prayer. So one who enters while the imam is delivering the sermon sits and does not pray it; the dislike does not prevent the prayer from being valid. One who is in a voluntary prayer when the imam comes out does not break it off; if it is the sunnah of the Friday prayer, or he has already stood up for the third rakʿah of the voluntary prayer, he completes it as four rakʿahs; and he shortens the recitation, limiting it to what is obligatory (wājib).",
+        "ru": "Когда имам выходит для хутбы, добровольная молитва крайне нежелательна (макрух тахриман), пока он не завершит молитву, даже если это приветствие мечети (тахийят аль-масджид) или сунна. Поэтому входящий во время хутбы имама садится и не совершает её; эта нежелательность не мешает действительности молитвы. Тот, кто находится в добровольной молитве, когда выходит имам, не прерывает её, а если это сунна пятничной молитвы (джума) или он уже встал на третий ракаат добровольной молитвы, завершает её в четыре ракаата, сокращая чтение до обязательного (ваджиб).",
+        "es": "Cuando el imam sale para el sermón, la oración voluntaria es reprobable con carácter prohibitivo (makrūh taḥrīman) hasta que termine la oración, aunque sea el saludo de la mezquita (taḥiyyat al-masŷid) o una sunnah. Así, quien entra mientras el imam pronuncia el sermón se sienta y no la reza; ese carácter reprobable no impide que la oración sea válida. Quien está en una oración voluntaria cuando sale el imam no la interrumpe; si se trata de la sunnah de la oración del viernes (yumuʿa), o ya se había levantado para la tercera rakʿah de la voluntaria, la completa en cuatro rakʿahs, abreviando la recitación a lo obligatorio (wājib).",
+        "uk": "Коли імам виходить для хутби, добровільна молитва вкрай небажана (макрух тахріман), доки він не завершить молитву, навіть якщо це привітання мечеті (тахійят аль-масджид) чи сунна. Тому той, хто входить під час хутби імама, сідає і не здійснює її; ця небажаність не заважає дійсності молитви. Той, хто перебуває в добровільній молитві, коли виходить імам, не перериває її, а якщо це сунна п'ятничної молитви (джума) або він уже встав на третій ракаат добровільної молитви, завершує її в чотири ракаати, скорочуючи читання до обов'язкового (ваджиб)."
+      },
+      "sources": [
+        {
+          "ar": "الدر المختار",
+          "en": "Al-Durr al-Mukhtār",
+          "ru": "«Ад-Дурр аль-Мухтар»",
+          "es": "Al-Durr al-Mukhtār",
+          "uk": "«Ад-Дурр аль-Мухтар»"
+        },
+        {
+          "ar": "رد المحتار",
+          "en": "Radd al-Muḥtār",
+          "ru": "«Радд аль-Мухтар»",
+          "es": "Radd al-Muḥtār",
+          "uk": "«Радд аль-Мухтар»"
+        },
+        {
+          "ar": "مراقي الفلاح",
+          "en": "Marāqī al-Falāḥ",
+          "ru": "«Мараки аль-Фалях»",
+          "es": "Marāqī al-Falāḥ",
+          "uk": "«Маракі аль-Фалях»"
+        }
+      ]
+    },
+    "maliki": {
+      "grade": "haram",
+      "text": {
+        "ar": "يحرم ابتداء النافلة بعد خروج الخطيب للخطبة ولو تحيةَ المسجد لمن دخل حينئذ، فيجلس ولا يصلّي؛ فإن أحرم بها الداخل عامداً قطعها، عقد ركعة أم لا، وإن أحرم جاهلاً بخروجه أو ناسياً لم يقطع وخفّف مقتصراً على الأركان والسنن، وأمّا الجالس في المسجد فيقطع مطلقاً؛ ومن كان في نافلة قبل خروج الخطيب وجب عليه إتمامها.",
+        "en": "It is forbidden to begin a voluntary prayer after the preacher has come out for the sermon, even the greeting of the mosque (taḥiyyat al-masjid) for one entering at that time, so he sits and does not pray. If the one entering begins it deliberately, he breaks it off, whether or not he has completed a rakʿah; if he began it unaware that the preacher had come out, or forgetting, he does not break it off but shortens it, limiting himself to the pillars and the sunnahs. One already sitting in the mosque who begins it breaks it off in every case. One who was in a voluntary prayer before the preacher came out must complete it.",
+        "ru": "Запрещено начинать добровольную молитву после того, как проповедник вышел для хутбы, даже приветствие мечети (тахийят аль-масджид) для входящего в это время, поэтому он садится и не молится. Если входящий начал её намеренно, он прерывает её, совершил ли он ракаат или нет; если же начал, не зная о выходе проповедника, или по забывчивости, он не прерывает её, а сокращает, ограничиваясь столпами и суннами. Тот же, кто уже сидел в мечети и начал её, прерывает в любом случае. Тот, кто был в добровольной молитве до выхода проповедника, обязан её завершить.",
+        "es": "Está prohibido comenzar una oración voluntaria después de que el predicador haya salido para el sermón, incluso el saludo de la mezquita (taḥiyyat al-masŷid) para quien entra en ese momento, de modo que se sienta y no reza. Si quien entra la comienza deliberadamente, la interrumpe, haya completado una rakʿah o no; si la comenzó sin saber que el predicador había salido, o por olvido, no la interrumpe, sino que la abrevia limitándose a los pilares y las sunnahs. Quien ya estaba sentado en la mezquita y la comienza la interrumpe en todo caso. Quien estaba en una oración voluntaria antes de que saliera el predicador debe completarla.",
+        "uk": "Заборонено починати добровільну молитву після того, як проповідник вийшов для хутби, навіть привітання мечеті (тахійят аль-масджид) для того, хто входить у цей час, тому він сідає і не молиться. Якщо той, хто входить, почав її навмисно, він її перериває, здійснив він ракаат чи ні; якщо ж почав, не знаючи про вихід проповідника, або через забудькуватість, він її не перериває, а скорочує, обмежуючись стовпами та суннами. Той же, хто вже сидів у мечеті й почав її, перериває в будь-якому разі. Той, хто був у добровільній молитві до виходу проповідника, зобов'язаний її завершити."
+      },
+      "sources": [
+        {
+          "ar": "الشرح الكبير",
+          "en": "Al-Sharḥ al-Kabīr",
+          "ru": "«Аш-Шарх аль-Кабир»",
+          "es": "Al-Sharḥ al-Kabīr",
+          "uk": "«Аш-Шарх аль-Кабір»"
+        },
+        {
+          "ar": "الشرح الصغير",
+          "en": "Al-Sharḥ al-Ṣaghīr",
+          "ru": "«Аш-Шарх ас-Сагир»",
+          "es": "Al-Sharḥ al-Ṣaghīr",
+          "uk": "«Аш-Шарх ас-Сагір»"
+        },
+        {
+          "ar": "مواهب الجليل",
+          "en": "Mawāhib al-Jalīl",
+          "ru": "«Мавахиб аль-Джалиль»",
+          "es": "Mawāhib al-Jalīl",
+          "uk": "«Мавагіб аль-Джаліль»"
+        }
+      ]
+    },
+    "shafii": {
+      "grade": "sunnah",
+      "text": {
+        "ar": "يُسنّ لمن دخل المسجد والخطيب على المنبر أن يصلّي تحية المسجد ركعتين لا يزيد عليهما، ويجب تخفيفهما بالاقتصار على أقلّ المجزئ، فإن كانت الخطبة في غير مسجد لم يصلِّ شيئاً، وإن ظنّ في آخر الخطبة أنه إن صلّاها فاتته تكبيرة الإحرام مع الإمام لم يصلِّها ووقف حتى تقام الصلاة؛ ويحرم على غيره من الحاضرين بعد جلوس الخطيب على المنبر ابتداءُ صلاة فرضاً أو نفلاً ولا تنعقد، ومن كان في صلاة حينئذ وجب عليه تخفيفها.",
+        "en": "It is sunnah for one who enters the mosque while the preacher is on the pulpit to pray the greeting of the mosque (taḥiyyat al-masjid), two rakʿahs and no more, and he must keep them short by limiting himself to the minimum that suffices. If the sermon is held somewhere other than a mosque, he prays nothing. If, towards the end of the sermon, he thinks that praying it would make him miss the opening takbīr with the imam, he does not pray it but stands until the prayer begins. For everyone else present, once the preacher has sat on the pulpit, it is forbidden to begin any prayer, obligatory or voluntary, and it does not take effect. One who is in a prayer at that moment must shorten it.",
+        "ru": "Входящему в мечеть, когда проповедник на минбаре, сунна совершить приветствие мечети (тахийят аль-масджид) в два ракаата, не больше, и он обязан их сократить, ограничившись минимально достаточным. Если хутба проходит не в мечети, он ничего не совершает. Если же в конце хутбы он полагает, что, совершив её, упустит начальный такбир вместе с имамом, он не совершает её, а стоит, пока не начнётся молитва. Всем остальным присутствующим после того, как проповедник сел на минбар, запрещено начинать какую-либо молитву, обязательную или добровольную, и она недействительна. Тот, кто в этот момент находится в молитве, обязан её сократить.",
+        "es": "Es sunnah para quien entra en la mezquita estando el predicador en el almimbar rezar el saludo de la mezquita (taḥiyyat al-masŷid), dos rakʿahs y no más, y debe abreviarlas limitándose a lo mínimo suficiente. Si el sermón se pronuncia fuera de una mezquita, no reza nada. Si al final del sermón cree que, rezándola, perdería el takbīr de apertura con el imam, no la reza, sino que permanece de pie hasta que comience la oración. A los demás presentes, una vez que el predicador se ha sentado en el almimbar, les está prohibido comenzar cualquier oración, obligatoria o voluntaria, y no es válida. Quien está en una oración en ese momento debe abreviarla.",
+        "uk": "Тому, хто входить до мечеті, коли проповідник на мінбарі, сунна здійснити привітання мечеті (тахійят аль-масджид) у два ракаати, не більше, і він зобов'язаний їх скоротити, обмежившись мінімально достатнім. Якщо хутба відбувається не в мечеті, він нічого не здійснює. Якщо ж наприкінці хутби він вважає, що, здійснивши її, пропустить початковий такбір разом з імамом, він не здійснює її, а стоїть, доки не почнеться молитва. Усім іншим присутнім після того, як проповідник сів на мінбар, заборонено починати будь-яку молитву, обов'язкову чи добровільну, і вона недійсна. Той, хто в цю мить перебуває в молитві, зобов'язаний її скоротити."
+      },
+      "sources": [
+        {
+          "ar": "تحفة المحتاج",
+          "en": "Tuḥfat al-Muḥtāj",
+          "ru": "«Тухфат аль-Мухтадж»",
+          "es": "Tuḥfat al-Muḥtāj",
+          "uk": "«Тухфат аль-Мухтадж»"
+        },
+        {
+          "ar": "مغني المحتاج",
+          "en": "Mughnī al-Muḥtāj",
+          "ru": "«Мугни аль-Мухтадж»",
+          "es": "Mughnī al-Muḥtāj",
+          "uk": "«Мугні аль-Мухтадж»"
+        }
+      ]
+    },
+    "hanbali": {
+      "grade": "sunnah",
+      "text": {
+        "ar": "من دخل والإمام يخطب في مسجد لم يجلس حتى يصلّي تحية المسجد ركعتين خفيفتين ولو في وقت نهي، وتحرم الزيادة عليهما، ومحلّه ما لم يخف فوت تكبيرة الإحرام مع الإمام، فإن كانت الخطبة في غير مسجد لم يصلِّ شيئاً؛ ويحرم بعد خروج الإمام للخطبة ابتداء نافلة غير التحية، ومن خرج الإمام وهو في نافلة خفّفها، وإن كان نوى أربعاً صلّى ركعتين.",
+        "en": "One who enters while the imam is delivering the sermon in a mosque does not sit until he has prayed the greeting of the mosque (taḥiyyat al-masjid), two short rakʿahs, even at a time when prayer is prohibited, and adding to them is forbidden. This applies as long as he does not fear missing the opening takbīr with the imam. If the sermon is held somewhere other than a mosque, he prays nothing. After the imam comes out for the sermon, it is forbidden to begin any voluntary prayer other than the greeting. One who is in a voluntary prayer when the imam comes out shortens it, and if he had intended four rakʿahs, he prays two.",
+        "ru": "Тот, кто вошёл, когда имам произносит хутбу в мечети, не садится, пока не совершит приветствие мечети (тахийят аль-масджид) в два коротких ракаата, даже во время, когда молитва запрещена, и прибавлять к ним запрещено. Это так, пока он не опасается упустить начальный такбир вместе с имамом. Если хутба проходит не в мечети, он ничего не совершает. После выхода имама для хутбы запрещено начинать любую добровольную молитву, кроме приветствия. Тот, кто находится в добровольной молитве, когда выходит имам, сокращает её, а если намеревался совершить четыре ракаата, совершает два.",
+        "es": "Quien entra mientras el imam pronuncia el sermón en una mezquita no se sienta hasta haber rezado el saludo de la mezquita (taḥiyyat al-masŷid), dos rakʿahs breves, aunque sea en un tiempo en que la oración está prohibida, y está prohibido añadirles algo. Esto rige mientras no tema perder el takbīr de apertura con el imam. Si el sermón se pronuncia fuera de una mezquita, no reza nada. Después de que el imam salga para el sermón, está prohibido comenzar cualquier oración voluntaria que no sea el saludo. Quien está en una oración voluntaria cuando sale el imam la abrevia, y si tenía intención de rezar cuatro rakʿahs, reza dos.",
+        "uk": "Той, хто ввійшов, коли імам виголошує хутбу в мечеті, не сідає, доки не здійснить привітання мечеті (тахійят аль-масджид) у два короткі ракаати, навіть у час, коли молитва заборонена, і додавати до них заборонено. Це так, доки він не побоюється пропустити початковий такбір разом з імамом. Якщо хутба відбувається не в мечеті, він нічого не здійснює. Після виходу імама для хутби заборонено починати будь-яку добровільну молитву, окрім привітання. Той, хто перебуває в добровільній молитві, коли виходить імам, скорочує її, а якщо мав намір здійснити чотири ракаати, здійснює два."
+      },
+      "sources": [
+        {
+          "ar": "زاد المستقنع",
+          "en": "Zād al-Mustaqniʿ",
+          "ru": "«Зад аль-Мустакни»",
+          "es": "Zād al-Mustaqniʿ",
+          "uk": "«Зад аль-Мустакні»"
+        },
+        {
+          "ar": "كشاف القناع",
+          "en": "Kashshāf al-Qināʿ",
+          "ru": "«Кашшаф аль-Кина»",
+          "es": "Kashshāf al-Qināʿ",
+          "uk": "«Кашшаф аль-Кіна»"
+        },
+        {
+          "ar": "شرح منتهى الإرادات",
+          "en": "Sharḥ Muntahā al-Irādāt",
+          "ru": "«Шарх Мунтаха аль-Ирадат»",
+          "es": "Sharḥ Muntahā al-Irādāt",
+          "uk": "«Шарх Мунтаха аль-Ірадат»"
+        }
+      ]
+    }
+  }
+}
