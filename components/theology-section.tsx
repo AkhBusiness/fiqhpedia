@@ -75,7 +75,7 @@ export function TheologySection({ lang }: TheologySectionProps) {
       {group.label ? (
         <div className="mb-4 flex items-baseline gap-3 border-b border-white/10 pb-2">
           <h3 className="text-balance text-lg font-bold text-foreground">{group.label[lang]}</h3>
-          <span className="shrink-0 text-xs tabular-nums text-muted-foreground">
+          <span className="shrink-0 text-[13px] tabular-nums text-muted-foreground">
             {group.proofs.length} {ui.proofsInChapter[lang]}
           </span>
         </div>
@@ -96,7 +96,7 @@ export function TheologySection({ lang }: TheologySectionProps) {
             </div>
             <div className="mb-1.5 flex items-center gap-2">
               <span
-                className={`rounded-md border ${proof.accent.border} bg-white/[0.04] px-1.5 py-0.5 font-mono text-[10px] font-bold ${proof.accent.text}`}
+                className={`rounded-md border ${proof.accent.border} bg-white/[0.04] px-1.5 py-0.5 font-mono text-[13px] font-bold ${proof.accent.text}`}
                 title={ui.refHint[lang]}
               >
                 {displayRef(proof.ref, lang)}
@@ -110,14 +110,14 @@ export function TheologySection({ lang }: TheologySectionProps) {
               <button
                 type="button"
                 onClick={() => setActive(proof)}
-                className="flex items-center gap-1.5 rounded-full border border-white/10 bg-white/5 px-3 py-1.5 text-xs font-semibold text-foreground transition-colors hover:border-white/25 hover:bg-white/10"
+                className="flex min-h-11 items-center gap-1.5 rounded-full border border-white/10 bg-white/5 px-3 py-1.5 text-[13px] font-semibold text-foreground transition-colors hover:border-white/25 hover:bg-white/10"
               >
                 {ui.quickView[lang]}
               </button>
               <button
                 type="button"
                 onClick={() => openReader(proof)}
-                className={`flex items-center gap-1.5 rounded-full border ${proof.accent.border} bg-white/[0.03] px-3 py-1.5 text-xs font-semibold ${proof.accent.text} transition-opacity hover:opacity-80`}
+                className={`flex min-h-11 items-center gap-1.5 rounded-full border ${proof.accent.border} bg-white/[0.03] px-3 py-1.5 text-[13px] font-semibold ${proof.accent.text} transition-opacity hover:opacity-80`}
               >
                 <Maximize2 className="size-3.5" aria-hidden="true" />
                 {ui.deepDive[lang]}
@@ -152,7 +152,7 @@ export function TheologySection({ lang }: TheologySectionProps) {
                     className="flex gap-3 rounded-xl border border-white/10 bg-white/[0.02] p-4"
                   >
                     <span
-                      className={`flex size-6 shrink-0 items-center justify-center rounded-full border border-white/10 bg-white/5 text-xs font-bold ${active.accent.text}`}
+                      className={`flex size-6 shrink-0 items-center justify-center rounded-full border border-white/10 bg-white/5 text-[13px] font-bold ${active.accent.text}`}
                     >
                       {i + 1}
                     </span>
@@ -176,7 +176,7 @@ export function TheologySection({ lang }: TheologySectionProps) {
                 >
                   {active.quran.verse}
                 </p>
-                <footer className="mt-2 flex flex-wrap items-center gap-x-3 gap-y-1 text-xs text-muted-foreground">
+                <footer className="mt-2 flex flex-wrap items-center gap-x-3 gap-y-1 text-[13px] text-muted-foreground">
                   <span className="flex items-center gap-1.5">
                     <BookOpen className="size-3.5" aria-hidden="true" />
                     {active.quran.ref[lang]}

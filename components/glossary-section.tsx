@@ -76,7 +76,7 @@ function TermCard({
         <h3 className="text-lg font-bold text-foreground">{term.term[lang]}</h3>
         {/* The other languages: a reader meeting «نجاسة» in Russian should be
             able to recognise it in an English source, and vice versa. */}
-        <span className="text-xs text-muted-foreground">
+        <span className="text-[13px] text-muted-foreground">
           {LANGS.filter((l) => l !== lang)
             .map((l) => term.term[l])
             .join(" · ")}
@@ -87,7 +87,7 @@ function TermCard({
         <dl className="flex flex-col gap-3">
           {brief ? (
             <div className="flex flex-col gap-1">
-              <dt className="text-xs font-bold uppercase tracking-wide text-primary">
+              <dt className="text-[13px] font-bold uppercase tracking-wide text-primary">
                 {ui.glossaryGeneral[lang]}
               </dt>
               <dd className="text-pretty text-sm leading-relaxed text-muted-foreground">{brief}</dd>
@@ -96,26 +96,26 @@ function TermCard({
 
           {linguistic.map((s) => (
             <div key={s.key} className="flex flex-col gap-1">
-              <dt className="text-xs font-bold uppercase tracking-wide text-primary">{s.label}</dt>
+              <dt className="text-[13px] font-bold uppercase tracking-wide text-primary">{s.label}</dt>
               <dd className="text-pretty text-sm leading-relaxed text-muted-foreground">{s.text}</dd>
             </div>
           ))}
 
           {legal.map((s) => (
             <div key={s.key} className="flex flex-col gap-1">
-              <dt className="text-xs font-bold uppercase tracking-wide text-primary">{s.label}</dt>
+              <dt className="text-[13px] font-bold uppercase tracking-wide text-primary">{s.label}</dt>
               <dd className="text-pretty text-sm leading-relaxed text-muted-foreground">{s.text}</dd>
             </div>
           ))}
 
           {bySchool.length > 0 ? (
             <div className="flex flex-col gap-2">
-              <dt className="text-xs font-bold uppercase tracking-wide text-primary">
+              <dt className="text-[13px] font-bold uppercase tracking-wide text-primary">
                 {ui.glossaryTechnical[lang]}
               </dt>
               <dd className="flex flex-col gap-2">
                 {visibleSchools && visibleSchools.length < schools.length ? (
-                  <p className="text-[11px] text-muted-foreground/70">
+                  <p className="text-[13px] text-muted-foreground">
                     {ui.glossarySchoolNote[lang]}
                   </p>
                 ) : null}
@@ -126,7 +126,7 @@ function TermCard({
                   >
                     <div className="mb-1 flex items-center gap-2">
                       <span
-                        className={`rounded-full px-2 py-0.5 text-[11px] font-bold ${school.color.badgeBg} ${school.color.badgeText}`}
+                        className={`rounded-full px-2 py-0.5 text-[13px] font-bold ${school.color.badgeBg} ${school.color.badgeText}`}
                       >
                         {school.name[lang]}
                       </span>
@@ -135,7 +135,7 @@ function TermCard({
                       {sense!.text[lang]}
                     </p>
                     {sense!.sources?.length ? (
-                      <p className="mt-1.5 text-xs text-muted-foreground/70">
+                      <p className="mt-1.5 text-[13px] text-muted-foreground">
                         {ui.reference[lang]}: {sense!.sources.map((r) => r[lang]).join(" · ")}
                       </p>
                     ) : null}
@@ -148,7 +148,7 @@ function TermCard({
       ) : (
         <div className="flex flex-col gap-2">
           <p className="text-pretty text-sm leading-relaxed text-muted-foreground">{brief}</p>
-          <p className="text-xs text-muted-foreground/70">{ui.glossaryPending[lang]}</p>
+          <p className="text-[13px] text-muted-foreground">{ui.glossaryPending[lang]}</p>
         </div>
       )}
     </article>
@@ -222,7 +222,7 @@ export function GlossarySection({ lang, visibleSchools }: GlossarySectionProps) 
           }}
           placeholder={ui.glossarySearch[lang]}
           aria-label={ui.glossarySearch[lang]}
-          className="h-11 w-full rounded-full border border-white/10 bg-white/[0.04] ps-10 pe-10 text-base text-foreground placeholder:text-muted-foreground/70 backdrop-blur-md transition-colors focus:border-white/25 focus:outline-none focus:ring-2 focus:ring-white/10"
+          className="h-11 w-full rounded-full border border-white/10 bg-white/[0.04] ps-10 pe-10 text-base text-foreground placeholder:text-muted-foreground backdrop-blur-md transition-colors focus:border-white/25 focus:outline-none focus:ring-2 focus:ring-white/10"
         />
         {query ? (
           <button
@@ -234,7 +234,7 @@ export function GlossarySection({ lang, visibleSchools }: GlossarySectionProps) 
             <X className="size-4" aria-hidden="true" />
           </button>
         ) : (
-          <span className="pointer-events-none absolute inset-y-0 end-4 my-auto text-xs font-medium tabular-nums text-muted-foreground/70">
+          <span className="pointer-events-none absolute inset-y-0 end-4 my-auto text-[13px] font-medium tabular-nums text-muted-foreground">
             {visible.length} {ui.glossaryCount[lang]}
           </span>
         )}
