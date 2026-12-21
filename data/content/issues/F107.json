@@ -61,11 +61,11 @@
     "maliki": {
       "grade": "haram",
       "text": {
-        "ar": "تحرم الخطبة على خطبة الغير إذا ركنت المرأة إلى الأوّل ولو لم يُقدَّر صداق، إلا أن يترك الأوّل أو يأذن. وإن وقع العقد فُسخ قبل الدخول بطلقة بائنة، ولا يُفسخ بعده.",
-        "en": "It is forbidden to make an offer over another's once the woman has inclined to the first man, even if no dower has been fixed, unless the first withdraws or gives leave. And if the contract is made, it is annulled before consummation by an irrevocable divorce, but not after it.",
-        "ru": "Запрещено свататься поверх сватовства другого, если женщина склонилась к первому, даже если приданое не определено, — разве что первый отступится или позволит. А если договор заключён, он расторгается до консумации окончательным разводом, но не после неё.",
-        "es": "Está prohibido pedir sobre la petición de otro si la mujer se ha inclinado al primero, aunque no se haya fijado la dote, salvo que el primero desista o dé permiso. Y si el contrato se celebra, se anula antes de la consumación mediante un divorcio irrevocable, pero no después de ella.",
-        "uk": "Заборонено свататися поверх сватання іншого, якщо жінка схилилася до першого, навіть якщо придане не визначено, — хіба що перший відступиться або дозволить. А якщо договір укладено, його розривають до консумації остаточним розлученням, але не після неї."
+        "ar": "تحرم الخطبة على خطبة الغير إذا ركنت المرأة إلى الأوّل وكان غير فاسق، ولو لم يُقدَّر صداق، إلا أن يترك الأوّل أو يأذن. وإن وقع العقد فُسخ قبل الدخول بطلقة بائنة، ولا يُفسخ بعده.",
+        "en": "It is forbidden to make an offer over another's once the woman has inclined to the first man and he is not a sinner (fāsiq), even if no dower has been fixed, unless the first withdraws or gives leave. And if the contract is made, it is annulled before consummation by an irrevocable divorce, but not after it.",
+        "ru": "Запрещено свататься поверх сватовства другого, если женщина склонилась к первому и он не нечестивец, даже если приданое не определено, — разве что первый отступится или позволит. А если договор заключён, он расторгается до консумации окончательным разводом, но не после неё.",
+        "es": "Está prohibido pedir sobre la petición de otro si la mujer se ha inclinado al primero y este no es un impío (fāsiq), aunque no se haya fijado la dote, salvo que el primero desista o dé permiso. Y si el contrato se celebra, se anula antes de la consumación mediante un divorcio irrevocable, pero no después de ella.",
+        "uk": "Заборонено свататися поверх сватання іншого, якщо жінка схилилася до першого і він не є нечестивцем, навіть якщо придане не визначено, — хіба що перший відступиться або дозволить. А якщо договір укладено, його розривають до консумації остаточним розлученням, але не після неї."
       },
       "sources": [
         {
@@ -158,12 +158,12 @@
       ]
     }
   },
-  "revisedAt": "2026-10-20",
+  "revisedAt": "2026-12-21",
   "revisionNote": {
-    "ar": "صُحّح قول المالكية: لا يُشترط تقدير الصداق، ويُفسخ العقد قبل الدخول لا بعده.",
-    "en": "Corrected the Maliki position: fixing the dower is not required, and the contract is annulled before consummation but not after it.",
-    "ru": "Исправлена позиция маликитов: определение приданого не требуется, а договор расторгается до консумации, но не после неё.",
-    "es": "Se corrigió la postura malikí: no se requiere fijar la dote, y el contrato se anula antes de la consumación, pero no después.",
-    "uk": "Виправлено позицію малікітів: визначення приданого не потрібне, а договір розривають до консумації, але не після неї."
+    "ar": "قُيّد تحريم الخطبة على الخطبة عند المالكية بأن يكون الخاطب الأوّل غير فاسق.",
+    "en": "For the Mālikīs, the prohibition of proposing over another's proposal was restricted to when the first suitor is not a sinner (fāsiq).",
+    "ru": "У маликитов запрет свататься поверх сватовства другого ограничен тем, что первый сват — не нечестивец.",
+    "es": "Para los malikíes, la prohibición de pedir en matrimonio sobre la petición de otro se condicionó a que el primer pretendiente no sea un impío (fāsiq).",
+    "uk": "У малікітів заборону свататися поверх сватання іншого обмежено тим, що перший сват не є нечестивцем."
   }
 }

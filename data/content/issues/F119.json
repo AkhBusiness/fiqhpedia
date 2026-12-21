@@ -124,11 +124,11 @@
     },
     "hanbali": {
       "text": {
-        "ar": "يُشترط في الوليّ: الذكورة، والعقل، والبلوغ، والحرّية، والإسلام للمسلمة، والعدالة ولو ظاهرة، والرشد. وترتيب الأولياء: الأب، ثم وصيّه في النكاح، ثم الجدّ لأب وإن علا، ثم الابن وإن نزل، ثم الأخ الشقيق، ثم الأخ لأب، ثم أبناؤهما، ثم العمومة، ثم السلطان.",
-        "en": "Required in a guardian are: being male, sound mind, majority, freedom, Islam for a Muslim woman, uprightness even if only outward, and prudence. The order runs: the father, then the executor he appointed for the marriage, then the paternal grandfather however high, then the son however low, then the full brother, then the half-brother by the father, then their sons, then the paternal uncles, then the ruler.",
-        "ru": "В опекуне требуются: мужской пол, разум, совершеннолетие, свобода, ислам для мусульманки, праведность хотя бы внешняя и рассудительность. Порядок таков: отец, затем назначенный им душеприказчик по браку, затем дед по отцу сколь угодно высоко, затем сын сколь угодно низко, затем родной брат, затем брат по отцу, затем их сыновья, затем дяди по отцу, затем правитель.",
-        "es": "Se requiere en el tutor: ser varón, juicio, mayoría de edad, libertad, islam para una musulmana, rectitud aunque sea externa, y sensatez. El orden es: el padre, luego el albacea que él designó para el matrimonio, luego el abuelo paterno por alto que sea, luego el hijo por bajo que sea, luego el hermano de padre y madre, luego el hermano de padre, luego los hijos de ambos, luego los tíos paternos, luego el gobernante.",
-        "uk": "В опікуні вимагаються: чоловіча стать, розум, повноліття, свобода, іслам для мусульманки, праведність хоча б зовнішня і розсудливість. Порядок такий: батько, потім призначений ним виконавець заповіту щодо шлюбу, потім дід по батькові хоч би як високо, потім син хоч би як низько, потім рідний брат, потім брат по батькові, потім їхні сини, потім дядьки по батькові, потім правитель."
+        "ar": "يُشترط في الوليّ: الذكورة، والعقل، والبلوغ، والحرّية، والإسلام للمسلمة، والعدالة ولو ظاهرة، والرشد. وترتيب الأولياء: الأب، ثم وصيّه في النكاح، ثم الجدّ لأب وإن علا، ثم الابن وإن نزل، ثم الأخ الشقيق، ثم الأخ لأب، ثم أبناؤهما، ثم العمومة، ثم أقرب العصبة نسباً، ثم المولى المعتِق، ثم أقرب عصبته، ثم السلطان.",
+        "en": "Required in a guardian are: being male, sound mind, majority, freedom, Islam for a Muslim woman, uprightness even if only outward, and prudence. The order runs: the father, then the executor he appointed for the marriage, then the paternal grandfather however high, then the son however low, then the full brother, then the half-brother by the father, then their sons, then the paternal uncles, then the nearest agnatic relative by lineage, then the emancipating patron (mawlā), then his nearest agnatic relative, then the ruler.",
+        "ru": "В опекуне требуются: мужской пол, разум, совершеннолетие, свобода, ислам для мусульманки, праведность хотя бы внешняя и рассудительность. Порядок таков: отец, затем назначенный им душеприказчик по браку, затем дед по отцу сколь угодно высоко, затем сын сколь угодно низко, затем родной брат, затем брат по отцу, затем их сыновья, затем дяди по отцу, затем ближайший агнат по родству, затем освободивший её из рабства, затем ближайший из его агнатов, затем правитель.",
+        "es": "Se requiere en el tutor: ser varón, juicio, mayoría de edad, libertad, islam para una musulmana, rectitud aunque sea externa, y sensatez. El orden es: el padre, luego el albacea que él designó para el matrimonio, luego el abuelo paterno por alto que sea, luego el hijo por bajo que sea, luego el hermano de padre y madre, luego el hermano de padre, luego los hijos de ambos, luego los tíos paternos, luego el agnado más cercano por linaje, luego el patrono que manumitió, luego el más cercano de sus agnados, luego el gobernante.",
+        "uk": "В опікуні вимагаються: чоловіча стать, розум, повноліття, свобода, іслам для мусульманки, праведність хоча б зовнішня і розсудливість. Порядок такий: батько, потім призначений ним виконавець заповіту щодо шлюбу, потім дід по батькові хоч би як високо, потім син хоч би як низько, потім рідний брат, потім брат по батькові, потім їхні сини, потім дядьки по батькові, потім найближчий агнат за спорідненістю, потім той, хто звільнив її з рабства, потім найближчий з його агнатів, потім правитель."
       },
       "sources": [
         {
@@ -155,12 +155,12 @@
       ]
     }
   },
-  "revisedAt": "2026-10-20",
+  "revisedAt": "2026-12-21",
   "revisionNote": {
-    "ar": "صُحّح ترتيب الأولياء عند المالكية: أُضيف ابن الابن وابن العمّ والمولى والكافل، وقُدّم الحاكم على عامّة المسلمين، وحُذف الوصيّ من ترتيب غير المجبر.",
-    "en": "The Mālikī order of guardians was corrected: the son's son, the uncle's son, the patron and the foster guardian were added, the ruler was placed before the Muslims at large, and the executor was removed from the order of non-compelling guardians.",
-    "ru": "Исправлен порядок опекунов у маликитов: добавлены сын сына, сын дяди, покровитель и воспитатель, правитель поставлен перед мусульманами вообще, а душеприказчик убран из порядка непринуждающих опекунов.",
-    "es": "Se corrigió el orden mālikí de los tutores: se añadieron el hijo del hijo, el hijo del tío, el patrono y quien la crió, el gobernante se antepuso a los musulmanes en general y se quitó el albacea del orden de los tutores sin potestad de obligar.",
-    "uk": "Виправлено порядок опікунів у малікітів: додано сина сина, сина дядька, покровителя й вихователя, правителя поставлено перед мусульманами загалом, а виконавця заповіту прибрано з порядку непримушувальних опікунів."
+    "ar": "أُكمل ترتيب الأولياء عند الحنابلة: أقرب العصبة نسباً، ثم المولى المعتِق وعصبته، قبل السلطان.",
+    "en": "The Ḥanbalī order of guardians was completed: the nearest agnatic relative by lineage, then the emancipating patron and his agnates, before the ruler.",
+    "ru": "Дополнен порядок опекунов у ханбалитов: ближайшие агнаты по родству, затем освободивший её из рабства и его агнаты — прежде правителя.",
+    "es": "Se completó el orden hanbalí de los tutores: el agnado más cercano por linaje, luego el patrono que manumitió y sus agnados, antes que el gobernante.",
+    "uk": "Доповнено порядок опікунів у ханбалітів: найближчі агнати за спорідненістю, потім той, хто звільнив її з рабства, та його агнати — перед правителем."
   }
 }

@@ -60,11 +60,11 @@
     },
     "maliki": {
       "text": {
-        "ar": "يصح التطهير بالماء المتغيّر بمجاور لا يخالطه كالدهن والزيت والشمع، ويظل طهوراً يرفع الحدث ويزيل الخبث.",
-        "en": "Purification is valid with water altered by an adjacent substance such as fat, oil, or wax; it stays tahur, removing hadath and impurity.",
-        "ru": "Очищение действительно водой, изменённой прилегающим веществом — жиром, маслом или воском; она остаётся тахур и устраняет хадас и скверну.",
-        "es": "La purificación es válida con agua alterada por una sustancia contigua como grasa, aceite o cera; sigue siendo tahur y elimina el hadath y la impureza.",
-        "uk": "Очищення дійсне водою, зміненою сусідньою речовиною, що з нею не змішується, як жир, олія та віск; вона залишається очищувальною, знімає хадас і усуває скверну."
+        "ar": "يظلّ الماء طهوراً إذا تغيّر ريحه بمجاور لا يلاصقه، كجيفة أو وردٍ قريب منه؛ أمّا الدهن ونحوه إذا لاصق سطح الماء فغيّره فيسلبه الطهورية.",
+        "en": "Water stays tahur if its smell is altered by an adjacent thing not in contact with it, such as a carcass or roses near it; but oil and the like, if it touches the water's surface and alters it, removes its purifying quality.",
+        "ru": "Вода остаётся тахур, если её запах изменился от соседнего вещества, не соприкасающегося с ней, — например, от падали или роз поблизости; а жир и подобное ему, соприкоснувшись с поверхностью воды и изменив её, лишают её свойства тахур.",
+        "es": "El agua sigue siendo tahur si su olor se altera por algo contiguo que no la toca, como una carroña o unas rosas cercanas; pero la grasa y lo semejante, si toca la superficie del agua y la altera, le quita la condición de tahur.",
+        "uk": "Вода залишається очищувальною, якщо її запах змінився від сусідньої речовини, що її не торкається, як-от від падла чи троянд поблизу; а жир і подібне до нього, торкнувшись поверхні води й змінивши її, позбавляють її очищувальної здатності."
       },
       "sources": [
         {
@@ -157,5 +157,13 @@
       ],
       "grade": "makruh"
     }
+  },
+  "revisedAt": "2026-12-21",
+  "revisionNote": {
+    "ar": "عند المالكية: المجاور غير الملاصق لا يضرّ، والدهن الملاصق لسطح الماء يسلبه الطهورية.",
+    "en": "For the Mālikīs: an adjacent substance not in contact with the water does no harm, whereas oil in contact with the water's surface removes its purifying quality.",
+    "ru": "У маликитов: соседнее вещество, не соприкасающееся с водой, не вредит, а жир, соприкасающийся с поверхностью воды, лишает её свойства тахур.",
+    "es": "Para los malikíes: lo contiguo que no toca el agua no la afecta; la grasa que toca su superficie le quita la condición de tahur.",
+    "uk": "У малікітів: сусідня речовина, що не торкається води, не шкодить, а жир, що торкається поверхні води, позбавляє її очищувальної здатності."
   }
 }

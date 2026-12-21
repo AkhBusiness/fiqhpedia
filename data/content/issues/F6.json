@@ -88,11 +88,11 @@
     },
     "hanbali": {
       "text": {
-        "ar": "ينقض أكل لحم الإبل الوضوء مطلقاً نيئاً ومطبوخاً، ولمس المرأة ينقض إن كان لشهوة لا لغيرها.",
-        "en": "Eating camel meat breaks ablution absolutely—raw or cooked; touching a woman breaks it if it is with desire, not otherwise.",
-        "ru": "Употребление верблюжьего мяса нарушает омовение безусловно — сырого или варёного; прикосновение к женщине нарушает, если со страстью, не иначе.",
-        "es": "Comer carne de camello anula la ablución de forma absoluta, cruda o cocida; tocar a una mujer la anula si es con deseo, no en otro caso.",
-        "uk": "Уживання верблюжого м'яса порушує омивання безумовно — сирого чи вареного; дотик до жінки порушує його, якщо з пристрастю, і не інакше."
+        "ar": "ينقض أكل لحم الإبل الوضوء مطلقاً نيئاً ومطبوخاً، ولمس المرأة ينقض إن كان لشهوة بلا حائل، لا لغيرها.",
+        "en": "Eating camel meat breaks ablution absolutely—raw or cooked; touching a woman breaks it if it is with desire and without a barrier, not otherwise.",
+        "ru": "Употребление верблюжьего мяса нарушает омовение безусловно — сырого или варёного; прикосновение к женщине нарушает, если со страстью и без преграды, не иначе.",
+        "es": "Comer carne de camello anula la ablución de forma absoluta, cruda o cocida; tocar a una mujer la anula si es con deseo y sin barrera, no en otro caso.",
+        "uk": "Уживання верблюжого м'яса порушує омивання безумовно — сирого чи вареного; дотик до жінки порушує його, якщо з пристрастю і без перешкоди, і не інакше."
       },
       "sources": [
         {
@@ -104,5 +104,13 @@
         }
       ]
     }
+  },
+  "revisedAt": "2026-12-21",
+  "revisionNote": {
+    "ar": "قُيّد نقض الوضوء بلمس المرأة عند الحنابلة بأن يكون بلا حائل.",
+    "en": "For the Ḥanbalīs, touching a woman was qualified as breaking the ablution only when without a barrier.",
+    "ru": "У ханбалитов нарушение омовения прикосновением к женщине ограничено прикосновением без преграды.",
+    "es": "Para los hanbalíes, que tocar a la mujer anule la ablución se condicionó a que sea sin barrera.",
+    "uk": "У ханбалітів порушення омивання дотиком до жінки обмежено дотиком без перешкоди."
   }
 }

@@ -27,11 +27,11 @@
   "rulings": {
     "hanafi": {
       "text": {
-        "ar": "يجوز إن كانا ثخينين يمنعان نفوذ الماء ويمكن متابعة المشي عليهما.",
-        "en": "Permissible if they are thick, preventing water from seeping through, and one can walk continuously in them.",
-        "ru": "Допустимо, если они плотные, не пропускают воду и в них можно продолжительно ходить.",
-        "es": "Está permitido si son gruesos, impiden que el agua se filtre y se puede seguir caminando con ellos.",
-        "uk": "Дозволено, якщо вони щільні, не пропускають воду і в них можна тривало ходити."
+        "ar": "يجوز إن كانا ثخينين يمنعان نفوذ الماء، ويمكن متابعة المشي عليهما، ويثبتان على الساق بأنفسهما، ولا يُرى ما تحتهما.",
+        "en": "Permissible if they are thick, preventing water from seeping through, one can walk continuously in them, they stay up on the shin by themselves, and what is beneath them cannot be seen.",
+        "ru": "Допустимо, если они плотные, не пропускают воду, в них можно продолжительно ходить, они держатся на голени сами и сквозь них не видно того, что под ними.",
+        "es": "Está permitido si son gruesos, impiden que el agua se filtre, se puede seguir caminando con ellos, se sostienen en la pierna por sí mismos y no dejan ver lo que hay debajo.",
+        "uk": "Дозволено, якщо вони щільні, не пропускають воду, у них можна тривало ходити, вони тримаються на гомілці самі і крізь них не видно того, що під ними."
       },
       "sources": [
         {
@@ -82,11 +82,11 @@
     },
     "hanbali": {
       "text": {
-        "ar": "يجوز المسح على الجورب الصفيق الساتر للمحل وإن لم يكن مجلداً.",
-        "en": "Wiping over a thick sock that covers the area is permitted even if it is not leather-covered.",
-        "ru": "Протирание плотного носка, покрывающего нужную часть, допустимо, даже если он без кожаного покрытия.",
-        "es": "Está permitido frotar sobre el calcetín grueso que cubre la zona, aunque no esté recubierto de cuero.",
-        "uk": "Дозволено протирати щільну шкарпетку, що покриває належне місце, навіть якщо вона без шкіряного покриття."
+        "ar": "يجوز المسح على الجورب الصفيق الساتر للمحل وإن لم يكن مجلداً، إذا ثبت بنفسه أو بنعلين وأمكن المشي فيه.",
+        "en": "Wiping over a thick sock that covers the area is permitted even if it is not leather-covered, provided it stays up by itself or with sandals and one can walk in it.",
+        "ru": "Протирание плотного носка, покрывающего нужную часть, допустимо, даже если он без кожаного покрытия, если он держится сам или с помощью сандалий и в нём можно ходить.",
+        "es": "Está permitido frotar sobre el calcetín grueso que cubre la zona, aunque no esté recubierto de cuero, si se sostiene por sí mismo o con sandalias y se puede caminar con él.",
+        "uk": "Дозволено протирати щільну шкарпетку, що покриває належне місце, навіть якщо вона без шкіряного покриття, якщо вона тримається сама чи завдяки сандаліям і в ній можна ходити."
       },
       "sources": [
         {
@@ -99,12 +99,12 @@
       ]
     }
   },
-  "revisedAt": "2026-10-20",
+  "revisedAt": "2026-12-21",
   "revisionNote": {
-    "ar": "صُحّح قول المالكية بجواز المسح على الجورب المجلَّد ظاهره وباطنه، وقول الشافعية بأن المعتبر قوة الجورب ومنعه نفوذ الماء سواء كان من جلد أو غيره.",
-    "en": "Corrected the Mālikī position to permit wiping over a sock covered with leather on both sides, and the Shāfiʿī position that what counts is the sock's strength and impermeability, whether of leather or not.",
-    "ru": "Исправлено мнение маликитов о допустимости протирания носка, покрытого кожей снаружи и изнутри, и мнение шафиитов о том, что учитываются прочность носка и непроницаемость для воды, из кожи он или нет.",
-    "es": "Se corrigió la postura mālikí, que permite frotar sobre el calcetín recubierto de cuero por ambos lados, y la shāfiʿí, según la cual cuenta la resistencia del calcetín y que impida el paso del agua, sea o no de cuero.",
-    "uk": "Виправлено позицію малікітів про дозволеність протирання шкарпетки, покритої шкірою з обох боків, і позицію шафіїтів про те, що враховуються міцність шкарпетки та непроникність для води, зі шкіри вона чи ні."
+    "ar": "أُضيف عند الحنابلة شرطا ثبوت الجورب بنفسه وإمكان المشي فيه. أُضيف عند الحنفية أن يثبت الجورب على الساق بنفسه ولا يُرى ما تحته.",
+    "en": "Added for the Ḥanbalīs: the conditions that the sock stays up by itself and can be walked in. Added for the Ḥanafīs: that the sock stays up on the shin by itself and what is beneath it cannot be seen.",
+    "ru": "У ханбалитов добавлены два условия: носок держится сам и в нём можно ходить. У ханафитов добавлено, что носок держится на голени сам и сквозь него не видно того, что под ним.",
+    "es": "Se añadieron para los hanbalíes las condiciones de que el calcetín se sostenga por sí mismo y se pueda caminar con él. Se añadió para los hanafíes que el calcetín se sostenga en la pierna por sí mismo y no deje ver lo que hay debajo.",
+    "uk": "У ханбалітів додано дві умови: шкарпетка тримається сама і в ній можна ходити. У ханафітів додано, що шкарпетка тримається на гомілці сама і крізь неї не видно того, що під нею."
   }
 }

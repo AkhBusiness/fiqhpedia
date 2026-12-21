@@ -60,11 +60,11 @@
     },
     "maliki": {
       "text": {
-        "ar": "ينعقد النكاح بلفظي الإنكاح والتزويج، وبلفظ الهبة بشرط تسمية الصداق. وفي انعقاده بكل لفظ يقتضي التأبيد كبعت وملّكت مع ذكر الصداق تردّد.",
-        "en": "Marriage is concluded by the words for marrying and for giving in marriage, and by the word of gift provided the dower is named. Whether it is concluded by any word implying permanence, such as “I sold” or “I conveyed”, with the dower named, is disputed.",
-        "ru": "Брак заключается словами «никах» и «тазвидж», а также словом дарения при условии, что назван брачный дар. Заключается ли он любым словом, подразумевающим вечность, как «продал» или «передал во владение», при названном даре, — спорно.",
-        "es": "El matrimonio se concluye con los términos de casar y dar en matrimonio, y con el de donación siempre que se nombre la dote. Si se concluye con cualquier término que implique perpetuidad, como «vendí» o «traspasé», nombrando la dote, es cuestión discutida.",
-        "uk": "Шлюб укладається словами «нікях» і «тазвідж», а також словом дарування за умови, що названо шлюбний дар. Чи укладається він будь-яким словом, що передбачає довічність, як-от «продав» чи «передав у власність», із названим даром, — спірно."
+        "ar": "ينعقد النكاح بلفظي الإنكاح والتزويج، وبلفظ الهبة بشرط تسمية الصداق. ولا ينعقد بكل لفظ يقتضي التأبيد كبعت وملّكت ولو مع ذكر الصداق.",
+        "en": "Marriage is concluded by the words for marrying and for giving in marriage, and by the word of gift provided the dower is named. It is not concluded by any word implying permanence, such as “I sold” or “I conveyed”, even with the dower named.",
+        "ru": "Брак заключается словами «никах» и «тазвидж», а также словом дарения при условии, что назван брачный дар. Но он не заключается ни одним словом, подразумевающим вечность, как «продал» или «передал во владение», даже при названном даре.",
+        "es": "El matrimonio se concluye con los términos de casar y dar en matrimonio, y con el de donación siempre que se nombre la dote. No se concluye con ningún término que implique perpetuidad, como «vendí» o «traspasé», aunque se nombre la dote.",
+        "uk": "Шлюб укладається словами «нікях» і «тазвідж», а також словом дарування за умови, що названо шлюбний дар. Але він не укладається жодним словом, що передбачає довічність, як-от «продав» чи «передав у власність», навіть із названим даром."
       },
       "sources": [
         {
@@ -155,12 +155,12 @@
       ]
     }
   },
-  "revisedAt": "2026-10-20",
+  "revisedAt": "2026-12-21",
   "revisionNote": {
-    "ar": "صُحّح قول المالكية: ينعقد بالهبة مع تسمية الصداق وفي البيع والتمليك تردّد، وقول الشافعية: يصحّ «زوّجني» من الزوج مع «زوّجتك» من الوليّ.",
-    "en": "Corrected the Mālikī position: marriage is concluded by the word of gift with the dower named, while sale and conveyance are disputed; and the Shāfiʿī position: the groom's “Marry me to her” with the guardian's “I have married you to her” is valid.",
-    "ru": "Исправлено мнение маликитов: брак заключается словом дарения при названном даре, а о продаже и передаче во владение есть разногласие; и мнение шафиитов: действительны слова жениха «Выдай её за меня» с ответом опекуна «Я выдал её за тебя».",
-    "es": "Se corrigió la postura mālikí: el matrimonio se concluye con el término de donación nombrando la dote, mientras que venta y traspaso son discutidos; y la shāfiʿí: es válido el «cásame con ella» del novio con el «te he casado con ella» del tutor.",
-    "uk": "Виправлено позицію малікітів: шлюб укладається словом дарування з названим даром, а щодо продажу й передання у власність є розбіжність; і позицію шафіїтів: дійсні слова нареченого «Видай її за мене» з відповіддю опікуна «Я видав її за тебе»."
+    "ar": "عند المالكية: حُسم التردّد في الألفاظ المقتضية للتأبيد كبعت وملّكت: لا ينعقد بها النكاح.",
+    "en": "For the Mālikīs: the hesitation over words implying permanence, such as “I sold” and “I conveyed”, was settled: marriage is not concluded by them.",
+    "ru": "У маликитов: разрешено колебание относительно слов, подразумевающих вечность, как «продал» и «передал во владение», — брак ими не заключается.",
+    "es": "Para los malikíes: se resolvió la vacilación sobre los términos que implican perpetuidad, como «vendí» o «traspasé»: con ellos no se concluye el matrimonio.",
+    "uk": "У малікітів: розв'язано вагання щодо слів, що передбачають довічність, як-от «продав» і «передав у власність», — шлюб ними не укладається."
   }
 }

@@ -27,11 +27,11 @@
   "rulings": {
     "hanafi": {
       "text": {
-        "ar": "إذا اشتبه الطهور بالنجس تحرّى للتطهّر والشرب إن كان الأغلب طاهراً، فإن استويا تيمّم.",
-        "en": "When tahur water cannot be told from impure water, one weighs the signs for purification and drinking if the greater part is pure; if the two are equal, one performs tayammum.",
-        "ru": "Если вода тахур неотличима от нечистой, взвешивают признаки для очищения и питья, когда большая часть чиста; при равенстве совершают таяммум.",
-        "es": "Si el agua tahur no se distingue de la impura, se sopesan los indicios para purificarse y beber cuando la mayor parte es pura; si se igualan, se hace el tayammum.",
-        "uk": "Якщо очищувальна вода не відрізняється від нечистої, шукають переважне припущення для очищення та пиття, коли більшість чиста; якщо ж порівну — роблять таяммум."
+        "ar": "إذا اشتبه الطهور بالنجس تحرّى للتطهّر والشرب إن كان الأغلب طاهراً، فإن استويا أو غلب النجس تيمّم، ويتحرّى للشرب عند العطش.",
+        "en": "When tahur water cannot be told from impure water, one weighs the signs for purification and drinking if the greater part is pure; if the two are equal or the impure is greater, one performs tayammum, and weighs the signs for drinking when thirsty.",
+        "ru": "Если вода тахур неотличима от нечистой, взвешивают признаки для очищения и питья, когда большая часть чиста; при равенстве или преобладании нечистой совершают таяммум, а для питья при жажде взвешивают признаки.",
+        "es": "Si el agua tahur no se distingue de la impura, se sopesan los indicios para purificarse y beber cuando la mayor parte es pura; si se igualan o predomina la impura, se hace el tayammum, y para beber se sopesan los indicios cuando hay sed.",
+        "uk": "Якщо очищувальна вода не відрізняється від нечистої, шукають переважне припущення для очищення та пиття, коли більшість чиста; якщо ж порівну або переважає нечиста — роблять таяммум, а для пиття при спразі шукають переважне припущення."
       },
       "sources": [
         {
@@ -60,11 +60,11 @@
     },
     "maliki": {
       "text": {
-        "ar": "إذا اشتبه طهور بمتنجّس أو نجس توضّأ من كل إناء وصلّى عقبه، فيصلّي بعدد النجس وزيادة إناء، ولا يتحرّى.",
-        "en": "When tahur water cannot be told from water that is impure or made impure, he performs wudu from each vessel and prays after it, praying as many times as there are impure vessels plus one; he does not weigh the signs.",
-        "ru": "Если вода тахур неотличима от нечистой или осквернённой, он совершает омовение из каждого сосуда и молится после него, совершая молитву столько раз, сколько нечистых сосудов, и ещё один; взвешивать признаки он не должен.",
-        "es": "Si el agua tahur no se distingue de la impura o impurificada, hace el wudu con cada recipiente y reza tras él, rezando tantas veces como recipientes impuros haya más uno; no sopesa los indicios.",
-        "uk": "Якщо очищувальна вода не відрізняється від нечистої чи оскверненої, він робить омивання з кожної посудини й молиться після нього, молячись стільки разів, скільки нечистих посудин, і ще один; шукати переважне припущення він не повинен."
+        "ar": "إذا اشتبه طهور بمتنجّس أو نجس صلّى صلوات بعدد النجس وزيادة إناء، لكل صلاة وضوء، ولا يتحرّى؛ وهذا إن اتّسع الوقت ولم يجد طهوراً محقّقاً غيرها، فإن ضاق الوقت تيمّم، وإن وجد طهوراً توضّأ به.",
+        "en": "When tahur water cannot be told from water that is impure or made impure, he prays as many prayers as there are impure vessels plus one, with a wudu for each prayer, and does not weigh the signs; this is if the time allows and he finds no other water that is certainly tahur: if the time is short he performs tayammum, and if he finds tahur water he performs wudu with it.",
+        "ru": "Если вода тахур неотличима от нечистой или осквернённой, он совершает столько молитв, сколько нечистых сосудов, и ещё одну, с отдельным омовением для каждой молитвы; взвешивать признаки он не должен. Это — если время позволяет и у него нет другой достоверно очищающей воды; если же время стеснено, он совершает таяммум, а если найдёт воду тахур, совершает омовение ею.",
+        "es": "Si el agua tahur no se distingue de la impura o impurificada, reza tantas oraciones como recipientes impuros haya más uno, con un wudu para cada oración, y no sopesa los indicios; esto si el tiempo es amplio y no encuentra otra agua con certeza tahur: si el tiempo es estrecho, hace el tayammum, y si encuentra agua tahur, hace el wudu con ella.",
+        "uk": "Якщо очищувальна вода не відрізняється від нечистої чи оскверненої, він здійснює стільки молитов, скільки нечистих посудин, і ще одну, з окремим омиванням для кожної молитви; шукати переважне припущення він не повинен. Це — якщо час дозволяє і він не має іншої достовірно очищувальної води; якщо ж часу обмаль, він робить таяммум, а якщо знайде очищувальну воду, робить омивання нею."
       },
       "sources": [
         {
@@ -158,12 +158,12 @@
       "grade": "haram"
     }
   },
-  "revisedAt": "2026-10-20",
+  "revisedAt": "2026-12-21",
   "revisionNote": {
-    "ar": "صُحّح قول المالكية: يتوضّأ من كل إناء ويصلّي بعدد النجس وزيادة إناء، لا من أيّهما شاء.",
-    "en": "The Mālikī position was corrected: he performs wudu from each vessel and prays as many times as the impure vessels plus one, not from whichever he wishes.",
-    "ru": "Исправлено мнение маликитов: он совершает омовение из каждого сосуда и молится по числу нечистых сосудов плюс один, а не из любого по выбору.",
-    "es": "Se corrigió la posición mālikí: hace el wudu con cada recipiente y reza tantas veces como recipientes impuros más uno, no con el que quiera.",
-    "uk": "Виправлено думку малікітів: він робить омивання з кожної посудини й молиться за числом нечистих посудин плюс одна, а не з будь-якої на вибір."
+    "ar": "عند المالكية: العدد بعدد النجس وزيادة إناء، بقيد اتّساع الوقت وفقد طهور محقّق. عند الحنفية: أُضيف أن المضطرّ للعطش يتحرّى للشرب ولو استويا أو غلب النجس.",
+    "en": "For the Mālikīs: the number is that of the impure vessels plus one, provided the time allows and no water certainly tahur is available. For the Ḥanafīs: added that one in need because of thirst weighs the signs for drinking, even if the two are equal or the impure is greater.",
+    "ru": "У маликитов: число молитв — по числу нечистых сосудов и ещё одна, при условии что время позволяет и нет достоверно очищающей воды. У ханафитов: добавлено, что вынужденный жаждой взвешивает признаки для питья, даже если чистых и нечистых поровну или нечистых больше.",
+    "es": "Para los malikíes: el número es el de recipientes impuros más uno, siempre que el tiempo sea amplio y no tenga agua con certeza tahur. Para los hanafíes: se añadió que quien sufre sed sopesa los indicios para beber, aunque se igualen o predomine la impura.",
+    "uk": "У малікітів: кількість молитов — за кількістю нечистих посудин і ще одна, за умови що час дозволяє і немає достовірно очищувальної води. У ханафітів: додано, що той, кого змушує спрага, шукає переважне припущення для пиття, навіть якщо чистих і нечистих порівну чи нечистих більше."
   }
 }

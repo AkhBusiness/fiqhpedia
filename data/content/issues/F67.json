@@ -62,11 +62,11 @@
     "maliki": {
       "grade": "makruh",
       "text": {
-        "ar": "يُمنع النفل وقت طلوع الشمس وغروبها وحال خطبة الجمعة، ويُكره بعد صلاة الفجر حتى ترتفع الشمس قِيدَ رمح، وبعد فرض العصر حتى تُصلَّى المغرب.",
-        "en": "Voluntary prayer is prohibited at sunrise, at sunset, and during the Friday sermon; it is disliked after the fajr prayer until the sun has risen the height of a spear, and after the obligatory ʿaṣr until the maghrib is prayed.",
-        "ru": "Добровольная молитва запрещена при восходе солнца, при его закате и во время пятничной хутбы; она нежелательна после молитвы фаджр, пока солнце не поднимется на высоту копья, и после обязательного асра, пока не будет совершён магриб.",
-        "es": "La oración voluntaria está prohibida al salir el sol, al ponerse y durante el sermón del viernes; es reprobable tras la oración del fajr hasta que el sol se eleve la altura de una lanza, y tras el ʿaṣr obligatorio hasta que se rece el magrib.",
-        "uk": "Добровільна молитва заборонена при сході сонця, при його заході та під час п'ятничної хутби; вона небажана після молитви фаджр, доки сонце не підніметься на висоту списа, і після обов'язкового асру, доки не буде здійснено маґріб."
+        "ar": "يُمنع النفل وقت طلوع الشمس وغروبها وحال خطبة الجمعة، ويُكره من طلوع الفجر حتى ترتفع الشمس قِيدَ رمح إلا ركعتي الفجر، وبعد فرض العصر حتى تُصلَّى المغرب.",
+        "en": "Voluntary prayer is prohibited at sunrise, at sunset, and during the Friday sermon; it is disliked from the break of dawn until the sun has risen the height of a spear, except the two rakʿahs of fajr, and after the obligatory ʿaṣr until the maghrib is prayed.",
+        "ru": "Добровольная молитва запрещена при восходе солнца, при его закате и во время пятничной хутбы; она нежелательна с наступления зари, пока солнце не поднимется на высоту копья, — кроме двух ракаатов фаджра, — и после обязательного асра, пока не будет совершён магриб.",
+        "es": "La oración voluntaria está prohibida al salir el sol, al ponerse y durante el sermón del viernes; es reprobable desde el despuntar del alba hasta que el sol se eleve la altura de una lanza, salvo las dos rakʿas del fajr, y tras el ʿaṣr obligatorio hasta que se rece el magrib.",
+        "uk": "Добровільна молитва заборонена при сході сонця, при його заході та під час п'ятничної хутби; вона небажана від настання зорі, доки сонце не підніметься на висоту списа, — крім двох ракаатів фаджру, — і після обов'язкового асру, доки не буде здійснено маґріб."
       },
       "sources": [
         {
@@ -126,7 +126,7 @@
       ]
     },
     "hanbali": {
-      "grade": "makruh",
+      "grade": "haram",
       "text": {
         "ar": "أوقات النهي ثلاثة إجمالاً وخمسة تفصيلاً: من طلوع الفجر الثاني حتى ترتفع الشمس قِيدَ رمح، وعند قيامها حتى تزول، ومن صلاة العصر حتى تغرب؛ ويجوز فيها قضاء الفرائض وركعتا الطواف وإعادة الجماعة، وتُستثنى سنة الفجر قبلها.",
         "en": "The forbidden times are three in outline and five in detail: from the second (true) dawn until the sun has risen the height of a spear, at its standing still until it declines, and from the ʿaṣr prayer until it sets; in them it is permissible to make up obligatory prayers, to pray the two units of the circumambulation, and to repeat a prayer in congregation, and the sunnah of fajr before the obligatory prayer is excepted.",
@@ -159,12 +159,12 @@
       ]
     }
   },
-  "revisedAt": "2026-10-20",
+  "revisedAt": "2026-12-21",
   "revisionNote": {
-    "ar": "صُحّح قول الشافعية في ضابط ذات السبب، وقول الحنابلة بأنّ أول وقت النهي من طلوع الفجر الثاني، وقول المالكية بمنع النفل عند الطلوع والغروب والخطبة.",
-    "en": "Corrected the Shāfiʿī criterion for prayers with a cause, the Ḥanbalī start of the first forbidden time at true dawn, and the Mālikī prohibition of voluntary prayer at sunrise, sunset and the sermon.",
-    "ru": "Исправлены критерий шафиитов для молитв, имеющих повод, начало первого времени запрета у ханбалитов с истинной зари и запрет маликитов на добровольную молитву при восходе, закате и хутбе.",
-    "es": "Se corrigieron el criterio šāfiʿí sobre las oraciones con causa, el inicio ḥanbalí del primer tiempo prohibido al amanecer verdadero y la prohibición mālikí de la oración voluntaria al salir y ponerse el sol y durante el sermón.",
-    "uk": "Виправлено критерій шафіїтів щодо молитов, що мають привід, початок першого часу заборони в ханбалітів з істинної зорі та заборону малікітів на добровільну молитву при сході, заході й хутбі."
+    "ar": "عند المالكية: الكراهة تبدأ من طلوع الفجر لا من صلاته.",
+    "en": "For the Mālikīs: the dislike begins at the break of dawn, not from the fajr prayer.",
+    "ru": "У маликитов: нежелательность начинается с наступления зари (фаджр), а не с молитвы фаджр.",
+    "es": "Para los malikíes: la reprobación comienza al despuntar el alba, no tras la oración del fajr.",
+    "uk": "У малікітів: небажаність починається з настання зорі (фаджр), а не з молитви фаджр."
   }
 }

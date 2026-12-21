@@ -27,11 +27,11 @@
   "rulings": {
     "hanafi": {
       "text": {
-        "ar": "ينعقد الإحرام بكل لفظ تعظيم خالص كـ«الله أكبر» و«الله الأعظم» و«الحمد لله»، ولا يتعيّن لفظ التكبير.",
-        "en": "The prayer is entered with any wording of pure magnification, such as «Allāhu akbar», «Allāhu al-aʿẓam», or «al-ḥamdu lillāh»; the takbir wording is not required.",
-        "ru": "Вступление совершается любой формулой чистого возвеличивания — «Аллаху акбар», «Аллаху аль-аʿзам» или «аль-хамду лиллях»; именно такбир не обязателен.",
-        "es": "Se entra en la oración con cualquier fórmula de pura magnificación, como «Allāhu akbar», «Allāhu al-aʿẓam» o «al-ḥamdu lillāh»; no se exige el takbir.",
-        "uk": "Вступ у молитву відбувається будь-якою формулою чистого звеличення, як «Аллаху акбар», «Аллаху аль-азам» і «аль-хамду ліллаг», і саме слово такбіру не є обов'язковим."
+        "ar": "ينعقد الإحرام بكل لفظ تعظيم خالص لله كـ«الله الأعظم» و«الحمد لله»، ولا يتعيّن لفظ التكبير، ويُكره تحريماً العدول عن «الله أكبر».",
+        "en": "The prayer is entered with any wording of pure magnification of Allah, such as «Allāhu al-aʿẓam» or «al-ḥamdu lillāh»; the takbir wording is not required, but departing from «Allāhu akbar» is prohibitively disliked (makrūh taḥrīman).",
+        "ru": "Вступление совершается любой формулой чистого возвеличивания Аллаха, как «Аллаху аль-аʿзам» или «аль-хамду лиллях»; именно такбир не обязателен, однако отступать от «Аллаху акбар» крайне нежелательно (макрух тахриман).",
+        "es": "Se entra en la oración con cualquier fórmula de pura magnificación de Allah, como «Allāhu al-aʿẓam» o «al-ḥamdu lillāh»; no se exige la fórmula del takbīr, pero apartarse de «Allāhu akbar» es reprobable con carácter prohibitivo (makrūh taḥrīman).",
+        "uk": "Вступ у молитву відбувається будь-якою формулою чистого звеличення Аллаха, як «Аллаху аль-азам» і «аль-хамду ліллаг», і саме слово такбіру не є обов'язковим, проте відходити від «Аллаху акбар» вкрай небажано (макрух тахріман)."
       },
       "sources": [
         {
@@ -161,5 +161,13 @@
       "grade": "fard",
       "nature": "rukn"
     }
+  },
+  "revisedAt": "2026-12-21",
+  "revisionNote": {
+    "ar": "قُيّد الشروع بغير «الله أكبر» عند الحنفية بكراهة التحريم.",
+    "en": "For the Ḥanafīs, entering the prayer with words other than «Allāhu akbar» was qualified as prohibitively disliked.",
+    "ru": "Оговорено, что у ханафитов вступление в молитву иной формулой, чем «Аллаху акбар», крайне нежелательно (макрух тахриман).",
+    "es": "Para los hanafíes, entrar en la oración con una fórmula distinta de «Allāhu akbar» se calificó de reprobable con carácter prohibitivo.",
+    "uk": "Застережено, що в ханафітів вступ у молитву іншою формулою, ніж «Аллаху акбар», вкрай небажаний (макрух тахріман)."
   }
 }

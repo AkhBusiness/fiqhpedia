@@ -127,11 +127,11 @@
     },
     "hanbali": {
       "text": {
-        "ar": "التسمية واجبة في الوضوء مع الذكر، وتسقط بالسهو والجهل.",
-        "en": "Saying the basmalah is obligatory in the ablution when one remembers, and it lapses through forgetfulness or ignorance.",
-        "ru": "Произнесение басмалы обязательно при омовении, когда человек помнит о ней, и отпадает по забывчивости или неведению.",
-        "es": "Decir la basmalah es obligatorio en la ablución cuando uno lo recuerda, y decae por olvido o ignorancia.",
-        "uk": "Виголошення басмали є обов'язковим при омиванні, коли людина пам'ятає про неї, і відпадає через забудькуватість чи незнання."
+        "ar": "التسمية واجبة في الوضوء مع الذكر، وتسقط بالسهو.",
+        "en": "Saying the basmalah is obligatory in the ablution when one remembers, and it lapses through forgetfulness.",
+        "ru": "Произнесение басмалы обязательно при омовении, когда человек помнит о ней, и отпадает по забывчивости.",
+        "es": "Decir la basmalah es obligatorio en la ablución cuando uno lo recuerda, y decae por olvido.",
+        "uk": "Виголошення басмали є обов'язковим при омиванні, коли людина пам'ятає про неї, і відпадає через забудькуватість."
       },
       "sources": [
         {
@@ -158,5 +158,13 @@
       ],
       "grade": "wajib"
     }
+  },
+  "revisedAt": "2026-12-21",
+  "revisionNote": {
+    "ar": "حُذف سقوط التسمية بالجهل؛ المنصوص عند الحنابلة سقوطها بالسهو وحده.",
+    "en": "Lapsing through ignorance was removed; the stated Ḥanbalī position is that it lapses through forgetfulness alone.",
+    "ru": "Удалено отпадение басмалы по неведению: у ханбалитов прямо установлено, что она отпадает лишь по забывчивости.",
+    "es": "Se suprimió que la basmalah decae por ignorancia; lo establecido por los hanbalíes es que decae solo por olvido.",
+    "uk": "Вилучено відпадання басмали через незнання: у ханбалітів прямо встановлено, що вона відпадає лише через забудькуватість."
   }
 }

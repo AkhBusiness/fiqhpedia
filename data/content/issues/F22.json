@@ -24,7 +24,6 @@
     "es": "¿Se invalida la purificación con agua alterada por una sustancia pura, como la tierra, que conserva su naturaleza?",
     "uk": "Чи стає недійсним очищення водою, зміненою чистою речовиною, що не виводить її з природного стану, як-от земля?"
   },
-  "agreed": true,
   "rulings": {
     "hanafi": {
       "text": {
@@ -124,11 +123,11 @@
     },
     "hanbali": {
       "text": {
-        "ar": "يظل الماء طهوراً يرفع الحدث ويزيل النجاسة إذا تغيّر بما لا يمازجه كالتراب والملح المائي وما يقع فيه اتفاقاً.",
-        "en": "Water stays tahur, removing hadath and najasah, when altered by what does not blend into it, such as dust, water-formed salt, or what falls in by chance.",
-        "ru": "Вода остаётся тахур, устраняя хадас и наджасу, если изменилась тем, что с ней не смешивается: пылью, солью водного происхождения или случайно попавшим.",
-        "es": "El agua sigue siendo tahur, y elimina el hadath y la najasah, si la altera algo que no se mezcla con ella: tierra, sal de origen acuático o lo que cae por azar.",
-        "uk": "Вода залишається очищувальною, знімає хадас і усуває нечистоту, якщо змінилася тим, що з нею не змішується, як земля, кам'яна сіль і те, що потрапляє в неї випадково."
+        "ar": "يظلّ الماء طهوراً بلا كراهة إذا تغيّر بالتراب الطهور أو بما يشقّ صونه عنه كالطحلب وورق الشجر؛ أمّا المتغيّر بالملح المائي أو بما لا يمازجه كالدهن وقطع الكافور فطهور مكروه.",
+        "en": "Water stays tahur without dislike when altered by tahur earth or by what it is hard to keep it from, such as algae and tree leaves; but water altered by water-formed salt or by what does not blend into it, such as oil and pieces of camphor, is tahur but disliked.",
+        "ru": "Вода остаётся тахур без нежелательности, если изменилась от очищающей земли или от того, от чего её трудно уберечь, — например, водорослей и листьев деревьев; а вода, изменённая солью водного происхождения или тем, что с ней не смешивается, — например, жиром и кусочками камфоры, — тахур, но нежелательна.",
+        "es": "El agua sigue siendo tahur sin reprobación si la altera tierra tahur o algo de lo que es difícil protegerla, como las algas o las hojas de los árboles; pero la alterada por sal de origen acuático o por algo que no se mezcla con ella, como la grasa o trozos de alcanfor, es tahur, aunque reprobable.",
+        "uk": "Вода залишається очищувальною без небажаності, якщо змінилася від очищувальної землі або від того, від чого її важко вберегти, як-от водорості та листя дерев; а вода, змінена сіллю водного походження або тим, що з нею не змішується, як-от жиром і шматочками камфори, — очищувальна, але небажана."
       },
       "sources": [
         {
@@ -154,5 +153,13 @@
         }
       ]
     }
+  },
+  "revisedAt": "2026-12-21",
+  "revisionNote": {
+    "ar": "المتغيّر بالملح المائي أو بغير الممازج طهور مكروه عند الحنابلة.",
+    "en": "For the Ḥanbalīs, water altered by water-formed salt or by a non-blending substance is tahur but disliked.",
+    "ru": "У ханбалитов вода, изменённая солью водного происхождения или несмешивающимся веществом, — тахур, но нежелательна.",
+    "es": "Para los hanbalíes, el agua alterada por sal de origen acuático o por algo que no se mezcla con ella es tahur, pero reprobable.",
+    "uk": "У ханбалітів вода, змінена сіллю водного походження або речовиною, що з нею не змішується, — очищувальна, але небажана."
   }
 }

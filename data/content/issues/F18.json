@@ -27,11 +27,11 @@
   "rulings": {
     "hanafi": {
       "text": {
-        "ar": "قصر الصلاة الرباعية واجب على المسافر، والإتمام مكروه تحريماً إن قعد القعدة الأولى.",
-        "en": "Shortening four-unit prayers is obligatory for the traveler; completing them is prohibitively disliked provided he sat for the first sitting (otherwise his obligatory prayer is not valid).",
-        "ru": "Сокращение четырехракаатной молитвы является обязательным для путника; если же он совершит её полностью, это сильно порицаемо (макрух тахриман) при условии, что он сделал первое сидение, а иначе обязательная молитва недействительна.",
-        "es": "Acortar la oración de cuatro rakʿas es obligatorio para el viajero, y completarla es desaconsejable con desaconsejo prohibitivo si se sentó en la primera sentada.",
-        "uk": "Скорочення чотириракаатної молитви обов'язкове для подорожнього, а повне здійснення небажане з небажаністю, близькою до заборони, якщо він сів на першому сидінні."
+        "ar": "قصر الصلاة الرباعية واجب على المسافر، فإن أتمّ وقد قعد القعدة الأولى صحّ فرضه مع كراهة التحريم، وإن لم يقعدها بطل فرضه وصار نفلاً.",
+        "en": "Shortening four-unit prayers is obligatory for the traveler; if he completes them having sat for the first sitting, his obligatory prayer is valid but prohibitively disliked (makrūh taḥrīman), and if he did not sit it, his obligatory prayer is invalid and becomes voluntary.",
+        "ru": "Сокращение четырёхракаатной молитвы обязательно для путника; если же он совершит её полностью, сделав первое сидение, его обязательная молитва действительна, но это крайне нежелательно (макрух тахриман), а если не сделал его — обязательная молитва недействительна и становится добровольной.",
+        "es": "Acortar la oración de cuatro rakʿas es obligatorio para el viajero; si la completa habiéndose sentado en la primera sentada, su oración obligatoria es válida, pero reprobable con carácter prohibitivo (makrūh taḥrīman); y si no se sentó en ella, su oración obligatoria se invalida y se convierte en voluntaria.",
+        "uk": "Скорочення чотириракаатної молитви обов'язкове для подорожнього; якщо ж він здійснить її повністю, зробивши перше сидіння, його обов'язкова молитва дійсна, але це вкрай небажано (макрух тахріман), а якщо не зробив його — обов'язкова молитва недійсна й стає добровільною."
       },
       "sources": [
         {
@@ -158,12 +158,12 @@
       "grade": "mandub"
     }
   },
-  "revisedAt": "2026-10-20",
+  "revisedAt": "2026-12-21",
   "revisionNote": {
-    "ar": "صُحّح قول الحنابلة: الإتمام للمسافر جائز غير مكروه.",
-    "en": "Corrected the Ḥanbalī position: completing the prayer for the traveler is permissible and not disliked.",
-    "ru": "Исправлено мнение ханбалитов: полное совершение молитвы путником дозволено и не нежелательно.",
-    "es": "Se corrigió la posición ḥanbalí: completar la oración para el viajero está permitido y no se desaconseja.",
-    "uk": "Виправлено позицію ханбалітів: повне здійснення молитви подорожнім дозволене і не є небажаним."
+    "ar": "عند الحنفية: أُضيف حكم من أتمّ ولم يقعد القعدة الأولى: يبطل فرضه ويصير نفلاً.",
+    "en": "For the Ḥanafīs: added the ruling on one who prays the full four without having sat the first sitting: his obligatory prayer is invalid and becomes voluntary.",
+    "ru": "У ханафитов: добавлено решение для того, кто совершил молитву полностью, не сделав первого сидения: его обязательная молитва недействительна и становится добровольной.",
+    "es": "Para los hanafíes: se añadió la norma de quien completa la oración sin haberse sentado en la primera sentada: su oración obligatoria se invalida y se convierte en voluntaria.",
+    "uk": "У ханафітів: додано рішення для того, хто здійснив молитву повністю, не зробивши першого сидіння: його обов'язкова молитва недійсна й стає добровільною."
   }
 }

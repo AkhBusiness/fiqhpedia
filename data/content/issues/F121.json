@@ -92,11 +92,11 @@
     },
     "shafii": {
       "text": {
-        "ar": "الشهادة ركنٌ من أركان النكاح وشرطٌ لصحّته، فلا ينعقد إلا بحضور شاهدَين. ويُشترط فيهما: الذكورة، والعقل، والبلوغ، والإسلام، والعدالة، والسمع، والبصر، وفهم لغة العقد.",
-        "en": "Witnessing is a pillar of marriage and a condition of its validity, so it is not concluded except in the presence of two witnesses. Required of them are: being male, sound mind, majority, Islam, uprightness, hearing, sight, and understanding of the language of the contract.",
-        "ru": "Свидетельство есть столп брака и условие его действительности, и он не заключается иначе как в присутствии двух свидетелей. От них требуются: мужской пол, разум, совершеннолетие, ислам, праведность, слух, зрение и понимание языка договора.",
-        "es": "El testimonio es pilar del matrimonio y condición de su validez, de modo que no se concluye sino en presencia de dos testigos. Se les exige: ser varón, juicio, mayoría de edad, islam, rectitud, oído, vista y comprensión de la lengua del contrato.",
-        "uk": "Свідчення є стовпом шлюбу та умовою його дійсності, тож він не укладається інакше як у присутності двох свідків. Від них вимагаються: чоловіча стать, розум, повноліття, іслам, праведність, слух, зір і розуміння мови договору."
+        "ar": "الشهادة ركنٌ من أركان النكاح وشرطٌ لصحّته، فلا ينعقد إلا بحضور شاهدَين. ويُشترط فيهما: الحرّية، والذكورة، والعقل، والبلوغ، والإسلام، والعدالة ولو مستورة، والسمع، والبصر، وفهم لغة العقد.",
+        "en": "Witnessing is a pillar of marriage and a condition of its validity, so it is not concluded except in the presence of two witnesses. Required of them are: freedom, being male, sound mind, majority, Islam, uprightness even if only outwardly known (mastūr), hearing, sight, and understanding of the language of the contract.",
+        "ru": "Свидетельство есть столп брака и условие его действительности, и он не заключается иначе как в присутствии двух свидетелей. От них требуются: свобода, мужской пол, разум, совершеннолетие, ислам, праведность, хотя бы внешняя, слух, зрение и понимание языка договора.",
+        "es": "El testimonio es pilar del matrimonio y condición de su validez, de modo que no se concluye sino en presencia de dos testigos. Se les exige: libertad, ser varón, juicio, mayoría de edad, islam, rectitud aunque sea solo aparente, oído, vista y comprensión de la lengua del contrato.",
+        "uk": "Свідчення є стовпом шлюбу та умовою його дійсності, тож він не укладається інакше як у присутності двох свідків. Від них вимагаються: свобода, чоловіча стать, розум, повноліття, іслам, праведність, хоча б зовнішня, слух, зір і розуміння мови договору."
       },
       "sources": [
         {
@@ -154,5 +154,13 @@
         }
       ]
     }
+  },
+  "revisedAt": "2026-12-21",
+  "revisionNote": {
+    "ar": "أُضيفت الحرّية إلى شروط شاهدي النكاح عند الشافعية، وأنه تكفي العدالة المستورة.",
+    "en": "For the Shāfiʿīs, freedom was added to the conditions of the two marriage witnesses, along with the point that uprightness known only outwardly (mastūr) suffices.",
+    "ru": "У шафиитов к условиям двух свидетелей брака добавлена свобода, а также то, что достаточно внешней праведности.",
+    "es": "Se añadió la libertad a las condiciones shafiʿíes de los testigos del matrimonio, y que basta la rectitud aparente.",
+    "uk": "У шафіїтів до умов двох свідків шлюбу додано свободу, а також те, що достатньо зовнішньої праведності."
   }
 }

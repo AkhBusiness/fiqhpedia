@@ -28,11 +28,11 @@
   "rulings": {
     "hanafi": {
       "text": {
-        "ar": "الناقض هو النوم مضطجعاً أو متّكئاً بحيث لو أُزيل ما يعتمد عليه لسقط، أمّا النوم قاعداً ممكِّناً مقعدته من الأرض فلا ينقض قلّ أو كثر.",
-        "en": "What breaks the ablution is sleeping while lying down or leaning such that he would fall were his support removed; sleeping seated with the seat settled on the ground does not break it, whether brief or long.",
-        "ru": "Нарушает омовение сон лёжа или облокотившись так, что человек упал бы, если убрать опору; сон же сидя, когда седалище утверждено на земле, не нарушает его — ни краткий, ни долгий.",
-        "es": "Rompe la ablución dormir tendido o apoyado de modo que caería si se le retirase el apoyo; dormir sentado con el asiento asentado en el suelo no la rompe, sea breve o largo.",
-        "uk": "Порушує омивання сон лежачи або спершись так, що людина впала б, якби прибрати опору; сон же сидячи, коли сідниці утверджені на землі, не порушує його — ні короткий, ні довгий."
+        "ar": "الناقض هو النوم الذي تزول به المقعدة عن الأرض، كالنوم مضطجعاً أو على أحد وركيه أو على قفاه، أمّا النوم قاعداً ممكِّناً مقعدته من الأرض فلا ينقض قلّ أو كثر، ولو استند إلى شيء لو أُزيل لسقط.",
+        "en": "What breaks the ablution is sleep in which the seat leaves the ground, such as sleeping lying down, on one hip, or on one's back; sleeping seated with the seat settled on the ground does not break it, whether brief or long, even if he leans on something such that he would fall were it removed.",
+        "ru": "Нарушает омовение сон, при котором седалище отрывается от земли, — например, сон лёжа, на одном бедре или на спине; сон же сидя, когда седалище утверждено на земле, не нарушает его — ни краткий, ни долгий, даже если человек опирался на то, при удалении чего он упал бы.",
+        "es": "Rompe la ablución el sueño en que el asiento se separa del suelo, como dormir tendido, sobre una cadera o boca arriba; dormir sentado con el asiento asentado en el suelo no la rompe, sea breve o largo, aunque esté apoyado en algo que, si se retirase, le haría caer.",
+        "uk": "Порушує омивання сон, за якого сідниці відриваються від землі, як-от сон лежачи, на одному стегні або на спині; сон же сидячи, коли сідниці утверджені на землі, не порушує його — ні короткий, ні довгий, навіть якщо людина спиралася на щось, після усунення чого вона впала б."
       },
       "sources": [
         {
@@ -155,12 +155,12 @@
       ]
     }
   },
-  "revisedAt": "2026-10-20",
+  "revisedAt": "2026-12-21",
   "revisionNote": {
-    "ar": "صُحّح قول الحنابلة: ينقض النوم كله إلا يسيره من قاعد أو قائم، فيسير نوم المضطجع ناقض.",
-    "en": "The Ḥanbalī position was corrected: all sleep breaks the ablution except a little while seated or standing, so even brief sleep lying down breaks it.",
-    "ru": "Исправлено мнение ханбалитов: любой сон нарушает омовение, кроме малого сна сидя или стоя, поэтому и краткий сон лёжа нарушает его.",
-    "es": "Se corrigió la posición ḥanbalí: todo sueño rompe la ablución salvo el poco estando sentado o de pie, de modo que incluso el sueño breve tendido la rompe.",
-    "uk": "Виправлено думку ханбалітів: будь-який сон порушує омивання, крім малого сну сидячи чи стоячи, тож і короткий сон лежачи порушує його."
+    "ar": "عند الحنفية: النوم قاعداً مستنداً إلى ما لو أُزيل لسقط لا ينقض ما دامت مقعدته على الأرض.",
+    "en": "For the Ḥanafīs: sleeping seated while leaning on something that would make one fall if it were removed does not break the ablution, so long as one's seat stays on the ground.",
+    "ru": "У ханафитов: сон сидя с опорой на то, при удалении чего человек упал бы, не нарушает омовения, пока его седалище остаётся на земле.",
+    "es": "Para los hanafíes: dormir sentado apoyado en algo que, si se retirase, le haría caer, no rompe la ablución mientras su asiento permanezca en el suelo.",
+    "uk": "У ханафітів: сон сидячи з опорою на щось, після усунення чого людина впала б, не порушує омивання, доки її сідниці залишаються на землі."
   }
 }

@@ -59,11 +59,11 @@
     },
     "maliki": {
       "text": {
-        "ar": "لا ينجس الماء بوقوع النجاسة فيه قليلاً كان أو كثيراً، ما لم يتغيّر طعمه أو لونه أو ريحه.",
-        "en": "Water does not become impure when an impurity falls into it, whether it be little or much, unless its taste, colour, or smell is altered.",
-        "ru": "Вода не становится нечистой от попадания нечистоты, малая она или большая, пока не изменится её вкус, цвет или запах.",
-        "es": "El agua no se vuelve impura cuando cae en ella una impureza, sea poca o mucha, salvo que cambie su sabor, su color o su olor.",
-        "uk": "Вода не стає нечистою від потрапляння в неї нечистоти, мала вона чи велика, доки не зміниться її смак, колір або запах."
+        "ar": "لا ينجس الماء بوقوع النجاسة فيه قليلاً كان أو كثيراً، ما لم يتغيّر طعمه أو لونه أو ريحه، ويُكره اليسير منه إن وُجد غيره.",
+        "en": "Water does not become impure when an impurity falls into it, whether it be little or much, unless its taste, colour, or smell is altered, though a small amount of it is disliked if other water is available.",
+        "ru": "Вода не становится нечистой от попадания нечистоты, малая она или большая, пока не изменится её вкус, цвет или запах; но малая вода нежелательна, если есть другая.",
+        "es": "El agua no se vuelve impura cuando cae en ella una impureza, sea poca o mucha, salvo que cambie su sabor, su color o su olor; y la escasa es reprobable si se dispone de otra.",
+        "uk": "Вода не стає нечистою від потрапляння в неї нечистоти, мала вона чи велика, доки не зміниться її смак, колір або запах; але мала вода небажана, якщо є інша."
       },
       "sources": [
         {
@@ -153,5 +153,13 @@
         }
       ]
     }
+  },
+  "revisedAt": "2026-12-21",
+  "revisionNote": {
+    "ar": "أُضيف أن الماء اليسير الذي حلّته نجاسة لم تغيّره مكروه عند المالكية إن وُجد غيره.",
+    "en": "Added: for the Mālikīs, a small amount of water into which an impurity has fallen without altering it is disliked if other water is available.",
+    "ru": "Добавлено, что у маликитов малое количество воды, в которое попала нечистота, не изменившая её, нежелательно, если есть другая вода.",
+    "es": "Se añadió que para los malikíes el agua escasa en la que cayó una impureza sin alterarla es reprobable si se dispone de otra.",
+    "uk": "Додано, що в малікітів мала кількість води, у яку потрапила нечистота, що її не змінила, є небажаною, якщо є інша вода."
   }
 }

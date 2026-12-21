@@ -27,11 +27,11 @@
   "rulings": {
     "hanafi": {
       "text": {
-        "ar": "يجوز التوضّؤ بالماء المسخّن مطلقاً بلا كراهة، سواء سُخّن بالنار أو بالشمس.",
-        "en": "Performing the ablution with heated water is permitted without any dislike, whether it was heated by fire or by the sun.",
-        "ru": "Совершать омовение нагретой водой дозволено без всякой нежелательности, была ли она нагрета огнём или солнцем.",
-        "es": "Hacer la ablución con agua calentada está permitido sin reprobación alguna, tanto si se calentó con fuego como con el sol.",
-        "uk": "Здійснювати омивання нагрітою водою дозволено без жодної небажаності, чи то вона нагріта вогнем, чи сонцем."
+        "ar": "يجوز التوضّؤ بالماء المسخّن بالنار بلا كراهة، ويُكره تنزيهاً بالماء المشمَّس.",
+        "en": "Performing the ablution with water heated by fire is permitted without any dislike, and with sun-heated water it is mildly disliked (makrūh tanzīhan).",
+        "ru": "Совершать омовение водой, нагретой огнём, дозволено без нежелательности, а водой, нагретой солнцем, — нежелательно (макрух танзихан).",
+        "es": "Hacer la ablución con agua calentada al fuego está permitido sin reprobación alguna, y con agua calentada al sol es levemente reprobable (makrūh tanzīhan).",
+        "uk": "Здійснювати омивання водою, нагрітою вогнем, дозволено без небажаності, а водою, нагрітою сонцем, — небажано (макрух танзіган)."
       },
       "sources": [
         {
@@ -56,7 +56,7 @@
           "uk": "«Маракі аль-Фалях»"
         }
       ],
-      "grade": "mubah"
+      "grade": "makruh"
     },
     "maliki": {
       "text": {
@@ -126,11 +126,11 @@
     },
     "hanbali": {
       "text": {
-        "ar": "يكره التطهير بالماء المسخّن بنجس أو بالشمس إن اشتدّ حرّه، ويصح رفع الحدث به.",
-        "en": "Purifying with water heated by something impure, or by the sun when it grows very hot, is disliked, yet hadath is validly removed with it.",
-        "ru": "Очищение водой, нагретой нечистым или солнцем до сильного жара, нежелательно, но хадас ею устраняется действительно.",
-        "es": "Purificarse con agua calentada por algo impuro, o por el sol hasta calentarse mucho, es detestable, pero el hadath se elimina válidamente con ella.",
-        "uk": "Небажане очищення водою, нагрітою нечистим або сонцем, якщо вона сильно розжарилася, але зняття хадасу нею дійсне."
+        "ar": "يكره التطهير بالماء المسخّن بنجس، وبالماء الشديد الحرّ أو البرد، ولا يكره المسخّن بالشمس أو بطاهر، ويصح رفع الحدث به.",
+        "en": "Purifying with water heated by something impure, or with very hot or very cold water, is disliked; water heated by the sun or by something pure is not disliked; and hadath is validly removed with it.",
+        "ru": "Нежелательно очищение водой, нагретой нечистым, а также сильно горячей или холодной водой; вода, нагретая солнцем или чистым, не нежелательна, и хадас ею устраняется действительно.",
+        "es": "Purificarse con agua calentada por algo impuro, o con agua muy caliente o muy fría, es reprobable; no lo es la calentada al sol o por algo puro, y el hadath se elimina válidamente con ella.",
+        "uk": "Небажане очищення водою, нагрітою нечистим, а також дуже гарячою чи холодною водою; вода, нагріта сонцем або чистим, не є небажаною, і зняття хадасу нею дійсне."
       },
       "sources": [
         {
@@ -158,12 +158,12 @@
       "grade": "makruh"
     }
   },
-  "revisedAt": "2026-10-20",
+  "revisedAt": "2026-12-21",
   "revisionNote": {
-    "ar": "صُحّح قولا المالكية والشافعية: يكره المشمّس عند المالكية كراهة طبية، ولا يكره عند الشافعية المسخّن بالنار ولو بنجس.",
-    "en": "The Maliki and Shafiʿi positions were corrected: for the Malikis sun-heated water is disliked on medical grounds, and for the Shafiʿis water heated by fire is not disliked even with impure fuel.",
-    "ru": "Исправлены мнения маликитов и шафиитов: у маликитов нагретая солнцем вода нежелательна по медицинской причине, а у шафиитов нагретая огнём не нежелательна даже на нечистом топливе.",
-    "es": "Se corrigieron las posiciones malikí y shafiʿí: para los malikíes el agua calentada al sol es detestable por razón médica, y para los shafiʿíes la calentada al fuego no es detestable aunque el combustible sea impuro.",
-    "uk": "Виправлено погляди малікітів і шафіїтів: у малікітів нагріта сонцем вода небажана з медичної причини, а в шафіїтів нагріта вогнем не є небажаною навіть на нечистому паливі."
+    "ar": "الماء المشمَّس مكروه تنزيهاً عند الحنفية. صُحّح عند الحنابلة: لا يكره المسخّن بالشمس، والكراهة لشدّة الحرّ أو البرد في كل ماء.",
+    "en": "Sun-heated water is mildly disliked for the Ḥanafīs. Corrected for the Ḥanbalīs: water heated by the sun is not disliked, and the dislike in any water is due to extreme heat or cold.",
+    "ru": "Вода, нагретая солнцем, у ханафитов нежелательна (макрух танзихан). Исправлено у ханбалитов: нагретая солнцем вода не нежелательна, а нежелательность связана с сильным жаром или холодом любой воды.",
+    "es": "El agua calentada al sol es levemente reprobable (makrūh tanzīhan) para los hanafíes. Se corrigió la posición hanbalí: no es reprobable el agua calentada al sol, y la reprobación se debe al calor o al frío intensos, en cualquier agua.",
+    "uk": "Вода, нагріта сонцем, у ханафітів небажана (макрух танзіган). Виправлено в ханбалітів: нагріта сонцем вода не є небажаною, а небажаність пов'язана з сильною спекою чи холодом будь-якої води."
   }
 }

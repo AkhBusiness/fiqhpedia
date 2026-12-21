@@ -27,7 +27,7 @@
   },
   "rulings": {
     "hanafi": {
-      "grade": "wajib",
+      "grade": "fard",
       "text": {
         "ar": "من طهرت لتمام عشرة أيام وقد بقي من الوقت قدر التحريمة لزمتها الصلاة، وإن طهرت لأقلّ من العشرة لم تلزمها إلا إذا بقي من الوقت قدر ما تغتسل فيه وتُحرم.",
         "en": "A woman whose bleeding stops at the full ten days with as much time left as suffices for the opening takbīr must perform the prayer; if it stops before ten days, the prayer is due of her only if enough time remains for her to bathe and pronounce the opening takbīr.",
@@ -60,7 +60,7 @@
       ]
     },
     "maliki": {
-      "grade": "wajib",
+      "grade": "fard",
       "text": {
         "ar": "تلزمها الصلاة إذا بقي من وقتها ما يسع ركعة تامّة بعد طهارتها.",
         "en": "The prayer is due of her if, after her purification, enough of its time remains for one complete unit.",
@@ -93,13 +93,13 @@
       ]
     },
     "shafii": {
-      "grade": "wajib",
+      "grade": "fard",
       "text": {
-        "ar": "من طهرت وقد بقي من الوقت قدر تكبيرة لزمتها تلك الصلاة.",
-        "en": "A woman who becomes pure with as much of the time left as suffices for one takbīr must perform that prayer.",
-        "ru": "Женщина, ставшая чистой, когда времени осталось хотя бы на один такбир, обязана совершить эту молитву.",
-        "es": "La mujer que se purifica cuando queda tiempo para un takbīr debe realizar esa oración.",
-        "uk": "Жінка, що стала чистою, коли часу лишилося хоча б на один такбір, зобов'язана здійснити цю молитву."
+        "ar": "من طهرت وقد بقي من الوقت قدر تكبيرة لزمتها تلك الصلاة، إن بقيت خالية من الموانع زمناً يسع الطهارة وأخفّ ما يمكن من الصلاة.",
+        "en": "A woman who becomes pure with as much of the time left as suffices for one takbīr must perform that prayer, provided she then remains free of impediments for a time sufficient for purification and the briefest possible prayer.",
+        "ru": "Женщина, ставшая чистой, когда времени осталось хотя бы на один такбир, обязана совершить эту молитву, если после этого она остаётся свободной от препятствий в течение времени, достаточного для очищения и самой краткой возможной молитвы.",
+        "es": "La mujer que se purifica cuando queda tiempo para un takbīr debe realizar esa oración, si después queda libre de impedimentos el tiempo suficiente para la purificación y la oración más breve posible.",
+        "uk": "Жінка, що стала чистою, коли часу лишилося хоча б на один такбір, зобов'язана здійснити цю молитву, якщо після цього вона залишається вільною від перешкод протягом часу, достатнього для очищення і найкоротшої можливої молитви."
       },
       "sources": [
         {
@@ -159,12 +159,12 @@
       ]
     }
   },
-  "revisedAt": "2026-10-20",
+  "revisedAt": "2026-12-21",
   "revisionNote": {
-    "ar": "صُحّحت أقوال الشافعية والحنابلة والحنفية: تلزم الصلاة عند الشافعية والحنابلة بإدراك قدر تكبيرة لا ركعة، ويلزم عند الحنابلة معها ما يُجمع إليها، ويُشترط عند الحنفية قدر الغسل والتحريمة إن طهرت لأقلّ من عشرة أيام.",
-    "en": "The Shāfiʿī, Ḥanbalī and Ḥanafī positions were corrected: for the Shāfiʿīs and Ḥanbalīs the prayer becomes due by catching time for one takbīr, not one unit, and for the Ḥanbalīs the prayer combined with it is also due; for the Ḥanafīs, if the bleeding stops before ten days, time for bathing and the opening takbīr is required.",
-    "ru": "Исправлены мнения шафиитов, ханбалитов и ханафитов: у шафиитов и ханбалитов молитва становится обязательной, если застать время на один такбир, а не ракаат, причём у ханбалитов обязательна и объединяемая с ней молитва; у ханафитов при прекращении крови раньше десяти дней требуется время на омовение и вступительный такбир.",
-    "es": "Se corrigieron las posiciones shafiʿí, hanbalí y hanafí: para shafiʿíes y hanbalíes la oración se vuelve obligatoria al alcanzar tiempo para un takbīr, no un rakʿah, y para los hanbalíes también la que se une a ella; para los hanafíes, si la sangre cesa antes de diez días, se requiere tiempo para bañarse y el takbīr de apertura.",
-    "uk": "Виправлено думки шафіїтів, ханбалітів і ханафітів: у шафіїтів і ханбалітів молитва стає обов'язковою, якщо застати час на один такбір, а не ракаат, причому в ханбалітів обов'язкова й об'єднувана з нею молитва; у ханафітів, якщо кров припинилася раніше десяти днів, потрібен час на обмивання та вступний такбір."
+    "ar": "قُيّد لزوم الصلاة عند الشافعية بخلوّها من الموانع زمناً يسع الطهارة والصلاة.",
+    "en": "For the Shāfiʿīs, the prayer was made binding only if she remains free of impediments long enough for purification and the prayer.",
+    "ru": "У шафиитов обязанность молитвы обусловлена тем, что женщина остаётся свободной от препятствий в течение времени, достаточного для очищения и молитвы.",
+    "es": "Para los shafiʿíes, la obligación de la oración se condicionó a que quede libre de impedimentos el tiempo suficiente para purificarse y rezar.",
+    "uk": "У шафіїтів обов'язок молитви обумовлено тим, що жінка залишається вільною від перешкод протягом часу, достатнього для очищення й молитви."
   }
 }
