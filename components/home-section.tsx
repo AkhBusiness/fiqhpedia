@@ -320,26 +320,7 @@ export function HomeSection({ lang, onGo, onSearch }: HomeSectionProps) {
 
       {/* ── The rest of the site, and the two notes that used to lead ───── */}
       <section className="border-t border-white/10 pt-8">
-        <h2 className="text-[13px] font-semibold text-muted-foreground">{ui.homeAlso[lang]}</h2>
-        <div className="mt-3 flex flex-wrap gap-2">
-          {(
-            [
-              ["about", ui.aboutSection[lang]],
-              ["sources", ui.sourcesSection[lang]],
-            ] as [Section, string][]
-          ).map(([key, label]) => (
-            <button
-              key={key}
-              type="button"
-              onClick={() => onGo(key)}
-              className="min-h-11 rounded-full border border-white/10 bg-white/5 px-4 text-sm font-semibold text-foreground transition-colors hover:border-white/25 hover:bg-white/10"
-            >
-              {label}
-            </button>
-          ))}
-        </div>
-
-        <div className="mt-8 grid gap-6 text-[13px] leading-relaxed text-muted-foreground sm:grid-cols-2">
+        <div className="grid gap-6 text-[13px] leading-relaxed text-muted-foreground sm:grid-cols-2">
           <p>
             <strong className="font-semibold text-foreground/80">{ui.homeNotTitle[lang]}</strong> — {ui.homeNotBody[lang]}
           </p>

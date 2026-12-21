@@ -72,7 +72,7 @@ export function FilterBar({
             <X className="size-4" aria-hidden="true" />
           </button>
         ) : (
-          <span className="pointer-events-none absolute inset-y-0 end-4 my-auto text-xs font-medium tabular-nums text-muted-foreground">
+          <span className="pointer-events-none absolute inset-y-0 end-4 my-auto h-fit text-[13px] font-medium tabular-nums text-muted-foreground">
             {resultCount} {ui.searchResults[lang]}
           </span>
         )}

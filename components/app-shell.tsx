@@ -4,7 +4,7 @@ import { useEffect, useMemo, useState } from "react"
 import { useRouter } from "next/navigation"
 import dynamic from "next/dynamic"
 import Link from "next/link"
-import { ChevronLeft, ChevronRight, Scale, X } from "lucide-react"
+import { ChevronLeft, ChevronRight } from "lucide-react"
 import { SiteHeader } from "@/components/site-header"
 import type { ViewMode } from "@/components/issue-card"
 import type { Section } from "@/components/nav-modal"
@@ -116,29 +116,6 @@ export function AppShell({ lang, section, entry }: AppShellProps) {
   const [shareIssue, setShareIssue] = useState<FullIssue | null>(null)
   const { count: savedCount, toggle, isBookmarked } = useBookmarks()
   const { pref, hydrated: prefHydrated, save: savePref } = usePreference()
-  const [hintDismissed, setHintDismissed] = useState(true)
-  useEffect(() => {
-    try {
-      setHintDismissed(window.localStorage.getItem(HINT_KEY) === "1")
-    } catch {
-      setHintDismissed(false)
-    }
-  }, [])
-  const dismissHint = () => {
-    setHintDismissed(true)
-    try {
-      window.localStorage.setItem(HINT_KEY, "1")
-    } catch {
-      // Private browsing: it simply returns next visit.
-    }
-  }
-  const showSchoolHint =
-    prefHydrated &&
-    !hintDismissed &&
-    !pref.school &&
-    !pref.country &&
-    section === "fiqh"
-
   const dir = rtlLangs.includes(lang) ? "rtl" : "ltr"
 
   // Remember the language the visitor is actually reading in, so that a later
@@ -209,7 +186,7 @@ export function AppShell({ lang, section, entry }: AppShellProps) {
   }, [filter, lang])
 
   return (
-    <div dir={dir} className={`relative min-h-dvh bg-background font-sans text-foreground ${showSchoolHint ? "pb-24" : ""}`}>
+    <div dir={dir} className={`relative min-h-dvh bg-background font-sans text-foreground`}>
       <div
         aria-hidden="true"
         className="pointer-events-none fixed inset-x-0 top-0 -z-10 h-[420px] bg-[radial-gradient(60%_100%_at_50%_0%,rgba(255,255,255,0.06),transparent_70%)]"
@@ -262,20 +239,6 @@ export function AppShell({ lang, section, entry }: AppShellProps) {
       />
 
       <SectionTabs lang={lang} active={section} onSelect={go} />
-
-      {showSchoolHint ? (
-        <SchoolHint
-          lang={lang}
-          onPick={() => {
-            // Straight to the school step: the language is already chosen,
-            // by the address the reader is on.
-            setOnboardingStep(2)
-            setOnboardingOpen(true)
-            dismissHint()
-          }}
-          onDismiss={dismissHint}
-        />
-      ) : null}
 
       {entry ? (
         <main className="mx-auto w-full max-w-6xl px-4 py-6 sm:px-6 sm:py-8">
@@ -393,55 +356,6 @@ export function AppShell({ lang, section, entry }: AppShellProps) {
         }}
       />
     </div>
-  )
-}
-
-const HINT_KEY = "fiqh:school-hint-dismissed"
-
-/**
- * The quiet replacement for the arrival modal. It says what choosing a school
- * does — the encyclopedia shows all four by default, and a reader may not
- * know that one can be singled out — and gets out of the way once answered
- * or closed. It does not come back after being closed.
- */
-function SchoolHint({
-  lang,
-  onPick,
-  onDismiss,
-}: {
-  lang: Lang
-  onPick: () => void
-  onDismiss: () => void
-}) {
-  return (
-    /* Anchored to the bottom, not inserted above the page: it only appears
-       after hydration, and pushing the content down by a hundred pixels
-       just as the reader starts reading was the whole of our layout shift. */
-    <section
-      aria-label={ui.schoolHintAction[lang]}
-      className="fixed inset-x-0 bottom-0 z-20 px-3 pb-[max(0.75rem,env(safe-area-inset-bottom))] sm:px-6"
-    >
-      <div className="mx-auto flex max-w-3xl items-center gap-3 rounded-2xl border border-white/15 bg-popover/95 py-2.5 ps-4 pe-2 shadow-2xl shadow-black/40 backdrop-blur-xl">
-        <Scale className="size-4 shrink-0 text-muted-foreground" aria-hidden="true" />
-        <p className="min-w-0 flex-1 text-sm leading-snug text-foreground/85">{ui.schoolHintText[lang]}</p>
-        <button
-          type="button"
-          onClick={onPick}
-          className="min-h-11 shrink-0 rounded-full bg-primary px-4 text-[13px] font-bold text-primary-foreground transition-opacity hover:opacity-90"
-        >
-          {ui.schoolHintAction[lang]}
-        </button>
-        <button
-          type="button"
-          onClick={onDismiss}
-          aria-label={ui.close[lang]}
-          title={ui.close[lang]}
-          className="flex size-11 shrink-0 items-center justify-center rounded-full text-zinc-500 transition-colors hover:bg-white/5 hover:text-foreground"
-        >
-          <X className="size-4" aria-hidden="true" />
-        </button>
-      </div>
-    </section>
   )
 }
 

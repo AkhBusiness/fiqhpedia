@@ -76,7 +76,7 @@ export function CategoryTabs({
                         {count}
                       </span>
                     ) : (
-                      <span className="rounded-full bg-white/10 px-1.5 py-0.5 text-[11px] font-bold text-muted-foreground/70">
+                      <span className="rounded-full bg-white/10 px-1.5 py-0.5 text-[13px] font-bold text-muted-foreground">
                         {ui.comingSoon[lang]}
                       </span>
                     )}
@@ -102,7 +102,7 @@ export function CategoryTabs({
                   }`}
                 >
                   {ALL_CHAPTERS[lang]}
-                  <span className="ms-1.5 text-[12px] tabular-nums text-muted-foreground/70">
+                  <span className="ms-1.5 text-[13px] tabular-nums text-muted-foreground">
                     {chapters.reduce((n, c) => n + c.count, 0)}
                   </span>
                 </button>
@@ -122,7 +122,7 @@ export function CategoryTabs({
                       }`}
                     >
                       <span className="lg:truncate">{ch.name[lang]}</span>
-                      <span className="text-[12px] tabular-nums text-muted-foreground/70">{ch.count}</span>
+                      <span className="text-[13px] tabular-nums text-muted-foreground">{ch.count}</span>
                     </button>
                   </li>
                 )
