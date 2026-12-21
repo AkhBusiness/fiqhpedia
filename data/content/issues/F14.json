@@ -65,11 +65,11 @@
     },
     "shafii": {
       "text": {
-        "ar": "تجب قراءة الفاتحة على المأموم في كل ركعة، سواء كانت الصلاة سرية أم جهرية.",
-        "en": "Recitation of Al-Fatiha is an absolute obligation upon the follower in every rakʿah, silent or loud.",
-        "ru": "Чтение Аль-Фатихи обязательно для каждого молящегося в каждом ракаате, в тихих и громких молитвах.",
-        "es": "Es obligatorio que el seguidor recite al-Fátiha en cada rakʿah, sea la oración silenciosa o audible.",
-        "uk": "Читання аль-Фатіха обов'язкове для муктаді, у кожному ракааті, чи то тиха молитва, чи голосна."
+        "ar": "تجب قراءة الفاتحة على المأموم في كل ركعة إلا ركعة المسبوق، سواء كانت الصلاة سرية أم جهرية.",
+        "en": "Recitation of al-Fātiḥah is obligatory upon the follower in every rakʿah, silent or loud, except the rakʿah of the latecomer (masbūq).",
+        "ru": "Чтение аль-Фатихи обязательно для следующего за имамом в каждом ракаате, кроме ракаата опоздавшего (масбук), в тихих и громких молитвах.",
+        "es": "Es obligatorio que el seguidor recite al-Fátiha en cada rakʿah, salvo la rakʿah del rezagado (masbūq), sea la oración silenciosa o audible.",
+        "uk": "Читання аль-Фатіхи обов'язкове для муктаді в кожному ракааті, крім ракаату того, хто запізнився (масбук), чи то тиха молитва, чи голосна."
       },
       "sources": [
         {
@@ -80,15 +80,16 @@
           "uk": "«Аль-Маджму»"
         }
       ],
-      "grade": "wajib"
+      "grade": "fard",
+      "nature": "rukn"
     },
     "hanbali": {
       "text": {
-        "ar": "تسن القراءة للمأموم في السرية وفي سكتات الإمام في الجهرية، ولا تجب عليه، فإن لم يسكت الإمام أنصت له.",
-        "en": "Recommended in silent prayers and during imam's pauses in loud prayers; not obligatory. If the imam does not pause, he listens.",
-        "ru": "Желательно читать в тихих молитвах и паузах имама в громких. Если паузы нет — обязан слушать.",
-        "es": "Es sunna que el seguidor recite en la silenciosa y en las pausas del imam en la audible, y no le es obligatorio; si el imam no hace pausa, le escucha en silencio.",
-        "uk": "Читання є сунною для того, хто молиться за імамом, у тихій молитві та в паузах імама в голосній, і не обов'язкове для нього; якщо імам не робить паузи, він мовчки слухає."
+        "ar": "تسن القراءة للمأموم في السرية، وفي سكتات الإمام في الجهرية، وإذا لم يسمع الإمام لبعده، ولا تجب عليه، وتُكره إن سمع قراءة إمامه.",
+        "en": "Recommended in silent prayers, during the imam's pauses in loud prayers, and when one cannot hear the imam because of distance; not obligatory; disliked if he hears his imam's recitation.",
+        "ru": "Следующему за имамом желательно читать в тихих молитвах, в паузах имама в громких, а также если он не слышит имама из-за удалённости; это для него не обязательно, а если он слышит чтение своего имама, читать нежелательно.",
+        "es": "Es sunna que el seguidor recite en la silenciosa, en las pausas del imam en la audible y cuando no oye al imam por estar lejos; no le es obligatorio, y es reprobable si oye la recitación de su imam.",
+        "uk": "Читання є сунною для того, хто молиться за імамом, у тихій молитві, у паузах імама в голосній, а також якщо він не чує імама через віддаленість; воно не обов'язкове для нього, а якщо він чує читання свого імама, читати небажано."
       },
       "sources": [
         {
@@ -102,12 +103,12 @@
       "grade": "sunnah"
     }
   },
-  "revisedAt": "2026-10-20",
+  "revisedAt": "2026-12-21",
   "revisionNote": {
-    "ar": "صُحّح قول المالكية: تُكره قراءة المأموم في الجهرية ولو لم يسمع قراءة الإمام.",
-    "en": "The Mālikī position was corrected: the follower's recitation in the audible prayer is disliked even if he cannot hear the imam.",
-    "ru": "Исправлено мнение маликитов: чтение молящегося за имамом в громкой молитве нежелательно, даже если он не слышит имама.",
-    "es": "Se corrigió la postura malikí: la recitación del seguidor en la oración audible es desaconsejable aunque no oiga al imam.",
-    "uk": "Виправлено думку малікітів: читання того, хто молиться за імамом, у голосній молитві небажане, навіть якщо він не чує імама."
+    "ar": "استُثنيت ركعة المسبوق من وجوب الفاتحة على المأموم عند الشافعية. أُضيف أن القراءة تُسنّ لمن لا يسمع الإمام لبعده، وتُكره لمن يسمعه عند الحنابلة.",
+    "en": "For the Shāfiʿīs, the latecomer's rakʿah was excepted from the follower's obligation to recite al-Fātiḥah. Added for the Ḥanbalīs: recitation is recommended for one who cannot hear the imam because of distance, and disliked for one who can hear him.",
+    "ru": "У шафиитов из обязательности аль-Фатихи для следующего за имамом исключён ракаат опоздавшего (масбук). У ханбалитов добавлено, что чтение желательно для того, кто не слышит имама из-за удалённости, и нежелательно для того, кто его слышит.",
+    "es": "Para los shafiʿíes se exceptuó la rakʿah del rezagado (masbūq) de la obligación del seguidor de recitar al-Fátiha. Se añadió que para los hanbalíes la recitación es sunna para quien no oye al imam por la distancia, y reprobable para quien lo oye.",
+    "uk": "У шафіїтів з обов'язковості аль-Фатіхи для того, хто молиться за імамом, виключено ракаат того, хто запізнився (масбук). У ханбалітів додано, що читання є сунною для того, хто не чує імама через віддаленість, і небажане для того, хто його чує."
   }
 }

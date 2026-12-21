@@ -27,7 +27,6 @@
   },
   "rulings": {
     "hanafi": {
-      "grade": "mubah",
       "text": {
         "ar": "من سبقه الحدث في صلاته بغير عمد جاز له أن يتطهّر ويبني على ما صلّى، بشرط ألّا يأتي بما ينافي الصلاة سوى المشي إلى الطهارة؛ والاستئناف أفضل.",
         "en": "One overtaken by impurity during his prayer without intent may purify and continue from where he was, provided he does nothing incompatible with prayer other than walking to purify; starting again is better.",
@@ -60,7 +59,6 @@
       ]
     },
     "maliki": {
-      "grade": "wajib",
       "text": {
         "ar": "تبطل الصلاة بالحدث عمداً كان أو سهواً أو غلبةً، ويجب عليه أن يتطهّر ويستأنف الصلاة من أوّلها، ولا يبني.",
         "en": "The prayer is void by impurity, whether deliberate, forgetful or involuntary; he must purify and start the prayer again from the beginning, and may not continue.",
@@ -93,7 +91,6 @@
       ]
     },
     "shafii": {
-      "grade": "wajib",
       "text": {
         "ar": "تبطل صلاته بالحدث عمداً كان أو سهواً أو غلبةً، وتلزمه الطهارة واستئناف الصلاة من أوّلها، ولا يبني على ما مضى.",
         "en": "His prayer is void by impurity, whether deliberate, forgetful or involuntary; he must purify and start the prayer again from the beginning, and does not continue from where he was.",
@@ -126,7 +123,6 @@
       ]
     },
     "hanbali": {
-      "grade": "fard",
       "text": {
         "ar": "تبطل الصلاة بالحدث عمداً كان أو سهواً أو غلبةً، ويجب عليه أن يتوضّأ ويستأنف الصلاة من أوّلها، ولا يصحّ البناء.",
         "en": "The prayer is void by impurity, whether deliberate, forgetful or involuntary; he must perform ablution and start the prayer again from the beginning, and continuing is not valid.",

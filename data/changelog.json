@@ -1,6 +1,624 @@
 {
   "days": [
     {
+      "date": "2026-12-21",
+      "added": [],
+      "revised": [
+        {
+          "kind": "issue",
+          "ref": "F22",
+          "title": {
+            "ar": "حكم الماء الطهور المتغير بطاهر لم يخرجه عن طبيعته",
+            "en": "Ruling on tahur water altered by a pure substance that keeps its nature",
+            "ru": "Постановление о воде тахур, изменённой чистым веществом без утраты её природы",
+            "es": "Norma sobre el agua tahur alterada por una sustancia pura que conserva su naturaleza",
+            "uk": "Постанова про очищувальну воду, змінену чистою речовиною, що не вивела її з природного стану"
+          },
+          "note": {
+            "ar": "المتغيّر بالملح المائي أو بغير الممازج طهور مكروه عند الحنابلة.",
+            "en": "For the Ḥanbalīs, water altered by water-formed salt or by a non-blending substance is tahur but disliked.",
+            "ru": "У ханбалитов вода, изменённая солью водного происхождения или несмешивающимся веществом, — тахур, но нежелательна.",
+            "es": "Para los hanbalíes, el agua alterada por sal de origen acuático o por algo que no se mezcla con ella es tahur, pero reprobable.",
+            "uk": "У ханбалітів вода, змінена сіллю водного походження або речовиною, що з нею не змішується, — очищувальна, але небажана."
+          }
+        },
+        {
+          "kind": "issue",
+          "ref": "F24",
+          "title": {
+            "ar": "حكم الماء الطهور المتغيّر بمجاور لا يخالطه",
+            "en": "Ruling on tahur water altered by an adjacent substance that does not blend",
+            "ru": "Постановление о воде тахур, изменённой прилегающим веществом, не смешивающимся с ней",
+            "es": "Norma sobre el agua tahur alterada por una sustancia contigua que no se mezcla",
+            "uk": "Постанова про очищувальну воду, змінену сусідньою речовиною, що з нею не змішується"
+          },
+          "note": {
+            "ar": "عند المالكية: المجاور غير الملاصق لا يضرّ، والدهن الملاصق لسطح الماء يسلبه الطهورية.",
+            "en": "For the Mālikīs: an adjacent substance not in contact with the water does no harm, whereas oil in contact with the water's surface removes its purifying quality.",
+            "ru": "У маликитов: соседнее вещество, не соприкасающееся с водой, не вредит, а жир, соприкасающийся с поверхностью воды, лишает её свойства тахур.",
+            "es": "Para los malikíes: lo contiguo que no toca el agua no la afecta; la grasa que toca su superficie le quita la condición de tahur.",
+            "uk": "У малікітів: сусідня речовина, що не торкається води, не шкодить, а жир, що торкається поверхні води, позбавляє її очищувальної здатності."
+          }
+        },
+        {
+          "kind": "issue",
+          "ref": "F25",
+          "title": {
+            "ar": "حكم الماء الطهور المسخّن بالطاقة أو الشمس أو بنجس",
+            "en": "Ruling on tahur water heated by energy, by the sun, or by something impure",
+            "ru": "Постановление о воде тахур, нагретой энергией, солнцем или нечистым",
+            "es": "Norma sobre el agua tahur calentada con energía, con el sol o con algo impuro",
+            "uk": "Постанова про очищувальну воду, нагріту енергією, сонцем або нечистим"
+          },
+          "note": {
+            "ar": "الماء المشمَّس مكروه تنزيهاً عند الحنفية. صُحّح عند الحنابلة: لا يكره المسخّن بالشمس، والكراهة لشدّة الحرّ أو البرد في كل ماء.",
+            "en": "Sun-heated water is mildly disliked for the Ḥanafīs. Corrected for the Ḥanbalīs: water heated by the sun is not disliked, and the dislike in any water is due to extreme heat or cold.",
+            "ru": "Вода, нагретая солнцем, у ханафитов нежелательна (макрух танзихан). Исправлено у ханбалитов: нагретая солнцем вода не нежелательна, а нежелательность связана с сильным жаром или холодом любой воды.",
+            "es": "El agua calentada al sol es levemente reprobable (makrūh tanzīhan) para los hanafíes. Se corrigió la posición hanbalí: no es reprobable el agua calentada al sol, y la reprobación se debe al calor o al frío intensos, en cualquier agua.",
+            "uk": "Вода, нагріта сонцем, у ханафітів небажана (макрух танзіган). Виправлено в ханбалітів: нагріта сонцем вода не є небажаною, а небажаність пов'язана з сильною спекою чи холодом будь-якої води."
+          }
+        },
+        {
+          "kind": "issue",
+          "ref": "F29",
+          "title": {
+            "ar": "حكم حدّ الماء الكثير والقليل وأثر النجاسة فيه",
+            "en": "Ruling on the threshold between much and little water and the effect of impurity",
+            "ru": "Постановление о границе между большой и малой водой и действии нечистоты",
+            "es": "Norma sobre el umbral entre agua abundante y escasa y el efecto de la impureza",
+            "uk": "Постанова про межу між великою та малою водою і дію нечистоти в ній"
+          },
+          "note": {
+            "ar": "أُضيف أن الماء اليسير الذي حلّته نجاسة لم تغيّره مكروه عند المالكية إن وُجد غيره.",
+            "en": "Added: for the Mālikīs, a small amount of water into which an impurity has fallen without altering it is disliked if other water is available.",
+            "ru": "Добавлено, что у маликитов малое количество воды, в которое попала нечистота, не изменившая её, нежелательно, если есть другая вода.",
+            "es": "Se añadió que para los malikíes el agua escasa en la que cayó una impureza sin alterarla es reprobable si se dispone de otra.",
+            "uk": "Додано, що в малікітів мала кількість води, у яку потрапила нечистота, що її не змінила, є небажаною, якщо є інша вода."
+          }
+        },
+        {
+          "kind": "issue",
+          "ref": "F37",
+          "title": {
+            "ar": "حكم الماء الذي وقعت فيه نجاسة ولم تغيّره",
+            "en": "Ruling on water an impurity has fallen into without altering it",
+            "ru": "Постановление о воде, в которую попала нечистота, не изменив её",
+            "es": "Norma sobre el agua en la que cae una impureza sin alterarla",
+            "uk": "Постанова про воду, в яку потрапила нечистота, не змінивши її"
+          },
+          "note": {
+            "ar": "أُضيف أن الماء اليسير الذي حلّته نجاسة لم تغيّره مكروه عند المالكية إن وُجد غيره.",
+            "en": "Added: for the Mālikīs, a small amount of water into which an impurity has fallen without altering it is disliked if other water is available.",
+            "ru": "Добавлено, что у маликитов малое количество воды, в которое попала нечистота, не изменившая её, нежелательно, если есть другая вода.",
+            "es": "Se añadió que para los malikíes el agua escasa en la que cayó una impureza sin alterarla es reprobable si se dispone de otra.",
+            "uk": "Додано, що в малікітів мала кількість води, у яку потрапила нечистота, що її не змінила, є небажаною, якщо є інша вода."
+          }
+        },
+        {
+          "kind": "issue",
+          "ref": "F35",
+          "title": {
+            "ar": "حكم اشتباه الماء الطهور بالماء النجس",
+            "en": "Ruling when tahur water cannot be told apart from impure water",
+            "ru": "Постановление о смешении воды тахур с нечистой водой",
+            "es": "Norma cuando el agua tahur no se distingue del agua impura",
+            "uk": "Постанова про нерозрізнення очищувальної води та нечистої"
+          },
+          "note": {
+            "ar": "عند المالكية: العدد بعدد النجس وزيادة إناء، بقيد اتّساع الوقت وفقد طهور محقّق. عند الحنفية: أُضيف أن المضطرّ للعطش يتحرّى للشرب ولو استويا أو غلب النجس.",
+            "en": "For the Mālikīs: the number is that of the impure vessels plus one, provided the time allows and no water certainly tahur is available. For the Ḥanafīs: added that one in need because of thirst weighs the signs for drinking, even if the two are equal or the impure is greater.",
+            "ru": "У маликитов: число молитв — по числу нечистых сосудов и ещё одна, при условии что время позволяет и нет достоверно очищающей воды. У ханафитов: добавлено, что вынужденный жаждой взвешивает признаки для питья, даже если чистых и нечистых поровну или нечистых больше.",
+            "es": "Para los malikíes: el número es el de recipientes impuros más uno, siempre que el tiempo sea amplio y no tenga agua con certeza tahur. Para los hanafíes: se añadió que quien sufre sed sopesa los indicios para beber, aunque se igualen o predomine la impura.",
+            "uk": "У малікітів: кількість молитов — за кількістю нечистих посудин і ще одна, за умови що час дозволяє і немає достовірно очищувальної води. У ханафітів: додано, що той, кого змушує спрага, шукає переважне припущення для пиття, навіть якщо чистих і нечистих порівну чи нечистих більше."
+          }
+        },
+        {
+          "kind": "issue",
+          "ref": "F10",
+          "title": {
+            "ar": "حكم الاستجمار بالمنديل والأوراق الحديثة",
+            "en": "The ruling on cleansing with tissue and modern paper (istijmār)",
+            "ru": "Постановление об очищении салфеткой и современной бумагой",
+            "es": "La norma sobre la limpieza con pañuelos y papel modernos (istijmār)",
+            "uk": "Постанова про очищення серветками та сучасним папером (істіджмар)"
+          },
+          "note": {
+            "ar": "الورق محترم عند الحنفية والاستنجاء به مكروه. أُضيف المذي إلى ما يتعيّن فيه الماء عند المالكية، مع غسل الذكر كله. أُضيفت شروط إجزاء الحجر عند الشافعية: ألّا يجفّ الخارج ولا ينتقل ولا يطرأ عليه أجنبي ولا يجاوز الصفحة والحشفة.",
+            "en": "For the Ḥanafīs paper is held in respect, and cleansing with it is disliked. For the Mālikīs, madhy was added to what requires water, with the whole penis washed. For the Shāfiʿīs, the conditions for wiping with stones to suffice were added: the discharge must not have dried, moved, or been reached by a foreign substance, and must not pass beyond the inner buttocks and the glans.",
+            "ru": "Бумага у ханафитов почитаема, и очищение ею нежелательно. У маликитов к случаям, когда обязательна вода, добавлена предсеменная жидкость (мазий) с омовением всего полового члена. У шафиитов добавлены условия достаточности камня: выделение не должно высохнуть, переместиться, смешаться с посторонним или выйти за пределы внутренней поверхности ягодиц и головки члена.",
+            "es": "El papel es objeto de respeto para los hanafíes, y limpiarse con él es reprobable. Se añadió el madhy (líquido preseminal) a los casos en que los malikíes exigen el agua, lavando todo el miembro viril. Se añadieron las condiciones shafiʿíes para que baste la piedra: que lo excretado no se haya secado ni desplazado, que no le haya llegado nada ajeno y que no rebase la cara interna de las nalgas ni el glande.",
+            "uk": "Папір у ханафітів шанований, і очищення ним небажане. У малікітів до випадків, коли обов'язкова вода, додано передсім'яну рідину (мазій) з обмиванням усього статевого члена. У шафіїтів додано умови достатності каменя: виділення не має висохнути, переміститися, змішатися зі стороннім чи вийти за межі внутрішньої поверхні сідниць і головки члена."
+          }
+        },
+        {
+          "kind": "issue",
+          "ref": "F62",
+          "title": {
+            "ar": "حكم التسمية في أول الوضوء",
+            "en": "Ruling on Saying the Basmalah at the Beginning of the Ablution",
+            "ru": "Постановление о произнесении басмалы в начале омовения",
+            "es": "Norma sobre decir la basmalah al comienzo de la ablución",
+            "uk": "Постанова про виголошення басмали на початку омивання"
+          },
+          "note": {
+            "ar": "حُذف سقوط التسمية بالجهل؛ المنصوص عند الحنابلة سقوطها بالسهو وحده.",
+            "en": "Lapsing through ignorance was removed; the stated Ḥanbalī position is that it lapses through forgetfulness alone.",
+            "ru": "Удалено отпадение басмалы по неведению: у ханбалитов прямо установлено, что она отпадает лишь по забывчивости.",
+            "es": "Se suprimió que la basmalah decae por ignorancia; lo establecido por los hanbalíes es que decae solo por olvido.",
+            "uk": "Вилучено відпадання басмали через незнання: у ханбалітів прямо встановлено, що вона відпадає лише через забудькуватість."
+          }
+        },
+        {
+          "kind": "issue",
+          "ref": "F6",
+          "title": {
+            "ar": "أثر أكل لحم الإبل ولمس المرأة على الوضوء",
+            "en": "The effect of eating camel meat and touching a woman on ablution",
+            "ru": "Влияние употребления верблюжьего мяса и прикосновения к женщине на омовение",
+            "es": "El efecto de comer carne de camello y de tocar a una mujer sobre la ablución",
+            "uk": "Вплив уживання верблюжого м'яса та дотику до жінки на омивання"
+          },
+          "note": {
+            "ar": "قُيّد نقض الوضوء بلمس المرأة عند الحنابلة بأن يكون بلا حائل.",
+            "en": "For the Ḥanbalīs, touching a woman was qualified as breaking the ablution only when without a barrier.",
+            "ru": "У ханбалитов нарушение омовения прикосновением к женщине ограничено прикосновением без преграды.",
+            "es": "Para los hanbalíes, que tocar a la mujer anule la ablución se condicionó a que sea sin barrera.",
+            "uk": "У ханбалітів порушення омивання дотиком до жінки обмежено дотиком без перешкоди."
+          }
+        },
+        {
+          "kind": "issue",
+          "ref": "F83",
+          "title": {
+            "ar": "حكم النوم الناقض للوضوء وضابط المستغرق منه",
+            "en": "When Sleep Breaks the Ablution, and How Deep Sleep Is Measured",
+            "ru": "Когда сон нарушает омовение и чем измеряется глубокий сон",
+            "es": "Cuándo el sueño rompe la ablución y cómo se mide el sueño profundo",
+            "uk": "Коли сон порушує омивання і чим вимірюється глибокий сон"
+          },
+          "note": {
+            "ar": "عند الحنفية: النوم قاعداً مستنداً إلى ما لو أُزيل لسقط لا ينقض ما دامت مقعدته على الأرض.",
+            "en": "For the Ḥanafīs: sleeping seated while leaning on something that would make one fall if it were removed does not break the ablution, so long as one's seat stays on the ground.",
+            "ru": "У ханафитов: сон сидя с опорой на то, при удалении чего человек упал бы, не нарушает омовения, пока его седалище остаётся на земле.",
+            "es": "Para los hanafíes: dormir sentado apoyado en algo que, si se retirase, le haría caer, no rompe la ablución mientras su asiento permanezca en el suelo.",
+            "uk": "У ханафітів: сон сидячи з опорою на щось, після усунення чого людина впала б, не порушує омивання, доки її сідниці залишаються на землі."
+          }
+        },
+        {
+          "kind": "issue",
+          "ref": "F5",
+          "title": {
+            "ar": "حكم المسح على الجورب الخفيف/الحديث",
+            "en": "The ruling on wiping over light/modern socks",
+            "ru": "Постановление о протирании лёгких/современных носков",
+            "es": "La norma sobre el frotamiento sobre los calcetines ligeros o modernos",
+            "uk": "Постанова про протирання легких або сучасних шкарпеток"
+          },
+          "note": {
+            "ar": "أُضيف عند الحنابلة شرطا ثبوت الجورب بنفسه وإمكان المشي فيه. أُضيف عند الحنفية أن يثبت الجورب على الساق بنفسه ولا يُرى ما تحته.",
+            "en": "Added for the Ḥanbalīs: the conditions that the sock stays up by itself and can be walked in. Added for the Ḥanafīs: that the sock stays up on the shin by itself and what is beneath it cannot be seen.",
+            "ru": "У ханбалитов добавлены два условия: носок держится сам и в нём можно ходить. У ханафитов добавлено, что носок держится на голени сам и сквозь него не видно того, что под ним.",
+            "es": "Se añadieron para los hanbalíes las condiciones de que el calcetín se sostenga por sí mismo y se pueda caminar con él. Se añadió para los hanafíes que el calcetín se sostenga en la pierna por sí mismo y no deje ver lo que hay debajo.",
+            "uk": "У ханбалітів додано дві умови: шкарпетка тримається сама і в ній можна ходити. У ханафітів додано, що шкарпетка тримається на гомілці сама і крізь неї не видно того, що під нею."
+          }
+        },
+        {
+          "kind": "issue",
+          "ref": "F101",
+          "title": {
+            "ar": "ما يصحّ التيمم به من التراب وما تصاعد على وجه الأرض",
+            "en": "What the Dry Ablution May Be Performed With: Earth and What Lies on Its Surface",
+            "ru": "Чем можно совершать таяммум: земля и то, что находится на её поверхности",
+            "es": "Con qué es válido el tayammum: la tierra y lo que se halla en su superficie",
+            "uk": "Чим можна здійснювати таяммум: земля і те, що лежить на її поверхні"
+          },
+          "note": {
+            "ar": "صُحّح شرط التراب عند الحنابلة إلى «طهور» لم يغيّره طاهر غيره، لا مجرّد «طاهر».",
+            "en": "The Ḥanbalī condition for the earth was corrected to “tahur”, unaltered by any other pure substance, rather than merely “pure”.",
+            "ru": "У ханбалитов условие для земли исправлено на «очищающая» (тахур), не изменённая другим чистым веществом, а не просто «чистая».",
+            "es": "Se corrigió la condición hanbalí de la tierra: ha de ser «tahur», no alterada por otra cosa pura, y no simplemente «pura».",
+            "uk": "У ханбалітів умову щодо землі виправлено на «очищувальна», не змінена іншою чистою речовиною, а не просто «чиста»."
+          }
+        },
+        {
+          "kind": "issue",
+          "ref": "F106",
+          "title": {
+            "ar": "حدّ طلب الماء الواجب قبل التيمم",
+            "en": "How Far One Must Search for Water Before the Dry Ablution",
+            "ru": "Насколько далеко нужно искать воду перед таяммумом",
+            "es": "Hasta dónde debe buscarse agua antes del tayammum",
+            "uk": "Наскільки далеко треба шукати воду перед таяммумом"
+          },
+          "note": {
+            "ar": "بُيّن أن طلب الماء عند المالكية يجب لكل صلاة ولو مع توهّم وجوده، طلباً لا يشقّ به.",
+            "en": "It was made clear that for the Mālikīs searching for water is obligatory for every prayer, even when its presence is only a faint possibility, by a search that causes no hardship.",
+            "ru": "Пояснено, что у маликитов искать воду обязательно перед каждой молитвой, даже если её наличие лишь маловероятно, — таким поиском, который не обременителен.",
+            "es": "Se aclaró que para los malikíes buscar el agua es obligatorio para cada oración, aunque solo la considere improbable, con una búsqueda que no le cause penuria.",
+            "uk": "Пояснено, що в малікітів шукати воду обов'язково перед кожною молитвою, навіть якщо її наявність лише малоймовірна, — таким пошуком, що не обтяжує."
+          }
+        },
+        {
+          "kind": "issue",
+          "ref": "F92",
+          "title": {
+            "ar": "حكم من طهرت قبل خروج وقت الصلاة",
+            "en": "A Woman Who Becomes Pure before the Prayer's Time Ends",
+            "ru": "Женщина, ставшая чистой до истечения времени молитвы",
+            "es": "La mujer que se purifica antes de que salga el tiempo de la oración",
+            "uk": "Жінка, що стала чистою до закінчення часу молитви"
+          },
+          "note": {
+            "ar": "قُيّد لزوم الصلاة عند الشافعية بخلوّها من الموانع زمناً يسع الطهارة والصلاة.",
+            "en": "For the Shāfiʿīs, the prayer was made binding only if she remains free of impediments long enough for purification and the prayer.",
+            "ru": "У шафиитов обязанность молитвы обусловлена тем, что женщина остаётся свободной от препятствий в течение времени, достаточного для очищения и молитвы.",
+            "es": "Para los shafiʿíes, la obligación de la oración se condicionó a que quede libre de impedimentos el tiempo suficiente para purificarse y rezar.",
+            "uk": "У шафіїтів обов'язок молитви обумовлено тим, що жінка залишається вільною від перешкод протягом часу, достатнього для очищення й молитви."
+          }
+        },
+        {
+          "kind": "issue",
+          "ref": "F94",
+          "title": {
+            "ar": "حكم الصلاة التي طرأ الحيض بعد دخول وقتها وقبل أدائها",
+            "en": "A Prayer Whose Time Had Begun When Menstruation Set In Before It Was Performed",
+            "ru": "Молитва, время которой уже наступило, когда началась менструация до её совершения",
+            "es": "La oración cuyo tiempo había entrado cuando sobrevino la menstruación antes de realizarla",
+            "uk": "Молитва, час якої вже настав, коли почалася менструація до її здійснення"
+          },
+          "note": {
+            "ar": "عند المالكية: الحيض الطارئ في الوقت يُسقط الصلاة ولو أخّرتها عامدة.",
+            "en": "For the Mālikīs: menstruation beginning within the prayer time removes the obligation of that prayer, even if she had deliberately delayed it.",
+            "ru": "У маликитов: менструация, начавшаяся в пределах времени молитвы, снимает с женщины эту молитву, даже если она намеренно её откладывала.",
+            "es": "Para los malikíes: la menstruación que sobreviene dentro del tiempo de la oración la exime de ella, aunque la hubiera retrasado deliberadamente.",
+            "uk": "У малікітів: менструація, що почалася в межах часу молитви, знімає з жінки цю молитву, навіть якщо вона навмисно її відкладала."
+          }
+        },
+        {
+          "kind": "issue",
+          "ref": "F67",
+          "title": {
+            "ar": "أوقات النهي عن الصلاة وعددها",
+            "en": "The Times in Which Prayer Is Forbidden, and How Many They Are",
+            "ru": "Времена, в которые запрещена молитва, и их количество",
+            "es": "Los tiempos en que se prohíbe la oración y su número",
+            "uk": "Часи, в які заборонена молитва, та їх кількість"
+          },
+          "note": {
+            "ar": "عند المالكية: الكراهة تبدأ من طلوع الفجر لا من صلاته.",
+            "en": "For the Mālikīs: the dislike begins at the break of dawn, not from the fajr prayer.",
+            "ru": "У маликитов: нежелательность начинается с наступления зари (фаджр), а не с молитвы фаджр.",
+            "es": "Para los malikíes: la reprobación comienza al despuntar el alba, no tras la oración del fajr.",
+            "uk": "У малікітів: небажаність починається з настання зорі (фаджр), а не з молитви фаджр."
+          }
+        },
+        {
+          "kind": "issue",
+          "ref": "F39",
+          "title": {
+            "ar": "حكم اشتباه الثياب الطاهرة بالثياب النجسة",
+            "en": "Ruling when pure garments cannot be told apart from impure ones",
+            "ru": "Постановление о неразличимости чистой и нечистой одежды",
+            "es": "Norma cuando la ropa pura no se distingue de la impura",
+            "uk": "Постанова про нерозрізнення чистого одягу та нечистого"
+          },
+          "note": {
+            "ar": "المالكية يتحرّون في الثياب المشتبهة، والصلاة بالعدد خاصّة بالأواني.",
+            "en": "The Mālikīs weigh the signs with indistinguishable garments; praying a set number of prayers applies only to vessels.",
+            "ru": "Маликиты прибегают к тахарри при неразличимой одежде, а молитва по числу относится только к сосудам.",
+            "es": "Los malikíes sopesan los indicios con las prendas indistinguibles; rezar un número determinado de oraciones es propio de los recipientes.",
+            "uk": "Малікіти вдаються до тахаррі, коли одяг не вирізняється, а молитва за кількістю стосується лише посудин."
+          }
+        },
+        {
+          "kind": "issue",
+          "ref": "F70",
+          "title": {
+            "ar": "حكم اشتراط مقارنة النية لتكبيرة الإحرام",
+            "en": "Whether the Intention Must Coincide with the Opening Takbīr",
+            "ru": "Требуется ли одновременность намерения со вступительным такбиром",
+            "es": "Si la intención debe coincidir con el takbīr de apertura",
+            "uk": "Чи має намір збігатися зі вступним такбіром"
+          },
+          "note": {
+            "ar": "قُيّد جواز تقديم النية على التكبير عند الحنابلة بأن يكون بعد دخول الوقت.",
+            "en": "For the Ḥanbalīs, permission to form the intention before the takbīr was restricted to after the prayer time has begun.",
+            "ru": "У ханбалитов допустимость намерения до такбира ограничена тем, чтобы это было после наступления времени молитвы.",
+            "es": "Para los hanbalíes, que la intención pueda preceder al takbīr se condicionó a que sea después de la entrada del tiempo.",
+            "uk": "У ханбалітів допустимість наміру перед такбіром обмежено тим, щоб це було після настання часу молитви."
+          }
+        },
+        {
+          "kind": "issue",
+          "ref": "F45",
+          "title": {
+            "ar": "حكم صيغة تكبيرة الإحرام وما يقوم مقامها",
+            "en": "Ruling on the wording of the opening takbir and what may replace it",
+            "ru": "Постановление о формуле вступительного такбира и о том, что его заменяет",
+            "es": "Norma sobre la fórmula del takbir de apertura y lo que puede sustituirla",
+            "uk": "Постанова про формулу вступного такбіру і те, що його заміняє"
+          },
+          "note": {
+            "ar": "قُيّد الشروع بغير «الله أكبر» عند الحنفية بكراهة التحريم.",
+            "en": "For the Ḥanafīs, entering the prayer with words other than «Allāhu akbar» was qualified as prohibitively disliked.",
+            "ru": "Оговорено, что у ханафитов вступление в молитву иной формулой, чем «Аллаху акбар», крайне нежелательно (макрух тахриман).",
+            "es": "Para los hanafíes, entrar en la oración con una fórmula distinta de «Allāhu akbar» se calificó de reprobable con carácter prohibitivo.",
+            "uk": "Застережено, що в ханафітів вступ у молитву іншою формулою, ніж «Аллаху акбар», вкрай небажаний (макрух тахріман)."
+          }
+        },
+        {
+          "kind": "issue",
+          "ref": "F14",
+          "title": {
+            "ar": "حكم قراءة الفاتحة للمأموم خلف الإمام في السرية والجهرية",
+            "en": "Ruling on the Follower Reciting al-Fātiḥah Behind the imam in the Silent and the Audible Prayer",
+            "ru": "Постановление о чтении аль-Фатихи тем, кто молится за имамом, в тихой и громкой молитве",
+            "es": "La norma sobre la recitación de al-Fátiha por el seguidor detrás del imam en la oración silenciosa y en la audible",
+            "uk": "Постанова про читання аль-Фатіха тим, хто молиться за імамом, у тихій і голосній молитві"
+          },
+          "note": {
+            "ar": "استُثنيت ركعة المسبوق من وجوب الفاتحة على المأموم عند الشافعية. أُضيف أن القراءة تُسنّ لمن لا يسمع الإمام لبعده، وتُكره لمن يسمعه عند الحنابلة.",
+            "en": "For the Shāfiʿīs, the latecomer's rakʿah was excepted from the follower's obligation to recite al-Fātiḥah. Added for the Ḥanbalīs: recitation is recommended for one who cannot hear the imam because of distance, and disliked for one who can hear him.",
+            "ru": "У шафиитов из обязательности аль-Фатихи для следующего за имамом исключён ракаат опоздавшего (масбук). У ханбалитов добавлено, что чтение желательно для того, кто не слышит имама из-за удалённости, и нежелательно для того, кто его слышит.",
+            "es": "Para los shafiʿíes se exceptuó la rakʿah del rezagado (masbūq) de la obligación del seguidor de recitar al-Fátiha. Se añadió que para los hanbalíes la recitación es sunna para quien no oye al imam por la distancia, y reprobable para quien lo oye.",
+            "uk": "У шафіїтів з обов'язковості аль-Фатіхи для того, хто молиться за імамом, виключено ракаат того, хто запізнився (масбук). У ханбалітів додано, що читання є сунною для того, хто не чує імама через віддаленість, і небажане для того, хто його чує."
+          }
+        },
+        {
+          "kind": "issue",
+          "ref": "F74",
+          "title": {
+            "ar": "حكم التأمين والجهر به بعد الفاتحة",
+            "en": "The Ruling on Saying Āmīn and on Saying It Aloud after al-Fātiḥah",
+            "ru": "Постановление о произнесении «Амин» и о его произнесении вслух после аль-Фатихи",
+            "es": "La norma sobre decir āmīn y sobre decirlo en voz alta tras al-Fātiḥah",
+            "uk": "Постанова про виголошення «Амін» та про його виголошення вголос після аль-Фатіхи"
+          },
+          "note": {
+            "ar": "قُيّد تأمين المأموم في الجهرية عند المالكية بسماعه «ولا الضالين» من إمامه.",
+            "en": "For the Mālikīs, the follower's āmīn in the audible prayer was made conditional on hearing his imam say ﴿وَلَا الضَّالِّينَ﴾.",
+            "ru": "У маликитов произнесение «амин» следующим за имамом в громкой молитве обусловлено тем, что он слышит от имама «ва ля-д-даллин».",
+            "es": "Para los malikíes, el āmīn del seguidor en la oración audible se condicionó a que oiga a su imam recitar el final de al-Fátiha.",
+            "uk": "У малікітів виголошення «амін» тим, хто молиться за імамом, у гучній молитві обумовлено тим, що він чує від імама «ва ла-д-даллін»."
+          }
+        },
+        {
+          "kind": "issue",
+          "ref": "F17",
+          "title": {
+            "ar": "موضع سجود السهو بالنسبة للتسليم من الصلاة",
+            "en": "The Timing of the Prostration of Forgetfulness Relative to Salām",
+            "ru": "Место совершения земного поклона за забывчивость относительно таслима",
+            "es": "El lugar de la postración por olvido respecto al saludo final de la oración",
+            "uk": "Місце земного уклону за забудькуватість відносно тасліму з молитви"
+          },
+          "note": {
+            "ar": "عند الحنابلة: حُذف قول غير معتمد في بناء الإمام على غالب ظنّه؛ والمعتمد أن الشاكّ يبني على اليقين إماماً كان أو منفرداً. بُيّن أن سجود السهو عند الحنفية بعد تسليمة واحدة، وأنه يجوز قبل السلام مع الكراهة.",
+            "en": "For the Ḥanbalīs: a view not adopted by the school, that the imam builds on his predominant assumption, was removed; the school's position is that one in doubt builds on certainty, whether imam or praying alone. It was made clear that for the Ḥanafīs the prostration of forgetfulness comes after a single salām, and that it is permissible before the salām, though disliked.",
+            "ru": "У ханбалитов: удалено неопорное мнение о том, что имам исходит из своего преобладающего предположения; опорное мнение — сомневающийся исходит из достоверного, будь он имамом или молящимся в одиночку. Пояснено, что у ханафитов земной поклон за забывчивость совершается после одного таслима и допустим до саляма с нежелательностью.",
+            "es": "Para los hanbalíes: se suprimió una opinión no adoptada sobre el imam que se basa en su suposición predominante; lo adoptado es que quien duda se basa en la certeza, sea imam o rece solo. Se aclaró que para los hanafíes la postración por olvido se hace tras un solo saludo, y que puede hacerse antes del saludo, aunque con reprobación.",
+            "uk": "У ханбалітів: вилучено неопорну думку про те, що імам виходить зі свого переважного припущення; опорна думка — той, хто сумнівається, виходить із достовірного, чи то імам, чи той, хто молиться самотою. Пояснено, що в ханафітів земний уклін за забудькуватість здійснюється після одного тасліму і допустимий до саляму з небажаністю."
+          }
+        },
+        {
+          "kind": "issue",
+          "ref": "F18",
+          "title": {
+            "ar": "حكم قصر الصلاة الرباعية للمسافر",
+            "en": "Ruling on Shortening Four-Unit Prayers for the Traveler",
+            "ru": "Постановление о сокращении четырехракаатной молитвы для путника",
+            "es": "La norma sobre acortar la oración de cuatro rakʿas para el viajero",
+            "uk": "Постанова про скорочення чотириракаатної молитви для подорожнього"
+          },
+          "note": {
+            "ar": "عند الحنفية: أُضيف حكم من أتمّ ولم يقعد القعدة الأولى: يبطل فرضه ويصير نفلاً.",
+            "en": "For the Ḥanafīs: added the ruling on one who prays the full four without having sat the first sitting: his obligatory prayer is invalid and becomes voluntary.",
+            "ru": "У ханафитов: добавлено решение для того, кто совершил молитву полностью, не сделав первого сидения: его обязательная молитва недействительна и становится добровольной.",
+            "es": "Para los hanafíes: se añadió la norma de quien completa la oración sin haberse sentado en la primera sentada: su oración obligatoria se invalida y se convierte en voluntaria.",
+            "uk": "У ханафітів: додано рішення для того, хто здійснив молитву повністю, не зробивши першого сидіння: його обов'язкова молитва недійсна й стає добровільною."
+          }
+        },
+        {
+          "kind": "issue",
+          "ref": "F141",
+          "title": {
+            "ar": "العدد الذي تنعقد به الجمعة",
+            "en": "The Number Required for the Friday Prayer to Be Valid",
+            "ru": "Число молящихся, необходимое для действительности пятничной молитвы",
+            "es": "El número de asistentes con el que se celebra válidamente la oración del viernes",
+            "uk": "Кількість молільників, потрібна для дійсності п'ятничної молитви"
+          },
+          "note": {
+            "ar": "عند المالكية: أُضيف استثناء الخليفة أو نائبه من شرط إقامة الإمام.",
+            "en": "For the Mālikīs: the caliph or his deputy was added as an exception to the condition that the imam be a resident.",
+            "ru": "У маликитов: добавлено исключение для халифа или его наместника из условия, что имам должен пребывать на месте.",
+            "es": "Para los malikíes: se añadió la excepción del califa o su delegado a la condición de que el imam sea residente.",
+            "uk": "У малікітів: додано виняток для халіфа чи його намісника з умови, що імам має бути осілим на місці."
+          }
+        },
+        {
+          "kind": "issue",
+          "ref": "F49",
+          "title": {
+            "ar": "حكم ثبوت هلال رمضان بشهادة عدل واحد أم اثنين",
+            "en": "Ruling on Confirming the Crescent of Ramadan by the Testimony of One or Two Just Witnesses",
+            "ru": "Постановление об установлении новолуния Рамадана свидетельством одного или двух справедливых свидетелей",
+            "es": "Norma sobre la confirmación de la luna nueva de Ramadán mediante el testimonio de uno o dos testigos justos",
+            "uk": "Постанова про підтвердження молодика Рамадану свідченням одного або двох справедливих свідків"
+          },
+          "note": {
+            "ar": "أُضيف أن رؤية العدل الواحد تلزم من لا اعتناء لهم بأمر الهلال عند المالكية.",
+            "en": "Added for the Mālikīs: the sighting of a single just witness is binding on those who give no attention to the matter of the crescent.",
+            "ru": "Добавлено, что у маликитов сообщение одного справедливого свидетеля обязывает тех, кто не заботится о наблюдении новолуния.",
+            "es": "Se añadió que para los malikíes la noticia de un solo testigo justo obliga a quienes no se ocupan del asunto de la luna nueva.",
+            "uk": "Додано, що в малікітів повідомлення одного справедливого свідка зобов'язує тих, хто не дбає про спостереження півмісяця."
+          }
+        },
+        {
+          "kind": "issue",
+          "ref": "F58",
+          "title": {
+            "ar": "حكم الأكل والشرب عمداً في صيام رمضان وما يترتّب عليه",
+            "en": "Ruling on Deliberately Eating and Drinking While Fasting in Ramadan and What It Entails",
+            "ru": "Постановление о намеренном приёме пищи и питья во время поста в Рамадан и вытекающих из этого последствиях",
+            "es": "Norma sobre comer y beber intencionalmente durante el ayuno de Ramadán y lo que conlleva",
+            "uk": "Постанова про навмисне вживання їжі та пиття під час посту в Рамадан та наслідки цього"
+          },
+          "note": {
+            "ar": "عند المالكية: قصر الكفّارة على أداء رمضان، وفي غيره من الفرض القضاء وحده. أُضيف العتق إلى الكفّارة وبُيّن أنها على الترتيب لا التخيير عند الحنفية.",
+            "en": "For the Mālikīs: the kaffarah was restricted to Ramadan fasted in its due time; in any other obligatory fast only qadaʾ is due. Freeing a slave was added to the kaffarah, and it was made clear that for the Ḥanafīs its options are in fixed order, not a free choice.",
+            "ru": "У маликитов: искупление ограничено самим Рамаданом (а не его возмещением), а в прочих обязательных постах — лишь возмещение. В искупление добавлено освобождение раба, и пояснено, что у ханафитов оно соблюдается по порядку, а не на выбор.",
+            "es": "Para los malikíes: la kaffarah se limitó al ayuno de Ramadán en su tiempo; en los demás ayunos obligatorios solo se debe el qadaʾ. Se añadió la liberación de un esclavo a la kaffarah y se aclaró que para los hanafíes es escalonada, no a elección.",
+            "uk": "У малікітів: спокуту обмежено самим Рамаданом (а не його відшкодуванням), а в інших обов'язкових постах — лише відшкодування. До спокути додано звільнення раба й пояснено, що в ханафітів вона виконується за порядком, а не на вибір."
+          }
+        },
+        {
+          "kind": "issue",
+          "ref": "F59",
+          "title": {
+            "ar": "حكم التدخين وما يُستنشق عمداً في نهار الصيام",
+            "en": "Ruling on Smoking and What is Intentionally Inhaled During the Day of Fasting",
+            "ru": "Постановление о курении и том, что намеренно вдыхается во время поста",
+            "es": "Norma sobre fumar y lo que se inhala intencionalmente durante el ayuno",
+            "uk": "Постанова про куріння та те, що навмисно вдихається під час посту"
+          },
+          "note": {
+            "ar": "قُيّدت كفّارة شرب الدخان عند الحنفية بأن يظنّه نافعاً أو دافعاً لشهوة البطن.",
+            "en": "For the Ḥanafīs, kaffarah for smoking was restricted to one who thinks it beneficial or a curb on the appetite.",
+            "ru": "У ханафитов искупление за курение табака ограничено случаем, когда курящий считает его полезным или унимающим желание желудка.",
+            "es": "Para los hanafíes, la kaffarah por fumar tabaco se condicionó a que lo crea beneficioso o que aplaca el apetito.",
+            "uk": "У ханафітів спокуту за куріння тютюну обмежено випадком, коли курець вважає його корисним або таким, що вгамовує бажання шлунка."
+          }
+        },
+        {
+          "kind": "issue",
+          "ref": "F111",
+          "title": {
+            "ar": "حكم النظر إلى المخطوبة وحدوده",
+            "en": "Looking at the Woman One Intends to Marry, and How Far It Extends",
+            "ru": "Взгляд на ту, к которой сватаются, и его пределы",
+            "es": "Mirar a la mujer con quien se pretende casar, y hasta dónde llega",
+            "uk": "Погляд на ту, до якої сватаються, та його межі"
+          },
+          "note": {
+            "ar": "صُحّح حكم نظر الخاطب عند الحنابلة إلى الإباحة، مقيّداً بغلبة ظنّ الإجابة وأمن الشهوة.",
+            "en": "The Ḥanbalī ruling on the suitor's looking was corrected to permissible, conditional on his thinking it likely he will be accepted and on his being safe from desire.",
+            "ru": "У ханбалитов решение о взгляде свата исправлено на дозволенность — при условии, что он преимущественно полагает, что получит согласие, и не опасается страсти.",
+            "es": "Se corrigió la norma hanbalí sobre la mirada del pretendiente: es lícita, con la condición de que crea probable ser aceptado y esté a salvo del deseo.",
+            "uk": "У ханбалітів рішення щодо погляду свата виправлено на дозволеність — за умови, що він переважно вважає, що отримає згоду, і не боїться пристрасті."
+          }
+        },
+        {
+          "kind": "issue",
+          "ref": "F107",
+          "title": {
+            "ar": "حكم الخطبة على خطبة الغير",
+            "en": "Making an Offer of Marriage over Another Man's Offer",
+            "ru": "Сватовство поверх сватовства другого",
+            "es": "Pedir en matrimonio sobre la petición de otro",
+            "uk": "Сватання поверх сватання іншого"
+          },
+          "note": {
+            "ar": "قُيّد تحريم الخطبة على الخطبة عند المالكية بأن يكون الخاطب الأوّل غير فاسق.",
+            "en": "For the Mālikīs, the prohibition of proposing over another's proposal was restricted to when the first suitor is not a sinner (fāsiq).",
+            "ru": "У маликитов запрет свататься поверх сватовства другого ограничен тем, что первый сват — не нечестивец.",
+            "es": "Para los malikíes, la prohibición de pedir en matrimonio sobre la petición de otro se condicionó a que el primer pretendiente no sea un impío (fāsiq).",
+            "uk": "У малікітів заборону свататися поверх сватання іншого обмежено тим, що перший сват не є нечестивцем."
+          }
+        },
+        {
+          "kind": "issue",
+          "ref": "F112",
+          "title": {
+            "ar": "أركان عقد النكاح وعددها عند الفقهاء",
+            "en": "The Pillars of the Marriage Contract and Their Number",
+            "ru": "Столпы брачного договора и их количество",
+            "es": "Los pilares del contrato de matrimonio y su número",
+            "uk": "Стовпи шлюбного договору та їхня кількість"
+          },
+          "note": {
+            "ar": "الوليّ ليس شرطاً في نكاح الحرّة البالغة العاقلة عند الحنفية. أُضيف أن النكاح ينعقد عند الشافعية بشاهدين مستورَي العدالة.",
+            "en": "For the Ḥanafīs the guardian is not a condition in the marriage of a free, adult, sane woman. Added: for the Shāfiʿīs marriage is concluded with two witnesses whose uprightness is only outwardly known (mastūr).",
+            "ru": "У ханафитов опекун не является условием брака свободной совершеннолетней разумной женщины. Добавлено, что у шафиитов брак заключается при двух свидетелях с внешней праведностью.",
+            "es": "Para los hanafíes, el tutor no es condición en el matrimonio de la mujer libre, adulta y en su sano juicio. Se añadió que para los shafiʿíes el matrimonio se concluye con dos testigos de integridad aparente.",
+            "uk": "У ханафітів опікун не є умовою шлюбу вільної, повнолітньої та осудної жінки. Додано, що в шафіїтів шлюб укладається за двох свідків із зовнішньою праведністю."
+          }
+        },
+        {
+          "kind": "issue",
+          "ref": "F113",
+          "title": {
+            "ar": "صيغة الإيجاب والقبول والألفاظ التي ينعقد بها النكاح",
+            "en": "The Formula of Offer and Acceptance, and the Words by Which Marriage Is Concluded",
+            "ru": "Формула предложения и принятия и слова, которыми заключается брак",
+            "es": "La fórmula de oferta y aceptación y las palabras con las que se concluye el matrimonio",
+            "uk": "Формула пропозиції та прийняття і слова, якими укладається шлюб"
+          },
+          "note": {
+            "ar": "عند المالكية: حُسم التردّد في الألفاظ المقتضية للتأبيد كبعت وملّكت: لا ينعقد بها النكاح.",
+            "en": "For the Mālikīs: the hesitation over words implying permanence, such as “I sold” and “I conveyed”, was settled: marriage is not concluded by them.",
+            "ru": "У маликитов: разрешено колебание относительно слов, подразумевающих вечность, как «продал» и «передал во владение», — брак ими не заключается.",
+            "es": "Para los malikíes: se resolvió la vacilación sobre los términos que implican perpetuidad, como «vendí» o «traspasé»: con ellos no se concluye el matrimonio.",
+            "uk": "У малікітів: розв'язано вагання щодо слів, що передбачають довічність, як-от «продав» і «передав у власність», — шлюб ними не укладається."
+          }
+        },
+        {
+          "kind": "issue",
+          "ref": "F119",
+          "title": {
+            "ar": "شروط الوليّ وترتيب الأولياء",
+            "en": "The Qualifications of the Guardian and the Order of Guardians",
+            "ru": "Условия опекуна и порядок опекунов",
+            "es": "Las condiciones del tutor y el orden de los tutores",
+            "uk": "Умови опікуна та порядок опікунів"
+          },
+          "note": {
+            "ar": "أُكمل ترتيب الأولياء عند الحنابلة: أقرب العصبة نسباً، ثم المولى المعتِق وعصبته، قبل السلطان.",
+            "en": "The Ḥanbalī order of guardians was completed: the nearest agnatic relative by lineage, then the emancipating patron and his agnates, before the ruler.",
+            "ru": "Дополнен порядок опекунов у ханбалитов: ближайшие агнаты по родству, затем освободивший её из рабства и его агнаты — прежде правителя.",
+            "es": "Se completó el orden hanbalí de los tutores: el agnado más cercano por linaje, luego el patrono que manumitió y sus agnados, antes que el gobernante.",
+            "uk": "Доповнено порядок опікунів у ханбалітів: найближчі агнати за спорідненістю, потім той, хто звільнив її з рабства, та його агнати — перед правителем."
+          }
+        },
+        {
+          "kind": "issue",
+          "ref": "F121",
+          "title": {
+            "ar": "اشتراط الشهود في النكاح وصفاتهم",
+            "en": "The Requirement of Witnesses in Marriage and Their Qualifications",
+            "ru": "Условие свидетелей при браке и их качества",
+            "es": "El requisito de los testigos en el matrimonio y sus cualidades",
+            "uk": "Умова свідків при шлюбі та їхні якості"
+          },
+          "note": {
+            "ar": "أُضيفت الحرّية إلى شروط شاهدي النكاح عند الشافعية، وأنه تكفي العدالة المستورة.",
+            "en": "For the Shāfiʿīs, freedom was added to the conditions of the two marriage witnesses, along with the point that uprightness known only outwardly (mastūr) suffices.",
+            "ru": "У шафиитов к условиям двух свидетелей брака добавлена свобода, а также то, что достаточно внешней праведности.",
+            "es": "Se añadió la libertad a las condiciones shafiʿíes de los testigos del matrimonio, y que basta la rectitud aparente.",
+            "uk": "У шафіїтів до умов двох свідків шлюбу додано свободу, а також те, що достатньо зовнішньої праведності."
+          }
+        },
+        {
+          "kind": "issue",
+          "ref": "F122",
+          "title": {
+            "ar": "تعيين الزوجين ورفع الجهالة",
+            "en": "Identifying the Spouses and Removing Ambiguity",
+            "ru": "Определение супругов и устранение неопределённости",
+            "es": "La identificación de los cónyuges y la eliminación de la ambigüedad",
+            "uk": "Визначення подружжя та усунення невизначеності"
+          },
+          "note": {
+            "ar": "يصحّ عند الشافعية إن نوى الوليّ والزوج بنتاً معيّنة.",
+            "en": "For the Shāfiʿīs the contract is valid if the guardian and the husband both intend a particular daughter.",
+            "ru": "У шафиитов договор действителен, если опекун и жених имели в виду определённую дочь.",
+            "es": "Para los shafiʿíes es válido si el tutor y el esposo tienen en mente a una hija determinada.",
+            "uk": "У шафіїтів договір дійсний, якщо опікун і наречений мали на увазі певну дочку."
+          }
+        }
+      ]
+    },
+    {
       "date": "2026-12-15",
       "added": [
         {
@@ -454,24 +1072,6 @@
         },
         {
           "kind": "issue",
-          "ref": "F25",
-          "title": {
-            "ar": "حكم الماء الطهور المسخّن بالطاقة أو الشمس أو بنجس",
-            "en": "Ruling on tahur water heated by energy, by the sun, or by something impure",
-            "ru": "Постановление о воде тахур, нагретой энергией, солнцем или нечистым",
-            "es": "Norma sobre el agua tahur calentada con energía, con el sol o con algo impuro",
-            "uk": "Постанова про очищувальну воду, нагріту енергією, сонцем або нечистим"
-          },
-          "note": {
-            "ar": "صُحّح قولا المالكية والشافعية: يكره المشمّس عند المالكية كراهة طبية، ولا يكره عند الشافعية المسخّن بالنار ولو بنجس.",
-            "en": "The Maliki and Shafiʿi positions were corrected: for the Malikis sun-heated water is disliked on medical grounds, and for the Shafiʿis water heated by fire is not disliked even with impure fuel.",
-            "ru": "Исправлены мнения маликитов и шафиитов: у маликитов нагретая солнцем вода нежелательна по медицинской причине, а у шафиитов нагретая огнём не нежелательна даже на нечистом топливе.",
-            "es": "Se corrigieron las posiciones malikí y shafiʿí: para los malikíes el agua calentada al sol es detestable por razón médica, y para los shafiʿíes la calentada al fuego no es detestable aunque el combustible sea impuro.",
-            "uk": "Виправлено погляди малікітів і шафіїтів: у малікітів нагріта сонцем вода небажана з медичної причини, а в шафіїтів нагріта вогнем не є небажаною навіть на нечистому паливі."
-          }
-        },
-        {
-          "kind": "issue",
           "ref": "F28",
           "title": {
             "ar": "أثر غمس القائم من نوم الليل يده في الماء القليل",
@@ -526,24 +1126,6 @@
         },
         {
           "kind": "issue",
-          "ref": "F35",
-          "title": {
-            "ar": "حكم اشتباه الماء الطهور بالماء النجس",
-            "en": "Ruling when tahur water cannot be told apart from impure water",
-            "ru": "Постановление о смешении воды тахур с нечистой водой",
-            "es": "Norma cuando el agua tahur no se distingue del agua impura",
-            "uk": "Постанова про нерозрізнення очищувальної води та нечистої"
-          },
-          "note": {
-            "ar": "صُحّح قول المالكية: يتوضّأ من كل إناء ويصلّي بعدد النجس وزيادة إناء، لا من أيّهما شاء.",
-            "en": "The Mālikī position was corrected: he performs wudu from each vessel and prays as many times as the impure vessels plus one, not from whichever he wishes.",
-            "ru": "Исправлено мнение маликитов: он совершает омовение из каждого сосуда и молится по числу нечистых сосудов плюс один, а не из любого по выбору.",
-            "es": "Se corrigió la posición mālikí: hace el wudu con cada recipiente y reza tantas veces como recipientes impuros más uno, no con el que quiera.",
-            "uk": "Виправлено думку малікітів: він робить омивання з кожної посудини й молиться за числом нечистих посудин плюс одна, а не з будь-якої на вибір."
-          }
-        },
-        {
-          "kind": "issue",
           "ref": "F36",
           "title": {
             "ar": "حكم اشتباه الماء الطهور بالماء الطاهر",
@@ -576,24 +1158,6 @@
             "ru": "Исправлено мнение маликитов: использование и приобретение золотых и серебряных сосудов запретно, а не просто нежелательно.",
             "es": "Se corrigió la posición mālikí: usar y adquirir recipientes de oro y plata está prohibido, no solo desaconsejado.",
             "uk": "Виправлено думку малікітів: користування золотим і срібним посудом та його придбання заборонені, а не лише небажані."
-          }
-        },
-        {
-          "kind": "issue",
-          "ref": "F10",
-          "title": {
-            "ar": "حكم الاستجمار بالمنديل والأوراق الحديثة",
-            "en": "The ruling on cleansing with tissue and modern paper (istijmār)",
-            "ru": "Постановление об очищении салфеткой и современной бумагой",
-            "es": "La norma sobre la limpieza con pañuelos y papel modernos (istijmār)",
-            "uk": "Постанова про очищення серветками та сучасним папером (істіджмар)"
-          },
-          "note": {
-            "ar": "صُحّح قول المالكية بتعيّن الماء في المني والحيض والنفاس وبول المرأة والمنتشر كثيراً، وقول الحنابلة بأنّ الإيتار سنة لا شرط.",
-            "en": "Corrected the Mālikī position (water is required for semen, menstruation, postnatal bleeding, a woman's urine and widely spread excretion) and the Ḥanbalī position (an odd count is a sunnah, not a condition).",
-            "ru": "Исправлено мнение маликитов (вода обязательна при семени, менструации, послеродовом кровотечении, моче женщины и широко распространившемся выделении) и ханбалитов (нечётность — сунна, а не условие).",
-            "es": "Se corrigió la posición mālikí (el agua es obligatoria en el semen, la menstruación, el sangrado posparto, la orina de la mujer y lo muy extendido) y la ḥanbalí (el número impar es sunna, no condición).",
-            "uk": "Виправлено позицію малікітів (вода обов'язкова при сім'ї, менструації, післяпологовій кровотечі, сечі жінки та далеко поширеному виділенні) і ханбалітів (непарність — сунна, а не умова)."
           }
         },
         {
@@ -666,24 +1230,6 @@
             "ru": "Исправлено мнение ханафитов: воздух из переднего прохода исключён из нарушающего омовение.",
             "es": "Se corrigió la posición hanafí para excluir el aire de la vía delantera de lo que rompe la ablución.",
             "uk": "Виправлено думку ханафітів: повітря з переднього проходу виключено з того, що порушує омивання."
-          }
-        },
-        {
-          "kind": "issue",
-          "ref": "F83",
-          "title": {
-            "ar": "حكم النوم الناقض للوضوء وضابط المستغرق منه",
-            "en": "When Sleep Breaks the Ablution, and How Deep Sleep Is Measured",
-            "ru": "Когда сон нарушает омовение и чем измеряется глубокий сон",
-            "es": "Cuándo el sueño rompe la ablución y cómo se mide el sueño profundo",
-            "uk": "Коли сон порушує омивання і чим вимірюється глибокий сон"
-          },
-          "note": {
-            "ar": "صُحّح قول الحنابلة: ينقض النوم كله إلا يسيره من قاعد أو قائم، فيسير نوم المضطجع ناقض.",
-            "en": "The Ḥanbalī position was corrected: all sleep breaks the ablution except a little while seated or standing, so even brief sleep lying down breaks it.",
-            "ru": "Исправлено мнение ханбалитов: любой сон нарушает омовение, кроме малого сна сидя или стоя, поэтому и краткий сон лёжа нарушает его.",
-            "es": "Se corrigió la posición ḥanbalí: todo sueño rompe la ablución salvo el poco estando sentado o de pie, de modo que incluso el sueño breve tendido la rompe.",
-            "uk": "Виправлено думку ханбалітів: будь-який сон порушує омивання, крім малого сну сидячи чи стоячи, тож і короткий сон лежачи порушує його."
           }
         },
         {
@@ -778,24 +1324,6 @@
         },
         {
           "kind": "issue",
-          "ref": "F5",
-          "title": {
-            "ar": "حكم المسح على الجورب الخفيف/الحديث",
-            "en": "The ruling on wiping over light/modern socks",
-            "ru": "Постановление о протирании лёгких/современных носков",
-            "es": "La norma sobre el frotamiento sobre los calcetines ligeros o modernos",
-            "uk": "Постанова про протирання легких або сучасних шкарпеток"
-          },
-          "note": {
-            "ar": "صُحّح قول المالكية بجواز المسح على الجورب المجلَّد ظاهره وباطنه، وقول الشافعية بأن المعتبر قوة الجورب ومنعه نفوذ الماء سواء كان من جلد أو غيره.",
-            "en": "Corrected the Mālikī position to permit wiping over a sock covered with leather on both sides, and the Shāfiʿī position that what counts is the sock's strength and impermeability, whether of leather or not.",
-            "ru": "Исправлено мнение маликитов о допустимости протирания носка, покрытого кожей снаружи и изнутри, и мнение шафиитов о том, что учитываются прочность носка и непроницаемость для воды, из кожи он или нет.",
-            "es": "Se corrigió la postura mālikí, que permite frotar sobre el calcetín recubierto de cuero por ambos lados, y la shāfiʿí, según la cual cuenta la resistencia del calcetín y que impida el paso del agua, sea o no de cuero.",
-            "uk": "Виправлено позицію малікітів про дозволеність протирання шкарпетки, покритої шкірою з обох боків, і позицію шафіїтів про те, що враховуються міцність шкарпетки та непроникність для води, зі шкіри вона чи ні."
-          }
-        },
-        {
-          "kind": "issue",
           "ref": "F7",
           "title": {
             "ar": "حكم التيمم عند وجود الماء مع الخوف من استعماله",
@@ -810,24 +1338,6 @@
             "ru": "Исправлено мнение шафиитов: таяммум допустим и при опасении замедления выздоровления или сильного обезображивания на открытой части тела, а сильный холод приравнивается к болезни.",
             "es": "Se corrigió la postura shafiʿí: el tayammum se permite también por temor al retraso de la curación o a una desfiguración grave en una parte visible, y el frío intenso cuenta como enfermedad.",
             "uk": "Виправлено думку шафіїтів: таяммум дозволений і за побоювання затримки одужання чи сильного спотворення на відкритій частині тіла, а сильний холод прирівнюється до хвороби."
-          }
-        },
-        {
-          "kind": "issue",
-          "ref": "F106",
-          "title": {
-            "ar": "حدّ طلب الماء الواجب قبل التيمم",
-            "en": "How Far One Must Search for Water Before the Dry Ablution",
-            "ru": "Насколько далеко нужно искать воду перед таяммумом",
-            "es": "Hasta dónde debe buscarse agua antes del tayammum",
-            "uk": "Наскільки далеко треба шукати воду перед таяммумом"
-          },
-          "note": {
-            "ar": "صُحّح قول الشافعية: من تيقّن فقد الماء تيمّم بلا طلب، وقول الحنفية: يكون الطلب مقدار غلوة فيما دون الميل.",
-            "en": "The Shāfiʿī position was corrected: whoever is certain there is no water performs the dry ablution without searching; and the Ḥanafī position: the search extends a bowshot, within less than a mile.",
-            "ru": "Исправлено мнение шафиитов: уверенный в отсутствии воды совершает таяммум без поиска; и мнение ханафитов: поиск ведётся на расстоянии полёта стрелы, в пределах меньше мили.",
-            "es": "Se corrigió la posición shāfiʿí: quien tiene certeza de que no hay agua hace el tayammum sin buscar; y la ḥanafí: la búsqueda llega a un tiro de flecha, a menos de una milla.",
-            "uk": "Виправлено думку шафіїтів: той, хто впевнений у відсутності води, здійснює таяммум без пошуку; і думку ханафітів: пошук ведеться на відстань польоту стріли, у межах менше милі."
           }
         },
         {
@@ -850,24 +1360,6 @@
         },
         {
           "kind": "issue",
-          "ref": "F92",
-          "title": {
-            "ar": "حكم من طهرت قبل خروج وقت الصلاة",
-            "en": "A Woman Who Becomes Pure before the Prayer's Time Ends",
-            "ru": "Женщина, ставшая чистой до истечения времени молитвы",
-            "es": "La mujer que se purifica antes de que salga el tiempo de la oración",
-            "uk": "Жінка, що стала чистою до закінчення часу молитви"
-          },
-          "note": {
-            "ar": "صُحّحت أقوال الشافعية والحنابلة والحنفية: تلزم الصلاة عند الشافعية والحنابلة بإدراك قدر تكبيرة لا ركعة، ويلزم عند الحنابلة معها ما يُجمع إليها، ويُشترط عند الحنفية قدر الغسل والتحريمة إن طهرت لأقلّ من عشرة أيام.",
-            "en": "The Shāfiʿī, Ḥanbalī and Ḥanafī positions were corrected: for the Shāfiʿīs and Ḥanbalīs the prayer becomes due by catching time for one takbīr, not one unit, and for the Ḥanbalīs the prayer combined with it is also due; for the Ḥanafīs, if the bleeding stops before ten days, time for bathing and the opening takbīr is required.",
-            "ru": "Исправлены мнения шафиитов, ханбалитов и ханафитов: у шафиитов и ханбалитов молитва становится обязательной, если застать время на один такбир, а не ракаат, причём у ханбалитов обязательна и объединяемая с ней молитва; у ханафитов при прекращении крови раньше десяти дней требуется время на омовение и вступительный такбир.",
-            "es": "Se corrigieron las posiciones shafiʿí, hanbalí y hanafí: para shafiʿíes y hanbalíes la oración se vuelve obligatoria al alcanzar tiempo para un takbīr, no un rakʿah, y para los hanbalíes también la que se une a ella; para los hanafíes, si la sangre cesa antes de diez días, se requiere tiempo para bañarse y el takbīr de apertura.",
-            "uk": "Виправлено думки шафіїтів, ханбалітів і ханафітів: у шафіїтів і ханбалітів молитва стає обов'язковою, якщо застати час на один такбір, а не ракаат, причому в ханбалітів обов'язкова й об'єднувана з нею молитва; у ханафітів, якщо кров припинилася раніше десяти днів, потрібен час на обмивання та вступний такбір."
-          }
-        },
-        {
-          "kind": "issue",
           "ref": "F93",
           "title": {
             "ar": "حكم لزوم الظهر مع العصر والمغرب مع العشاء لمن طهرت في آخر الوقت",
@@ -882,24 +1374,6 @@
             "ru": "Исправлено мнение маликитов: обе молитвы обязательны, если после очищения остаётся время на пять ракаатов для зухра и асра или четыре для магриба и иша, и они совершаются вовремя, а не восполняются.",
             "es": "Se corrigió la posición mālikí: ambas oraciones son obligatorias si tras la purificación queda tiempo para cinco rakʿahs en ẓuhr y ʿaṣr o cuatro en maghrib y ʿishāʾ, y se rezan en su tiempo, no como reposición.",
             "uk": "Виправлено думку малікітів: обидві молитви обов'язкові, якщо після очищення лишається час на п'ять ракаатів для зугру й асру або чотири для маґрібу й іша, і вони здійснюються вчасно, а не надолужуються."
-          }
-        },
-        {
-          "kind": "issue",
-          "ref": "F94",
-          "title": {
-            "ar": "حكم الصلاة التي طرأ الحيض بعد دخول وقتها وقبل أدائها",
-            "en": "A Prayer Whose Time Had Begun When Menstruation Set In Before It Was Performed",
-            "ru": "Молитва, время которой уже наступило, когда началась менструация до её совершения",
-            "es": "La oración cuyo tiempo había entrado cuando sobrevino la menstruación antes de realizarla",
-            "uk": "Молитва, час якої вже настав, коли почалася менструація до її здійснення"
-          },
-          "note": {
-            "ar": "صُحّح قول الحنابلة: تقضيها بإدراك قدر تكبيرة الإحرام من الوقت لا قدر ركعة.",
-            "en": "The Ḥanbalī position was corrected: she makes it up upon catching as much of the time as the opening takbīr, not a whole rakʿah.",
-            "ru": "Исправлено мнение ханбалитов: она восполняет молитву, застав из времени столько, сколько занимает вступительный такбир, а не ракаат.",
-            "es": "Se corrigió la postura hanbalí: la recupera al alcanzar del tiempo lo que dura el takbīr de apertura, no un rakʿah.",
-            "uk": "Виправлено думку ганбалітів: вона відшкодовує молитву, заставши з часу стільки, скільки триває вступний такбір, а не ракаат."
           }
         },
         {
@@ -972,24 +1446,6 @@
             "ru": "Исправлено мнение маликитов: добавлено вынужденное время магриба, длящееся до истинного рассвета.",
             "es": "Se corrigió la postura malikí: se añadió el tiempo de necesidad del magrib, que llega hasta el alba.",
             "uk": "Виправлено думку малікітів: додано вимушений час маґрібу, що триває до сходу зорі."
-          }
-        },
-        {
-          "kind": "issue",
-          "ref": "F67",
-          "title": {
-            "ar": "أوقات النهي عن الصلاة وعددها",
-            "en": "The Times in Which Prayer Is Forbidden, and How Many They Are",
-            "ru": "Времена, в которые запрещена молитва, и их количество",
-            "es": "Los tiempos en que se prohíbe la oración y su número",
-            "uk": "Часи, в які заборонена молитва, та їх кількість"
-          },
-          "note": {
-            "ar": "صُحّح قول الشافعية في ضابط ذات السبب، وقول الحنابلة بأنّ أول وقت النهي من طلوع الفجر الثاني، وقول المالكية بمنع النفل عند الطلوع والغروب والخطبة.",
-            "en": "Corrected the Shāfiʿī criterion for prayers with a cause, the Ḥanbalī start of the first forbidden time at true dawn, and the Mālikī prohibition of voluntary prayer at sunrise, sunset and the sermon.",
-            "ru": "Исправлены критерий шафиитов для молитв, имеющих повод, начало первого времени запрета у ханбалитов с истинной зари и запрет маликитов на добровольную молитву при восходе, закате и хутбе.",
-            "es": "Se corrigieron el criterio šāfiʿí sobre las oraciones con causa, el inicio ḥanbalí del primer tiempo prohibido al amanecer verdadero y la prohibición mālikí de la oración voluntaria al salir y ponerse el sol y durante el sermón.",
-            "uk": "Виправлено критерій шафіїтів щодо молитов, що мають привід, початок першого часу заборони в ханбалітів з істинної зорі та заборону малікітів на добровільну молитву при сході, заході й хутбі."
           }
         },
         {
@@ -1138,24 +1594,6 @@
         },
         {
           "kind": "issue",
-          "ref": "F14",
-          "title": {
-            "ar": "حكم قراءة الفاتحة للمأموم خلف الإمام في السرية والجهرية",
-            "en": "Ruling on the Follower Reciting al-Fātiḥah Behind the imam in the Silent and the Audible Prayer",
-            "ru": "Постановление о чтении аль-Фатихи тем, кто молится за имамом, в тихой и громкой молитве",
-            "es": "La norma sobre la recitación de al-Fátiha por el seguidor detrás del imam en la oración silenciosa y en la audible",
-            "uk": "Постанова про читання аль-Фатіха тим, хто молиться за імамом, у тихій і голосній молитві"
-          },
-          "note": {
-            "ar": "صُحّح قول المالكية: تُكره قراءة المأموم في الجهرية ولو لم يسمع قراءة الإمام.",
-            "en": "The Mālikī position was corrected: the follower's recitation in the audible prayer is disliked even if he cannot hear the imam.",
-            "ru": "Исправлено мнение маликитов: чтение молящегося за имамом в громкой молитве нежелательно, даже если он не слышит имама.",
-            "es": "Se corrigió la postura malikí: la recitación del seguidor en la oración audible es desaconsejable aunque no oiga al imam.",
-            "uk": "Виправлено думку малікітів: читання того, хто молиться за імамом, у голосній молитві небажане, навіть якщо він не чує імама."
-          }
-        },
-        {
-          "kind": "issue",
           "ref": "F48",
           "title": {
             "ar": "حكم قراءة سورة بعد الفاتحة في الصلاة",
@@ -1188,42 +1626,6 @@
             "ru": "Исправлено мнение маликитов: критерий — приближение ладоней к коленям, а не касание их.",
             "es": "Se corrigió la posición mālikí: el criterio es que las palmas queden cerca de las rodillas, no que las toquen.",
             "uk": "Виправлено позицію малікітів: критерій — наближення долонь до колін, а не дотик до них."
-          }
-        },
-        {
-          "kind": "issue",
-          "ref": "F17",
-          "title": {
-            "ar": "موضع سجود السهو بالنسبة للتسليم من الصلاة",
-            "en": "The Timing of the Prostration of Forgetfulness Relative to Salām",
-            "ru": "Место совершения земного поклона за забывчивость относительно таслима",
-            "es": "El lugar de la postración por olvido respecto al saludo final de la oración",
-            "uk": "Місце земного уклону за забудькуватість відносно тасліму з молитви"
-          },
-          "note": {
-            "ar": "صُحّح قول الحنابلة: يُسجد بعد السلام في موضع واحد هو السلام عن نقص ركعة فأكثر، وبناء الإمام على غالب ظنه مقيّد بالقول به.",
-            "en": "Corrected the Ḥanbalī position: prostration after the salām is in one case, giving the salām having omitted a rakʿah or more, while the imam building on his predominant assumption depends on adopting that view.",
-            "ru": "Исправлено мнение ханбалитов: поклон после саляма совершается в одном случае — при саляме с недостачей ракаата или более, а случай имама, строящего на преобладающем предположении, зависит от принятия этого мнения.",
-            "es": "Se corrigió la postura ḥanbalí: la postración tras el salām se da en un caso, dar el salām habiendo omitido una rakʿah o más, mientras que el del imam que se basa en su suposición predominante depende de adoptar esa opinión.",
-            "uk": "Виправлено позицію ханбалітів: уклін після саляму здійснюється в одному випадку — при салямі з недостачею ракаату чи більше, а випадок імама, що будує на переважному припущенні, залежить від прийняття цієї думки."
-          }
-        },
-        {
-          "kind": "issue",
-          "ref": "F18",
-          "title": {
-            "ar": "حكم قصر الصلاة الرباعية للمسافر",
-            "en": "Ruling on Shortening Four-Unit Prayers for the Traveler",
-            "ru": "Постановление о сокращении четырехракаатной молитвы для путника",
-            "es": "La norma sobre acortar la oración de cuatro rakʿas para el viajero",
-            "uk": "Постанова про скорочення чотириракаатної молитви для подорожнього"
-          },
-          "note": {
-            "ar": "صُحّح قول الحنابلة: الإتمام للمسافر جائز غير مكروه.",
-            "en": "Corrected the Ḥanbalī position: completing the prayer for the traveler is permissible and not disliked.",
-            "ru": "Исправлено мнение ханбалитов: полное совершение молитвы путником дозволено и не нежелательно.",
-            "es": "Se corrigió la posición ḥanbalí: completar la oración para el viajero está permitido y no se desaconseja.",
-            "uk": "Виправлено позицію ханбалітів: повне здійснення молитви подорожнім дозволене і не є небажаним."
           }
         },
         {
@@ -1318,60 +1720,6 @@
         },
         {
           "kind": "issue",
-          "ref": "F59",
-          "title": {
-            "ar": "حكم التدخين وما يُستنشق عمداً في نهار الصيام",
-            "en": "Ruling on Smoking and What is Intentionally Inhaled During the Day of Fasting",
-            "ru": "Постановление о курении и том, что намеренно вдыхается во время поста",
-            "es": "Norma sobre fumar y lo que se inhala intencionalmente durante el ayuno",
-            "uk": "Постанова про куріння та те, що навмисно вдихається під час посту"
-          },
-          "note": {
-            "ar": "صُحّح قول الحنفية: يفسد الصوم بإدخال أيّ دخان عمداً دون قيد الجِرْم، وتلزم الكفّارة في شرب التبغ عمداً.",
-            "en": "Corrected the Ḥanafī position: the fast is invalidated by intentionally drawing in any smoke, without the condition of having substance, and kaffarah is due for intentionally smoking tobacco.",
-            "ru": "Исправлено мнение ханафитов: пост нарушается намеренным введением любого дыма без условия наличия массы, а за намеренное курение табака обязательно искупление.",
-            "es": "Se corrigió la postura ḥanafí: el ayuno se invalida al introducir intencionalmente cualquier humo, sin la condición de que tenga sustancia, y se debe la kaffarah por fumar tabaco intencionalmente.",
-            "uk": "Виправлено позицію ханафітів: піст порушується навмисним введенням будь-якого диму без умови наявності маси, а за навмисне куріння тютюну обов'язкова спокута."
-          }
-        },
-        {
-          "kind": "issue",
-          "ref": "F111",
-          "title": {
-            "ar": "حكم النظر إلى المخطوبة وحدوده",
-            "en": "Looking at the Woman One Intends to Marry, and How Far It Extends",
-            "ru": "Взгляд на ту, к которой сватаются, и его пределы",
-            "es": "Mirar a la mujer con quien se pretende casar, y hasta dónde llega",
-            "uk": "Погляд на ту, до якої сватаються, та його межі"
-          },
-          "note": {
-            "ar": "صُحّح قول المالكية: يكون النظر بعلم المخطوبة أو وليّها، ويُكره استغفالها.",
-            "en": "The Mālikī position was corrected: the looking is to be with the knowledge of the woman or her guardian, and looking at her unawares is disliked.",
-            "ru": "Исправлено мнение маликитов: смотрят с ведома самой женщины или её опекуна, а смотреть на неё тайком нежелательно.",
-            "es": "Se corrigió la posición malikí: la mirada debe ser con conocimiento de la mujer o de su tutor, y mirarla a escondidas es reprobable.",
-            "uk": "Виправлено думку малікітів: дивляться з відома самої жінки чи її опікуна, а дивитися на неї потай небажано."
-          }
-        },
-        {
-          "kind": "issue",
-          "ref": "F107",
-          "title": {
-            "ar": "حكم الخطبة على خطبة الغير",
-            "en": "Making an Offer of Marriage over Another Man's Offer",
-            "ru": "Сватовство поверх сватовства другого",
-            "es": "Pedir en matrimonio sobre la petición de otro",
-            "uk": "Сватання поверх сватання іншого"
-          },
-          "note": {
-            "ar": "صُحّح قول المالكية: لا يُشترط تقدير الصداق، ويُفسخ العقد قبل الدخول لا بعده.",
-            "en": "Corrected the Maliki position: fixing the dower is not required, and the contract is annulled before consummation but not after it.",
-            "ru": "Исправлена позиция маликитов: определение приданого не требуется, а договор расторгается до консумации, но не после неё.",
-            "es": "Se corrigió la postura malikí: no se requiere fijar la dote, y el contrato se anula antes de la consumación, pero no después.",
-            "uk": "Виправлено позицію малікітів: визначення приданого не потрібне, а договір розривають до консумації, але не після неї."
-          }
-        },
-        {
-          "kind": "issue",
           "ref": "F108",
           "title": {
             "ar": "خِطبة المعتدّة صراحةً والتعريض بها",
@@ -1444,24 +1792,6 @@
         },
         {
           "kind": "issue",
-          "ref": "F113",
-          "title": {
-            "ar": "صيغة الإيجاب والقبول والألفاظ التي ينعقد بها النكاح",
-            "en": "The Formula of Offer and Acceptance, and the Words by Which Marriage Is Concluded",
-            "ru": "Формула предложения и принятия и слова, которыми заключается брак",
-            "es": "La fórmula de oferta y aceptación y las palabras con las que se concluye el matrimonio",
-            "uk": "Формула пропозиції та прийняття і слова, якими укладається шлюб"
-          },
-          "note": {
-            "ar": "صُحّح قول المالكية: ينعقد بالهبة مع تسمية الصداق وفي البيع والتمليك تردّد، وقول الشافعية: يصحّ «زوّجني» من الزوج مع «زوّجتك» من الوليّ.",
-            "en": "Corrected the Mālikī position: marriage is concluded by the word of gift with the dower named, while sale and conveyance are disputed; and the Shāfiʿī position: the groom's “Marry me to her” with the guardian's “I have married you to her” is valid.",
-            "ru": "Исправлено мнение маликитов: брак заключается словом дарения при названном даре, а о продаже и передаче во владение есть разногласие; и мнение шафиитов: действительны слова жениха «Выдай её за меня» с ответом опекуна «Я выдал её за тебя».",
-            "es": "Se corrigió la postura mālikí: el matrimonio se concluye con el término de donación nombrando la dote, mientras que venta y traspaso son discutidos; y la shāfiʿí: es válido el «cásame con ella» del novio con el «te he casado con ella» del tutor.",
-            "uk": "Виправлено позицію малікітів: шлюб укладається словом дарування з названим даром, а щодо продажу й передання у власність є розбіжність; і позицію шафіїтів: дійсні слова нареченого «Видай її за мене» з відповіддю опікуна «Я видав її за тебе»."
-          }
-        },
-        {
-          "kind": "issue",
           "ref": "F117",
           "title": {
             "ar": "انعقاد النكاح بغير اللغة العربية",
@@ -1494,24 +1824,6 @@
             "ru": "Исправлено мнение ханафитов: по фетве брак, в который женщина выдала себя за несоответствующего, вовсе недействителен.",
             "es": "Se corrigió la postura hanafí: según la opinión para la fetua, que la mujer se case a sí misma con quien no es idóneo no es válido en absoluto.",
             "uk": "Виправлено думку ханафітів: за фетвою шлюб, у який жінка видала себе за невідповідного, узагалі недійсний."
-          }
-        },
-        {
-          "kind": "issue",
-          "ref": "F119",
-          "title": {
-            "ar": "شروط الوليّ وترتيب الأولياء",
-            "en": "The Qualifications of the Guardian and the Order of Guardians",
-            "ru": "Условия опекуна и порядок опекунов",
-            "es": "Las condiciones del tutor y el orden de los tutores",
-            "uk": "Умови опікуна та порядок опікунів"
-          },
-          "note": {
-            "ar": "صُحّح ترتيب الأولياء عند المالكية: أُضيف ابن الابن وابن العمّ والمولى والكافل، وقُدّم الحاكم على عامّة المسلمين، وحُذف الوصيّ من ترتيب غير المجبر.",
-            "en": "The Mālikī order of guardians was corrected: the son's son, the uncle's son, the patron and the foster guardian were added, the ruler was placed before the Muslims at large, and the executor was removed from the order of non-compelling guardians.",
-            "ru": "Исправлен порядок опекунов у маликитов: добавлены сын сына, сын дяди, покровитель и воспитатель, правитель поставлен перед мусульманами вообще, а душеприказчик убран из порядка непринуждающих опекунов.",
-            "es": "Se corrigió el orden mālikí de los tutores: se añadieron el hijo del hijo, el hijo del tío, el patrono y quien la crió, el gobernante se antepuso a los musulmanes en general y se quitó el albacea del orden de los tutores sin potestad de obligar.",
-            "uk": "Виправлено порядок опікунів у малікітів: додано сина сина, сина дядька, покровителя й вихователя, правителя поставлено перед мусульманами загалом, а виконавця заповіту прибрано з порядку непримушувальних опікунів."
           }
         }
       ]

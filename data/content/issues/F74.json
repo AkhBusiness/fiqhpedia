@@ -62,11 +62,11 @@
     "maliki": {
       "grade": "mandub",
       "text": {
-        "ar": "يُندب التأمين سرّاً للمأموم والمنفرد، ويؤمّن الإمام سرّاً في السرّية ولا يؤمّن في الجهرية.",
-        "en": "Saying āmīn silently is recommended for the follower and one praying alone; the imam says it silently in the silent prayer and does not say it in the audible prayer.",
-        "ru": "Произносить «амин» про себя желательно для следующего за имамом и молящегося в одиночку; имам произносит его про себя в тихой молитве и не произносит в громкой.",
-        "es": "Decir āmīn en voz baja es recomendable para el seguidor y quien reza solo; el imam lo dice en voz baja en la oración silenciosa y no lo dice en la audible.",
-        "uk": "Виголошувати «амін» про себе бажано для того, хто молиться за імамом, і того, хто молиться самотою; імам виголошує його про себе в тихій молитві й не виголошує в гучній."
+        "ar": "يُندب التأمين سرّاً للمنفرد، وللمأموم في السرّية، وفي الجهرية إن سمع إمامه يقول «ولا الضالين»، ويؤمّن الإمام سرّاً في السرّية ولا يؤمّن في الجهرية.",
+        "en": "Saying āmīn silently is recommended for one praying alone, for the follower in the silent prayer, and in the audible prayer if he hears his imam say ﴿وَلَا الضَّالِّينَ﴾; the imam says it silently in the silent prayer and does not say it in the audible prayer.",
+        "ru": "Произносить «амин» про себя желательно для молящегося в одиночку, для следующего за имамом — в тихой молитве, а в громкой — если он слышит, как имам произносит «ва ля-д-даллин»; имам произносит его про себя в тихой молитве и не произносит в громкой.",
+        "es": "Decir āmīn en voz baja es recomendable para quien reza solo, para el seguidor en la oración silenciosa, y en la audible si oye a su imam recitar el final de al-Fátiha (sura al-Fātiḥah, aleya 7); el imam lo dice en voz baja en la oración silenciosa y no lo dice en la audible.",
+        "uk": "Виголошувати «амін» про себе бажано для того, хто молиться самотою, і для того, хто молиться за імамом, — у тихій молитві, а в гучній — якщо він чує, як імам каже «ва ла-д-даллін»; імам виголошує його про себе в тихій молитві й не виголошує в гучній."
       },
       "sources": [
         {
@@ -158,5 +158,13 @@
         }
       ]
     }
+  },
+  "revisedAt": "2026-12-21",
+  "revisionNote": {
+    "ar": "قُيّد تأمين المأموم في الجهرية عند المالكية بسماعه «ولا الضالين» من إمامه.",
+    "en": "For the Mālikīs, the follower's āmīn in the audible prayer was made conditional on hearing his imam say ﴿وَلَا الضَّالِّينَ﴾.",
+    "ru": "У маликитов произнесение «амин» следующим за имамом в громкой молитве обусловлено тем, что он слышит от имама «ва ля-д-даллин».",
+    "es": "Para los malikíes, el āmīn del seguidor en la oración audible se condicionó a que oiga a su imam recitar el final de al-Fátiha.",
+    "uk": "У малікітів виголошення «амін» тим, хто молиться за імамом, у гучній молитві обумовлено тим, що він чує від імама «ва ла-д-даллін»."
   }
 }

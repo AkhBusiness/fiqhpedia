@@ -27,11 +27,11 @@
   "rulings": {
     "hanafi": {
       "text": {
-        "ar": "يجزئ الاستجمار بكل طاهرٍ منقٍّ غير محترم كالمناديل والورق، ويُندب الإيتار، والأفضل الجمع بينه وبين الماء.",
-        "en": "Cleansing with any pure, cleaning material that is not held in respect, such as tissue and paper, suffices; making the count odd is recommended, and combining it with water is best.",
-        "ru": "Очищение любым чистым очищающим средством, не являющимся почитаемым, как салфетки и бумага, достаточно; нечётность желательна, а сочетание с водой предпочтительнее.",
-        "es": "Basta la limpieza con todo material puro y limpiador que no sea objeto de respeto, como los pañuelos y el papel; es recomendable hacerlo en número impar, y lo mejor es combinarlo con el agua.",
-        "uk": "Достатньо очищення будь-яким чистим очищувальним засобом, що не є шанованим, як серветки та папір; непарність бажана, а найкраще поєднати його з водою."
+        "ar": "يجزئ الاستجمار بكل طاهرٍ منقٍّ غير محترم كالمناديل المعدّة لذلك، ويُكره بالورق، ويُندب الإيتار، والأفضل الجمع بينه وبين الماء.",
+        "en": "Cleansing with any pure, cleaning material that is not held in respect, such as tissue made for that purpose, suffices; it is disliked with paper; making the count odd is recommended, and combining it with water is best.",
+        "ru": "Очищение любым чистым очищающим средством, не являющимся почитаемым, как предназначенные для этого салфетки, достаточно; бумагой оно нежелательно; нечётность желательна, а сочетание с водой предпочтительнее.",
+        "es": "Basta la limpieza con todo material puro y limpiador que no sea objeto de respeto, como los pañuelos destinados a ello; con papel es reprobable. Es recomendable hacerlo en número impar, y lo mejor es combinarlo con el agua.",
+        "uk": "Достатньо очищення будь-яким чистим очищувальним засобом, що не є шанованим, як-от призначені для цього серветки; папером воно небажане; непарність бажана, а найкраще поєднати його з водою."
       },
       "sources": [
         {
@@ -45,11 +45,11 @@
     },
     "maliki": {
       "text": {
-        "ar": "يجزئ الاستجمار بيابسٍ طاهرٍ منقٍّ غير مؤذٍ ولا محترم كالمناديل، إلا في المني والحيض والنفاس وبول المرأة والمنتشر عن المخرج كثيراً فيتعيّن الماء.",
-        "en": "Cleansing with a dry, pure, cleaning material that is neither harmful nor held in respect, such as tissue, suffices, except for semen, menstruation, postnatal bleeding, a woman's urine, and what has spread widely beyond the outlet, where water is required.",
-        "ru": "Очищение сухим чистым очищающим средством, не причиняющим вреда и не являющимся почитаемым, как салфетки, достаточно, кроме случаев семени, менструации, послеродового кровотечения, мочи женщины и того, что широко распространилось за выход, — тогда обязательна вода.",
-        "es": "Basta la limpieza con un material seco, puro y limpiador que no dañe ni sea objeto de respeto, como los pañuelos, salvo en el semen, la menstruación, el sangrado posparto, la orina de la mujer y lo que se extendió mucho más allá de la salida, donde se requiere el agua.",
-        "uk": "Достатньо очищення сухим чистим очищувальним засобом, що не завдає шкоди і не є шанованим, як серветки, окрім випадків сім'я, менструації, післяпологової кровотечі, сечі жінки та того, що далеко поширилося за вихід, — тоді обов'язкова вода."
+        "ar": "يجزئ الاستجمار بيابسٍ طاهرٍ منقٍّ غير مؤذٍ ولا محترم كالمناديل، إلا في المني والمذي والحيض والنفاس وبول المرأة والمنتشر عن المخرج كثيراً فيتعيّن الماء، ويُغسل الذكر كله من المذي.",
+        "en": "Cleansing with a dry, pure, cleaning material that is neither harmful nor held in respect, such as tissue, suffices, except for semen, madhy (pre-seminal fluid), menstruation, postnatal bleeding, a woman's urine, and what has spread widely beyond the outlet, where water is required; and for madhy the whole penis is washed.",
+        "ru": "Очищение сухим чистым очищающим средством, не причиняющим вреда и не являющимся почитаемым, как салфетки, достаточно, кроме случаев семени, предсеменной жидкости (мазий), менструации, послеродового кровотечения, мочи женщины и того, что широко распространилось за выход, — тогда обязательна вода; а при мазий омывается весь половой член.",
+        "es": "Basta la limpieza con un material seco, puro y limpiador que no dañe ni sea objeto de respeto, como los pañuelos, salvo en el semen, el madhy (líquido preseminal), la menstruación, el sangrado posparto, la orina de la mujer y lo que se extendió mucho más allá de la salida, donde se requiere el agua; y por el madhy se lava todo el miembro viril.",
+        "uk": "Достатньо очищення сухим чистим очищувальним засобом, що не завдає шкоди і не є шанованим, як серветки, окрім випадків сім'я, передсім'яної рідини (мазій), менструації, післяпологової кровотечі, сечі жінки та того, що далеко поширилося за вихід, — тоді обов'язкова вода; а після мазію обмивають увесь статевий член."
       },
       "sources": [
         {
@@ -63,11 +63,11 @@
     },
     "shafii": {
       "text": {
-        "ar": "يشترط في الاستجمار ثلاث مسحاتٍ منقيةٍ بجامدٍ طاهرٍ كالمناديل، ولا يجزئ المبلل ولا المتنجس.",
-        "en": "Cleansing requires three cleaning wipes with a solid, pure material such as tissue; a moist or impure item does not suffice.",
-        "ru": "Для очищения требуется три очищающих протирания твёрдым чистым средством, как салфетки; влажное или нечистое не годится.",
-        "es": "Se exige en la limpieza tres pasadas limpiadoras con un sólido puro como los pañuelos; no basta lo húmedo ni lo impuro.",
-        "uk": "Для очищення вимагається три очищувальні протирання твердим чистим засобом, як серветки; вологе чи нечисте не годиться."
+        "ar": "يشترط في الاستجمار ثلاث مسحاتٍ منقيةٍ بجامدٍ طاهرٍ قالعٍ كالمناديل، وألّا يجفّ الخارج ولا ينتقل ولا يطرأ عليه أجنبي ولا يجاوز الصفحة والحشفة، ولا يجزئ المبلل ولا المتنجس.",
+        "en": "Cleansing requires three cleaning wipes with a solid, pure material able to remove the filth, such as tissue, provided the discharge has not dried, has not moved from where it settled, has not been reached by a foreign substance, and does not pass beyond the inner buttocks and the glans; a moist or impure item does not suffice.",
+        "ru": "Для очищения требуется три очищающих протирания твёрдым чистым средством, снимающим нечистоту, как салфетки, причём выделение не должно высохнуть, переместиться, смешаться с посторонним или выйти за пределы внутренней поверхности ягодиц и головки члена; влажное или нечистое не годится.",
+        "es": "Se exige en la limpieza tres pasadas limpiadoras con un sólido puro que arrastre la suciedad, como los pañuelos; que lo excretado no se haya secado ni desplazado, que no le haya llegado nada ajeno y que no rebase la cara interna de las nalgas ni el glande. No basta lo húmedo ni lo impuro.",
+        "uk": "Для очищення вимагається три очищувальні протирання твердим чистим засобом, що знімає нечистоту, як серветки, причому виділення не має висохнути, переміститися, змішатися зі стороннім чи вийти за межі внутрішньої поверхні сідниць і головки члена; вологе чи нечисте не годиться."
       },
       "sources": [
         {
@@ -100,12 +100,12 @@
       "nature": "shart"
     }
   },
-  "revisedAt": "2026-10-20",
+  "revisedAt": "2026-12-21",
   "revisionNote": {
-    "ar": "صُحّح قول المالكية بتعيّن الماء في المني والحيض والنفاس وبول المرأة والمنتشر كثيراً، وقول الحنابلة بأنّ الإيتار سنة لا شرط.",
-    "en": "Corrected the Mālikī position (water is required for semen, menstruation, postnatal bleeding, a woman's urine and widely spread excretion) and the Ḥanbalī position (an odd count is a sunnah, not a condition).",
-    "ru": "Исправлено мнение маликитов (вода обязательна при семени, менструации, послеродовом кровотечении, моче женщины и широко распространившемся выделении) и ханбалитов (нечётность — сунна, а не условие).",
-    "es": "Se corrigió la posición mālikí (el agua es obligatoria en el semen, la menstruación, el sangrado posparto, la orina de la mujer y lo muy extendido) y la ḥanbalí (el número impar es sunna, no condición).",
-    "uk": "Виправлено позицію малікітів (вода обов'язкова при сім'ї, менструації, післяпологовій кровотечі, сечі жінки та далеко поширеному виділенні) і ханбалітів (непарність — сунна, а не умова)."
+    "ar": "الورق محترم عند الحنفية والاستنجاء به مكروه. أُضيف المذي إلى ما يتعيّن فيه الماء عند المالكية، مع غسل الذكر كله. أُضيفت شروط إجزاء الحجر عند الشافعية: ألّا يجفّ الخارج ولا ينتقل ولا يطرأ عليه أجنبي ولا يجاوز الصفحة والحشفة.",
+    "en": "For the Ḥanafīs paper is held in respect, and cleansing with it is disliked. For the Mālikīs, madhy was added to what requires water, with the whole penis washed. For the Shāfiʿīs, the conditions for wiping with stones to suffice were added: the discharge must not have dried, moved, or been reached by a foreign substance, and must not pass beyond the inner buttocks and the glans.",
+    "ru": "Бумага у ханафитов почитаема, и очищение ею нежелательно. У маликитов к случаям, когда обязательна вода, добавлена предсеменная жидкость (мазий) с омовением всего полового члена. У шафиитов добавлены условия достаточности камня: выделение не должно высохнуть, переместиться, смешаться с посторонним или выйти за пределы внутренней поверхности ягодиц и головки члена.",
+    "es": "El papel es objeto de respeto para los hanafíes, y limpiarse con él es reprobable. Se añadió el madhy (líquido preseminal) a los casos en que los malikíes exigen el agua, lavando todo el miembro viril. Se añadieron las condiciones shafiʿíes para que baste la piedra: que lo excretado no se haya secado ni desplazado, que no le haya llegado nada ajeno y que no rebase la cara interna de las nalgas ni el glande.",
+    "uk": "Папір у ханафітів шанований, і очищення ним небажане. У малікітів до випадків, коли обов'язкова вода, додано передсім'яну рідину (мазій) з обмиванням усього статевого члена. У шафіїтів додано умови достатності каменя: виділення не має висохнути, переміститися, змішатися зі стороннім чи вийти за межі внутрішньої поверхні сідниць і головки члена."
   }
 }

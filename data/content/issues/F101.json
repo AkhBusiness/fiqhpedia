@@ -27,7 +27,6 @@
   },
   "rulings": {
     "hanafi": {
-      "grade": "mubah",
       "text": {
         "ar": "يصحّ التيمم بكلّ ما كان من جنس الأرض طاهراً — كالتراب والرمل والحجر والجصّ — سواء كان عليه غبار أم لا.",
         "en": "The dry ablution is valid with anything pure of the earth's kind — earth, sand, stone, gypsum — whether it carries dust or not.",
@@ -60,7 +59,6 @@
       ]
     },
     "maliki": {
-      "grade": "mubah",
       "text": {
         "ar": "يصحّ التيمم بكلّ ما تصاعد على وجه الأرض ممّا هو من جنسها ولم تُغيّره صناعة — كالتراب والرمل والحصى والحجارة — ولا يُشترط الغبار.",
         "en": "The dry ablution is valid with anything lying on the surface of the earth that is of its kind and unaltered by manufacture — earth, sand, gravel, stones — and dust is not required.",
@@ -93,7 +91,6 @@
       ]
     },
     "shafii": {
-      "grade": "mubah",
       "text": {
         "ar": "لا يصحّ التيمم إلا بالتراب الطاهر الخالص الذي له غبار يعلق باليد، فلا يصحّ بالحجر الأملس ولا بالرمل الذي لا غبار فيه.",
         "en": "The dry ablution is valid only with pure unmixed earth carrying dust that clings to the hand; it is not valid with smooth stone, nor with sand that carries no dust.",
@@ -126,13 +123,12 @@
       ]
     },
     "hanbali": {
-      "grade": "mubah",
       "text": {
-        "ar": "يُشترط أن يكون التيمم بتراب طاهر له غبار يعلق باليد، لقوله تعالى: ﴿فَتَيَمَّمُوا صَعِيدًا طَيِّبًا فَامْسَحُوا بِوُجُوهِكُمْ وَأَيْدِيكُم مِّنْهُ﴾ سورة المائدة: ٦.",
-        "en": "It is a condition that the dry ablution be with pure earth carrying dust that clings to the hand — Sūrat al-Māʾidah, verse 6.",
-        "ru": "Условием является то, чтобы таяммум совершался чистой землёй, несущей пыль, которая пристаёт к руке, — сура «аль-Маида», аят 6.",
-        "es": "Es condición que el tayammum sea con tierra pura que lleve polvo adherente a la mano — sura al-Māʾidah, aleya 6.",
-        "uk": "Умовою є те, щоб таяммум здійснювався чистою землею, що несе пил, який пристає до руки, — сура «аль-Маїда», аят 6."
+        "ar": "يُشترط أن يكون التيمم بتراب طهور له غبار يعلق باليد، لم يغيّره طاهر غيره، لقوله تعالى: ﴿فَتَيَمَّمُوا صَعِيدًا طَيِّبًا فَامْسَحُوا بِوُجُوهِكُمْ وَأَيْدِيكُم مِّنْهُ﴾ سورة المائدة: ٦.",
+        "en": "It is a condition that the dry ablution be with tahur earth carrying dust that clings to the hand, unaltered by any other pure substance — Sūrat al-Māʾidah, verse 6.",
+        "ru": "Условием является то, чтобы таяммум совершался очищающей (тахур) землёй, несущей пыль, которая пристаёт к руке, и не изменённой другим чистым веществом, — сура «аль-Маида», аят 6.",
+        "es": "Es condición que el tayammum sea con tierra tahur que lleve polvo adherente a la mano y que no haya alterado otra cosa pura — sura al-Māʾidah, aleya 6.",
+        "uk": "Умовою є те, щоб таяммум здійснювався очищувальною землею, що несе пил, який пристає до руки, і не зміненою іншою чистою речовиною, — сура «аль-Маїда», аят 6."
       },
       "sources": [
         {
@@ -158,5 +154,13 @@
         }
       ]
     }
+  },
+  "revisedAt": "2026-12-21",
+  "revisionNote": {
+    "ar": "صُحّح شرط التراب عند الحنابلة إلى «طهور» لم يغيّره طاهر غيره، لا مجرّد «طاهر».",
+    "en": "The Ḥanbalī condition for the earth was corrected to “tahur”, unaltered by any other pure substance, rather than merely “pure”.",
+    "ru": "У ханбалитов условие для земли исправлено на «очищающая» (тахур), не изменённая другим чистым веществом, а не просто «чистая».",
+    "es": "Se corrigió la condición hanbalí de la tierra: ha de ser «tahur», no alterada por otra cosa pura, y no simplemente «pura».",
+    "uk": "У ханбалітів умову щодо землі виправлено на «очищувальна», не змінена іншою чистою речовиною, а не просто «чиста»."
   }
 }

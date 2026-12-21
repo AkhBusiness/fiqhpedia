@@ -125,13 +125,13 @@
       ]
     },
     "hanbali": {
-      "grade": "sunnah",
+      "grade": "mubah",
       "text": {
-        "ar": "يُسنّ للخاطب النظر إلى المخطوبة ولو بغير إذنها، وله أن ينظر إلى ما يظهر منها غالباً كالوجه والرقبة واليدين والقدمين.",
-        "en": "It is a sunnah for a suitor to look at the woman he seeks to marry, even without her leave, and he may look at what ordinarily shows of her — the face, the neck, the hands and the feet.",
-        "ru": "Свату сунна посмотреть на ту, к которой он сватается, даже без её позволения, и он может смотреть на то, что обычно из неё видно: лицо, шею, кисти и ступни.",
-        "es": "Es sunnah que el pretendiente mire a la mujer, aun sin su permiso, y puede mirar lo que de ella suele verse: el rostro, el cuello, las manos y los pies.",
-        "uk": "Сватові сунна подивитися на ту, до якої він сватається, навіть без її дозволу, і він може дивитися на те, що зазвичай з неї видно: обличчя, шию, кисті та ступні."
+        "ar": "يُباح لمن أراد الخطبة وغلب على ظنّه إجابته النظرُ إلى المخطوبة ولو بغير إذنها إن أمن الشهوة، وله أن ينظر إلى ما يظهر منها غالباً كالوجه والرقبة واليدين والقدمين.",
+        "en": "It is permissible (mubāḥ) for one who intends to propose, and thinks it likely he will be accepted, to look at the woman he seeks to marry, even without her leave, if he is safe from desire; and he may look at what ordinarily shows of her — the face, the neck, the hands and the feet.",
+        "ru": "Тому, кто хочет посвататься и преимущественно полагает, что получит согласие, дозволено посмотреть на ту, к которой он сватается, даже без её позволения, если он не опасается страсти; и он может смотреть на то, что обычно из неё видно: лицо, шею, кисти и ступни.",
+        "es": "A quien quiere pedir a una mujer en matrimonio y cree probable ser aceptado le es lícito mirarla, aun sin su permiso, si está a salvo del deseo; y puede mirar lo que de ella suele verse: el rostro, el cuello, las manos y los pies.",
+        "uk": "Тому, хто хоче посвататися і переважно вважає, що отримає згоду, дозволено подивитися на ту, до якої він сватається, навіть без її дозволу, якщо він не боїться пристрасті; і він може дивитися на те, що зазвичай з неї видно: обличчя, шию, кисті та ступні."
       },
       "sources": [
         {
@@ -149,21 +149,21 @@
           "uk": "«Аль-Кафі»"
         },
         {
-          "ar": "كشاف القناع",
-          "en": "Kashshāf al-Qināʿ",
-          "ru": "«Кашшаф аль-Кина»",
-          "es": "Kashshāf al-Qināʿ",
-          "uk": "«Кашшаф аль-Кіна»"
+          "ar": "شرح منتهى الإرادات",
+          "en": "Sharḥ Muntahā al-Irādāt",
+          "ru": "«Шарх Мунтаха аль-Ирадат»",
+          "es": "Sharḥ Muntahā al-Irādāt",
+          "uk": "«Шарх Мунтаха аль-Ірадат»"
         }
       ]
     }
   },
-  "revisedAt": "2026-10-20",
+  "revisedAt": "2026-12-21",
   "revisionNote": {
-    "ar": "صُحّح قول المالكية: يكون النظر بعلم المخطوبة أو وليّها، ويُكره استغفالها.",
-    "en": "The Mālikī position was corrected: the looking is to be with the knowledge of the woman or her guardian, and looking at her unawares is disliked.",
-    "ru": "Исправлено мнение маликитов: смотрят с ведома самой женщины или её опекуна, а смотреть на неё тайком нежелательно.",
-    "es": "Se corrigió la posición malikí: la mirada debe ser con conocimiento de la mujer o de su tutor, y mirarla a escondidas es reprobable.",
-    "uk": "Виправлено думку малікітів: дивляться з відома самої жінки чи її опікуна, а дивитися на неї потай небажано."
+    "ar": "صُحّح حكم نظر الخاطب عند الحنابلة إلى الإباحة، مقيّداً بغلبة ظنّ الإجابة وأمن الشهوة.",
+    "en": "The Ḥanbalī ruling on the suitor's looking was corrected to permissible, conditional on his thinking it likely he will be accepted and on his being safe from desire.",
+    "ru": "У ханбалитов решение о взгляде свата исправлено на дозволенность — при условии, что он преимущественно полагает, что получит согласие, и не опасается страсти.",
+    "es": "Se corrigió la norma hanbalí sobre la mirada del pretendiente: es lícita, con la condición de que crea probable ser aceptado y esté a salvo del deseo.",
+    "uk": "У ханбалітів рішення щодо погляду свата виправлено на дозволеність — за умови, що він переважно вважає, що отримає згоду, і не боїться пристрасті."
   }
 }

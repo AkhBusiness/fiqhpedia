@@ -59,11 +59,11 @@
     },
     "maliki": {
       "text": {
-        "ar": "إذا لم يتميّز الطاهر صلّى بعدد الثياب النجسة وزاد صلاة واحدة، ليتيقّن أنه صلّى في ثوب طاهر.",
-        "en": "If the pure garment cannot be told apart, he prays a number of prayers equal to the number of impure garments and adds one more, so as to be certain he has prayed in a pure garment.",
-        "ru": "Если чистая одежда неразличима, он совершает столько молитв, сколько нечистых одежд, и прибавляет ещё одну, чтобы достоверно помолиться в чистой одежде.",
-        "es": "Si no se distingue la prenda pura, reza tantas oraciones como prendas impuras haya y añade una más, para tener certeza de haber rezado con una prenda pura.",
-        "uk": "Якщо чистий одяг не вирізняється, він здійснює стільки молитов, скільки нечистого одягу, і додає ще одну, щоб достовірно помолитися в чистому одязі."
+        "ar": "إذا لم يتميّز الطاهر تحرّى، فصلّى بما غلب على ظنّه طهارته؛ فإن لم يمكنه التحرّي غسلهما أو أحدهما وصلّى به إن اتّسع الوقت.",
+        "en": "If the pure garment cannot be told apart, he weighs the signs and prays in the one he most likely thinks pure; if weighing the signs is not possible, he washes both or one of them and prays in it, if the time allows.",
+        "ru": "Если чистая одежда неразличима, он прибегает к тахарри и молится в той, чистоту которой считает более вероятной; если же тахарри невозможно, он стирает обе вещи или одну из них и молится в ней, если время позволяет.",
+        "es": "Si no se distingue la prenda pura, sopesa los indicios y reza con la que juzga probablemente pura; si no puede sopesarlos, lava ambas o una de ellas y reza con ella, si el tiempo lo permite.",
+        "uk": "Якщо чистий одяг не вирізняється, він вдається до тахаррі й молиться в тій речі, чистоту якої вважає ймовірнішою; якщо ж тахаррі неможливе, він пере обидві речі або одну з них і молиться в ній, якщо час дозволяє."
       },
       "sources": [
         {
@@ -153,5 +153,13 @@
         }
       ]
     }
+  },
+  "revisedAt": "2026-12-21",
+  "revisionNote": {
+    "ar": "المالكية يتحرّون في الثياب المشتبهة، والصلاة بالعدد خاصّة بالأواني.",
+    "en": "The Mālikīs weigh the signs with indistinguishable garments; praying a set number of prayers applies only to vessels.",
+    "ru": "Маликиты прибегают к тахарри при неразличимой одежде, а молитва по числу относится только к сосудам.",
+    "es": "Los malikíes sopesan los indicios con las prendas indistinguibles; rezar un número determinado de oraciones es propio de los recipientes.",
+    "uk": "Малікіти вдаються до тахаррі, коли одяг не вирізняється, а молитва за кількістю стосується лише посудин."
   }
 }

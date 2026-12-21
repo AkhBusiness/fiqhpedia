@@ -1,68 +1,68 @@
 {
   "featured": {
-    "ref": "F44",
-    "id": "salah-14",
-    "bookId": "salah",
+    "ref": "F51",
+    "id": "sawm-3",
+    "bookId": "sawm",
     "chapter": {
-      "ar": "باب شروط الصلاة",
-      "en": "Chapter of the Conditions of Prayer",
-      "ru": "Раздел об условиях молитвы",
-      "es": "Capítulo de las condiciones de la oración",
-      "uk": "Розділ про умови молитви"
+      "ar": "وجوب الصيام ورؤية الهلال",
+      "en": "The Obligation of Fasting and Sighting the Crescent",
+      "ru": "Обязательность поста и наблюдение новолуния",
+      "es": "La obligatoriedad del ayuno y el avistamiento de la luna nueva",
+      "uk": "Обов'язковість посту та спостереження молодика"
     },
     "title": {
-      "ar": "حكم حدّ عورة المرأة الحرّة البالغة في الصلاة",
-      "en": "Ruling on the awrah of a free adult woman in prayer",
-      "ru": "Постановление об аурате свободной совершеннолетней женщины в молитве",
-      "es": "Norma sobre el awrah de la mujer libre y adulta en la oración",
-      "uk": "Постанова про межі аврату вільної повнолітньої жінки в молитві"
+      "ar": "حكم إتمام شعبان ثلاثين يوماً إذا حُجب الهلال ليلة الثلاثين",
+      "en": "Ruling on Completing Shaʿbān Thirty Days if the Crescent is Blocked on the Thirtieth Night",
+      "ru": "Постановление о завершении Шаабана тридцатью днями при скрытии новолуния в тридцатую ночь",
+      "es": "Norma sobre completar Shaʿbān treinta días si la luna nueva está oculta en la trigésima noche",
+      "uk": "Постанова про завершення Шаабана тридцятьма днями при приховуванні молодика в тридцяту ніч"
     },
     "summary": {
-      "ar": "ما حدّ عورة المرأة الحرّة البالغة في الصلاة، وما الذي يُباح كشفه منها؟",
-      "en": "What is the awrah of a free adult woman in prayer, and what may she leave uncovered?",
-      "ru": "Каков аурат свободной совершеннолетней женщины в молитве и что ей дозволено открывать?",
-      "es": "¿Cuál es el awrah de la mujer libre y adulta en la oración, y qué le está permitido descubrir?",
-      "uk": "Які межі аврату вільної повнолітньої жінки в молитві, і що з нього дозволено відкривати?"
+      "ar": "ما الحكم إذا غمّ هلال رمضان ولم يُرَ ليلة الثلاثين من شعبان؟",
+      "en": "What is the ruling if the crescent of Ramadan is obscured and not seen on the thirtieth night of Shaʿbān?",
+      "ru": "Каково постановление, если новолуние Рамадана скрыт и не был увиден в тридцатую ночь Шаабана?",
+      "es": "¿Cuál es la norma si la luna nueva de Ramadán está oculta y no se ve en la trigésima noche?",
+      "uk": "Яка постанова, якщо молодик Рамадана прихований і не був побачений на тридцяту ніч Шаабана?"
     },
     "rulings": {
       "hanafi": {
-        "grade": "fard",
+        "grade": "wajib",
         "lead": {
-          "ar": "عورة المرأة الحرّة في الصلاة جميع بدنها إلا الوجه والكفّين والقدمين",
-          "en": "The awrah of a free woman in prayer is her whole body except the face, the hands, and the feet",
-          "ru": "Аурат свободной женщины в молитве — всё её тело, кроме лица, кистей и ступней",
-          "es": "El awrah de la mujer libre en la oración es todo su cuerpo salvo el rostro, las manos y los pies",
-          "uk": "Аврат вільної жінки в молитві — усе її тіло, крім обличчя, кистей і стоп"
+          "ar": "إذا غُمّ الهلال ليلة الثلاثين من شعبان وجب إكمال شعبان ثلاثين يوماً",
+          "en": "If the crescent is obscured on the thirtieth night of Shaʿbān, it is obligatory to complete Shaʿbān as thirty days",
+          "ru": "Если новолуние скрыто в тридцатую ночь Шаабана, обязательно завершить Шаабан тридцатью днями",
+          "es": "Si la luna nueva está oculta en la trigésima noche de Shaʿbān, es obligatorio completar Shaʿbān a treinta días",
+          "uk": "Якщо молодик прихований у тридцяту ніч Шаабана, обов'язково завершити Шаабан тридцятьма днями"
         }
       },
       "maliki": {
         "grade": "wajib",
         "lead": {
-          "ar": "عورتها جميع بدنها إلا الوجه والكفّين",
-          "en": "Her awrah is her whole body except the face and the hands",
-          "ru": "Её аурат — всё тело, кроме лица и кистей",
-          "es": "Su awrah es todo su cuerpo salvo el rostro y las manos",
-          "uk": "Її аврат — усе тіло, крім обличчя і кистей"
+          "ar": "يجب إتمام شعبان ثلاثين يوماً إذا حال دون رؤية الهلال غيم أو قتر ليلة الثلاثين",
+          "en": "It is obligatory to complete Shaʿbān thirty days if clouds or dust obstruct sighting the crescent on the thirtieth night",
+          "ru": "Обязательно завершить Шаабан тридцатью днями, если облака или пыль препятствуют видимости новолуния в тридцатую ночь",
+          "es": "Es obligatorio completar Shaʿbān treinta días si nubes o polvo impiden ver la luna nueva en la trigésima noche",
+          "uk": "Обов'язково завершити Шаабан тридцятьма днями, якщо хмари чи пил перешкоджають видимості молодика в тридцяту ніч"
         }
       },
       "shafii": {
         "grade": "wajib",
         "lead": {
-          "ar": "عورتها جميع بدنها إلا الوجه والكفّين ظاهرهما وباطنهما إلى الكوعين.",
-          "en": "Her awrah is her whole body except the face and the hands",
-          "ru": "Её аурат — всё тело",
-          "es": "Su awrah es todo su cuerpo salvo el rostro y las manos",
-          "uk": "Її аврат — усе тіло"
+          "ar": "إذا حال دون رؤية الهلال غيم أو قتر ليلة الثلاثين من شعبان وجب إتمام الشهر ثلاثين يوماً لقوله ﷺ: «فإن غم عليكم فاقدروا له».",
+          "en": "If clouds or dust obstruct sighting the crescent on the thirtieth night of Shaʿbān",
+          "ru": "Если облака или пыль препятствуют видимости новолуния в тридцатую ночь Шаабана",
+          "es": "Si nubes o polvo impiden ver la luna nueva en la trigésima noche de Shaʿbān",
+          "uk": "Якщо хмари чи пил перешкоджають видимості молодика в тридцяту ніч Шаабана"
         }
       },
       "hanbali": {
-        "grade": "wajib",
+        "grade": "fard",
         "lead": {
-          "ar": "المرأة الحرّة البالغة كلّها عورة في الصلاة إلا وجهها",
-          "en": "A free adult woman is entirely awrah in prayer except her face",
-          "ru": "Свободная совершеннолетняя женщина целиком аурат в молитве",
-          "es": "La mujer libre y adulta es enteramente awrah en la oración salvo su rostro",
-          "uk": "Вільна повнолітня жінка вся є авратом у молитві"
+          "ar": "إذا حال ليلة الثلاثين من شعبان غيم أو قتر وجب صومه بنية رمضان احتياطاً ولا يجب إتمام شعبان ثلاثين يوماً.",
+          "en": "If clouds or dust obstruct the thirtieth night of Shaʿbān",
+          "ru": "Если в тридцатую ночь Шаабана мешают облака или пыль",
+          "es": "Si nubes o polvo obstruyen la trigésima noche de Shaʿbān",
+          "uk": "Якщо в тридцяту ніч Шаабана заважають хмари чи пил"
         }
       }
     }

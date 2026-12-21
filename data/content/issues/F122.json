@@ -25,7 +25,6 @@
     "es": "¿Ha de identificarse a cada cónyuge por nombre, señalando o por descripción distintiva, y qué efecto tiene la ambigüedad sobre uno de ellos en la validez del contrato?",
     "uk": "Чи треба визначити кожного з подружжя за ім'ям, вказівкою чи відмінним описом, і як невизначеність щодо одного з них впливає на дійсність договору?"
   },
-  "agreed": true,
   "rulings": {
     "hanafi": {
       "text": {
@@ -93,11 +92,11 @@
     },
     "shafii": {
       "text": {
-        "ar": "يُشترط لصحّة العقد تعيين الزوجين تعييناً لا يحتمل اللبس: بالتسمية الصريحة، أو الإشارة الحاضرة، أو الوصف الخاصّ. فإن أطلق الوليّ فقال: «زوّجتك بنتي» وله بنتان فأكثر، فالعقد باطل للجهالة بالمعقود عليها.",
-        "en": "For the contract to be valid the spouses must be identified in a way that admits no confusion: by express naming, by pointing to one present, or by a particular description. Were the guardian to speak without restriction and say “I have given you my daughter in marriage” while having two daughters or more, the contract is void for ambiguity as to the woman contracted for.",
-        "ru": "Для действительности договора супруги должны быть определены так, чтобы не оставалось смешения: явным именованием, указанием на присутствующую или особым описанием. Если опекун выразится без уточнения: «Я выдал за тебя свою дочь», имея двух дочерей или более, договор ничтожен из-за неопределённости той, о ком договор.",
-        "es": "Para la validez del contrato los cónyuges han de identificarse de modo que no quepa confusión: por denominación expresa, señalando a la presente o por descripción particular. Si el tutor hablara sin precisar y dijera «te he dado en matrimonio a mi hija» teniendo dos hijas o más, el contrato es nulo por ambigüedad sobre la mujer contratada.",
-        "uk": "Для дійсності договору подружжя має бути визначене так, щоб не лишалося плутанини: явним іменуванням, вказівкою на присутню або особливим описом. Якщо опікун висловиться без уточнення: «Я видав за тебе свою дочку», маючи двох дочок або більше, договір нікчемний через невизначеність тієї, про кого договір."
+        "ar": "يُشترط لصحّة العقد تعيين الزوجين تعييناً لا يحتمل اللبس: بالتسمية الصريحة، أو الإشارة الحاضرة، أو الوصف الخاصّ. فإن أطلق الوليّ فقال: «زوّجتك بنتي» وله بنتان فأكثر، فالعقد باطل للجهالة بالمعقود عليها، إلا أن ينويا معيّنة فيصحّ.",
+        "en": "For the contract to be valid the spouses must be identified in a way that admits no confusion: by express naming, by pointing to one present, or by a particular description. Were the guardian to speak without restriction and say “I have given you my daughter in marriage” while having two daughters or more, the contract is void for ambiguity as to the woman contracted for, unless the two of them intend a particular daughter, in which case it is valid.",
+        "ru": "Для действительности договора супруги должны быть определены так, чтобы не оставалось смешения: явным именованием, указанием на присутствующую или особым описанием. Если опекун выразится без уточнения: «Я выдал за тебя свою дочь», имея двух дочерей или более, договор ничтожен из-за неопределённости той, о ком договор, — если только оба не имели в виду определённую: тогда он действителен.",
+        "es": "Para la validez del contrato los cónyuges han de identificarse de modo que no quepa confusión: por denominación expresa, señalando a la presente o por descripción particular. Si el tutor hablara sin precisar y dijera «te he dado en matrimonio a mi hija» teniendo dos hijas o más, el contrato es nulo por ambigüedad sobre la mujer contratada, salvo que ambos tengan en mente a una determinada, en cuyo caso es válido.",
+        "uk": "Для дійсності договору подружжя має бути визначене так, щоб не лишалося плутанини: явним іменуванням, вказівкою на присутню або особливим описом. Якщо опікун висловиться без уточнення: «Я видав за тебе свою дочку», маючи двох дочок або більше, договір нікчемний через невизначеність тієї, про кого договір, — хіба що обидва мали на увазі певну: тоді він дійсний."
       },
       "sources": [
         {
@@ -155,5 +154,13 @@
         }
       ]
     }
+  },
+  "revisedAt": "2026-12-21",
+  "revisionNote": {
+    "ar": "يصحّ عند الشافعية إن نوى الوليّ والزوج بنتاً معيّنة.",
+    "en": "For the Shāfiʿīs the contract is valid if the guardian and the husband both intend a particular daughter.",
+    "ru": "У шафиитов договор действителен, если опекун и жених имели в виду определённую дочь.",
+    "es": "Para los shafiʿíes es válido si el tutor y el esposo tienen en mente a una hija determinada.",
+    "uk": "У шафіїтів договір дійсний, якщо опікун і наречений мали на увазі певну дочку."
   }
 }

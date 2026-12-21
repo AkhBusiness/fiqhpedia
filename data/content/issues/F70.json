@@ -27,7 +27,6 @@
   },
   "rulings": {
     "hanafi": {
-      "grade": "mubah",
       "text": {
         "ar": "لا تُشترط مقارنة النية لتكبيرة الإحرام، بل يصحّ تقدّمها عليه بزمن يسير ما لم يفصل بينهما عملٌ أجنبيّ كالكلام والأكل.",
         "en": "The intention need not coincide with the opening takbīr; it is valid for it to precede the takbīr by a short while, so long as no extraneous act such as speech or eating comes between them.",
@@ -60,7 +59,6 @@
       ]
     },
     "maliki": {
-      "grade": "wajib",
       "text": {
         "ar": "تجب مقارنة النية للتكبير أو تقدّمها عليه بزمن يسير جدّاً متّصل به، فإن تقدّمت بزمن كثير أو وقع فاصل لم تصحّ الصلاة.",
         "en": "The intention must coincide with the takbīr, or precede it by a very short span joined to it; if it precedes by a long span or an interruption occurs, the prayer is not valid.",
@@ -93,7 +91,6 @@
       ]
     },
     "shafii": {
-      "grade": "wajib",
       "text": {
         "ar": "تُشترط مقارنة النية لتكبيرة الإحرام، فيجب اقترانها بابتداء التكبير واستصحابها إلى انتهائه.",
         "en": "The intention must coincide with the opening takbīr: it must accompany the beginning of the takbīr and be sustained to its end.",
@@ -126,13 +123,12 @@
       ]
     },
     "hanbali": {
-      "grade": "mubah",
       "text": {
-        "ar": "لا تُشترط مقارنة النية لتكبيرة الإحرام، بل يجوز تقدّمها عليه بزمن يسير ما لم يفسخها، ومقارنتها للتكبير أفضل.",
-        "en": "The intention need not coincide with the opening takbīr; it may precede it by a short while so long as he does not revoke it, and coinciding with the takbīr is better.",
-        "ru": "Одновременность намерения со вступительным такбиром не требуется; оно может предшествовать ему на короткое время, если он его не отменил, а совпадение с такбиром лучше.",
-        "es": "No se requiere que la intención coincida con el takbīr de apertura; puede precederlo por un breve lapso mientras no la revoque, y coincidir con el takbīr es mejor.",
-        "uk": "Одночасність наміру зі вступним такбіром не вимагається; він може передувати йому на короткий час, якщо він його не скасував, а збіг із такбіром кращий."
+        "ar": "لا تُشترط مقارنة النية لتكبيرة الإحرام، بل يجوز تقدّمها عليه بزمن يسير بعد دخول الوقت ما لم يفسخها، ومقارنتها للتكبير أفضل.",
+        "en": "The intention need not coincide with the opening takbīr; it may precede it by a short while after the prayer time has begun, so long as he does not revoke it, and coinciding with the takbīr is better.",
+        "ru": "Одновременность намерения со вступительным такбиром не требуется; оно может предшествовать ему на короткое время после наступления времени молитвы, если он его не отменил, а совпадение с такбиром лучше.",
+        "es": "No se requiere que la intención coincida con el takbīr de apertura; puede precederlo por un breve lapso, después de la entrada del tiempo, mientras no la revoque, y coincidir con el takbīr es mejor.",
+        "uk": "Одночасність наміру зі вступним такбіром не вимагається; він може передувати йому на короткий час після настання часу молитви, якщо людина його не скасувала, а збіг із такбіром кращий."
       },
       "sources": [
         {
@@ -158,5 +154,13 @@
         }
       ]
     }
+  },
+  "revisedAt": "2026-12-21",
+  "revisionNote": {
+    "ar": "قُيّد جواز تقديم النية على التكبير عند الحنابلة بأن يكون بعد دخول الوقت.",
+    "en": "For the Ḥanbalīs, permission to form the intention before the takbīr was restricted to after the prayer time has begun.",
+    "ru": "У ханбалитов допустимость намерения до такбира ограничена тем, чтобы это было после наступления времени молитвы.",
+    "es": "Para los hanbalíes, que la intención pueda preceder al takbīr se condicionó a que sea después de la entrada del tiempo.",
+    "uk": "У ханбалітів допустимість наміру перед такбіром обмежено тим, щоб це було після настання часу молитви."
   }
 }

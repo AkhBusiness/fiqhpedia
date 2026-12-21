@@ -62,11 +62,11 @@
     "maliki": {
       "grade": "wajib",
       "text": {
-        "ar": "إن تيقّن عدم الماء لم يطلبه، وإن شكّ وجب الطلب فيما قرب منه، وإن تيقّن وجوده وجب طلبه ما لم يخرج الوقت أو يخف على نفسه.",
-        "en": "If he is certain there is no water, he does not search; if he is in doubt, he must search what is near him; and if he is certain it is there, he must go for it, so long as the prayer time does not run out and he does not fear for himself.",
-        "ru": "Если он уверен, что воды нет, он не ищет; если сомневается, обязан искать вблизи себя; а если уверен в её наличии, обязан идти за ней, пока не выйдет время молитвы и пока не опасается за себя.",
-        "es": "Si tiene certeza de que no hay agua, no busca; si duda, debe buscar en lo cercano; y si tiene certeza de que la hay, debe ir por ella, mientras no salga el tiempo de la oración ni tema por sí mismo.",
-        "uk": "Якщо він упевнений, що води немає, він не шукає; якщо сумнівається, зобов'язаний шукати поблизу себе; а якщо впевнений у її наявності, зобов'язаний іти по неї, поки не вийде час молитви й поки не боїться за себе."
+        "ar": "يجب طلب الماء لكل صلاة إن علم وجوده أو ظنّه أو شكّ فيه أو توهّمه، طلباً لا يشقّ به، ولا يجب إن تحقّق عدمه.",
+        "en": "Searching for water is obligatory for every prayer if he knows it is there, thinks it likely, is in doubt about it, or considers it a faint possibility, by a search that causes him no hardship; it is not obligatory if he is certain there is none.",
+        "ru": "Искать воду обязательно перед каждой молитвой, если он знает о её наличии, предполагает его, сомневается в нём или считает его маловероятным, — таким поиском, который ему не обременителен; если же он удостоверился, что воды нет, искать не обязательно.",
+        "es": "Debe buscar el agua para cada oración si sabe que la hay, lo cree probable, lo duda o lo considera improbable, con una búsqueda que no le cause penuria; y no debe buscarla si tiene la certeza de que no la hay.",
+        "uk": "Шукати воду обов'язково перед кожною молитвою, якщо він знає про її наявність, припускає її, сумнівається в ній або вважає її малоймовірною, — таким пошуком, що не обтяжує його; якщо ж він переконався, що води немає, шукати не обов'язково."
       },
       "sources": [
         {
@@ -159,12 +159,12 @@
       ]
     }
   },
-  "revisedAt": "2026-10-20",
+  "revisedAt": "2026-12-21",
   "revisionNote": {
-    "ar": "صُحّح قول الشافعية: من تيقّن فقد الماء تيمّم بلا طلب، وقول الحنفية: يكون الطلب مقدار غلوة فيما دون الميل.",
-    "en": "The Shāfiʿī position was corrected: whoever is certain there is no water performs the dry ablution without searching; and the Ḥanafī position: the search extends a bowshot, within less than a mile.",
-    "ru": "Исправлено мнение шафиитов: уверенный в отсутствии воды совершает таяммум без поиска; и мнение ханафитов: поиск ведётся на расстоянии полёта стрелы, в пределах меньше мили.",
-    "es": "Se corrigió la posición shāfiʿí: quien tiene certeza de que no hay agua hace el tayammum sin buscar; y la ḥanafí: la búsqueda llega a un tiro de flecha, a menos de una milla.",
-    "uk": "Виправлено думку шафіїтів: той, хто впевнений у відсутності води, здійснює таяммум без пошуку; і думку ханафітів: пошук ведеться на відстань польоту стріли, у межах менше милі."
+    "ar": "بُيّن أن طلب الماء عند المالكية يجب لكل صلاة ولو مع توهّم وجوده، طلباً لا يشقّ به.",
+    "en": "It was made clear that for the Mālikīs searching for water is obligatory for every prayer, even when its presence is only a faint possibility, by a search that causes no hardship.",
+    "ru": "Пояснено, что у маликитов искать воду обязательно перед каждой молитвой, даже если её наличие лишь маловероятно, — таким поиском, который не обременителен.",
+    "es": "Se aclaró que para los malikíes buscar el agua es obligatorio para cada oración, aunque solo la considere improbable, con una búsqueda que no le cause penuria.",
+    "uk": "Пояснено, що в малікітів шукати воду обов'язково перед кожною молитвою, навіть якщо її наявність лише малоймовірна, — таким пошуком, що не обтяжує."
   }
 }

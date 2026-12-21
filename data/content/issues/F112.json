@@ -28,11 +28,11 @@
   "rulings": {
     "hanafi": {
       "text": {
-        "ar": "ركن النكاح واحد لا غير، وهو الإيجاب والقبول. وما سواه — كالشاهدين والوليّ — شرطُ صحّةٍ لا ركن، والفرق بينهما أن الركن جزءٌ من ماهية العقد والشرط خارجٌ عنها.",
-        "en": "The pillar of marriage is one alone: offer and acceptance. Everything else — the two witnesses, the guardian — is a condition of validity, not a pillar; a pillar is part of the contract's very substance, whereas a condition lies outside it.",
-        "ru": "Столп брака только один — предложение и принятие. Всё остальное, как двое свидетелей и опекун, есть условие действительности, а не столп: столп составляет саму суть договора, а условие находится вне её.",
-        "es": "El pilar del matrimonio es uno solo: la oferta y la aceptación. Todo lo demás —los dos testigos, el tutor— es condición de validez y no pilar; el pilar forma parte de la sustancia misma del contrato, mientras que la condición le es externa.",
-        "uk": "Стовп шлюбу лише один — пропозиція та прийняття. Усе інше, як-от двоє свідків і опікун, є умовою дійсності, а не стовпом: стовп становить саму сутність договору, а умова перебуває поза нею."
+        "ar": "ركن النكاح واحد لا غير، وهو الإيجاب والقبول. وما سواه كالشاهدين شرطُ صحّةٍ لا ركن، والوليّ شرطٌ في نكاح الصغيرة والمجنونة دون الحرّة البالغة العاقلة، والفرق بينهما أن الركن جزءٌ من ماهية العقد والشرط خارجٌ عنها.",
+        "en": "The pillar of marriage is one alone: offer and acceptance. Everything else, such as the two witnesses, is a condition of validity, not a pillar; the guardian is a condition in the marriage of a minor girl and an insane woman, but not of a free, adult, sane woman. A pillar is part of the contract's very substance, whereas a condition lies outside it.",
+        "ru": "Столп брака только один — предложение и принятие. Всё остальное, как двое свидетелей, есть условие действительности, а не столп; опекун же — условие в браке малолетней и умалишённой, но не свободной совершеннолетней разумной женщины. Разница в том, что столп составляет саму суть договора, а условие находится вне её.",
+        "es": "El pilar del matrimonio es uno solo: la oferta y la aceptación. Lo demás, como los dos testigos, es condición de validez y no pilar; y el tutor es condición en el matrimonio de la menor y de la demente, no en el de la mujer libre, adulta y en su sano juicio. El pilar forma parte de la sustancia misma del contrato, mientras que la condición le es externa.",
+        "uk": "Стовп шлюбу лише один — пропозиція та прийняття. Усе інше, як-от двоє свідків, є умовою дійсності, а не стовпом; опікун же — умова в шлюбі малолітньої та божевільної, але не вільної, повнолітньої та осудної жінки. Різниця в тому, що стовп становить саму сутність договору, а умова перебуває поза нею."
       },
       "sources": [
         {
@@ -92,11 +92,11 @@
     },
     "shafii": {
       "text": {
-        "ar": "أركان النكاح خمسة: الصيغة، والزوج، والزوجة، والوليّ، وشاهدا عدل. فالشهادة عندهم ركنٌ في العقد نفسه لا شرطٌ خارجَه، فلا ينعقد النكاح بحضرة غير عدلين.",
-        "en": "The pillars of marriage are five: the formula, the husband, the wife, the guardian, and two upright witnesses. Witnessing here is a pillar within the contract itself rather than a condition outside it, so no marriage is concluded except in the presence of two upright witnesses.",
-        "ru": "Столпов брака пять: формула, муж, жена, опекун и двое праведных свидетелей. Свидетельствование здесь есть столп самого договора, а не внешнее условие, поэтому брак не заключается иначе как в присутствии двоих праведных свидетелей.",
-        "es": "Los pilares del matrimonio son cinco: la fórmula, el esposo, la esposa, el tutor y dos testigos íntegros. Aquí el testimonio es un pilar del contrato mismo y no una condición externa, de modo que no se concluye matrimonio sino en presencia de dos testigos íntegros.",
-        "uk": "Стовпів шлюбу п'ять: формула, чоловік, дружина, опікун та двоє праведних свідків. Свідчення тут є стовпом самого договору, а не зовнішньою умовою, тож шлюб не укладається інакше як у присутності двох праведних свідків."
+        "ar": "أركان النكاح خمسة: الصيغة، والزوج، والزوجة، والوليّ، وشاهدا عدل. فالشهادة عندهم ركنٌ في العقد نفسه لا شرطٌ خارجَه، فلا ينعقد النكاح بحضرة فاسقين، وينعقد بمستورَي العدالة.",
+        "en": "The pillars of marriage are five: the formula, the husband, the wife, the guardian, and two upright witnesses. Witnessing here is a pillar within the contract itself rather than a condition outside it, so no marriage is concluded in the presence of two sinful (fāsiq) witnesses, but it is concluded with two whose uprightness is only outwardly known (mastūr).",
+        "ru": "Столпов брака пять: формула, муж, жена, опекун и двое праведных свидетелей. Свидетельствование здесь есть столп самого договора, а не внешнее условие, поэтому брак не заключается в присутствии двух нечестивцев, но заключается при двух свидетелях с внешней праведностью.",
+        "es": "Los pilares del matrimonio son cinco: la fórmula, el esposo, la esposa, el tutor y dos testigos íntegros. Aquí el testimonio es un pilar del contrato mismo y no una condición externa, de modo que el matrimonio no se concluye en presencia de dos testigos impíos (fāsiq), y sí con dos de integridad aparente (mastūr al-ʿadālah).",
+        "uk": "Стовпів шлюбу п'ять: формула, чоловік, дружина, опікун та двоє праведних свідків. Свідчення тут є стовпом самого договору, а не зовнішньою умовою, тож шлюб не укладається в присутності двох нечестивців, але укладається за двох свідків із зовнішньою праведністю."
       },
       "sources": [
         {
@@ -154,5 +154,13 @@
         }
       ]
     }
+  },
+  "revisedAt": "2026-12-21",
+  "revisionNote": {
+    "ar": "الوليّ ليس شرطاً في نكاح الحرّة البالغة العاقلة عند الحنفية. أُضيف أن النكاح ينعقد عند الشافعية بشاهدين مستورَي العدالة.",
+    "en": "For the Ḥanafīs the guardian is not a condition in the marriage of a free, adult, sane woman. Added: for the Shāfiʿīs marriage is concluded with two witnesses whose uprightness is only outwardly known (mastūr).",
+    "ru": "У ханафитов опекун не является условием брака свободной совершеннолетней разумной женщины. Добавлено, что у шафиитов брак заключается при двух свидетелях с внешней праведностью.",
+    "es": "Para los hanafíes, el tutor no es condición en el matrimonio de la mujer libre, adulta y en su sano juicio. Se añadió que para los shafiʿíes el matrimonio se concluye con dos testigos de integridad aparente.",
+    "uk": "У ханафітів опікун не є умовою шлюбу вільної, повнолітньої та осудної жінки. Додано, що в шафіїтів шлюб укладається за двох свідків із зовнішньою праведністю."
   }
 }

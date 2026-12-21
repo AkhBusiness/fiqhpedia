@@ -28,7 +28,7 @@
   "agreed": true,
   "rulings": {
     "hanafi": {
-      "grade": "wajib",
+      "grade": "fard",
       "text": {
         "ar": "صلاته باطلة، وتلزمه إعادتها بعد التطهّر، تذكّر في الوقت أو بعده، لأن الطهارة شرط لا يسقط بالنسيان.",
         "en": "His prayer is void, and he must repeat it after purifying — whether he remembered within the time or after it — since purity is a condition that forgetfulness does not lift.",
@@ -61,7 +61,7 @@
       ]
     },
     "maliki": {
-      "grade": "wajib",
+      "grade": "fard",
       "text": {
         "ar": "صلاته باطلة، وتلزمه إعادتها متى تذكّر ولو بعد خروج الوقت، لأن طهارة الحدث شرط صحّة لا يسقط بالنسيان.",
         "en": "His prayer is void, and he must repeat it whenever he remembers, even after the time has passed, since purity from impurity is a condition of validity that forgetfulness does not lift.",
@@ -94,7 +94,7 @@
       ]
     },
     "shafii": {
-      "grade": "wajib",
+      "grade": "fard",
       "text": {
         "ar": "صلاته باطلة، ويلزمه قضاؤها متى تذكّر، لقوله ﷺ: «لا تُقبل صلاة بغير طهور»؛ والنسيان يُسقط الإثم ولا يُصحّح الصلاة.",
         "en": "His prayer is void, and he must make it up whenever he remembers, on the strength of his saying ﷺ: “No prayer is accepted without purity”; forgetfulness lifts the sin but does not make the prayer valid.",

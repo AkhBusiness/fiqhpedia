@@ -56,7 +56,8 @@
           "uk": "«Маракі аль-Фалях»"
         }
       ],
-      "grade": "fard"
+      "grade": "fard",
+      "nature": "shart"
     },
     "maliki": {
       "text": {
@@ -89,7 +90,8 @@
           "uk": "«Мінах аль-Джаліль»"
         }
       ],
-      "grade": "wajib"
+      "grade": "fard",
+      "nature": "shart"
     },
     "shafii": {
       "text": {
@@ -122,7 +124,8 @@
           "uk": "«Мугні аль-Мухтадж»"
         }
       ],
-      "grade": "wajib"
+      "grade": "fard",
+      "nature": "shart"
     },
     "hanbali": {
       "text": {
@@ -155,7 +158,8 @@
           "uk": "«Аль-Інсаф»"
         }
       ],
-      "grade": "wajib"
+      "grade": "fard",
+      "nature": "shart"
     }
   }
 }
