@@ -1,6 +1,6 @@
 "use client"
 
-import { useState } from "react"
+import { useState, useEffect } from "react"
 import Link from "next/link"
 import { ArrowLeft, ArrowRight, BookMarked, BookOpen, FileText, GraduationCap, ListChecks, Search, Sparkles } from "lucide-react"
 import featuredJson from "@/data/featured.json"
@@ -10,6 +10,7 @@ import {
   displayRef,
   gradeLabels,
   isRecentlyAdded,
+  useIsRecent,
   type Lang,
   type Localized,
   rtlLangs,
@@ -57,6 +58,10 @@ export function HomeSection({ lang, onGo, onSearch }: HomeSectionProps) {
   const isRtl = rtlLangs.includes(lang)
   const Arrow = isRtl ? ArrowLeft : ArrowRight
   const recent = recentlyAdded(5)
+  // Client-only: avoid hydration mismatch on "new" badges (React #418).
+  // The static HTML renders no badges; they appear after mount.
+  const [clientNow, setClientNow] = useState<Date | null>(null)
+  useEffect(() => { setClientNow(new Date()) }, [])
   const books = categories.filter((c) => (counts[c.id] ?? 0) > 0)
   const empty = categories.filter((c) => (counts[c.id] ?? 0) === 0)
   const issueTotal = Object.values(counts).reduce((a, b) => a + b, 0)
@@ -306,7 +311,7 @@ export function HomeSection({ lang, onGo, onSearch }: HomeSectionProps) {
                       <span className="block text-[13px] text-muted-foreground">{i.chapter[lang]}</span>
                     ) : null}
                   </span>
-                  {isRecentlyAdded(i.addedAt) ? (
+                  {clientNow && isRecentlyAdded(i.addedAt, clientNow) ? (
                     <span className="shrink-0 rounded-md bg-emerald-700 px-2 py-0.5 text-[13px] font-bold text-white dark:bg-emerald-500 dark:text-emerald-950">
                       {ui.newTag[lang]}
                     </span>
