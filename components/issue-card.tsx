@@ -15,7 +15,7 @@ import {
   type Lang,
   type SchoolKey,
   schools,
-  ui, displayRef, isRecentlyAdded, isRecentlyRevised } from "@/lib/fiqh-data"
+  ui, displayRef, useIsRecent } from "@/lib/fiqh-data"
 
 /* Five issues carry a clock; the other hundred and fifteen should not carry
    the astronomy that drives it. */
@@ -49,6 +49,7 @@ export function IssueCard({
 }: IssueCardProps) {
   const shownSchools = visibleSchools ? schools.filter((s) => visibleSchools.includes(s.key)) : schools
   const simplified = viewMode === "simplified"
+  const { fresh, revised } = useIsRecent(issue.addedAt, issue.revisedAt)
 
   const [copied, setCopied] = useState(false)
   const [speaking, setSpeaking] = useState(false)
@@ -144,11 +145,14 @@ export function IssueCard({
             {displayRef(issue.ref, lang)}
           </span>
           {issue.chapter ? (
-            <span className="rounded-md border border-white/10 bg-white/5 px-2 py-0.5 text-[13px] font-semibold text-foreground/80">
+            <Link
+              href={`/${lang}/fiqh#${issue.ref}`}
+              className="rounded-md border border-white/10 bg-white/5 px-2 py-0.5 text-[13px] font-semibold text-foreground/80 transition-colors hover:bg-white/10"
+            >
               {issue.chapter[lang]}
-            </span>
+            </Link>
           ) : null}
-          {isRecentlyAdded(issue.addedAt) ? (
+          {fresh ? (
             <span
               title={ui.newTagTitle[lang]}
               /* Solid green, not an outline: the grade badges are all
@@ -161,7 +165,7 @@ export function IssueCard({
               {ui.newTag[lang]}
             </span>
           ) : null}
-          {isRecentlyRevised(issue.revisedAt, issue.addedAt) ? (
+          {revised ? (
             <Link
               href={`/${lang}/changelog`}
               /* The note, not the generic string, is the point: "revised" on

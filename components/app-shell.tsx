@@ -306,16 +306,16 @@ export function AppShell({ lang, section, entry }: AppShellProps) {
       <footer className="mt-4 border-t border-white/10">
         <div className="mx-auto max-w-6xl px-4 py-6 sm:px-6">
           <nav className="mb-3 flex flex-wrap justify-center gap-x-5 gap-y-1" aria-label={ui.aboutSection[lang]}>
-            <Link href={`/${lang}/about`} className="inline-flex min-h-11 items-center text-[13px] font-semibold text-muted-foreground hover:text-foreground">
+            <Link href={`/${lang}/about`} className="inline-flex min-h-11 min-w-11 items-center justify-center text-[13px] font-semibold text-muted-foreground hover:text-foreground">
               {ui.aboutSection[lang]}
             </Link>
-            <Link href={`/${lang}/sources`} className="inline-flex min-h-11 items-center text-[13px] font-semibold text-muted-foreground hover:text-foreground">
+            <Link href={`/${lang}/sources`} className="inline-flex min-h-11 min-w-11 items-center justify-center text-[13px] font-semibold text-muted-foreground hover:text-foreground">
               {ui.sourcesSection[lang]}
             </Link>
-            <Link href={`/${lang}/changelog`} className="inline-flex min-h-11 items-center text-[13px] font-semibold text-muted-foreground hover:text-foreground">
+            <Link href={`/${lang}/changelog`} className="inline-flex min-h-11 min-w-11 items-center justify-center text-[13px] font-semibold text-muted-foreground hover:text-foreground">
               {ui.changelogSection[lang]}
             </Link>
-            <Link href={`/${lang}/quiz`} className="inline-flex min-h-11 items-center text-[13px] font-semibold text-muted-foreground hover:text-foreground">
+            <Link href={`/${lang}/quiz`} className="inline-flex min-h-11 min-w-11 items-center justify-center text-[13px] font-semibold text-muted-foreground hover:text-foreground">
               {ui.quizSection[lang]}
             </Link>
           </nav>

@@ -2,7 +2,7 @@
 
 import Link from "next/link"
 import { Bookmark, BookMarked, ChevronLeft, ChevronRight } from "lucide-react"
-import { type Issue, type Lang, displayRef, isRecentlyAdded, isRecentlyRevised, rtlLangs, ui } from "@/lib/fiqh-data"
+import { type Issue, type Lang, displayRef, useIsRecent, rtlLangs, ui } from "@/lib/fiqh-data"
 import { entryPath } from "@/lib/site"
 
 interface IssueRowProps {
@@ -23,8 +23,7 @@ interface IssueRowProps {
 export function IssueRow({ issue, lang, bookmarked, onToggleBookmark }: IssueRowProps) {
   const isRtl = rtlLangs.includes(lang)
   const Arrow = isRtl ? ChevronLeft : ChevronRight
-  const fresh = isRecentlyAdded(issue.addedAt)
-  const revised = isRecentlyRevised(issue.revisedAt, issue.addedAt)
+  const { fresh, revised } = useIsRecent(issue.addedAt, issue.revisedAt)
 
   return (
     <li

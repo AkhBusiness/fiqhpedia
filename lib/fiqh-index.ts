@@ -97,7 +97,15 @@ export function chaptersOf(categoryId: string): { key: string; name: Localized; 
 export function recentlyAdded(limit = 10) {
   return issues
     .filter((i) => i.addedAt)
-    .sort((a, b) => (b.addedAt ?? "").localeCompare(a.addedAt ?? ""))
+    .sort((a, b) => {
+      const cmp = (b.addedAt ?? "").localeCompare(a.addedAt ?? "")
+      if (cmp !== 0) return cmp
+      // Same date: highest ref number first (newest content last in the
+      // batch is listed first). Extract the numeric suffix from "F151".
+      const na = Number(a.ref.replace(/\D/g, "")) || 0
+      const nb = Number(b.ref.replace(/\D/g, "")) || 0
+      return nb - na
+    })
     .slice(0, limit)
 }
 
