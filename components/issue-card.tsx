@@ -15,7 +15,8 @@ import {
   type Lang,
   type SchoolKey,
   schools,
-  ui, displayRef, useIsRecent } from "@/lib/fiqh-data"
+  ui, displayRef } from "@/lib/fiqh-data"
+import { useIsRecent } from "@/lib/use-is-recent"
 
 /* Five issues carry a clock; the other hundred and fifteen should not carry
    the astronomy that drives it. */

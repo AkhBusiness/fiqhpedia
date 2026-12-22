@@ -2,7 +2,8 @@
 
 import Link from "next/link"
 import { Bookmark, BookMarked, ChevronLeft, ChevronRight } from "lucide-react"
-import { type Issue, type Lang, displayRef, useIsRecent, rtlLangs, ui } from "@/lib/fiqh-data"
+import { type Issue, type Lang, displayRef, rtlLangs, ui } from "@/lib/fiqh-data"
+import { useIsRecent } from "@/lib/use-is-recent"
 import { entryPath } from "@/lib/site"
 
 interface IssueRowProps {
