@@ -10,7 +10,6 @@ import {
   displayRef,
   gradeLabels,
   isRecentlyAdded,
-  useIsRecent,
   type Lang,
   type Localized,
   rtlLangs,
