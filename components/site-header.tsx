@@ -40,7 +40,7 @@ export function SiteHeader({
               </h1>
               <span
                 title={ui.betaNote[lang]}
-                className="shrink-0 rounded-full border border-amber-500/40 bg-amber-500/15 px-2 py-0.5 text-[13px] font-bold text-amber-500 max-sm:hidden"
+                className="shrink-0 rounded-full border border-amber-500/40 bg-amber-500/15 px-2 py-0.5 text-[13px] font-bold text-amber-800 dark:text-amber-500 max-sm:hidden"
               >
                 {ui.betaTag[lang]}
               </span>

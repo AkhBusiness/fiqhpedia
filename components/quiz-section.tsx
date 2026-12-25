@@ -96,8 +96,41 @@ function buildQuestions(data: QuizData, lang: Lang, school: SchoolKey, book: str
     .filter((a) => inBook(a.bookId) && a.grades[school])
     .map((a) => {
       const right = a.grades[school]
-      const pool = GRADES.filter((g) => g !== right && (school === "hanafi" || g !== SIBLING[right]))
-      const opts = shuffle([right, ...shuffle(pool).slice(0, 3)])
+      // Outside the Hanafi school, remove BOTH siblings of a pair from the
+      // pool — not just the sibling of the correct answer.  Otherwise
+      // fard+wajib or sunnah+mandub can appear together as wrong options.
+      const pool = school === "hanafi"
+        ? GRADES.filter((g) => g !== right)
+        : GRADES.filter((g) => {
+            if (g === right) return false
+            if (g === SIBLING[right]) return false
+            return true
+          })
+      // From the filtered pool, pick 3.  Then deduplicate sibling pairs
+      // among the picked wrong answers: if both halves of a pair slipped
+      // through (shouldn't happen after the filter above, but safety net),
+      // drop one and re-pick.
+      let wrong = shuffle(pool).slice(0, 3)
+      if (school !== "hanafi") {
+        const seen = new Set<string>()
+        wrong = wrong.filter((g) => {
+          const sib = SIBLING[g]
+          if (sib && seen.has(sib)) return false
+          seen.add(g)
+          return true
+        })
+        // If we dropped one, fill from remaining pool
+        if (wrong.length < 3) {
+          const used = new Set([right, ...wrong])
+          for (const g of shuffle(pool)) {
+            if (!used.has(g) && !wrong.some((w) => SIBLING[w] === g)) {
+              wrong.push(g)
+              if (wrong.length === 3) break
+            }
+          }
+        }
+      }
+      const opts = shuffle([right, ...wrong])
       return {
         key: `a-${a.ref}`,
         title: a.title,
@@ -200,7 +233,7 @@ export function QuizSection({ lang }: { lang: Lang }) {
   }, [finished, pct, bestKey])
 
   const chip = (on: boolean) =>
-    `inline-flex min-h-11 items-center gap-2 rounded-full border px-4 text-[13px] font-semibold transition-colors ${
+    `inline-flex min-h-11 min-w-11 items-center justify-center gap-2 rounded-full border px-4 text-[13px] font-semibold transition-colors ${
       on ? "border-foreground/40 bg-foreground text-background" : "border-white/15 bg-white/5 text-foreground hover:border-white/30"
     }`
 
