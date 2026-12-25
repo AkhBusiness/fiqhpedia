@@ -228,8 +228,8 @@ export function HomeSection({ lang, onGo, onSearch }: HomeSectionProps) {
                 title={ui.comingSoon[lang]}
                 className="flex min-h-14 w-full items-center justify-between gap-2 rounded-xl border border-dashed border-white/10 px-4 text-start transition-colors hover:border-white/25"
               >
-                <span className="text-sm font-medium text-muted-foreground/60">{c.name[lang]}</span>
-                <span className="rounded-full bg-white/10 px-1.5 py-0.5 text-[13px] font-bold text-muted-foreground/70">
+                <span className="text-sm font-medium text-muted-foreground">{c.name[lang]}</span>
+                <span className="rounded-full bg-white/10 px-1.5 py-0.5 text-[13px] font-bold text-muted-foreground">
                   {ui.comingSoon[lang]}
                 </span>
               </Link>

@@ -453,10 +453,10 @@ const SCHOOL_COLORS: Record<SchoolKey, School["color"]> = {
     glow: "hover:shadow-[0_0_24px_-6px] hover:shadow-emerald-500/40",
   },
   shafii: {
-    text: "text-blue-700 dark:text-blue-500",
+    text: "text-blue-700 dark:text-blue-400",
     border: "border-blue-500/40",
     badgeBg: "bg-blue-500/15",
-    badgeText: "text-blue-700 dark:text-blue-500",
+    badgeText: "text-blue-700 dark:text-blue-400",
     dot: "bg-blue-500",
     ring: "hover:border-blue-500/70",
     glow: "hover:shadow-[0_0_24px_-6px] hover:shadow-blue-500/40",
@@ -485,7 +485,7 @@ const SCHOOL_COLORS: Record<SchoolKey, School["color"]> = {
 export const CHAPTER_ACCENTS: Record<string, TheologyProof["accent"]> = {
   // الإلهيات — إثبات الخالق ووحدانيته
   ilahiyyat: {
-    text: "text-amber-600 dark:text-amber-400",
+    text: "text-amber-800 dark:text-amber-400",
     border: "border-amber-500/40",
     dot: "bg-amber-500",
     ring: "hover:border-amber-500/70",
@@ -845,10 +845,17 @@ interface Field {
 }
 function toField(parts: string[]): Field {
   const text = normalizeSearch(parts.join(" \u0000 "))
-  return { text, stems: new Set(text.split(" ").map(stem)) }
+  return { text, stems: new Set(text.split(" ").filter(Boolean).map(stem)) }
+}
+/** Words in the field, for whole-word matching. */
+function fieldWords(f: Field): Set<string> {
+  return (f as { _words?: Set<string> })._words ??
+    ((f as { _words?: Set<string> })._words = new Set(f.text.split(" ").filter(Boolean)))
 }
 function fieldHas(f: Field, g: TokenGroup): boolean {
-  for (const form of g.forms) if (f.text.includes(form)) return true
+  // Whole-word match: "لبس" must be a standalone word, not inside "البسملة".
+  const words = fieldWords(f)
+  for (const form of g.forms) if (words.has(form)) return true
   for (const st of g.stems) if (f.stems.has(st)) return true
   return false
 }
