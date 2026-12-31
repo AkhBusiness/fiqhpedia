@@ -20,8 +20,8 @@
   "summary": {
     "ar": "ما الحكم إذا غمّ هلال رمضان ولم يُرَ ليلة الثلاثين من شعبان؟",
     "en": "What is the ruling if the crescent of Ramadan is obscured and not seen on the thirtieth night of Shaʿbān?",
-    "ru": "Каково постановление, если новолуние Рамадана скрыт и не был увиден в тридцатую ночь Шаабана?",
-    "es": "¿Cuál es la norma si la luna nueva de Ramadán está oculta y no se ve en la trigésima noche?",
+    "ru": "Каково постановление, если новолуние Рамадана скрыто и не было увидено в тридцатую ночь Шаабана?",
+    "es": "¿Cuál es la norma si la luna nueva de Ramadán está oculta y no se ve en la trigésima noche de Shaʿbān?",
     "uk": "Яка постанова, якщо молодик Рамадана прихований і не був побачений на тридцяту ніч Шаабана?"
   },
   "rulings": {
@@ -29,9 +29,9 @@
       "text": {
         "ar": "إذا غُمّ الهلال ليلة الثلاثين من شعبان وجب إكمال شعبان ثلاثين يوماً، ولا يُصام يوم الشك إلا نفلاً، ويُكره صومه عن واجب آخر، ويُكره تحريماً إن جزم أنه عن رمضان.",
         "en": "If the crescent is obscured on the thirtieth night of Shaʿbān, it is obligatory to complete Shaʿbān as thirty days. The day of doubt is fasted only as a voluntary fast; fasting it for another obligatory fast is disliked, and fasting it decisively as Ramadan is prohibitively disliked.",
-        "ru": "Если новолуние скрыто в тридцатую ночь Шаабана, обязательно завершить Шаабан тридцатью днями. В день сомнения постятся только добровольно; поститься в него за другой обязательный пост нежелательно, а поститься в него с твёрдым намерением Рамадана — запретно-нежелательно.",
-        "es": "Si la luna nueva está oculta en la trigésima noche de Shaʿbān, es obligatorio completar Shaʿbān a treinta días. El día de la duda solo se ayuna como ayuno voluntario; ayunarlo por otro ayuno obligatorio es reprobable, y ayunarlo con la intención firme de Ramadán es reprobable en grado prohibitivo.",
-        "uk": "Якщо молодик прихований у тридцяту ніч Шаабана, обов'язково завершити Шаабан тридцятьма днями. День сумніву постять лише добровільно; постити його за інший обов'язковий піст небажано, а постити його з твердим наміром Рамадану — небажано на межі заборони."
+        "ru": "Если новолуние скрыто в тридцатую ночь Шаабана, обязательно завершить Шаабан тридцатью днями. В день сомнения постятся только добровольно; поститься в него за другой обязательный пост нежелательно, а поститься в него с твёрдым намерением Рамадана — крайне нежелательно (макрух тахриман).",
+        "es": "Si la luna nueva está oculta en la trigésima noche de Shaʿbān, es obligatorio completar Shaʿbān a treinta días. El día de la duda solo se ayuna como ayuno voluntario; ayunarlo por otro ayuno obligatorio es reprobable, y ayunarlo con la intención firme de Ramadán es reprobable con carácter prohibitivo (makrūh taḥrīman).",
+        "uk": "Якщо молодик прихований у тридцяту ніч Шаабана, обов'язково завершити Шаабан тридцятьма днями. День сумніву постять лише добровільно; постити його за інший обов'язковий піст небажано, а постити його з твердим наміром Рамадану — вкрай небажано (макрух тахріман)."
       },
       "sources": [
         {
@@ -90,7 +90,7 @@
         "en": "If clouds or dust obstruct sighting the crescent on the thirtieth night of Shaʿbān, completing the month as thirty days is obligatory, based on the Prophet's saying: \"If it is obscured, then estimate for it.\"",
         "ru": "Если облака или пыль препятствуют видимости новолуния в тридцатую ночь Шаабана, обязательно завершить месяц тридцатью днями согласно словам Пророка: «Если он скрыт от вас, то отмеряйте его».",
         "es": "Si nubes o polvo impiden ver la luna nueva en la trigésima noche de Shaʿbān, es obligatorio completar el mes a treinta días, basándose en el dicho del Profeta: \"Si está oculto para vosotros, entonces estimadlo\".",
-        "uk": "Якщо хмари чи пил перешкоджають видимості молодика в тридцяту ніч Шаабана, обов'язково завершити місяць тридцятьма днями згідно зі словами Пророка ﷺ: «Якщо він прихований від вас, то відміряйте його», тобто доведіть лік до тридцяти."
+        "uk": "Якщо хмари чи пил перешкоджають видимості молодика в тридцяту ніч Шаабана, обов'язково завершити місяць тридцятьма днями згідно зі словами Пророка ﷺ: «Якщо він прихований від вас, то відміряйте його»."
       },
       "sources": [
         {
@@ -119,11 +119,11 @@
     },
     "hanbali": {
       "text": {
-        "ar": "إذا حال ليلة الثلاثين من شعبان غيم أو قتر وجب صومه بنية رمضان احتياطاً ولا يجب إتمام شعبان ثلاثين يوماً.",
-        "en": "If clouds or dust obstruct the thirtieth night of Shaʿbān, it is obligatory to fast it with the intention of Ramadan out of precaution, and completing Shaʿbān as thirty days is not obligatory.",
-        "ru": "Если в тридцатую ночь Шаабана мешают облака или пыль, обязательно поститься в этот день с намерением Рамадана из предосторожности, и завершение Шаабана тридцатью днями не является обязательным.",
-        "es": "Si nubes o polvo obstruyen la trigésima noche de Shaʿbān, es obligatorio ayunarlo con la intención de Ramadán por precaución, y no es obligatorio completar Shaʿbān a treinta días.",
-        "uk": "Якщо в тридцяту ніч Шаабана заважають хмари чи пил, обов'язково постити в цей день з наміром Рамадану з перестороги, і завершення Шаабана тридцятьма днями не є обов'язковим."
+        "ar": "إذا حال ليلة الثلاثين من شعبان غيم أو قتر وجب صوم يوم الثلاثين بنية رمضان احتياطاً ولا يجب إتمام شعبان ثلاثين يوماً.",
+        "en": "If clouds or dust obstruct the thirtieth night of Shaʿbān, it is obligatory to fast the thirtieth day with the intention of Ramadan out of precaution, and completing Shaʿbān as thirty days is not obligatory.",
+        "ru": "Если в тридцатую ночь Шаабана мешают облака или пыль, обязательно поститься в тридцатый день с намерением Рамадана из предосторожности, и завершение Шаабана тридцатью днями не является обязательным.",
+        "es": "Si nubes o polvo obstruyen la trigésima noche de Shaʿbān, es obligatorio ayunar el día treinta con la intención de Ramadán por precaución, y no es obligatorio completar Shaʿbān a treinta días.",
+        "uk": "Якщо в тридцяту ніч Шаабана заважають хмари чи пил, обов'язково постити в тридцятий день з наміром Рамадану з перестороги, і завершення Шаабана тридцятьма днями не є обов'язковим."
       },
       "sources": [
         {

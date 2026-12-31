@@ -92,11 +92,11 @@
     },
     "shafii": {
       "text": {
-        "ar": "يبطل التيمم بكلّ ما ينقض الوضوء، وبرؤية الماء قبل الإحرام بالصلاة لمن تيمّم لفقده، وبالردّة.",
-        "en": "The dry ablution is voided by everything that breaks the ablution, by sighting water before entering the prayer for one who performed it for want of water, and by apostasy.",
-        "ru": "Таяммум становится недействительным от всего, что нарушает омовение, от вида воды до вступления в молитву для того, кто совершил его из-за её отсутствия, и от вероотступничества.",
-        "es": "El tayammum se anula por todo lo que rompe la ablución, por ver agua antes de entrar en la oración quien lo hizo por falta de ella, y por la apostasía.",
-        "uk": "Таяммум стає недійсним від усього, що порушує омивання, від вигляду води до вступу в молитву для того, хто здійснив його через її відсутність, і від віровідступництва."
+        "ar": "يبطل التيمم بكلّ ما ينقض الوضوء، وبرؤية الماء لمن تيمّم لفقده قبل الإحرام بالصلاة، أو في أثنائها إن كانت ممّا يلزمه قضاؤه، وبالردّة.",
+        "en": "The dry ablution is voided by everything that breaks the ablution, by sighting water, for one who performed it for want of water, before entering the prayer, or during it if it is a prayer he is required to make up, and by apostasy.",
+        "ru": "Таяммум становится недействительным от всего, что нарушает омовение, от того, что совершивший его из-за отсутствия воды увидел её до вступления в молитву или во время молитвы, если это такая молитва, которую он обязан восполнить, и от вероотступничества.",
+        "es": "El tayammum se anula por todo lo que rompe la ablución, por ver agua quien lo hizo por falta de ella, antes de entrar en la oración o durante ella si es de las que deberá recuperar, y por la apostasía.",
+        "uk": "Таяммум стає недійсним від усього, що порушує омивання, від того, що людина, яка здійснила його через відсутність води, побачила її до вступу в молитву або під час молитви, якщо це така молитва, яку вона зобов'язана відшкодувати, і від віровідступництва."
       },
       "sources": [
         {
@@ -154,5 +154,13 @@
         }
       ]
     }
+  },
+  "revisedAt": "2026-12-31",
+  "revisionNote": {
+    "ar": "الشافعية: رؤية الماء في أثناء صلاة يلزم قضاؤها تُبطل التيمّم أيضاً.",
+    "en": "For the Shāfiʿīs: sighting water during a prayer that must be made up also voids the dry ablution.",
+    "es": "Para los shafiʿíes: ver agua durante una oración que deberá recuperarse también anula el tayammum.",
+    "ru": "У шафиитов: если увидеть воду во время молитвы, которую обязательно восполнить, таяммум также становится недействительным.",
+    "uk": "У шафіїтів: якщо побачити воду під час молитви, яку обов'язково відшкодувати, таяммум також стає недійсним."
   }
 }

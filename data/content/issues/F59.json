@@ -94,11 +94,11 @@
     },
     "shafii": {
       "text": {
-        "ar": "يبطل الصيام بوصول أيّ عين من الأعيان (كالدخان والبخور وما يُستنشق ممّا له جِرْم) إلى الجوف من منفذ مفتوح عمداً.",
-        "en": "The fast is invalidated by the intentional arrival of any physical substance (such as smoke, incense, and inhaled matter that has substance) into the body cavity through an open orifice.",
-        "ru": "Пост аннулируется при намеренном попадании любого материального вещества (как дым, благовония и вдыхаемое, имеющее массу) в полость тела через открытое отверстие.",
-        "es": "El ayuno se invalida con la llegada intencional de cualquier sustancia física (como humo, incienso y materia inhalada que tenga sustancia) a la cavidad corporal por un orificio abierto.",
-        "uk": "Піст анулюється при навмисному потраплянні будь-якої матеріальної речовини (як дим, пахощі та вдихуване, що має масу) у порожнину тіла через відкритий отвір."
+        "ar": "يبطل الصيام بوصول أيّ عين من الأعيان (كدخان التبغ وما يُستنشق ممّا له جِرْم) إلى الجوف من منفذ مفتوح عمداً، ولا يُفطّر دخان البخور ولا رائحته لأنه أثر لا عين.",
+        "en": "The fast is invalidated by the intentional arrival of any physical substance (such as tobacco smoke and inhaled matter that has substance) into the body cavity through an open orifice; neither the smoke of incense nor its scent breaks the fast, because it is a trace and not a substance.",
+        "ru": "Пост аннулируется при намеренном попадании любого материального вещества (как табачный дым и вдыхаемое, имеющее массу) в полость тела через открытое отверстие; дым благовоний и их запах пост не нарушают, поскольку это след, а не материальное вещество.",
+        "es": "El ayuno se invalida con la llegada intencional de cualquier sustancia física (como el humo del tabaco y la materia inhalada que tenga sustancia) a la cavidad corporal por un orificio abierto; el humo del incienso y su olor no lo invalidan, pues son un rastro y no una sustancia.",
+        "uk": "Піст анулюється при навмисному потраплянні будь-якої матеріальної речовини (як тютюновий дим та вдихуване, що має масу) у порожнину тіла через відкритий отвір; дим пахощів та їхній запах піст не порушують, оскільки це слід, а не матеріальна речовина."
       },
       "sources": [
         {
@@ -121,6 +121,13 @@
           "ru": "«Аль-Маджму»",
           "es": "Al-Majmūʿ",
           "uk": "«Аль-Маджму»"
+        },
+        {
+          "ar": "تحفة المحتاج",
+          "en": "Tuḥfat al-Muḥtāj",
+          "ru": "«Тухфат аль-Мухтадж»",
+          "es": "Tuḥfat al-Muḥtāj",
+          "uk": "«Тухфат аль-Мухтадж»"
         }
       ],
       "grade": "haram"
@@ -159,12 +166,12 @@
       "grade": "haram"
     }
   },
-  "revisedAt": "2026-12-21",
+  "revisedAt": "2026-12-31",
   "revisionNote": {
-    "ar": "قُيّدت كفّارة شرب الدخان عند الحنفية بأن يظنّه نافعاً أو دافعاً لشهوة البطن.",
-    "en": "For the Ḥanafīs, kaffarah for smoking was restricted to one who thinks it beneficial or a curb on the appetite.",
-    "ru": "У ханафитов искупление за курение табака ограничено случаем, когда курящий считает его полезным или унимающим желание желудка.",
-    "es": "Para los hanafíes, la kaffarah por fumar tabaco se condicionó a que lo crea beneficioso o que aplaca el apetito.",
-    "uk": "У ханафітів спокуту за куріння тютюну обмежено випадком, коли курець вважає його корисним або таким, що вгамовує бажання шлунка."
+    "ar": "الشافعية: دخان البخور ورائحته لا يُفطّران.",
+    "en": "For the Shāfiʿīs: the smoke of incense and its scent do not break the fast.",
+    "ru": "У шафиитов: дым благовоний и их запах не нарушают пост.",
+    "es": "Para los shafiʿíes: el humo del incienso y su olor no invalidan el ayuno.",
+    "uk": "У шафіїтів: дим пахощів та їхній запах не порушують піст."
   }
 }

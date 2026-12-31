@@ -19,7 +19,7 @@
   },
   "summary": {
     "ar": "هل يجوز التيمم مع وجود الماء إذا خيف الضرر من استعماله؟",
-    "en": "Is tayammum permitted when water is available if harm from using it is feared?",
+    "en": "Is tayammum (dry ablution) permitted when water is available if harm from using it is feared?",
     "ru": "Допустим ли таяммум при наличии воды, если есть опасение вреда от её применения?",
     "es": "¿Está permitido el tayammum habiendo agua si se teme un daño por usarla?",
     "uk": "Чи дозволений таяммум за наявності води, якщо є побоювання шкоди від її використання?"
@@ -27,11 +27,11 @@
   "rulings": {
     "hanafi": {
       "text": {
-        "ar": "يجوز التيمم مع وجود الماء إذا خاف الضرر من استعماله لمرضٍ أو شدة بردٍ يُخشى منها الهلاك أو زيادة المرض.",
-        "en": "Tayammum is permitted despite water being present if one fears harm from using it due to illness or severe cold that risks death or worsening sickness.",
-        "ru": "Таяммум допустим при наличии воды, если есть опасение вреда от её применения из-за болезни или сильного холода, грозящего гибелью или ухудшением.",
-        "es": "Está permitido el tayammum habiendo agua si se teme un daño por usarla, por enfermedad o frío intenso del que se tema la muerte o el agravamiento de la enfermedad.",
-        "uk": "Таяммум дозволений за наявності води, якщо є побоювання шкоди від її використання через хворобу або сильний холод, що загрожує загибеллю чи погіршенням хвороби."
+        "ar": "يجوز التيمم مع وجود الماء إذا خاف الضرر من استعماله لمرضٍ يخشى زيادته أو امتداده، أو كان جنباً يخشى من البرد الهلاك أو المرض ولا يجد أجرة حمّام ولا ما يدفئه.",
+        "en": "Tayammum is permitted despite water being present if one fears harm from using it due to an illness he fears will worsen or be prolonged, or if he is in a state of janābah (major impurity from intercourse or ejaculation), fears death or illness from the cold, and finds neither the fee for a bathhouse nor anything to warm him.",
+        "ru": "Таяммум допустим при наличии воды, если есть опасение вреда от её применения из-за болезни, усиления или затягивания которой он опасается, либо если он в большом осквернении, опасается от холода гибели или болезни и не имеет ни платы за баню, ни того, чем согреться.",
+        "es": "Está permitido el tayammum habiendo agua si se teme un daño por usarla, por una enfermedad cuyo agravamiento o prolongación se tema, o si quien está en janābah (impureza por coito o emisión de semen) teme que el frío le cause la muerte o una enfermedad y no tiene con qué pagar un baño público ni con qué calentarse.",
+        "uk": "Таяммум дозволений за наявності води, якщо є побоювання шкоди від її використання через хворобу, посилення чи затягування якої він побоюється, або якщо він у великому оскверненні, побоюється від холоду загибелі чи хвороби й не має ні плати за лазню, ні того, чим зігрітися."
       },
       "sources": [
         {
@@ -102,12 +102,12 @@
       "grade": "mubah"
     }
   },
-  "revisedAt": "2026-10-20",
+  "revisedAt": "2026-12-31",
   "revisionNote": {
-    "ar": "صُحّح قول الشافعية: يباح التيمم أيضاً لخوف بطء البرء أو الشين الفاحش في عضو ظاهر، وشدّة البرد كالمرض.",
-    "en": "The Shāfiʿī position was corrected: tayammum is also permitted for fear of delayed recovery or gross disfigurement on an exposed part, and severe cold counts as illness.",
-    "ru": "Исправлено мнение шафиитов: таяммум допустим и при опасении замедления выздоровления или сильного обезображивания на открытой части тела, а сильный холод приравнивается к болезни.",
-    "es": "Se corrigió la postura shafiʿí: el tayammum se permite también por temor al retraso de la curación o a una desfiguración grave en una parte visible, y el frío intenso cuenta como enfermedad.",
-    "uk": "Виправлено думку шафіїтів: таяммум дозволений і за побоювання затримки одужання чи сильного спотворення на відкритій частині тіла, а сильний холод прирівнюється до хвороби."
+    "ar": "الحنفية: التيمّم للبرد خاصّ بالجنب العاجز عن أجرة الحمّام وعمّا يدفئه.",
+    "en": "For the Ḥanafīs: tayammum on account of cold is specific to one in a state of janābah who cannot afford the fee for a bathhouse or find anything to warm him.",
+    "ru": "У ханафитов: таяммум из-за холода относится только к находящемуся в большом осквернении, у которого нет ни платы за баню, ни того, чем согреться.",
+    "es": "Para los hanafíes: el tayammum por frío es exclusivo de quien está en janābah y no puede pagar un baño público ni tiene con qué calentarse.",
+    "uk": "У ханафітів: таяммум через холод стосується лише того, хто у великому оскверненні й не має ні плати за лазню, ні того, чим зігрітися."
   }
 }

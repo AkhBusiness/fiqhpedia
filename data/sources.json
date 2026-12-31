@@ -48,7 +48,7 @@
     {
       "ar": "المجموع",
       "school": "shafii",
-      "cited": 110,
+      "cited": 109,
       "en": "Al-Majmūʿ",
       "ru": "«Аль-Маджму»",
       "es": "Al-Majmūʿ",
@@ -111,7 +111,7 @@
     {
       "ar": "مغني المحتاج",
       "school": "shafii",
-      "cited": 61,
+      "cited": 62,
       "en": "Mughnī al-Muḥtāj",
       "ru": "«Мугни аль-Мухтадж»",
       "es": "Mughnī al-Muḥtāj",
@@ -129,7 +129,7 @@
     {
       "ar": "زاد المستقنع",
       "school": "hanbali",
-      "cited": 56,
+      "cited": 54,
       "en": "Zād al-Mustaqniʿ",
       "ru": "«Зад аль-Мустакни»",
       "es": "Zād al-Mustaqniʿ",
@@ -147,11 +147,20 @@
     {
       "ar": "شرح منتهى الإرادات",
       "school": "hanbali",
-      "cited": 36,
+      "cited": 38,
       "en": "Sharḥ Muntahā al-Irādāt",
       "ru": "«Шарх Мунтаха аль-Ирадат»",
       "es": "Sharḥ Muntahā al-Irādāt",
       "uk": "«Шарх Мунтаха аль-Ірадат»"
+    },
+    {
+      "ar": "تحفة المحتاج",
+      "school": "shafii",
+      "cited": 35,
+      "en": "Tuḥfat al-Muḥtāj",
+      "ru": "«Тухфат аль-Мухтадж»",
+      "es": "Tuḥfat al-Muḥtāj",
+      "uk": "«Тухфат аль-Мухтадж»"
     },
     {
       "ar": "الدر المختار",
@@ -161,15 +170,6 @@
       "ru": "«Ад-Дурр аль-Мухтар»",
       "es": "Al-Durr al-Mukhtār",
       "uk": "«Ад-Дурр аль-Мухтар»"
-    },
-    {
-      "ar": "تحفة المحتاج",
-      "school": "shafii",
-      "cited": 33,
-      "en": "Tuḥfat al-Muḥtāj",
-      "ru": "«Тухфат аль-Мухтадж»",
-      "es": "Tuḥfat al-Muḥtāj",
-      "uk": "«Тухфат аль-Мухтадж»"
     },
     {
       "ar": "الإنصاف",
@@ -192,7 +192,7 @@
     {
       "ar": "الخرشي على خليل",
       "school": "maliki",
-      "cited": 18,
+      "cited": 17,
       "en": "Al-Kharashī ʿalā Khalīl",
       "ru": "«Аль-Хараши аля Халиль»",
       "es": "Al-Kharashī ʿalā Khalīl",
@@ -201,7 +201,7 @@
     {
       "ar": "الشرح الصغير",
       "school": "maliki",
-      "cited": 8,
+      "cited": 9,
       "en": "Al-Sharḥ al-Ṣaghīr",
       "ru": "«Аш-Шарх ас-Сагир»",
       "es": "Al-Sharḥ al-Ṣaghīr",

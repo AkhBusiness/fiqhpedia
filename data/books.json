@@ -2,7 +2,7 @@
   "books": [
     {
       "id": "taharah",
-      "planned": 128,
+      "planned": 131,
       "chapters": [
         {
           "name": "الأحكام",
@@ -74,7 +74,7 @@
             "ar": "باب الاستنجاء",
             "en": "Chapter of Cleansing after Relief (Istinjāʾ)",
             "ru": "Раздел об очищении после нужды (истинджа)",
-            "es": "Capítulo de la limpieza tras las necesidades (istinŷāʾ)",
+            "es": "Capítulo de la limpieza tras las necesidades (istinjāʾ)",
             "uk": "Розділ про очищення після потреби (істінджа)"
           }
         },
@@ -240,7 +240,7 @@
     },
     {
       "id": "salah",
-      "planned": 179,
+      "planned": 181,
       "chapters": [
         {
           "name": "الأذان والإقامة",
@@ -594,7 +594,7 @@
     },
     {
       "id": "hajj",
-      "planned": 87,
+      "planned": 88,
       "chapters": [
         {
           "name": "وجوب الحج وشروطه",
@@ -655,7 +655,7 @@
         {
           "name": "الهدي والأضحية والعقيقة",
           "status": "⬜",
-          "planned": 10,
+          "planned": 11,
           "written": 0,
           "refs": []
         }
@@ -804,7 +804,7 @@
     },
     {
       "id": "nikah",
-      "planned": 106,
+      "planned": 107,
       "chapters": [
         {
           "name": "الخطبة ومقدّماتها",

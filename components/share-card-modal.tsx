@@ -2,7 +2,8 @@
 
 import { useRef, useState } from "react"
 import { toPng } from "html-to-image"
-import { BookOpen, Download, Loader2 } from "lucide-react"
+import { Download, Loader2 } from "lucide-react"
+import { BrandMark } from "@/components/brand-mark"
 import { Modal } from "@/components/modal"
 import { categories, type FullIssue, type Issue, type Lang, type SchoolKey, rtlLangs, schools, ui } from "@/lib/fiqh-data"
 
@@ -83,7 +84,7 @@ export function ShareCardModal({ issue, lang, visibleSchools, onClose }: ShareCa
                 className="flex size-9 items-center justify-center rounded-xl"
                 style={{ border: "1px solid rgba(255,255,255,0.12)", background: "rgba(255,255,255,0.05)" }}
               >
-                <BookOpen className="size-5" style={{ color: "#fafafa" }} aria-hidden="true" />
+                <BrandMark dark className="size-7" />
               </span>
               <div className="min-w-0">
                 <div className="text-sm font-bold leading-tight" style={{ color: "#fafafa" }}>

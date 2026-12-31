@@ -13,6 +13,7 @@ import {
   type FullIssue,
   langParts,
   matchScore,
+  markPartial,
   queryTokens,
   type RawIssue,
   type SearchResults,
@@ -47,7 +48,7 @@ export function searchAllFull(query: string, any = false): SearchResults {
   const q = query.trim()
   const empty = { issues: [], proofs: [], articles: [], terms: [], faqs: [], guides: [] }
   if (!q) return empty
-  const groups = queryTokens(q)
+  const groups = markPartial(fullIssues, queryTokens(q))
   if (!groups.length) return empty
   const { issues, articles } = searchIndex(q, { issues: fullIssues, articles: fullArticles as Article[] }, any)
   const rank = <T,>(pool: T[], hay: (x: T) => string): T[] =>

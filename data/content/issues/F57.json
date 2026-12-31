@@ -20,19 +20,19 @@
   "summary": {
     "ar": "ما حكم صيام شهر رمضان، وبِمَ ثبتت فرضيته على المكلَّف؟",
     "en": "What is the ruling on fasting the month of Ramadan, and by what is its obligation upon the accountable individual established?",
-    "ru": "Каково постановление о посте месяца Рамадан, и чем установлена его обязательность для мукалляфа?",
+    "ru": "Каково постановление о посте месяца Рамадан, и чем установлена его обязательность для мукалляфа (совершеннолетнего и вменяемого)?",
     "es": "¿Cuál es la norma del ayuno del mes de Ramadán, y con qué se establece su obligatoriedad para la persona responsable?",
-    "uk": "Яка постанова про піст місяця Рамадан, і чим встановлена його обов'язковість для мукалляфа?"
+    "uk": "Яка постанова про піст місяця Рамадан, і чим встановлена його обов'язковість для мукалляфа (повнолітнього й осудного)?"
   },
   "agreed": true,
   "rulings": {
     "hanafi": {
       "text": {
         "ar": "صيام شهر رمضان فرض عين على كل مسلم بالغ عاقل مقيم قادر، ثبتت فرضيته بنصّ الكتاب والسنة المتواترة.",
-        "en": "Fasting Ramadan is a personal obligation upon every sane, adult, resident, able Muslim, established by the text of the Qurʾān and the mutawatir sunnah.",
-        "ru": "Пост Рамадана — личная обязанность каждого разумного совершеннолетнего постоянно проживающего дееспособного мусульманина, установленная текстом Корана и достоверной Сунной.",
-        "es": "El ayuno de Ramadán es una obligación personal de todo musulmán adulto, en su sano juicio, quien no está de viaje y capaz, establecida por el texto del Corán y la sunnah mutawátir.",
-        "uk": "Піст Рамадану — особистий обов'язок кожного розумного повнолітнього, хто не перебуває в подорожі дієздатного мусульманина, встановлений текстом Корану та достовірною Сунною."
+        "en": "Fasting Ramadan is a personal obligation upon every sane, adult, resident, able Muslim, established by the text of the Qurʾān and the mass-transmitted (mutawātir) sunnah.",
+        "ru": "Пост Рамадана — личная обязанность каждого разумного совершеннолетнего мусульманина, который не находится в пути и способен поститься, установленная текстом Корана и Сунной, переданной множеством передатчиков (мутаватир).",
+        "es": "El ayuno de Ramadán es una obligación personal de todo musulmán adulto, en su sano juicio, residente (no viajero) y capaz, establecida por el texto del Corán y la sunnah mutawātir (de transmisión masiva).",
+        "uk": "Піст Рамадану — особистий обов'язок кожного розумного повнолітнього мусульманина, який не перебуває в подорожі та здатен постити, встановлений текстом Корану та Сунною, переданою множиною передавачів (мутаватір)."
       },
       "sources": [
         {

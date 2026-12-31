@@ -794,6 +794,9 @@ export function stem(token: string): string {
         }
       }
     }
+    // "تعالى" is on every page that quotes a verse; stripped to "عال" it
+    // made "نعال" (sandals) match them all.
+    if (/^[وف]?تعالي$/.test(token)) return "تعالي"
     // Imperfect-verb letters: ينقض / تنقض / نفطر → نقض / فطر.
     if (/^[يتن]/.test(t) && t.length >= 4) t = t.slice(1)
     return t
@@ -823,6 +826,8 @@ const SYNONYMS: Record<string, string[]> = (() => {
 export interface TokenGroup {
   forms: string[]
   stems: string[]
+  /** Set by markPartial: no page holds the word whole, so its beginning may match. */
+  partial?: boolean
 }
 
 /**
@@ -852,12 +857,26 @@ function fieldWords(f: Field): Set<string> {
   return (f as { _words?: Set<string> })._words ??
     ((f as { _words?: Set<string> })._words = new Set(f.text.split(" ").filter(Boolean)))
 }
-function fieldHas(f: Field, g: TokenGroup): boolean {
-  // Whole-word match: "لبس" must be a standalone word, not inside "البسملة".
+/**
+ * How firmly a field holds a query word: 1 for the word, a synonym or its
+ * stem; ½ when it is only the beginning of a word — a reader still typing
+ * "تيم" on the way to "تيمم". 0 otherwise.
+ *
+ * Never a bare substring: "لبس" sits inside "البسملة". And a synonym of
+ * several words ("خطبة الغير") is matched as a phrase, since it can never
+ * equal a single word.
+ */
+function fieldHas(f: Field, g: TokenGroup): number {
   const words = fieldWords(f)
-  for (const form of g.forms) if (words.has(form)) return true
-  for (const st of g.stems) if (f.stems.has(st)) return true
-  return false
+  for (const form of g.forms) {
+    if (form.includes(" ") ? ` ${f.text} `.includes(` ${form} `) : words.has(form)) return 1
+  }
+  for (const st of g.stems) if (f.stems.has(st)) return 1
+  const typed = g.forms[0]
+  if (g.partial && typed.length >= 3) {
+    for (const w of words) if (w.startsWith(typed) || w.startsWith("ال" + typed)) return 0.5
+  }
+  return 0
 }
 
 /** Title · chapter and book · summary · the rulings, weighted in that order. */
@@ -919,17 +938,22 @@ export function scoreIssue(issue: Issue, groups: TokenGroup[], any = false): num
   const f = fieldsOf(issue)
   let score = 0
   let found = 0
+  let prominent = false
   for (const g of groups) {
     let best = 0
-    for (const [k, w] of WEIGHTS) if (fieldHas(f[k], g)) best = Math.max(best, w)
+    for (const [k, w] of WEIGHTS) best = Math.max(best, w * fieldHas(f[k], g))
     if (best === 0) {
       if (!any) return 0
       continue
     }
     found++
+    if (best >= 1.5) prominent = true
     score += best
   }
   if (found === 0) return 0
+  // A near result must be about one of the words — in its title, chapter or
+  // summary — or hold most of them. One stray word in a ruling is noise.
+  if (any && !prominent && found * 2 <= groups.length) return 0
   // Among equals, the shorter title is the more specific page: "when ʿaṣr
   // begins" over "making up ẓuhr with ʿaṣr for a woman purified late".
   return found * 10 + score + 1 / (f.title.text.length + 1)
@@ -939,6 +963,15 @@ export function scoreIssue(issue: Issue, groups: TokenGroup[], any = false): num
 export function issueMatchesQuery(issue: Issue, query: string): boolean {
   if (!normalizeSearch(query)) return true
   return scoreIssue(issue, queryTokens(query)) > 0
+}
+
+/** "пост" is a word of its own, not the start of "постановление": the
+ *  beginning of a word counts only when no page holds the word whole. */
+export function markPartial(pool: Issue[], groups: TokenGroup[]): TokenGroup[] {
+  return groups.map((g) => ({
+    ...g,
+    partial: !pool.some((i) => Object.values(fieldsOf(i)).some((f: Field) => fieldHas(f, { ...g, partial: false }) > 0)),
+  }))
 }
 
 /** Rank a pool of issues; the index order breaks ties. */
@@ -980,6 +1013,8 @@ export function matchScore(hay: string, groups: TokenGroup[], any = false): numb
     if (fieldHas(f, g)) found++
     else if (!any) return 0
   }
+  // Long text holds one common word by chance; near results need most of them.
+  if (any && found * 2 <= groups.length) return 0
   return found
 }
 

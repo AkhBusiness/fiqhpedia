@@ -12,8 +12,8 @@
   },
   "title": {
     "ar": "حكم رفع اليدين عند تكبيرة الإحرام ومواضعه في الصلاة",
-    "en": "Ruling on Raising Hands During Takbeer and its Places in Prayer",
-    "ru": "Постановление о поднятии рук при такбире и его места в молитве",
+    "en": "Ruling on Raising Hands at the Opening Takbīr and Its Places in Prayer",
+    "ru": "Постановление о поднятии рук при вступительном такбире и его места в молитве",
     "es": "La norma sobre levantar las manos en el takbir de apertura y sus lugares en la oración",
     "uk": "Постанова про піднімання рук при вступному такбірі та його місця в молитві"
   },
@@ -46,11 +46,11 @@
     },
     "maliki": {
       "text": {
-        "ar": "رفع اليدين حذو المنكبين عند تكبيرة الإحرام فقط، ويكره رفعها في بقية الخفض والرفع.",
-        "en": "The hands are raised to shoulder level only at the opening takbīr, and raising them at the other descents and risings is disliked.",
-        "ru": "Руки поднимаются до уровня плеч только при вступительном такбире, а поднимать их при остальных наклонах и выпрямлениях нежелательно.",
-        "es": "Las manos se levantan a la altura de los hombros solo en el takbir de apertura, y levantarlas en el resto de los descensos y ascensos es reprobable.",
-        "uk": "Усталена думка — піднімання рук до рівня плечей лише при вступному такбірі; піднімати їх при решті нахилів і випрямлень небажано."
+        "ar": "يُندب رفع اليدين حذو المنكبين عند تكبيرة الإحرام فقط، ويكره رفعها في بقية الخفض والرفع.",
+        "en": "It is recommended to raise the hands to shoulder level at the opening takbīr only, and raising them at the other descents and risings is disliked.",
+        "ru": "Желательно поднимать руки до уровня плеч только при вступительном такбире, а поднимать их при остальных наклонах и выпрямлениях нежелательно.",
+        "es": "Se recomienda levantar las manos a la altura de los hombros solo en el takbir de apertura, y levantarlas en el resto de los descensos y ascensos es reprobable.",
+        "uk": "Бажано піднімати руки до рівня плечей лише при вступному такбірі, а піднімати їх при решті нахилів і випрямлень небажано."
       },
       "sources": [
         {
@@ -73,7 +73,7 @@
     "shafii": {
       "text": {
         "ar": "يسن رفع اليدين حذو المنكبين في أربعة مواضع: عند الإحرام، وعند الركوع، وعند الرفع منه، وعند القيام من التشهّد الأول.",
-        "en": "Recommended to raise hands to shoulder level in four positions: Opening, Bowing, Rising from Bowing, and Standing from 1st Tashahhud.",
+        "en": "It is sunnah to raise the hands to shoulder level in four positions: Opening, Bowing, Rising from Bowing, and Standing from 1st Tashahhud.",
         "ru": "Желательно поднимать руки до уровня плеч в 4 местах: при начальном такбире, поклоне, выпрямлении и вставании с 1-го ташаххуда.",
         "es": "Es sunna levantar las manos a la altura de los hombros en cuatro lugares: en el takbir de apertura, al inclinarse, al incorporarse de la inclinación y al levantarse del primer tashahhud.",
         "uk": "Сунною є піднімання рук до рівня плечей у чотирьох місцях: при вступному такбірі, при поясному уклоні, при випрямленні з нього та при вставанні з першого ташаггуда."
@@ -85,6 +85,13 @@
           "ru": "«Минхадж ат-Талибин»",
           "es": "Minhāj al-Ṭālibīn",
           "uk": "«Мінхадж ат-Талібін»"
+        },
+        {
+          "ar": "تحفة المحتاج",
+          "en": "Tuḥfat al-Muḥtāj",
+          "ru": "«Тухфат аль-Мухтадж»",
+          "es": "Tuḥfat al-Muḥtāj",
+          "uk": "«Тухфат аль-Мухтадж»"
         }
       ],
       "grade": "sunnah"
@@ -92,7 +99,7 @@
     "hanbali": {
       "text": {
         "ar": "يسن رفع اليدين حذو المنكبين أو فروع الأذنين في ثلاثة مواضع: تكبيرة الإحرام، وعند الركوع، وعند الرفع منه.",
-        "en": "Recommended to raise hands to shoulders or the tops of the ears in three positions: Opening Takbeer, Bowing, and Rising from Bowing.",
+        "en": "It is sunnah to raise the hands to the shoulders or the tops of the ears in three positions: Opening Takbīr, Bowing, and Rising from Bowing.",
         "ru": "Желательно поднимать руки до уровня плеч или верхушек ушей в 3 местах: начальный такбир, поклон и выпрямление.",
         "es": "Es sunna levantar las manos a la altura de los hombros o de la parte superior de las orejas en tres lugares: el takbir de apertura, al inclinarse y al incorporarse de la inclinación.",
         "uk": "Сунною є піднімання рук до рівня плечей або верхівок вух у трьох місцях: при вступному такбірі, при поясному уклоні та при випрямленні з нього."

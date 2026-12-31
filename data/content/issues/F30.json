@@ -19,19 +19,19 @@
   },
   "summary": {
     "ar": "كيف يطهر الماء المتنجّس: بإضافة طهور، أم بنزحه، أم بزوال التغيّر بنفسه؟",
-    "en": "How does impure water become pure again: by adding tahur water, by drawing it off, or by the alteration clearing on its own?",
+    "en": "How does impure water become pure again: by adding tahur (pure and purifying) water, by drawing it off, or by the alteration clearing on its own?",
     "ru": "Как осквернённая вода вновь становится чистой: добавлением тахур, вычерпыванием или самостоятельным исчезновением изменения?",
-    "es": "¿Cómo vuelve a ser pura el agua contaminada: añadiendo agua tahur, extrayéndola o desapareciendo la alteración por sí sola?",
+    "es": "¿Cómo vuelve a ser pura el agua contaminada: añadiendo agua tahur (pura y purificadora), extrayéndola o desapareciendo la alteración por sí sola?",
     "uk": "Як очищується осквернена вода: додаванням очищувальної, вичерпуванням чи самостійним зникненням зміни?"
   },
   "rulings": {
     "hanafi": {
       "text": {
-        "ar": "يطهر الماء المتنجّس بنزح المقدار المقدّر شرعاً في الآبار، أو بصبّ ماء طهور عليه حتى يزول أثر النجاسة.",
-        "en": "Impure water is purified by drawing off the amount the Law specifies in the case of wells, or by pouring tahur water over it until every trace of the impurity is gone.",
-        "ru": "Осквернённая вода очищается вычерпыванием установленного шариатом количества в колодцах или доливанием воды тахур, пока не исчезнет след нечистоты.",
-        "es": "El agua contaminada se purifica extrayendo la cantidad que la Ley fija en los pozos, o vertiendo agua tahur hasta que desaparezca todo rastro de impureza.",
-        "uk": "Осквернена вода очищується вичерпуванням установленої шаріатом кількості в колодязях або доливанням на неї очищувальної води, доки не зникне слід нечистоти."
+        "ar": "يطهر الماء المتنجّس بنزح المقدار المقدّر شرعاً في الآبار، أو بجريانه، بأن يدخله ماء طهور من جانب ويخرج من آخر ولا يبقى للنجاسة أثر.",
+        "en": "Impure water is purified by drawing off the amount the Law specifies in the case of wells, or by its flowing, in that tahur water enters it from one side and leaves from another and no trace of the impurity remains.",
+        "ru": "Осквернённая вода очищается вычерпыванием установленного шариатом количества в колодцах или протеканием: когда вода тахур втекает в неё с одной стороны, вода вытекает с другой и следа нечистоты не остаётся.",
+        "es": "El agua contaminada se purifica extrayendo la cantidad que la Ley fija en los pozos, o haciéndola correr, de modo que entre agua tahur por un lado y salga por otro, sin que quede rastro de la impureza.",
+        "uk": "Осквернена вода очищується вичерпуванням установленої шаріатом кількості в колодязях або протіканням: коли очищувальна вода втікає в неї з одного боку, вода витікає з іншого і сліду нечистоти не лишається."
       },
       "sources": [
         {
@@ -93,9 +93,9 @@
       "text": {
         "ar": "يطهر الكثير إذا زال تغيّره بنفسه أو بإضافة طهور، ويطهر القليل بالمكاثرة حتى يبلغ قلّتين بلا تغيّر.",
         "en": "Much impure water becomes pure when its alteration clears by itself or through added tahur water; little water becomes pure by adding until it reaches two qullahs unaltered.",
-        "ru": "Большая осквернённая вода очищается, когда изменение исчезает само или добавлением тахур; малая — доливанием, пока не достигнет двух куллей без изменения.",
+        "ru": "Большая осквернённая вода очищается, когда изменение исчезает само или добавлением тахур; малая — доливанием, пока не достигнет двух кулл (кулла — большой кувшин, мера объёма воды) без изменения.",
         "es": "El agua contaminada abundante se purifica cuando la alteración se disipa sola o por agua tahur añadida; la escasa, añadiendo hasta alcanzar dos qullas sin alteración.",
-        "uk": "Велика вода очищується, коли її зміна зникає сама або додаванням очищувальної; мала — примноженням, доки не сягне двох кулл без зміни."
+        "uk": "Велика вода очищується, коли її зміна зникає сама або додаванням очищувальної; мала — примноженням, доки не сягне двох кулл (кулла — великий глек, міра об'єму води) без зміни."
       },
       "sources": [
         {
@@ -154,12 +154,12 @@
       ]
     }
   },
-  "revisedAt": "2026-10-20",
+  "revisedAt": "2026-12-31",
   "revisionNote": {
-    "ar": "صُحّح قول المالكية: لا يطهر المتنجّس بزوال تغيّره بنفسه، وقول الحنابلة: لا يطهر القليل إلا بإضافة طهور كثير.",
-    "en": "Corrected the Maliki position (impure water is not purified by its alteration clearing on its own) and the Hanbali position (little water is purified only by adding a large quantity of tahur water).",
-    "ru": "Исправлены позиции маликитов (осквернённая вода не очищается самостоятельным исчезновением изменения) и ханбалитов (малая вода очищается лишь добавлением большого количества тахур).",
-    "es": "Se corrigieron las posturas malikí (el agua contaminada no se purifica porque su alteración desaparezca sola) y hanbalí (el agua escasa solo se purifica añadiéndole agua tahur abundante).",
-    "uk": "Виправлено позиції малікітів (осквернена вода не очищується самостійним зникненням зміни) і ханбалітів (мала вода очищується лише додаванням великої кількості очищувальної води)."
+    "ar": "الحنفية: يطهر الماء المتنجّس بالجريان لا بمجرّد الصبّ.",
+    "en": "For the Ḥanafīs: impure water is purified by flowing, not by mere pouring.",
+    "ru": "У ханафитов: осквернённая вода очищается протеканием, а не одним лишь доливанием.",
+    "es": "Para los hanafíes: el agua contaminada se purifica haciéndola correr, no por el mero hecho de verter agua en ella.",
+    "uk": "У ханафітів: осквернена вода очищується протіканням, а не самим лише доливанням."
   }
 }

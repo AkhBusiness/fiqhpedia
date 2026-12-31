@@ -147,10 +147,14 @@ export function IssueCard({
           </span>
           {issue.chapter ? (
             <Link
-              href={`/${lang}/fiqh#${issue.ref}`}
-              className="rounded-md border border-white/10 bg-white/5 px-2 py-0.5 text-[13px] font-semibold text-foreground/80 transition-colors hover:bg-white/10"
+              href={`/${lang}/fiqh/${issue.categoryId}#in-${issue.ref}`}
+              /* 44px to the finger, unchanged to the eye: the link is tall,
+                 the chip inside it is not. */
+              className="group/chapter -my-2.5 inline-flex min-h-11 items-center"
             >
-              {issue.chapter[lang]}
+              <span className="rounded-md border border-white/10 bg-white/5 px-2 py-0.5 text-[13px] font-semibold text-foreground/80 transition-colors group-hover/chapter:bg-white/10">
+                {issue.chapter[lang]}
+              </span>
             </Link>
           ) : null}
           {fresh ? (
@@ -264,7 +268,7 @@ export function IssueCard({
             >
               {/* Sticky column header (synchronized across split columns) */}
               <div
-                className={`mb-3 flex items-center gap-2 ${
+                className={`mb-3 flex flex-wrap items-center gap-2 ${
                   isSplit
                     ? "sticky top-[118px] z-10 -mx-3.5 -mt-3.5 rounded-t-xl bg-popover/90 px-3.5 py-2.5 backdrop-blur-md"
                     : ""

@@ -12,15 +12,15 @@
   },
   "title": {
     "ar": "هيئة وضع اليدين أثناء القيام في الصلاة (التكتف والسدل)",
-    "en": "Position of Hands While Standing in Prayer (Qabd vs Sadl)",
+    "en": "Position of Hands While Standing in Prayer (Qabḍ and Sadl)",
     "ru": "Положение рук во время стояния в молитве (складывание или опускание)",
     "es": "La forma de colocar las manos durante la posición de pie en la oración (qabḍ y sadl)",
     "uk": "Положення рук під час стояння в молитві (складання і опускання)"
   },
   "summary": {
     "ar": "اختلف الفقهاء في محل وضع اليدين وحكم سدلهما على الجوانب في صلاة الفريضة.",
-    "en": "Jurists differ on where to place hands while standing and whether leaving them at the sides is permissible or sunnah.",
-    "ru": "Ученые разошлись во мнениях о месте складывания рук и опускании их вдоль тела.",
+    "en": "Jurists differ on where to place the hands and on the ruling of letting them hang at the sides in the obligatory prayer.",
+    "ru": "Ученые разошлись во мнениях о месте складывания рук и о постановлении относительно опускания их вдоль тела в обязательной молитве.",
     "es": "Los juristas difieren sobre dónde colocar las manos y sobre la norma de dejarlas caer a los lados en la oración obligatoria.",
     "uk": "Правознавці розійшлися щодо місця складання рук і щодо постанови про опускання їх уздовж тіла в обов'язковій молитві."
   },
@@ -28,8 +28,8 @@
     "hanafi": {
       "text": {
         "ar": "يسن وضع اليد اليمنى على اليسرى تحت السرّة للرجل، وتضعهما المرأة على صدرها.",
-        "en": "Recommended for men to place the right hand over the left below the navel; women place them on the chest.",
-        "ru": "Мужчинам желательно класть правую руку на левую ниже пупка; женщинам — на грудь.",
+        "en": "It is sunnah for men to place the right hand over the left below the navel; women place them on the chest.",
+        "ru": "Сунной для мужчины является класть правую руку на левую ниже пупка, а женщина кладёт их на грудь.",
         "es": "Es sunna que el hombre coloque la mano derecha sobre la izquierda bajo el ombligo, y la mujer las coloca sobre el pecho.",
         "uk": "Сунною є для чоловіка класти праву руку на ліву нижче пупка, а жінка кладе їх на груди."
       },
@@ -46,11 +46,11 @@
     },
     "maliki": {
       "text": {
-        "ar": "سدل اليدين، أي إرسالهما على الجانبين، في صلاة الفرض؛ ويكره القبض فيها إن قصد الاعتماد، ويجوز في النفل.",
-        "en": "The hands are let down, that is, left hanging at the sides, in the obligatory prayer; clasping them in it is disliked if support is intended, and it is permitted in voluntary prayer.",
-        "ru": "Руки опускаются, то есть остаются вдоль тела, в обязательной молитве; складывать их в ней нежелательно, если имеется в виду опора, а в добровольной молитве это дозволено.",
-        "es": "Las manos se dejan caer, es decir, colgando a los lados, en la oración obligatoria; juntarlas en ella es reprobable si se pretende apoyo, y está permitido en la oración voluntaria.",
-        "uk": "Руки опускаються, тобто лишаються вздовж тіла, в обов'язковій молитві; складати їх у ній небажано, якщо мається на увазі опора, а в добровільній молитві це дозволено."
+        "ar": "يُندب سدل اليدين، أي إرسالهما على الجانبين، في صلاة الفرض؛ ويكره القبض فيها إن قصد الاعتماد، ويجوز في النفل.",
+        "en": "It is recommended to let the hands down, that is, to leave them hanging at the sides, in the obligatory prayer; clasping them in it is disliked if support is intended, and it is permitted in voluntary prayer.",
+        "ru": "Желательно опускать руки, то есть оставлять их вдоль тела, в обязательной молитве; складывать их в ней нежелательно, если имеется в виду опора, а в добровольной молитве это дозволено.",
+        "es": "Se recomienda dejar caer las manos, es decir, dejarlas colgando a los lados, en la oración obligatoria; juntarlas en ella es reprobable si se pretende apoyo, y está permitido en la oración voluntaria.",
+        "uk": "Бажано опускати руки, тобто лишати їх уздовж тіла, в обов'язковій молитві; складати їх у ній небажано, якщо мається на увазі опора, а в добровільній молитві це дозволено."
       },
       "sources": [
         {
@@ -92,7 +92,7 @@
     "hanbali": {
       "text": {
         "ar": "يسن وضع كفه اليمنى على كوعه الأيسر وجعلهما تحت السرّة.",
-        "en": "Recommended to place the right hand over the left wrist and place them below the navel.",
+        "en": "It is sunnah to place the right hand over the left wrist and place them below the navel.",
         "ru": "Желательно класть правую руку на левое запястье и держать их ниже пупка.",
         "es": "Es sunna colocar la palma derecha sobre la muñeca izquierda y situarlas bajo el ombligo.",
         "uk": "Сунною є класти праву долоню на ліве зап'ястя і тримати їх нижче пупка."

@@ -21,7 +21,7 @@
       },
       "summary": {
         "ar": "هل النطق بالشهادتين شرط لصحة الإسلام أم ركن، وما حكم من صدّق بقلبه دون نطق؟",
-        "en": "Is uttering the shahada a condition for the validity of Islam or a essential element, and what of one who believes in his heart without uttering it?",
+        "en": "Is uttering the shahada a condition for the validity of Islam or an essential element, and what of one who believes in his heart without uttering it?",
         "ru": "Является ли произнесение шахады условием действительности ислама или его обязательной составной частью, и как быть с уверовавшим сердцем без произнесения?",
         "es": "¿Es pronunciar la shahada una condición para la validez del islam o un pilar, y qué ocurre con quien cree en su corazón sin pronunciarla?",
         "uk": "Чи є промовляння двох свідчень умовою дійсності ісламу чи його обов'язковою складовою, і як бути з тим, хто увірував серцем без промовляння?"
@@ -127,10 +127,10 @@
       },
       "summary": {
         "ar": "هل يجوز رفع الحدث وإزالة النجاسة بالماء المطلق عند الأئمة الأربعة؟",
-        "en": "Is it permissible to remove hadath and najasah with absolute water according to the four imams?",
-        "ru": "Разрешено ли устранять хадас и наджасу абсолютной водой по мнению четырёх имамов?",
-        "es": "¿Es permisible eliminar el hadath y la najasah con agua absoluta según los cuatro imanes?",
-        "uk": "Чи дозволено знімати хадас і усувати нечистоту абсолютною водою за чотирма імамами?"
+        "en": "Is it permissible to remove hadath (ritual impurity) and najasah (filth) with absolute water according to the four imams?",
+        "ru": "Разрешено ли устранять хадас (состояние ритуального осквернения) и наджасу (нечистоту) абсолютной водой по мнению четырёх имамов?",
+        "es": "¿Es permisible eliminar el hadath (impureza ritual) y la najasah (impureza material) con agua absoluta según los cuatro imames?",
+        "uk": "Чи дозволено знімати хадас (стан ритуального осквернення) і усувати нечистоту абсолютною водою за чотирма імамами?"
       },
       "addedAt": "2026-09-01"
     },
@@ -157,7 +157,7 @@
         "ar": "إلى كم قسم تنقسم المياه عند الأئمة الأربعة، وما ضابط كل قسم؟",
         "en": "Into how many categories do the four imams divide water, and what defines each?",
         "ru": "На сколько категорий делят воду четыре имама и чем определяется каждая?",
-        "es": "¿En cuántas categorías dividen el agua los cuatro imanes y qué define cada una?",
+        "es": "¿En cuántas categorías dividen el agua los cuatro imames y qué define cada una?",
         "uk": "На скільки видів поділяють води чотири імами і чим визначається кожен вид?"
       },
       "revisedAt": "2026-10-20",
@@ -184,16 +184,16 @@
       },
       "title": {
         "ar": "حكم الماء الطهور المتغير بطاهر لم يخرجه عن طبيعته",
-        "en": "Ruling on tahur water altered by a pure substance that keeps its nature",
+        "en": "Ruling on tahur water altered by a pure substance that leaves the water's nature intact",
         "ru": "Постановление о воде тахур, изменённой чистым веществом без утраты её природы",
-        "es": "Norma sobre el agua tahur alterada por una sustancia pura que conserva su naturaleza",
+        "es": "Norma sobre el agua tahur alterada por una sustancia pura que no le hace perder su naturaleza",
         "uk": "Постанова про очищувальну воду, змінену чистою речовиною, що не вивела її з природного стану"
       },
       "summary": {
         "ar": "هل يبطل التطهير بالماء المتغير بطاهر لا يخرجه عن طبيعته كالتراب؟",
-        "en": "Is purification invalidated by water altered by a pure substance, such as dust, that keeps its nature?",
-        "ru": "Утрачивает ли вода пригодность для очищения, изменившись чистым веществом вроде пыли, сохранив свою природу?",
-        "es": "¿Se invalida la purificación con agua alterada por una sustancia pura, como la tierra, que conserva su naturaleza?",
+        "en": "Is purification invalid with water altered by a pure substance that leaves the water's nature intact, such as earth?",
+        "ru": "Утрачивает ли вода пригодность для очищения, изменившись чистым веществом вроде земли, сохранив свою природу?",
+        "es": "¿Se invalida la purificación con agua alterada por una sustancia pura que no le hace perder su naturaleza, como la tierra?",
         "uk": "Чи стає недійсним очищення водою, зміненою чистою речовиною, що не виводить її з природного стану, як-от земля?"
       },
       "revisedAt": "2026-12-21",
@@ -220,22 +220,22 @@
       },
       "title": {
         "ar": "حكم الماء الطهور المتغير بطاهر يمازجه كالزعفران والصابون والسدر",
-        "en": "Ruling on tahur water altered by a pure substance that blends into it",
-        "ru": "Постановление о воде тахур, изменённой чистым веществом, смешавшимся с ней",
-        "es": "Norma sobre el agua tahur alterada por una sustancia pura que se mezcla con ella",
+        "en": "Ruling on tahur water altered by a pure substance that blends into it, such as saffron, soap, or lote-leaf",
+        "ru": "Постановление о воде тахур, изменённой чистым веществом, смешивающимся с ней, — например, шафраном, мылом или листьями зизифуса (сидр)",
+        "es": "Norma sobre el agua tahur alterada por una sustancia pura que se mezcla con ella, como el azafrán, el jabón o el loto",
         "uk": "Постанова про очищувальну воду, змінену чистою речовиною, що з нею змішується, як шафран, мило та сідр"
       },
       "summary": {
         "ar": "هل يرفع الحدث بالماء المتغير بطاهر يمازجه كالزعفران والسدر والصابون؟",
-        "en": "Does water altered by a blending pure substance, such as saffron or soap, still remove hadath?",
-        "ru": "Устраняет ли хадас вода, изменённая смешавшимся чистым веществом — шафраном, лотосом или мылом?",
-        "es": "¿Elimina el hadath el agua alterada por una sustancia pura que se mezcla, como el azafrán o el jabón?",
+        "en": "Does water altered by a blending pure substance, such as saffron, lote-leaf, or soap, still remove hadath (ritual impurity)?",
+        "ru": "Устраняет ли хадас вода, изменённая смешавшимся чистым веществом — шафраном, листьями зизифуса (сидр) или мылом?",
+        "es": "¿Elimina el hadath (impureza ritual) el agua alterada por una sustancia pura que se mezcla, como el azafrán, el loto o el jabón?",
         "uk": "Чи знімає хадас вода, змінена чистою речовиною, що з нею змішується, як шафран, сідр і мило?"
       },
       "revisedAt": "2026-10-20",
       "revisionNote": {
         "ar": "صُحّح قول المالكية: كلّ تغيّر في اللون أو الطعم أو الريح بطاهر يفارقه الماء غالباً يسلبه الطهورية، دون تفريق بين اليسير والكثير.",
-        "en": "The Maliki position was corrected: any change in colour, taste, or smell by a pure substance water is usually free of removes its purifying quality, with no distinction between slight and considerable change.",
+        "en": "The Maliki position was corrected: any change in colour, taste, or smell caused by a pure substance that water is usually free of removes its purifying quality, with no distinction between slight and considerable change.",
         "ru": "Исправлено мнение маликитов: любое изменение цвета, вкуса или запаха чистым веществом, от которого вода обычно свободна, лишает её очищающего свойства, без различия между незначительным и значительным изменением.",
         "es": "Se corrigió la posición malikí: todo cambio de color, sabor u olor por una sustancia pura de la que el agua suele estar libre le quita la cualidad purificadora, sin distinguir entre cambio leve y considerable.",
         "uk": "Виправлено погляд малікітів: будь-яка зміна кольору, смаку чи запаху чистою речовиною, від якої вода зазвичай вільна, позбавляє її очищувальної властивості, без різниці між незначною і значною зміною."
@@ -263,9 +263,9 @@
       },
       "summary": {
         "ar": "هل يرفع الحدث بالماء المتغيّر بمجاور لا يخالطه كالدهن والزيت والشمع؟",
-        "en": "Does water altered by an adjacent substance such as fat, oil, or wax still remove hadath?",
-        "ru": "Устраняет ли хадас вода, изменённая прилегающим веществом — жиром, маслом или воском?",
-        "es": "¿Elimina el hadath el agua alterada por una sustancia contigua como grasa, aceite o cera?",
+        "en": "Does water altered by an adjacent substance that does not blend into it, such as fat, oil, or wax still remove hadath (ritual impurity)?",
+        "ru": "Устраняет ли хадас вода, изменённая прилегающим веществом, не смешивающимся с ней, — например, жиром, маслом или воском?",
+        "es": "¿Elimina el hadath (impureza ritual) el agua alterada por una sustancia contigua que no se mezcla con ella, como grasa, aceite o cera?",
         "uk": "Чи знімає хадас вода, змінена сусідньою речовиною, що з нею не змішується, як жир, олія та віск?"
       },
       "revisedAt": "2026-12-21",
@@ -336,16 +336,16 @@
         "ar": "هل يكره أو يبطل التطهير بالماء المسخّن بالطاقة أو الشمس أو بنجس؟",
         "en": "Is purification with water heated by energy, the sun, or something impure disliked or invalid?",
         "ru": "Нежелательно ли очищение водой, нагретой энергией, солнцем или нечистым, или недействительно?",
-        "es": "¿Es detestable o inválida la purificación con agua calentada por energía, el sol o algo impuro?",
+        "es": "¿Es reprobable o inválida la purificación con agua calentada por energía, el sol o algo impuro?",
         "uk": "Чи є небажаним або недійсним очищення водою, нагрітою енергією, сонцем або нечистим?"
       },
-      "revisedAt": "2026-12-21",
+      "revisedAt": "2026-12-31",
       "revisionNote": {
-        "ar": "الماء المشمَّس مكروه تنزيهاً عند الحنفية. صُحّح عند الحنابلة: لا يكره المسخّن بالشمس، والكراهة لشدّة الحرّ أو البرد في كل ماء.",
-        "en": "Sun-heated water is mildly disliked for the Ḥanafīs. Corrected for the Ḥanbalīs: water heated by the sun is not disliked, and the dislike in any water is due to extreme heat or cold.",
-        "ru": "Вода, нагретая солнцем, у ханафитов нежелательна (макрух танзихан). Исправлено у ханбалитов: нагретая солнцем вода не нежелательна, а нежелательность связана с сильным жаром или холодом любой воды.",
-        "es": "El agua calentada al sol es levemente reprobable (makrūh tanzīhan) para los hanafíes. Se corrigió la posición hanbalí: no es reprobable el agua calentada al sol, y la reprobación se debe al calor o al frío intensos, en cualquier agua.",
-        "uk": "Вода, нагріта сонцем, у ханафітів небажана (макрух танзіган). Виправлено в ханбалітів: нагріта сонцем вода не є небажаною, а небажаність пов'язана з сильною спекою чи холодом будь-якої води."
+        "ar": "المالكية: يُكره المسخّن إن اشتدّت حرارته، وكراهة المشمّس مقيّدة بالأواني المعدنية المطروقة.",
+        "en": "For the Mālikīs: heated water is disliked if it is extremely hot, and the dislike of sun-heated water is restricted to hammered metal vessels.",
+        "ru": "У маликитов: нагретая вода нежелательна, если она слишком горяча, а нежелательность нагретой солнцем ограничена коваными металлическими сосудами.",
+        "es": "Para los malikíes: el agua calentada es reprobable si su calor es excesivo, y la reprobación de la calentada al sol se limita a los recipientes de metal batido.",
+        "uk": "У малікітів: нагріта вода небажана, якщо вона надто гаряча, а небажаність нагрітої сонцем обмежено кованими металевими посудинами."
       },
       "addedAt": "2026-09-01",
       "grades": {
@@ -404,9 +404,9 @@
       },
       "summary": {
         "ar": "هل يرفع الحدث بالماء المستعمل في طهارة مستحبة كتجديد الوضوء وغسل الجمعة؟",
-        "en": "Does water used in a recommended purification, such as renewing wudu or the Friday bath, still remove hadath?",
+        "en": "Does water used in a recommended purification, such as renewing wudu or the Friday bath, still remove hadath (ritual impurity)?",
         "ru": "Устраняет ли хадас вода, использованная в желательном очищении — обновлении омовения или пятничном гусле?",
-        "es": "¿Elimina el hadath el agua usada en una purificación recomendada, como renovar el wudu o el baño del viernes?",
+        "es": "¿Elimina el hadath (impureza ritual) el agua usada en una purificación recomendada, como renovar la ablución o el baño del viernes?",
         "uk": "Чи знімає хадас вода, використана в бажаному очищенні, як оновлення омивання та п'ятничне обмивання?"
       },
       "addedAt": "2026-09-02"
@@ -425,7 +425,7 @@
       },
       "title": {
         "ar": "أثر غمس القائم من نوم الليل يده في الماء القليل",
-        "en": "The Effect of a Person Newly Woken Dipping a Hand into a Small Quantity of Water",
+        "en": "The Effect of a Person Newly Woken from the Night's Sleep Dipping a Hand into a Small Quantity of Water",
         "ru": "Влияние погружения руки проснувшимся от ночного сна в малое количество воды",
         "es": "El efecto de que quien despierta del sueño nocturno sumerja la mano en agua escasa",
         "uk": "Вплив занурення руки тим, хто прокинувся від нічного сну, в малу кількість води"
@@ -540,18 +540,18 @@
       },
       "summary": {
         "ar": "كيف يطهر الماء المتنجّس: بإضافة طهور، أم بنزحه، أم بزوال التغيّر بنفسه؟",
-        "en": "How does impure water become pure again: by adding tahur water, by drawing it off, or by the alteration clearing on its own?",
+        "en": "How does impure water become pure again: by adding tahur (pure and purifying) water, by drawing it off, or by the alteration clearing on its own?",
         "ru": "Как осквернённая вода вновь становится чистой: добавлением тахур, вычерпыванием или самостоятельным исчезновением изменения?",
-        "es": "¿Cómo vuelve a ser pura el agua contaminada: añadiendo agua tahur, extrayéndola o desapareciendo la alteración por sí sola?",
+        "es": "¿Cómo vuelve a ser pura el agua contaminada: añadiendo agua tahur (pura y purificadora), extrayéndola o desapareciendo la alteración por sí sola?",
         "uk": "Як очищується осквернена вода: додаванням очищувальної, вичерпуванням чи самостійним зникненням зміни?"
       },
-      "revisedAt": "2026-10-20",
+      "revisedAt": "2026-12-31",
       "revisionNote": {
-        "ar": "صُحّح قول المالكية: لا يطهر المتنجّس بزوال تغيّره بنفسه، وقول الحنابلة: لا يطهر القليل إلا بإضافة طهور كثير.",
-        "en": "Corrected the Maliki position (impure water is not purified by its alteration clearing on its own) and the Hanbali position (little water is purified only by adding a large quantity of tahur water).",
-        "ru": "Исправлены позиции маликитов (осквернённая вода не очищается самостоятельным исчезновением изменения) и ханбалитов (малая вода очищается лишь добавлением большого количества тахур).",
-        "es": "Se corrigieron las posturas malikí (el agua contaminada no se purifica porque su alteración desaparezca sola) y hanbalí (el agua escasa solo se purifica añadiéndole agua tahur abundante).",
-        "uk": "Виправлено позиції малікітів (осквернена вода не очищується самостійним зникненням зміни) і ханбалітів (мала вода очищується лише додаванням великої кількості очищувальної води)."
+        "ar": "الحنفية: يطهر الماء المتنجّس بالجريان لا بمجرّد الصبّ.",
+        "en": "For the Ḥanafīs: impure water is purified by flowing, not by mere pouring.",
+        "ru": "У ханафитов: осквернённая вода очищается протеканием, а не одним лишь доливанием.",
+        "es": "Para los hanafíes: el agua contaminada se purifica haciéndola correr, no por el mero hecho de verter agua en ella.",
+        "uk": "У ханафітів: осквернена вода очищується протіканням, а не самим лише доливанням."
       },
       "addedAt": "2026-09-02"
     },
@@ -671,7 +671,7 @@
         "ar": "هل سؤر الهرّ وما دونها في الخلقة طاهر، أم يُكره استعماله مع وجود غيره؟",
         "en": "Is water left over by a cat or a smaller creature pure, or is using it disliked when other water is available?",
         "ru": "Чист ли остаток воды после кошки или меньшего существа, или его использование нежелательно при наличии другой воды?",
-        "es": "¿Es puro el sobrante de agua de un gato o de un animal menor, o se detesta usarlo habiendo otra agua?",
+        "es": "¿Es puro el sobrante de agua de un gato o de un animal menor, o es reprobable usarlo habiendo otra agua?",
         "uk": "Чи чистий залишок води після кішки та менших за неї істот, чи його використання небажане за наявності іншої води?"
       },
       "addedAt": "2026-09-02",
@@ -708,6 +708,14 @@
         "es": "¿Es impuro el sobrante de agua de perros, cerdos y bestias de presa, echando a perder el agua e impidiendo purificarse con ella?",
         "uk": "Чи нечистий залишок води після собаки, свині та хижаків, так що псує воду і не дозволяє нею очищатися?"
       },
+      "revisedAt": "2026-12-31",
+      "revisionNote": {
+        "ar": "المالكية: يُكره اليسير من سؤر الكلب إن وُجد غيره، وغسل الإناء مندوب.",
+        "en": "For the Mālikīs: a small amount of water left over by a dog is disliked if other water is found, and washing the vessel is recommended.",
+        "es": "Para los malikíes: es reprobable usar el sobrante de agua de un perro si es poca y hay otra, y lavar el recipiente es recomendable.",
+        "ru": "У маликитов: малое количество остатка воды после собаки нежелательно, если есть другая вода, а мытьё сосуда желательно.",
+        "uk": "У малікітів: мала кількість залишку води після собаки небажана, якщо є інша вода, а миття посудини бажане."
+      },
       "addedAt": "2026-09-02"
     },
     {
@@ -731,9 +739,9 @@
       },
       "summary": {
         "ar": "إذا اشتبه ماء طهور بماء نجس، هل يتحرّى ويجتهد، أم يتركهما ويتيمّم، أم يتطهّر من كلٍّ منهما ويكرّر الصلاة؟",
-        "en": "When tahur water cannot be told from impure water, does one weigh the signs and choose, leave both and perform tayammum, or purify from each and repeat the prayer?",
+        "en": "When tahur (pure and purifying) water cannot be told from impure water, does one weigh the signs and choose, leave both and perform tayammum (dry ablution), or purify from each and repeat the prayer?",
         "ru": "Если вода тахур неотличима от нечистой, взвешивают ли признаки и выбирают, оставляют ли обе и совершают таяммум, или очищаются из каждой и повторяют молитву?",
-        "es": "Si el agua tahur no se distingue de la impura, ¿se sopesan los indicios y se elige, se dejan ambas y se hace el tayammum, o se purifica con cada una y se repite la oración?",
+        "es": "Si el agua tahur (pura y purificadora) no se distingue de la impura, ¿se sopesan los indicios y se elige, se dejan ambas y se hace el tayammum (ablución seca), o se purifica con cada una y se repite la oración?",
         "uk": "Якщо очищувальна вода не відрізняється від нечистої, чи зважують ознаки та обирають, чи залишають обидві й роблять таяммум, чи очищаються з кожної й повторюють молитву?"
       },
       "revisedAt": "2026-12-21",
@@ -773,17 +781,17 @@
       },
       "summary": {
         "ar": "إذا اشتبه ماء طهور بماء طاهر غير مطهّر، كيف يتطهّر المكلّف؟",
-        "en": "When tahur water cannot be told from pure but non-purifying water, how is one to purify himself?",
+        "en": "When tahur (pure and purifying) water cannot be told from pure but non-purifying water, how is one to purify himself?",
         "ru": "Если вода тахур неотличима от чистой, но неочищающей, как совершить очищение?",
-        "es": "Si el agua tahur no se distingue del agua pura pero no purificadora, ¿cómo se purifica uno?",
-        "uk": "Якщо очищувальна вода не відрізняється від чистої, але неочищувальної, як очищатися мукалляфу?"
+        "es": "Si el agua tahur (pura y purificadora) no se distingue del agua pura pero no purificadora, ¿cómo se purifica uno?",
+        "uk": "Якщо очищувальна вода не відрізняється від чистої, але неочищувальної, як очищатися мукалляфу (повнолітньому й осудному)?"
       },
       "revisedAt": "2026-10-20",
       "revisionNote": {
         "ar": "صُحّحت أقوال المالكية والشافعية والحنابلة: يتوضّأ المالكي بعدد الطاهر وزيادة إناء ويصلّي صلاة واحدة، ويجتهد الشافعي إن كان الطاهر مستعملاً، ويتوضّأ الحنبلي وضوءاً واحداً غرفةً من كل إناء.",
         "en": "The Maliki, Shafiʿi and Hanbali positions were corrected: the Maliki performs wudu as many times as the pure vessels plus one and prays once, the Shafiʿi weighs the signs when the pure water is used water, and the Hanbali performs a single wudu with a handful from each vessel.",
         "ru": "Исправлены мнения маликитов, шафиитов и ханбалитов: маликит совершает омовение по числу чистых сосудов и ещё один раз и молится один раз, шафиит взвешивает признаки, если чистая вода — использованная, а ханбалит совершает одно омовение, беря по пригоршне из каждого сосуда.",
-        "es": "Se corrigieron las posiciones malikí, shafiʿí y hanbalí: el malikí hace el wudu tantas veces como recipientes puros más uno y reza una vez, el shafiʿí sopesa los indicios si el agua pura es agua usada, y el hanbalí hace un solo wudu con un puñado de cada recipiente.",
+        "es": "Se corrigieron las posiciones malikí, shafiʿí y hanbalí: el malikí hace la ablución tantas veces como recipientes puros más uno y reza una vez, el shafiʿí sopesa los indicios si el agua pura es agua usada, y el hanbalí hace una sola ablución con un puñado de cada recipiente.",
         "uk": "Виправлено погляди малікітів, шафіїтів і ханбалітів: малікіт робить омивання за числом чистих посудин і ще один раз і молиться один раз, шафіїт зважує ознаки, якщо чиста вода — використана, а ханбаліт робить одне омивання, беручи по пригорщі з кожної посудини."
       },
       "addedAt": "2026-09-02"
@@ -817,10 +825,10 @@
       "revisedAt": "2026-10-20",
       "revisionNote": {
         "ar": "صُحّح قول المالكية: يحرم استعمال آنية الذهب والفضة واقتناؤها لا أنه مكروه.",
-        "en": "The Mālikī position was corrected: using and acquiring gold and silver vessels is forbidden, not merely disliked.",
-        "ru": "Исправлено мнение маликитов: использование и приобретение золотых и серебряных сосудов запретно, а не просто нежелательно.",
-        "es": "Se corrigió la posición mālikí: usar y adquirir recipientes de oro y plata está prohibido, no solo desaconsejado.",
-        "uk": "Виправлено думку малікітів: користування золотим і срібним посудом та його придбання заборонені, а не лише небажані."
+        "en": "The Mālikī position was corrected: using and keeping gold and silver vessels is forbidden, not merely disliked.",
+        "ru": "Исправлено мнение маликитов: использование золотых и серебряных сосудов и хранение их у себя запретны, а не просто нежелательны.",
+        "es": "Se corrigió la posición mālikí: usar y poseer recipientes de oro y plata está prohibido, no solo reprobable.",
+        "uk": "Виправлено думку малікітів: користування золотим і срібним посудом та його зберігання в себе заборонені, а не лише небажані."
       },
       "addedAt": "2026-09-01",
       "grades": {
@@ -839,7 +847,7 @@
         "ar": "باب الاستنجاء",
         "en": "Chapter of Cleansing after Relief (Istinjāʾ)",
         "ru": "Раздел об очищении после нужды (истинджа)",
-        "es": "Capítulo de la limpieza tras las necesidades (istinŷāʾ)",
+        "es": "Capítulo de la limpieza tras las necesidades (istinjāʾ)",
         "uk": "Розділ про очищення після потреби (істінджа)"
       },
       "title": {
@@ -893,13 +901,13 @@
         "es": "¿Cuál es la norma sobre decir «Bismillāh» al comienzo de la ablución: es obligatoria o sunnah?",
         "uk": "Яка постанова про виголошення «Бісміллаг» на початку омивання — це обов'язок чи сунна?"
       },
-      "revisedAt": "2026-12-21",
+      "revisedAt": "2026-12-31",
       "revisionNote": {
-        "ar": "حُذف سقوط التسمية بالجهل؛ المنصوص عند الحنابلة سقوطها بالسهو وحده.",
-        "en": "Lapsing through ignorance was removed; the stated Ḥanbalī position is that it lapses through forgetfulness alone.",
-        "ru": "Удалено отпадение басмалы по неведению: у ханбалитов прямо установлено, что она отпадает лишь по забывчивости.",
-        "es": "Se suprimió que la basmalah decae por ignorancia; lo establecido por los hanbalíes es que decae solo por olvido.",
-        "uk": "Вилучено відпадання басмали через незнання: у ханбалітів прямо встановлено, що вона відпадає лише через забудькуватість."
+        "ar": "الشافعية: أقلّ التسمية «بسم الله»، ومن تركها أتى بها في أثناء الوضوء.",
+        "en": "For the Shāfiʿīs: the least form of the basmalah is “Bismillāh”, and one who omitted it says it during the ablution.",
+        "ru": "У шафиитов: самая краткая басмала — «Бисмиллях», а кто её оставил, произносит её в ходе омовения.",
+        "es": "Para los shafiʿíes: lo mínimo de la basmalah es «Bismillāh», y quien la omite la dice durante la ablución.",
+        "uk": "У шафіїтів: найкоротша басмала — «Бісміллаг», а хто її пропустив, виголошує її під час омивання."
       },
       "grades": {
         "hanafi": "sunnah",
@@ -1175,13 +1183,13 @@
         "es": "¿Deben lavarse los miembros en el orden de la aleya, o es válida la ablución si unos se lavan antes que otros?",
         "uk": "Чи обов'язково мити органи в порядку, зазначеному в аяті, чи омивання дійсне, якщо одні вимиті раніше за інших?"
       },
-      "revisedAt": "2026-10-20",
+      "revisedAt": "2026-12-31",
       "revisionNote": {
-        "ar": "صُحّح قول المالكية: يُسنّ أن يعيد المنكَّس وحده إن طال الفصل بالجفاف، وإلا أعاده مع ما بعده.",
-        "en": "The Maliki position was corrected: it is sunnah to repeat the reversed act alone if the interval has grown long enough for drying, and otherwise together with what follows it.",
-        "ru": "Исправлено мнение маликитов: сунна повторить нарушенное действие отдельно, если перерыв затянулся до высыхания, а иначе — вместе с последующим.",
-        "es": "Se corrigió la posición malikí: es sunnah repetir solo lo invertido si el intervalo se alargó hasta secarse, y si no, junto con lo que le sigue.",
-        "uk": "Виправлено погляд малікітів: сунна повторити порушену дію окремо, якщо перерва затяглася до висихання, а інакше — разом із наступним."
+        "ar": "الحنابلة: صُحّح دليل الترتيب.",
+        "en": "For the Ḥanbalīs: the evidence for the order was corrected.",
+        "ru": "У ханбалитов: исправлено доказательство последовательности.",
+        "es": "Para los hanbalíes: se corrigió la prueba del orden.",
+        "uk": "У ханбалітів: виправлено доказ послідовності."
       },
       "grades": {
         "hanafi": "sunnah",
@@ -1287,7 +1295,7 @@
       },
       "summary": {
         "ar": "هل النية شرط أو ركن في صحة الوضوء، وهل تسقط سهواً؟",
-        "en": "Is intention a condition or a essential element for the validity of ablution, and does it lapse through forgetfulness?",
+        "en": "Is intention a condition or an essential element for the validity of ablution, and does it lapse through forgetfulness?",
         "ru": "Является ли намерение условием или обязательной составной частью действительности омовения и отпадает ли оно по забывчивости?",
         "es": "¿Es la intención una condición o un pilar para la validez de la ablución, y decae por olvido?",
         "uk": "Чи є намір умовою або обов'язковою складовою дійсності омивання, і чи відпадає він через забудькуватість?"
@@ -1329,18 +1337,18 @@
       },
       "summary": {
         "ar": "هل ينقض أكل لحم الإبل ولمس المرأة الأجنبية الوضوء؟",
-        "en": "Do eating camel meat and touching a non-maram woman break ablution?",
+        "en": "Do eating camel meat and touching a non-maḥram woman break ablution?",
         "ru": "Нарушают ли верблюжье мясо и прикосновение к посторонней женщине омовение?",
         "es": "¿Anulan la ablución comer carne de camello y tocar a una mujer ajena (no mahram)?",
         "uk": "Чи порушують омивання вживання верблюжого м'яса та дотик до сторонньої жінки?"
       },
-      "revisedAt": "2026-12-21",
+      "revisedAt": "2026-12-31",
       "revisionNote": {
-        "ar": "قُيّد نقض الوضوء بلمس المرأة عند الحنابلة بأن يكون بلا حائل.",
-        "en": "For the Ḥanbalīs, touching a woman was qualified as breaking the ablution only when without a barrier.",
-        "ru": "У ханбалитов нарушение омовения прикосновением к женщине ограничено прикосновением без преграды.",
-        "es": "Para los hanbalíes, que tocar a la mujer anule la ablución se condicionó a que sea sin barrera.",
-        "uk": "У ханбалітів порушення омивання дотиком до жінки обмежено дотиком без перешкоди."
+        "ar": "الحنفية: بُيّن ضابط المباشرة الفاحشة.",
+        "en": "For the Ḥanafīs: what defines gross direct contact was clarified.",
+        "ru": "У ханафитов: пояснён критерий откровенного телесного контакта (мубашара фахиша).",
+        "es": "Para los hanafíes: se aclaró qué define el contacto directo indecoroso.",
+        "uk": "У ханафітів: пояснено критерій відвертого тілесного контакту (мубашара фахіша)."
       },
       "addedAt": "2026-09-01"
     },
@@ -1763,18 +1771,18 @@
       },
       "summary": {
         "ar": "هل يجوز التيمم مع وجود الماء إذا خيف الضرر من استعماله؟",
-        "en": "Is tayammum permitted when water is available if harm from using it is feared?",
+        "en": "Is tayammum (dry ablution) permitted when water is available if harm from using it is feared?",
         "ru": "Допустим ли таяммум при наличии воды, если есть опасение вреда от её применения?",
         "es": "¿Está permitido el tayammum habiendo agua si se teme un daño por usarla?",
         "uk": "Чи дозволений таяммум за наявності води, якщо є побоювання шкоди від її використання?"
       },
-      "revisedAt": "2026-10-20",
+      "revisedAt": "2026-12-31",
       "revisionNote": {
-        "ar": "صُحّح قول الشافعية: يباح التيمم أيضاً لخوف بطء البرء أو الشين الفاحش في عضو ظاهر، وشدّة البرد كالمرض.",
-        "en": "The Shāfiʿī position was corrected: tayammum is also permitted for fear of delayed recovery or gross disfigurement on an exposed part, and severe cold counts as illness.",
-        "ru": "Исправлено мнение шафиитов: таяммум допустим и при опасении замедления выздоровления или сильного обезображивания на открытой части тела, а сильный холод приравнивается к болезни.",
-        "es": "Se corrigió la postura shafiʿí: el tayammum se permite también por temor al retraso de la curación o a una desfiguración grave en una parte visible, y el frío intenso cuenta como enfermedad.",
-        "uk": "Виправлено думку шафіїтів: таяммум дозволений і за побоювання затримки одужання чи сильного спотворення на відкритій частині тіла, а сильний холод прирівнюється до хвороби."
+        "ar": "الحنفية: التيمّم للبرد خاصّ بالجنب العاجز عن أجرة الحمّام وعمّا يدفئه.",
+        "en": "For the Ḥanafīs: tayammum on account of cold is specific to one in a state of janābah who cannot afford the fee for a bathhouse or find anything to warm him.",
+        "ru": "У ханафитов: таяммум из-за холода относится только к находящемуся в большом осквернении, у которого нет ни платы за баню, ни того, чем согреться.",
+        "es": "Para los hanafíes: el tayammum por frío es exclusivo de quien está en janābah y no puede pagar un baño público ni tiene con qué calentarse.",
+        "uk": "У ханафітів: таяммум через холод стосується лише того, хто у великому оскверненні й не має ні плати за лазню, ні того, чим зігрітися."
       },
       "addedAt": "2026-09-01",
       "grades": {
@@ -1942,6 +1950,14 @@
         "ru": "Что делает таяммум недействительным: нарушители омовения, нахождение воды и выход времени молитвы?",
         "es": "¿Qué anula el tayammum: los anuladores de la ablución, hallar agua y salir el tiempo de la oración?",
         "uk": "Що робить таяммум недійсним: порушники омивання, знаходження води та вихід часу молитви?"
+      },
+      "revisedAt": "2026-12-31",
+      "revisionNote": {
+        "ar": "الشافعية: رؤية الماء في أثناء صلاة يلزم قضاؤها تُبطل التيمّم أيضاً.",
+        "en": "For the Shāfiʿīs: sighting water during a prayer that must be made up also voids the dry ablution.",
+        "es": "Para los shafiʿíes: ver agua durante una oración que deberá recuperarse también anula el tayammum.",
+        "ru": "У шафиитов: если увидеть воду во время молитвы, которую обязательно восполнить, таяммум также становится недействительным.",
+        "uk": "У шафіїтів: якщо побачити воду під час молитви, яку обов'язково відшкодувати, таяммум також стає недійсним."
       }
     },
     {
@@ -2001,9 +2017,9 @@
       },
       "title": {
         "ar": "التيمم للجنب والحائض والنفساء وما يُباح لهم به",
-        "en": "Dry Ablution for Major Impurity, Menstruation and Postnatal Bleeding, and What It Permits",
+        "en": "Dry Ablution for Janābah, Menstruation and Postnatal Bleeding, and What It Permits",
         "ru": "Таяммум при большом осквернении, после месячных и послеродового кровотечения и что он дозволяет",
-        "es": "El tayammum por impureza mayor, menstruación y posparto, y lo que permite",
+        "es": "El tayammum por janābah, menstruación y sangrado posparto, y lo que permite",
         "uk": "Таяммум при великому оскверненні, після місячних і післяпологової кровотечі та що він дозволяє"
       },
       "summary": {
@@ -2040,6 +2056,14 @@
         "ru": "Становится ли недействительным таяммум того, кто нашёл воду до молитвы или во время неё, и повторяет ли он молитву, если нашёл воду после неё, пока время ещё не вышло?",
         "es": "¿Se anula el tayammum de quien halla agua antes de la oración o durante ella, y repite la oración si la halla después mientras queda tiempo?",
         "uk": "Чи стає недійсним таяммум того, хто знайшов воду до молитви чи під час неї, і чи повторює він молитву, якщо знайшов воду після неї, поки час ще не вийшов?"
+      },
+      "revisedAt": "2026-12-31",
+      "revisionNote": {
+        "ar": "المالكية: بطلان صلاة الناسي مقيّد باتّساع الوقت.",
+        "en": "For the Mālikīs: the invalidity of the prayer of one who forgot the water is restricted to when the time is ample.",
+        "es": "Para los malikíes: que se invalide la oración de quien olvidó el agua se condiciona a que el tiempo alcance.",
+        "ru": "У маликитов: недействительность молитвы забывшего ограничена случаем, когда времени достаточно.",
+        "uk": "У малікітів: недійсність молитви того, хто забув, обмежено випадком, коли часу достатньо."
       }
     },
     {
@@ -2282,7 +2306,7 @@
         "ar": "إذا طهرت الحائض أو النفساء قبل خروج وقت الصلاة، فبأيّ قدر من الوقت الباقي تلزمها تلك الصلاة: بقدر تكبيرة أم بقدر ركعة؟",
         "en": "If a woman becomes pure from menstruation or post-natal bleeding before the prayer's time ends, how much remaining time makes that prayer due of her: enough for one takbīr, or for one unit?",
         "ru": "Если женщина стала чистой после менструации или послеродового кровотечения до истечения времени молитвы, сколько оставшегося времени делает эту молитву обязательной для неё: на один такбир или на один ракаат?",
-        "es": "Si la mujer se purifica de la menstruación o los loquios antes de que salga el tiempo de la oración, ¿cuánto tiempo restante hace obligatoria esa oración: lo de un takbīr o lo de un rakʿah?",
+        "es": "Si la mujer se purifica de la menstruación o los loquios antes de que salga el tiempo de la oración, ¿cuánto tiempo restante hace obligatoria esa oración: lo de un takbīr o lo de una rakʿah?",
         "uk": "Якщо жінка стала чистою після менструації чи післяпологової кровотечі до закінчення часу молитви, скільки часу, що залишився, робить цю молитву обов'язковою для неї: на один такбір чи на один ракаат?"
       },
       "revisedAt": "2026-12-21",
@@ -2315,7 +2339,7 @@
       },
       "title": {
         "ar": "حكم لزوم الظهر مع العصر والمغرب مع العشاء لمن طهرت في آخر الوقت",
-        "en": "Whether a Woman Who Becomes Pure Late in the Day Must Also Pray the Earlier of the Two Joinable Prayers",
+        "en": "Whether a Woman Who Becomes Pure at the End of the Prayer's Time Must Also Pray the Earlier of the Two Joinable Prayers",
         "ru": "Должна ли женщина, ставшая чистой в конце времени, совершить и предыдущую из двух соединяемых молитв",
         "es": "Si la mujer que se purifica al final del tiempo debe rezar también la anterior de las dos oraciones que se juntan",
         "uk": "Чи мусить жінка, що стала чистою наприкінці часу, здійснити й попередню з двох поєднуваних молитов"
@@ -2323,17 +2347,17 @@
       "summary": {
         "ar": "إذا طهرت في وقت العصر أو العشاء، أتلزمها صلاة الوقت وحدها، أم تلزمها معها الظهر أو المغرب؟",
         "en": "If she becomes pure during the time of ʿaṣr or ʿishāʾ, is only that prayer due of her, or is ẓuhr or maghrib due together with it?",
-        "ru": "Если она стала чистой во время асра или иша, обязана ли она только этой молитвой, или вместе с ней и зухром или магрибом?",
+        "ru": "Если она стала чистой во время послеполуденной (аср) или ночной (иша) молитвы, обязана ли она только этой молитвой, или вместе с ней и полуденной (зухр) или вечерней (магриб)?",
         "es": "Si se purifica durante el tiempo de ʿaṣr o ʿishāʾ, ¿le es obligatoria solo esa oración, o también el ẓuhr o el maghrib junto con ella?",
-        "uk": "Якщо вона стала чистою під час асру чи іша, чи зобов'язана вона лише цією молитвою, чи разом із нею й зугром або маґрібом?"
+        "uk": "Якщо вона стала чистою під час післяполуденної (аср) чи нічної (іша) молитви, чи зобов'язана вона лише цією молитвою, чи разом із нею й полуденною (зугр) або вечірньою (маґріб)?"
       },
       "revisedAt": "2026-10-20",
       "revisionNote": {
         "ar": "صُحّح قول المالكية: تلزمها الصلاتان إن بقي بعد الطهارة ما يسع خمس ركعات في الظهرين وأربعاً في العشاءين، وهما أداء لا قضاء.",
         "en": "The Mālikī position was corrected: both prayers are due if, after purification, time remains for five rakʿahs for ẓuhr and ʿaṣr or four for maghrib and ʿishāʾ, and they are performed on time, not made up.",
-        "ru": "Исправлено мнение маликитов: обе молитвы обязательны, если после очищения остаётся время на пять ракаатов для зухра и асра или четыре для магриба и иша, и они совершаются вовремя, а не восполняются.",
+        "ru": "Исправлено мнение маликитов: обе молитвы обязательны, если после очищения остаётся время на пять ракаатов для полуденной и послеполуденной или четыре для вечерней и ночной, и они совершаются вовремя, а не восполняются.",
         "es": "Se corrigió la posición mālikí: ambas oraciones son obligatorias si tras la purificación queda tiempo para cinco rakʿahs en ẓuhr y ʿaṣr o cuatro en maghrib y ʿishāʾ, y se rezan en su tiempo, no como reposición.",
-        "uk": "Виправлено думку малікітів: обидві молитви обов'язкові, якщо після очищення лишається час на п'ять ракаатів для зугру й асру або чотири для маґрібу й іша, і вони здійснюються вчасно, а не надолужуються."
+        "uk": "Виправлено думку малікітів: обидві молитви обов'язкові, якщо після очищення лишається час на п'ять ракаатів для полуденної й післяполуденної або чотири для вечірньої й нічної, і вони здійснюються вчасно, а не надолужуються."
       },
       "grades": {
         "hanafi": "fard",
@@ -2369,13 +2393,13 @@
         "es": "Si el tiempo entró estando ella pura y luego sobrevino la menstruación antes de rezar, ¿debe recuperar esa oración tras purificarse?",
         "uk": "Якщо час настав, коли вона була чиста, а потім до молитви почалася менструація, чи мусить вона відшкодувати цю молитву після очищення?"
       },
-      "revisedAt": "2026-12-21",
+      "revisedAt": "2026-12-31",
       "revisionNote": {
-        "ar": "عند المالكية: الحيض الطارئ في الوقت يُسقط الصلاة ولو أخّرتها عامدة.",
-        "en": "For the Mālikīs: menstruation beginning within the prayer time removes the obligation of that prayer, even if she had deliberately delayed it.",
-        "ru": "У маликитов: менструация, начавшаяся в пределах времени молитвы, снимает с женщины эту молитву, даже если она намеренно её откладывала.",
-        "es": "Para los malikíes: la menstruación que sobreviene dentro del tiempo de la oración la exime de ella, aunque la hubiera retrasado deliberadamente.",
-        "uk": "У малікітів: менструація, що почалася в межах часу молитви, знімає з жінки цю молитву, навіть якщо вона навмисно її відкладала."
+        "ar": "الشافعية: المعتبر قدر الفرض، ولا يُحسب زمن الطهارة إلا إن امتنع تقديمها على الوقت.",
+        "en": "For the Shāfiʿīs: what counts is time enough for the obligatory prayer, and the time for purification is not counted unless it cannot be done before the prayer time.",
+        "ru": "У шафиитов: учитывается время, достаточное для обязательной молитвы, а время очищения не засчитывается, если только его нельзя совершить до наступления времени.",
+        "es": "Para los shafiʿíes: lo que cuenta es el tiempo de la oración obligatoria, y el de la purificación no se computa salvo que esta no pueda adelantarse a la entrada del tiempo.",
+        "uk": "У шафіїтів: враховується час, достатній для обов'язкової молитви, а час очищення не зараховується, хіба що його не можна здійснити до настання часу."
       },
       "grades": {
         "hanafi": "mubah",
@@ -2444,7 +2468,7 @@
         "ar": "صُحّح قول الشافعية والحنابلة: تجب الصلاة بإدراك قدر تكبيرة من الوقت لا ركعة.",
         "en": "The Shāfiʿī and Ḥanbalī positions were corrected: prayer becomes due when time for a takbīr remains, not a rakʿah.",
         "ru": "Исправлены мнения шафиитов и ханбалитов: молитва становится обязательной, если остаётся время на такбир, а не на ракаат.",
-        "es": "Se corrigieron las posiciones shāfiʿí y ḥanbalí: la oración es obligatoria si queda tiempo para un takbīr, no para un rakʿah.",
+        "es": "Se corrigieron las posiciones shāfiʿí y ḥanbalí: la oración es obligatoria si queda tiempo para un takbīr, no para una rakʿah.",
         "uk": "Виправлено думки шафіїтів і ханбалітів: молитва стає обов'язковою, якщо лишається час на такбір, а не на ракаат."
       },
       "grades": {
@@ -2475,8 +2499,8 @@
       },
       "summary": {
         "ar": "ما حكم قول الصلاة خير من النوم في الأذان؟",
-        "en": "What is the ruling on saying Tathwīb in Fajr?",
-        "ru": "Каково постановление о произнесении фразы Тасвиб в азане?",
+        "en": "What is the ruling on saying “Prayer is better than sleep” (tathwīb) in the adhān?",
+        "ru": "Каково постановление о произнесении слов «молитва лучше сна» (тасвиб) в азане?",
         "es": "¿Cuál es la norma sobre decir «la oración es mejor que el sueño» en el adhán?",
         "uk": "Яка постанова про промовляння «молитва краща за сон» в азані?"
       },
@@ -2522,12 +2546,6 @@
         "ru": "Какова формулировка икамы у четырёх мазхабов, и произносятся ли её фразы один раз или дважды?",
         "es": "¿Cuál es la fórmula de la iqāmah en las cuatro escuelas, y sus frases se dicen una vez o dos?",
         "uk": "Яке формулювання іками у чотирьох мазгабах, і чи виголошуються її фрази один раз чи двічі?"
-      },
-      "grades": {
-        "hanafi": "sunnah",
-        "maliki": "sunnah",
-        "shafii": "sunnah",
-        "hanbali": "sunnah"
       }
     },
     {
@@ -2552,9 +2570,9 @@
       "summary": {
         "ar": "ما حكم الصلوات الخمس، وبِمَ ثبتت فرضيتها على المكلَّف؟",
         "en": "What is the ruling on the five daily prayers, and by what is their obligation upon the accountable individual established?",
-        "ru": "Каково постановление о пяти ежедневных молитвах, и чем установлена их обязательность для мукалляфа?",
+        "ru": "Каково постановление о пяти ежедневных молитвах, и чем установлена их обязательность для мукалляфа (совершеннолетнего и вменяемого)?",
         "es": "¿Cuál es la norma de las cinco oraciones diarias, y con qué se establece su obligatoriedad para la persona responsable?",
-        "uk": "Яка постанова про п'ять щоденних молитов, і чим встановлена їхня обов'язковість для мукалляфа?"
+        "uk": "Яка постанова про п'ять щоденних молитов, і чим встановлена їхня обов'язковість для мукалляфа (повнолітнього й осудного)?"
       },
       "agreed": true,
       "addedAt": "2026-09-04",
@@ -2588,8 +2606,8 @@
         "ar": "متى يبدأ وقت صلاة الظهر ومتى ينتهي عند الأئمة الأربعة؟",
         "en": "When does the time of the zenith prayer begin and when does it end according to the four imams?",
         "ru": "Когда начинается и когда заканчивается время полуденной молитвы по мнению четырёх имамов?",
-        "es": "¿Cuándo empieza y cuándo termina el tiempo de la oración del cenit según los cuatro imanes?",
-        "uk": "Коли починається і коли закінчується час молитви зугр за чотирма імамами?"
+        "es": "¿Cuándo empieza y cuándo termina el tiempo de la oración del cenit según los cuatro imames?",
+        "uk": "Коли починається і коли закінчується час полуденної молитви (зугр) за чотирма імамами?"
       },
       "addedAt": "2026-09-02"
     },
@@ -2616,16 +2634,16 @@
         "ar": "متى يبدأ وقت صلاة العصر ومتى ينتهي عند الأئمة الأربعة؟",
         "en": "When does the time of the afternoon prayer begin and when does it end according to the four imams?",
         "ru": "Когда начинается и когда заканчивается время послеполуденной молитвы по мнению четырёх имамов?",
-        "es": "¿Cuándo empieza y cuándo termina el tiempo de la oración de la tarde según los cuatro imanes?",
-        "uk": "Коли починається і коли закінчується час молитви аср за чотирма імамами?"
+        "es": "¿Cuándo empieza y cuándo termina el tiempo de la oración de la tarde según los cuatro imames?",
+        "uk": "Коли починається і коли закінчується час післяполуденної молитви (аср) за чотирма імамами?"
       },
       "revisedAt": "2026-10-20",
       "revisionNote": {
         "ar": "صُحّح قول الحنابلة: ينتهي الوقت المختار للعصر بمصير ظلّ الشيء مثليه لا باصفرار الشمس.",
         "en": "The Ḥanbalī position was corrected: the preferred time of ʿaṣr ends when a thing's shadow reaches twice its length, not when the sun yellows.",
-        "ru": "Исправлено мнение ханбалитов: предпочтительное время асра заканчивается, когда тень становится вдвое длиннее предмета, а не с пожелтением солнца.",
+        "ru": "Исправлено мнение ханбалитов: предпочтительное время послеполуденной молитвы заканчивается, когда тень становится вдвое длиннее предмета, а не с пожелтением солнца.",
         "es": "Se corrigió la posición ḥanbalí: el tiempo preferido del ʿaṣr termina cuando la sombra alcanza el doble del objeto, no cuando el sol amarillea.",
-        "uk": "Виправлено думку ханбалітів: обраний час асру закінчується, коли тінь речі стає вдвічі довшою за неї, а не з пожовтінням сонця."
+        "uk": "Виправлено думку ханбалітів: обраний час післяполуденної молитви закінчується, коли тінь речі стає вдвічі довшою за неї, а не з пожовтінням сонця."
       },
       "addedAt": "2026-09-01"
     },
@@ -2644,24 +2662,24 @@
       "title": {
         "ar": "وقت صلاة المغرب بدايةً ونهايةً",
         "en": "The time of the sunset prayer, from its beginning to its end",
-        "ru": "Время закатной молитвы: её начало и конец",
+        "ru": "Время вечерней молитвы (магриб): её начало и конец",
         "es": "El tiempo de la oración del ocaso, desde su inicio hasta su fin",
         "uk": "Час вечірньої молитви (маґріб): початок і кінець"
       },
       "summary": {
         "ar": "متى يبدأ وقت صلاة المغرب ومتى ينتهي عند الأئمة الأربعة؟",
         "en": "When does the time of the sunset prayer begin and when does it end according to the four imams?",
-        "ru": "Когда начинается и когда заканчивается время закатной молитвы по мнению четырёх имамов?",
-        "es": "¿Cuándo empieza y cuándo termina el tiempo de la oración del ocaso según los cuatro imanes?",
-        "uk": "Коли починається і коли закінчується час молитви маґріб за чотирма імамами?"
+        "ru": "Когда начинается и когда заканчивается время вечерней молитвы по мнению четырёх имамов?",
+        "es": "¿Cuándo empieza y cuándo termina el tiempo de la oración del ocaso según los cuatro imames?",
+        "uk": "Коли починається і коли закінчується час вечірньої молитви (маґріб) за чотирма імамами?"
       },
       "revisedAt": "2026-10-20",
       "revisionNote": {
         "ar": "صُحّح قول المالكية: أُضيف وقت المغرب الضروري الممتدّ إلى طلوع الفجر.",
         "en": "The Mālikī position was corrected: the time of necessity for maghrib, extending to true dawn, was added.",
-        "ru": "Исправлено мнение маликитов: добавлено вынужденное время магриба, длящееся до истинного рассвета.",
+        "ru": "Исправлено мнение маликитов: добавлено вынужденное время вечерней молитвы (магриб), длящееся до истинного рассвета.",
         "es": "Se corrigió la postura malikí: se añadió el tiempo de necesidad del magrib, que llega hasta el alba.",
-        "uk": "Виправлено думку малікітів: додано вимушений час маґрібу, що триває до сходу зорі."
+        "uk": "Виправлено думку малікітів: додано вимушений час вечірньої молитви (маґріб), що триває до сходу зорі."
       },
       "addedAt": "2026-09-02"
     },
@@ -2688,8 +2706,8 @@
         "ar": "متى يبدأ وقت صلاة العشاء ومتى ينتهي عند الأئمة الأربعة؟",
         "en": "When does the time of the night prayer begin and when does it end according to the four imams?",
         "ru": "Когда начинается и когда заканчивается время ночной молитвы по мнению четырёх имамов?",
-        "es": "¿Cuándo empieza y cuándo termina el tiempo de la oración de la noche según los cuatro imanes?",
-        "uk": "Коли починається і коли закінчується час молитви іша за чотирма імамами?"
+        "es": "¿Cuándo empieza y cuándo termina el tiempo de la oración de la noche según los cuatro imames?",
+        "uk": "Коли починається і коли закінчується час нічної молитви (іша) за чотирма імамами?"
       },
       "addedAt": "2026-09-02"
     },
@@ -2716,7 +2734,7 @@
         "ar": "متى يبدأ وقت صلاة الفجر ومتى ينتهي عند الأئمة الأربعة؟",
         "en": "When does the time of the dawn prayer begin and when does it end according to the four imams?",
         "ru": "Когда начинается и когда заканчивается время утренней молитвы по мнению четырёх имамов?",
-        "es": "¿Cuándo empieza y cuándo termina el tiempo de la oración del alba según los cuatro imanes?",
+        "es": "¿Cuándo empieza y cuándo termina el tiempo de la oración del alba según los cuatro imames?",
         "uk": "Коли починається і коли закінчується час молитви фаджр за чотирма імамами?"
       },
       "addedAt": "2026-09-02"
@@ -2748,13 +2766,13 @@
         "es": "¿Cuáles son los tiempos en que se prohíbe la oración, y cuántos son en cada escuela?",
         "uk": "Які часи, в які заборонена молитва, і скільки їх у кожному мазгабі?"
       },
-      "revisedAt": "2026-12-21",
+      "revisedAt": "2026-12-31",
       "revisionNote": {
-        "ar": "عند المالكية: الكراهة تبدأ من طلوع الفجر لا من صلاته.",
-        "en": "For the Mālikīs: the dislike begins at the break of dawn, not from the fajr prayer.",
-        "ru": "У маликитов: нежелательность начинается с наступления зари (фаджр), а не с молитвы фаджр.",
-        "es": "Para los malikíes: la reprobación comienza al despuntar el alba, no tras la oración del fajr.",
-        "uk": "У малікітів: небажаність починається з настання зорі (фаджр), а не з молитви фаджр."
+        "ar": "الحنفية: الكراهة تبدأ من طلوع الفجر، وتشمل الواجب لغيره. وأُضيفت مستثنيات المالكية والشافعية والحنابلة.",
+        "en": "For the Ḥanafīs: the dislike begins at the break of dawn and includes prayer that is wājib on account of something else. The exceptions of the Mālikīs, Shāfiʿīs and Ḥanbalīs were added.",
+        "ru": "У ханафитов: нежелательность начинается с наступления зари и охватывает обязательное в силу внешней причины. Добавлены исключения у маликитов, шафиитов и ханбалитов.",
+        "es": "Para los hanafíes: la reprobación comienza al despuntar el alba e incluye la oración obligatoria por causa externa (wājib li-ghayrihi). Se añadieron las excepciones malikíes, shafiʿíes y hanbalíes.",
+        "uk": "У ханафітів: небажаність починається з настання зорі та охоплює обов'язкове через зовнішню причину. Додано винятки в малікітів, шафіїтів і ханбалітів."
       },
       "grades": {
         "hanafi": "makruh",
@@ -2779,14 +2797,14 @@
       "title": {
         "ar": "حدّ عورة الرجل في الصلاة",
         "en": "The Extent of a Man's ʿAwrah in the Prayer",
-        "ru": "Границы аврата мужчины в молитве",
+        "ru": "Границы аурата мужчины в молитве",
         "es": "El límite de la ʿawrah del hombre en la oración",
         "uk": "Межі аврату чоловіка в молитві"
       },
       "summary": {
         "ar": "ما حدّ عورة الرجل التي يجب سترها لصحّة الصلاة؟",
         "en": "What extent of a man's ʿawrah must be covered for the prayer to be valid?",
-        "ru": "Какую часть аврата мужчины обязательно покрыть, чтобы молитва была действительной?",
+        "ru": "Какую часть аурата мужчины обязательно покрыть, чтобы молитва была действительной?",
         "es": "¿Qué extensión de la ʿawrah del hombre debe cubrirse para que la oración sea válida?",
         "uk": "Яку частину аврату чоловіка обов'язково покрити, щоб молитва була дійсною?"
       },
@@ -2819,16 +2837,16 @@
       },
       "title": {
         "ar": "حكم حدّ عورة المرأة الحرّة البالغة في الصلاة",
-        "en": "Ruling on the awrah of a free adult woman in prayer",
+        "en": "Ruling on the ʿawrah of a free adult woman in prayer",
         "ru": "Постановление об аурате свободной совершеннолетней женщины в молитве",
-        "es": "Norma sobre el awrah de la mujer libre y adulta en la oración",
+        "es": "Norma sobre la ʿawrah de la mujer libre y adulta en la oración",
         "uk": "Постанова про межі аврату вільної повнолітньої жінки в молитві"
       },
       "summary": {
         "ar": "ما حدّ عورة المرأة الحرّة البالغة في الصلاة، وما الذي يُباح كشفه منها؟",
-        "en": "What is the awrah of a free adult woman in prayer, and what may she leave uncovered?",
+        "en": "What is the ʿawrah (the part of the body that must be covered) of a free adult woman in prayer, and what may she leave uncovered?",
         "ru": "Каков аурат свободной совершеннолетней женщины в молитве и что ей дозволено открывать?",
-        "es": "¿Cuál es el awrah de la mujer libre y adulta en la oración, y qué le está permitido descubrir?",
+        "es": "¿Cuál es la ʿawrah (partes del cuerpo que deben cubrirse) de la mujer libre y adulta en la oración, y qué le está permitido descubrir?",
         "uk": "Які межі аврату вільної повнолітньої жінки в молитві, і що з нього дозволено відкривати?"
       },
       "addedAt": "2026-09-02",
@@ -2853,16 +2871,16 @@
       },
       "title": {
         "ar": "حكم الصلاة مع نجاسة يسيرة على الثوب أو البدن",
-        "en": "Ruling on praying with a slight impurity on the garment or the body",
+        "en": "Ruling on praying with a small amount of impurity on the garment or the body",
         "ru": "Постановление о молитве с незначительной нечистотой на одежде или теле",
-        "es": "Norma sobre orar con una impureza leve en la ropa o el cuerpo",
+        "es": "Norma sobre orar con una pequeña cantidad de impureza en la ropa o el cuerpo",
         "uk": "Постанова про молитву з незначною нечистотою на одязі чи тілі"
       },
       "summary": {
         "ar": "ما حكم صلاة من كان على بدنه أو ثوبه أو موضع صلاته نجاسة يسيرة؟",
-        "en": "What is the ruling on the prayer of one who has a slight impurity on his body, his garment, or his place of prayer?",
+        "en": "What is the ruling on the prayer of one who has a small amount of impurity on his body, his garment, or his place of prayer?",
         "ru": "Каково постановление о молитве того, у кого незначительная нечистота на теле, одежде или месте молитвы?",
-        "es": "¿Cuál es la norma sobre la oración de quien tiene una impureza leve en el cuerpo, la ropa o el lugar de la oración?",
+        "es": "¿Cuál es la norma sobre la oración de quien tiene una pequeña cantidad de impureza en el cuerpo, la ropa o el lugar de la oración?",
         "uk": "Яка постанова щодо молитви того, у кого незначна нечистота на тілі, одязі чи місці молитви?"
       },
       "revisedAt": "2026-10-20",
@@ -2899,7 +2917,7 @@
         "en": "When pure garments cannot be told apart from impure ones, how is one to pray?",
         "ru": "Если чистая одежда неотличима от нечистой, как совершать молитву?",
         "es": "Si la ropa pura no se distingue de la impura, ¿cómo debe rezar la persona?",
-        "uk": "Якщо чистий одяг не відрізняється від нечистого, як молитися мукалляфу?"
+        "uk": "Якщо чистий одяг не відрізняється від нечистого, як молитися мукалляфу (повнолітньому й осудному)?"
       },
       "revisedAt": "2026-12-21",
       "revisionNote": {
@@ -2963,14 +2981,14 @@
         "en": "The Ruling on One Who Prays by Best Judgement and Then Learns He Faced the Wrong Direction",
         "ru": "Постановление о том, кто помолился по своему суждению, а затем узнал, что ошибся в направлении киблы",
         "es": "Norma sobre quien reza según su mejor juicio y luego descubre que erró la dirección de la alquibla",
-        "uk": "Постанова про того, хто помолився за своїм судженням, а потім дізнався, що помилився в напрямку кибли"
+        "uk": "Постанова про того, хто помолився за своїм судженням, а потім дізнався, що помилився в напрямку кібли"
       },
       "summary": {
         "ar": "هل تصحّ صلاة من اجتهد في القبلة ثم تبيّن أنه صلّى إلى غير جهتها، وهل تلزمه الإعادة؟",
         "en": "Is the prayer valid for one who used his best judgement about the qibla and then found he had prayed away from it, and must he repeat it?",
         "ru": "Действительна ли молитва того, кто приложил усилие в определении киблы, а затем обнаружил, что молился не в её сторону, и обязан ли он повторить?",
         "es": "¿Es válida la oración de quien se esforzó por determinar la alquibla y luego descubrió que rezó fuera de su dirección, y debe repetirla?",
-        "uk": "Чи дійсна молитва того, хто доклав зусиль у визначенні кибли, а потім виявив, що молився не в її бік, і чи зобов'язаний він повторити?"
+        "uk": "Чи дійсна молитва того, хто доклав зусиль у визначенні кібли, а потім виявив, що молився не в її бік, і чи зобов'язаний він повторити?"
       },
       "revisedAt": "2026-10-20",
       "revisionNote": {
@@ -2978,7 +2996,7 @@
         "en": "The Ḥanbalī position was corrected: one who used his judgement while travelling does not repeat, but one who prayed while resident and erred repeats.",
         "ru": "Исправлено мнение ханбалитов: приложивший усилие в пути не повторяет молитву, а ошибшийся по месту проживания повторяет.",
         "es": "Se corrigió la postura hanbalí: quien se esforzó estando de viaje no repite, pero quien rezó residente y erró sí repite.",
-        "uk": "Виправлено думку ганбалітів: той, хто доклав зусиль у подорожі, не повторює молитву, а той, хто помилився за місцем проживання, повторює."
+        "uk": "Виправлено думку ханбалітів: той, хто доклав зусиль у подорожі, не повторює молитву, а той, хто помилився за місцем проживання, повторює."
       },
       "grades": {
         "hanafi": "mubah",
@@ -3073,14 +3091,14 @@
       "title": {
         "ar": "حكم العاجز عن ستر العورة في الصلاة",
         "en": "One Who Cannot Cover His ʿAwrah in the Prayer",
-        "ru": "Тот, кто не может прикрыть аврат в молитве",
+        "ru": "Тот, кто не может прикрыть аурат в молитве",
         "es": "Quien no puede cubrir su ʿawrah en la oración",
         "uk": "Той, хто не може прикрити аврат у молитві"
       },
       "summary": {
         "ar": "من لم يجد ما يستر به عورته: أيصلّي عارياً؟ وقائماً أم قاعداً؟ وهل تلزمه الإعادة؟",
-        "en": "One who finds nothing to cover his ʿawrah: does he pray uncovered, standing or seated, and must he repeat the prayer?",
-        "ru": "Тот, кто не находит, чем прикрыть аврат: молится ли он нагим, стоя или сидя, и обязан ли повторить молитву?",
+        "en": "One who finds nothing to cover his ʿawrah (the part of the body that must be covered): does he pray uncovered, standing or seated, and must he repeat the prayer?",
+        "ru": "Тот, кто не находит, чем прикрыть аурат: молится ли он нагим, стоя или сидя, и обязан ли повторить молитву?",
         "es": "Quien no halla con qué cubrir su ʿawrah: ¿reza desnudo, de pie o sentado, y debe repetir la oración?",
         "uk": "Той, хто не знаходить, чим прикрити аврат: чи молиться він нагим, стоячи чи сидячи, і чи мусить повторити молитву?"
       },
@@ -3126,13 +3144,13 @@
         "es": "Quien solo tiene una prenda impura para su oración: ¿reza con ella o reza desnudo?",
         "uk": "Той, хто має для молитви лише нечистий одяг: чи молиться він у ньому, чи нагим?"
       },
-      "revisedAt": "2026-10-20",
+      "revisedAt": "2026-12-31",
       "revisionNote": {
-        "ar": "صُحّح قول الحنفية بالتفصيل بين طهارة ربع الثوب وما دونه، وقول الشافعية: يصلّي عارياً ولا إعادة، وقول الحنابلة: يُعيد الصلاة.",
-        "en": "Corrected the Hanafi position (a distinction between a quarter of the garment being pure and less), the Shafiʿi position (he prays uncovered and does not repeat) and the Hanbali position (he repeats the prayer).",
-        "ru": "Исправлены позиции ханафитов (различие между чистой четвертью одежды и меньшей частью), шафиитов (молится нагим и не повторяет) и ханбалитов (повторяет молитву).",
-        "es": "Se corrigieron las posturas hanafí (distinción entre que sea puro un cuarto de la prenda o menos), shafiʿí (reza desnudo y no repite) y hanbalí (repite la oración).",
-        "uk": "Виправлено позиції ханафітів (розрізнення між чистою чвертю одягу та меншою частиною), шафіїтів (молиться нагим і не повторює) і ханбалітів (повторює молитву)."
+        "ar": "المالكية: سبب الإعادة وجود ثوب طاهر أو ماء في الوقت، لا سعة الوقت.",
+        "en": "For the Mālikīs: the reason for repeating the prayer is finding a pure garment or water within the time, not the time being ample.",
+        "ru": "У маликитов: причина повторения — наличие чистой одежды или воды в пределах времени, а не достаток времени.",
+        "es": "Para los malikíes: el motivo de repetir la oración es encontrar una prenda pura o agua dentro del tiempo, no que el tiempo sea amplio.",
+        "uk": "У малікітів: причина повторення — наявність чистого одягу або води в межах часу, а не достатність часу."
       },
       "grades": {
         "hanafi": "wajib",
@@ -3155,8 +3173,8 @@
       },
       "title": {
         "ar": "حكم رفع اليدين عند تكبيرة الإحرام ومواضعه في الصلاة",
-        "en": "Ruling on Raising Hands During Takbeer and its Places in Prayer",
-        "ru": "Постановление о поднятии рук при такбире и его места в молитве",
+        "en": "Ruling on Raising Hands at the Opening Takbīr and Its Places in Prayer",
+        "ru": "Постановление о поднятии рук при вступительном такбире и его места в молитве",
         "es": "La norma sobre levantar las manos en el takbir de apertura y sus lugares en la oración",
         "uk": "Постанова про піднімання рук при вступному такбірі та його місця в молитві"
       },
@@ -3239,15 +3257,15 @@
       },
       "title": {
         "ar": "هيئة وضع اليدين أثناء القيام في الصلاة (التكتف والسدل)",
-        "en": "Position of Hands While Standing in Prayer (Qabd vs Sadl)",
+        "en": "Position of Hands While Standing in Prayer (Qabḍ and Sadl)",
         "ru": "Положение рук во время стояния в молитве (складывание или опускание)",
         "es": "La forma de colocar las manos durante la posición de pie en la oración (qabḍ y sadl)",
         "uk": "Положення рук під час стояння в молитві (складання і опускання)"
       },
       "summary": {
         "ar": "اختلف الفقهاء في محل وضع اليدين وحكم سدلهما على الجوانب في صلاة الفريضة.",
-        "en": "Jurists differ on where to place hands while standing and whether leaving them at the sides is permissible or sunnah.",
-        "ru": "Ученые разошлись во мнениях о месте складывания рук и опускании их вдоль тела.",
+        "en": "Jurists differ on where to place the hands and on the ruling of letting them hang at the sides in the obligatory prayer.",
+        "ru": "Ученые разошлись во мнениях о месте складывания рук и о постановлении относительно опускания их вдоль тела в обязательной молитве.",
         "es": "Los juristas difieren sobre dónde colocar las manos y sobre la norma de dejarlas caer a los lados en la oración obligatoria.",
         "uk": "Правознавці розійшлися щодо місця складання рук і щодо постанови про опускання їх уздовж тіла в обов'язковій молитві."
       },
@@ -3366,13 +3384,13 @@
         "ar": "اختلفت المذاهب الأربعة في وجوب أو كراهة قراءة المأموم للفاتحة خلف الإمام بحسب نوع الصلاة (سرية أم جهرية).",
         "en": "The four schools differ over whether the follower's recitation of al-Fātiḥah behind the imam is obligatory or disliked, according to the type of prayer — silent or audible.",
         "ru": "Четыре мазхаба разошлись относительно обязательности или нежелательности чтения аль-Фатихи тем, кто молится за имамом, в зависимости от вида молитвы — тихой или громкой.",
-        "es": "Las cuatro escuelas difieren sobre la obligatoriedad o el carácter desaconsejable de que el seguidor recite al-Fátiha detrás del imam según el tipo de oración (silenciosa o audible).",
+        "es": "Las cuatro escuelas difieren sobre la obligatoriedad o el carácter reprobable de que el seguidor recite al-Fátiha detrás del imam según el tipo de oración (silenciosa o audible).",
         "uk": "Чотири мазгаби розійшлися щодо обов'язковості чи небажаності читання аль-Фатіха за імамом залежно від виду молитви (тихої чи голосної)."
       },
       "revisedAt": "2026-12-21",
       "revisionNote": {
         "ar": "استُثنيت ركعة المسبوق من وجوب الفاتحة على المأموم عند الشافعية. أُضيف أن القراءة تُسنّ لمن لا يسمع الإمام لبعده، وتُكره لمن يسمعه عند الحنابلة.",
-        "en": "For the Shāfiʿīs, the latecomer's rakʿah was excepted from the follower's obligation to recite al-Fātiḥah. Added for the Ḥanbalīs: recitation is recommended for one who cannot hear the imam because of distance, and disliked for one who can hear him.",
+        "en": "For the Shāfiʿīs, the latecomer's rakʿah was excepted from the follower's obligation to recite al-Fātiḥah. Added for the Ḥanbalīs: recitation is sunnah for one who cannot hear the imam because of distance, and disliked for one who can hear him.",
         "ru": "У шафиитов из обязательности аль-Фатихи для следующего за имамом исключён ракаат опоздавшего (масбук). У ханбалитов добавлено, что чтение желательно для того, кто не слышит имама из-за удалённости, и нежелательно для того, кто его слышит.",
         "es": "Para los shafiʿíes se exceptuó la rakʿah del rezagado (masbūq) de la obligación del seguidor de recitar al-Fátiha. Se añadió que para los hanbalíes la recitación es sunna para quien no oye al imam por la distancia, y reprobable para quien lo oye.",
         "uk": "У шафіїтів з обов'язковості аль-Фатіхи для того, хто молиться за імамом, виключено ракаат того, хто запізнився (масбук). У ханбалітів додано, що читання є сунною для того, хто не чує імама через віддаленість, і небажане для того, хто його чує."
@@ -3416,7 +3434,7 @@
         "ar": "صُحّح قول الحنابلة: قراءة السورة في الأخريين لا تُسنّ ولا تُكره.",
         "en": "Corrected the Ḥanbalī position: reciting a sura in the last two units is neither a sunnah nor disliked.",
         "ru": "Исправлено мнение ханбалитов: чтение суры в последних двух ракатах не является сунной и не нежелательно.",
-        "es": "Se corrigió la posición ḥanbalí: recitar una sura en las dos últimas unidades no es sunna ni se detesta.",
+        "es": "Se corrigió la posición ḥanbalí: recitar una sura en las dos últimas rakʿahs no es sunna ni reprobable.",
         "uk": "Виправлено позицію ханбалітів: читання сури в останніх двох ракатах не є сунною і не є небажаним."
       },
       "addedAt": "2026-09-03",
@@ -3541,9 +3559,9 @@
       "revisionNote": {
         "ar": "عند الحنابلة: حُذف قول غير معتمد في بناء الإمام على غالب ظنّه؛ والمعتمد أن الشاكّ يبني على اليقين إماماً كان أو منفرداً. بُيّن أن سجود السهو عند الحنفية بعد تسليمة واحدة، وأنه يجوز قبل السلام مع الكراهة.",
         "en": "For the Ḥanbalīs: a view not adopted by the school, that the imam builds on his predominant assumption, was removed; the school's position is that one in doubt builds on certainty, whether imam or praying alone. It was made clear that for the Ḥanafīs the prostration of forgetfulness comes after a single salām, and that it is permissible before the salām, though disliked.",
-        "ru": "У ханбалитов: удалено неопорное мнение о том, что имам исходит из своего преобладающего предположения; опорное мнение — сомневающийся исходит из достоверного, будь он имамом или молящимся в одиночку. Пояснено, что у ханафитов земной поклон за забывчивость совершается после одного таслима и допустим до саляма с нежелательностью.",
+        "ru": "У ханбалитов: удалено неопорное мнение о том, что имам исходит из своего преобладающего предположения; опорное мнение — сомневающийся исходит из достоверного, будь он имамом или молящимся в одиночку. Пояснено, что у ханафитов земной поклон за забывчивость совершается после одного таслима и допустим до таслима с нежелательностью.",
         "es": "Para los hanbalíes: se suprimió una opinión no adoptada sobre el imam que se basa en su suposición predominante; lo adoptado es que quien duda se basa en la certeza, sea imam o rece solo. Se aclaró que para los hanafíes la postración por olvido se hace tras un solo saludo, y que puede hacerse antes del saludo, aunque con reprobación.",
-        "uk": "У ханбалітів: вилучено неопорну думку про те, що імам виходить зі свого переважного припущення; опорна думка — той, хто сумнівається, виходить із достовірного, чи то імам, чи той, хто молиться самотою. Пояснено, що в ханафітів земний уклін за забудькуватість здійснюється після одного тасліму і допустимий до саляму з небажаністю."
+        "uk": "У ханбалітів: вилучено неопорну думку про те, що імам виходить зі свого переважного припущення; опорна думка — той, хто сумнівається, виходить із достовірного, чи то імам, чи той, хто молиться самотою. Пояснено, що в ханафітів земний уклін за забудькуватість здійснюється після одного тасліму і допустимий до тасліму з небажаністю."
       },
       "addedAt": "2026-09-01"
     },
@@ -3563,7 +3581,7 @@
         "ar": "حكم قصر الصلاة الرباعية للمسافر",
         "en": "Ruling on Shortening Four-Unit Prayers for the Traveler",
         "ru": "Постановление о сокращении четырехракаатной молитвы для путника",
-        "es": "La norma sobre acortar la oración de cuatro rakʿas para el viajero",
+        "es": "La norma sobre acortar la oración de cuatro rakʿahs para el viajero",
         "uk": "Постанова про скорочення чотириракаатної молитви для подорожнього"
       },
       "summary": {
@@ -3948,6 +3966,14 @@
         "es": "¿Es obligatorio el orden entre las oraciones perdidas y respecto de la oración del momento, qué lo suprime, y deben recuperarse de inmediato?",
         "uk": "Чи обов'язковий порядок між пропущеними молитвами та щодо поточної молитви, що його скасовує, і чи треба надолужувати їх невідкладно?"
       },
+      "revisedAt": "2026-12-31",
+      "revisionNote": {
+        "ar": "المالكية: حُدّد يسير الفوائت بخمس فأقلّ.",
+        "en": "For the Mālikīs: a small number of missed prayers was defined as five or fewer.",
+        "es": "Para los malikíes: el número pequeño de oraciones perdidas se fijó en cinco o menos.",
+        "ru": "У маликитов: малое число пропущенных молитв определено как пять и менее.",
+        "uk": "У малікітів: мале число пропущених молитов визначено як п'ять і менше."
+      },
       "grades": {
         "hanafi": "fard",
         "maliki": "wajib",
@@ -3981,6 +4007,14 @@
         "es": "¿Se exige la residencia en una gran ciudad para la validez de la oración del viernes?",
         "uk": "Чи вимагається проживання у великому місті для дійсності п'ятничної молитви?"
       },
+      "revisedAt": "2026-12-31",
+      "revisionNote": {
+        "ar": "الشافعية: أُضيف شرط الحرّية.",
+        "en": "For the Shāfiʿīs: the condition of freedom was added.",
+        "es": "Para los shafiʿíes: se añadió la condición de ser libre.",
+        "ru": "У шафиитов: добавлено условие свободы.",
+        "uk": "У шафіїтів: додано умову свободи."
+      },
       "addedAt": "2026-09-01"
     },
     {
@@ -4007,7 +4041,7 @@
         "ar": "كم العدد الذي تصحّ به الجمعة، ومن يُحسب فيه، وهل يُعدّ الإمام منهم، وما الحكم إن نقص العدد في أثنائها؟",
         "en": "How many people are required for the Friday prayer (jumuʿah) to be valid, who counts towards that number, is the imam one of them, and what happens if the number falls short during it?",
         "ru": "Сколько человек необходимо для действительности пятничной молитвы (джума), кто засчитывается в это число, считается ли среди них имам и каково решение, если число уменьшится во время неё?",
-        "es": "¿Cuántas personas se requieren para que la oración del viernes (yumuʿa) sea válida, quiénes cuentan en ese número, se incluye en él al imam y qué ocurre si el número disminuye durante ella?",
+        "es": "¿Cuántas personas se requieren para que la oración del viernes (jumuʿah) sea válida, quiénes cuentan en ese número, se incluye en él al imam y qué ocurre si el número disminuye durante ella?",
         "uk": "Скільки людей потрібно для дійсності п'ятничної молитви (джума), хто зараховується до цього числа, чи враховується серед них імам і яке рішення, якщо число зменшиться під час неї?"
       },
       "revisedAt": "2026-12-21",
@@ -4043,7 +4077,7 @@
         "ar": "هل يُشترط لصحّة الجمعة أن يقيمها وليّ الأمر أو مَن أذن له، وما الحكم إذا تعذّر ذلك؟",
         "en": "Is it a condition for the validity of the Friday prayer (jumuʿah) that the ruler or someone he authorises should hold it, and what is the ruling if that is not possible?",
         "ru": "Является ли условием действительности пятничной молитвы (джума), чтобы её проводил правитель или тот, кому он разрешил, и каково решение, если это невозможно?",
-        "es": "¿Es condición para la validez de la oración del viernes (yumuʿa) que la celebre el gobernante o alguien a quien él autorice, y cuál es el juicio si eso no es posible?",
+        "es": "¿Es condición para la validez de la oración del viernes (jumuʿah) que la celebre el gobernante o alguien a quien él autorice, y cuál es el juicio si eso no es posible?",
         "uk": "Чи є умовою дійсності п'ятничної молитви (джума), щоб її проводив правитель або той, кому він дозволив, і яке рішення, якщо це неможливо?"
       }
     },
@@ -4071,7 +4105,7 @@
         "ar": "هل تجوز إقامة الجمعة في أكثر من مسجد في البلد، وأيّ الجمعتين تصحّ إن تعدّدت بلا حاجة؟",
         "en": "May the Friday prayer (jumuʿah) be held in more than one mosque in a town, and which of two is valid if they are multiplied without need?",
         "ru": "Можно ли совершать пятничную молитву (джума) более чем в одной мечети города, и какая из двух действительна, если их умножили без нужды?",
-        "es": "¿Se puede celebrar la oración del viernes (yumuʿa) en más de una mezquita de la ciudad, y cuál de dos es válida si se multiplican sin necesidad?",
+        "es": "¿Se puede celebrar la oración del viernes (jumuʿah) en más de una mezquita de la ciudad, y cuál de dos es válida si se multiplican sin necesidad?",
         "uk": "Чи можна здійснювати п'ятничну молитву (джума) більш ніж в одній мечеті міста, і яка з двох дійсна, якщо їх помножили без потреби?"
       }
     },
@@ -4099,7 +4133,7 @@
         "ar": "متى يبدأ وقت الجمعة ومتى ينتهي، وهل تصحّ هي أو خطبتها قبل الزوال، وما الحكم إن خرج الوقت وهم فيها؟",
         "en": "When does the time of the Friday prayer (jumuʿah) begin and end, is it or its sermon (khuṭbah) valid before the zenith, and what is the ruling if the time ends while they are praying it?",
         "ru": "Когда начинается и заканчивается время пятничной молитвы (джума), действительны ли она или её хутба до зенита, и каково решение, если время истекло во время молитвы?",
-        "es": "¿Cuándo empieza y termina el tiempo de la oración del viernes (yumuʿa), es válida ella o su sermón (jutba) antes del cenit, y cuál es el juicio si el tiempo sale mientras la están rezando?",
+        "es": "¿Cuándo empieza y termina el tiempo de la oración del viernes (jumuʿah), es válida ella o su sermón (khuṭbah) antes del cenit, y cuál es el juicio si el tiempo sale mientras la están rezando?",
         "uk": "Коли починається й закінчується час п'ятничної молитви (джума), чи дійсні вона або її хутба до зеніту, і яке рішення, якщо час минув під час молитви?"
       }
     },
@@ -4127,7 +4161,7 @@
         "ar": "ما أقلّ ما يُجزئ من خطبة الجمعة، وهل تُشترط خطبتان والعربية والقيام والطهارة؟",
         "en": "What is the minimum that suffices for the sermon (khuṭbah) of the Friday prayer (jumuʿah), and are two sermons, Arabic, standing and ritual purity required?",
         "ru": "Каков минимум, достаточный для хутбы пятничной молитвы (джума) и обязательны ли две хутбы, арабский язык, стояние и ритуальная чистота?",
-        "es": "¿Qué es lo mínimo que basta en el sermón (jutba) de la oración del viernes (yumuʿa), y se exigen dos sermones, el árabe, estar de pie y la pureza ritual?",
+        "es": "¿Qué es lo mínimo que basta en el sermón (khuṭbah) de la oración del viernes (jumuʿah), y se exigen dos sermones, el árabe, estar de pie y la pureza ritual?",
         "uk": "Який мінімум достатній для хутби п'ятничної молитви (джума) і чи обов'язкові дві хутби, арабська мова, стояння та ритуальна чистота?"
       }
     },
@@ -4155,7 +4189,7 @@
         "ar": "هل يجب الجلوس بين خطبتي الجمعة، وما قدره، وكيف يفصل من خطب جالساً؟",
         "en": "Is sitting between the two sermons of the Friday prayer (jumuʿah) obligatory, how long is it, and how does one who preaches seated separate them?",
         "ru": "Обязательно ли сидение между двумя хутбами пятничной молитвы (джума), какова его продолжительность и как разделяет их тот, кто произносит хутбу сидя?",
-        "es": "¿Es obligatorio sentarse entre los dos sermones (jutba) de la oración del viernes (yumuʿa), cuánto dura y cómo los separa quien predica sentado?",
+        "es": "¿Es obligatorio sentarse entre los dos sermones (khuṭbah) de la oración del viernes (jumuʿah), cuánto dura y cómo los separa quien predica sentado?",
         "uk": "Чи обов'язкове сидіння між двома хутбами п'ятничної молитви (джума), яка його тривалість і як розділяє їх той, хто виголошує хутбу сидячи?"
       },
       "grades": {
@@ -4189,7 +4223,7 @@
         "ar": "هل يحرم الكلام والخطيب يخطب، وهل يشمل من لا يسمع، وما الذي يُستثنى منه كردّ السلام وتشميت العاطس، ومتى يبدأ المنع وينتهي؟",
         "en": "Is speaking forbidden while the preacher delivers the sermon (khuṭbah) of the Friday prayer (jumuʿah), does this include one who cannot hear, what is excepted, such as returning a greeting or answering a sneezer, and when does the prohibition begin and end?",
         "ru": "Запрещено ли разговаривать, пока проповедник произносит хутбу пятничной молитвы (джума), касается ли это того, кто её не слышит, что из этого исключено — например, ответ на приветствие и пожелание чихнувшему, — и когда запрет начинается и заканчивается?",
-        "es": "¿Está prohibido hablar mientras el predicador pronuncia el sermón (jutba) de la oración del viernes (yumuʿa), incluye esto a quien no lo oye, qué se exceptúa, como devolver el saludo o responder al que estornuda, y cuándo empieza y termina la prohibición?",
+        "es": "¿Está prohibido hablar mientras el predicador pronuncia el sermón (khuṭbah) de la oración del viernes (jumuʿah), incluye esto a quien no lo oye, qué se exceptúa, como devolver el saludo o responder al que estornuda, y cuándo empieza y termina la prohibición?",
         "uk": "Чи заборонено розмовляти, поки проповідник виголошує хутбу п'ятничної молитви (джума), чи стосується це того, хто її не чує, що з цього виключено — наприклад, відповідь на привітання та побажання тому, хто чхнув, — і коли заборона починається й закінчується?"
       },
       "grades": {
@@ -4223,7 +4257,7 @@
         "ar": "هل يصلّي الداخل تحية المسجد والإمام يخطب يوم الجمعة أم يجلس، وكيف يصلّيها، وما حكم من كان في نافلة حين خرج الإمام؟",
         "en": "Does one who enters while the imam is delivering the sermon (khuṭbah) of the Friday prayer (jumuʿah) pray the greeting of the mosque or sit down, how does he pray it, and what of one who is already in a voluntary prayer when the imam comes out?",
         "ru": "Совершает ли входящий приветствие мечети во время пятничной хутбы имама или садится, как он его совершает и как быть тому, кто уже в добровольной молитве, когда выходит имам?",
-        "es": "¿Reza quien entra el saludo de la mezquita mientras el imam pronuncia el sermón (jutba) del viernes, o se sienta? ¿Cómo lo reza, y qué hace quien ya está en una oración voluntaria cuando sale el imam?",
+        "es": "¿Reza quien entra el saludo de la mezquita mientras el imam pronuncia el sermón (khuṭbah) del viernes, o se sienta? ¿Cómo lo reza, y qué hace quien ya está en una oración voluntaria cuando sale el imam?",
         "uk": "Чи здійснює той, хто входить, привітання мечеті під час п'ятничної хутби імама, чи сідає, як він його здійснює і як бути тому, хто вже в добровільній молитві, коли виходить імам?"
       },
       "grades": {
@@ -4257,7 +4291,7 @@
         "ar": "بماذا يُدرك المسبوق الجمعة: بركعة أم بالتشهد؟ وإن أدرك أقلّ من ذلك فماذا يصلّي وبأيّ نية يدخل؟ ومتى تُدرك الركعة بالركوع؟",
         "en": "By what does a latecomer (masbūq) catch the Friday prayer (jumuʿah): a rakʿah or the tashahhud? If he catches less than that, what does he pray and with what intention does he join? And when is a rakʿah caught through the bowing?",
         "ru": "Чем опоздавший застаёт пятничную молитву: ракаатом или ташаххудом? Если он застал меньше этого, что он совершает и с каким намерением вступает? И когда ракаат считается застигнутым в поясном поклоне?",
-        "es": "¿Con qué alcanza el que llega tarde la oración del viernes (yumuʿa): con una rakʿah o con el tashahhud? Si alcanza menos que eso, ¿qué reza y con qué intención se une? ¿Y cuándo se alcanza la rakʿah con la inclinación?",
+        "es": "¿Con qué alcanza el que llega tarde la oración del viernes (jumuʿah): con una rakʿah o con el tashahhud? Si alcanza menos que eso, ¿qué reza y con qué intención se une? ¿Y cuándo se alcanza la rakʿah con la inclinación?",
         "uk": "Чим той, хто запізнився, застає п'ятничну молитву: ракаатом чи ташаххудом? Якщо він застав менше цього, що він здійснює і з яким наміром вступає? І коли ракаат вважається застаним у поясному уклоні?"
       }
     },
@@ -4282,11 +4316,11 @@
         "uk": "Подорож у п'ятницю до і після полудня"
       },
       "summary": {
-        "ar": "هل يجوز لمن تلزمه الجمعة أن يسافر يومها قبل الزوال أو بعده، وهل يُستثنى من يدركها في طريقه أو يخاف فوت رفقته؟ والمنع فيها لمن تلزمه الجمعة دون غيره.",
-        "en": "May someone obliged to attend the Friday prayer (jumuʿah) travel on that day before or after midday, and is an exception made for one who will catch it on his way or fears losing his travel companions? The restriction concerns only those obliged to attend it.",
-        "ru": "Можно ли тому, кто обязан совершать пятничную молитву (джума), отправиться в путь в этот день до или после полудня, и делается ли исключение для того, кто успеет на неё по дороге или боится отстать от попутчиков? Ограничение касается только тех, кто обязан её совершать.",
-        "es": "¿Puede quien está obligado a la oración del viernes (yumuʿa) viajar ese día antes o después del mediodía, y se exceptúa a quien la alcanzará en su camino o teme perder a sus compañeros de viaje? La restricción afecta solo a quien está obligado a ella.",
-        "uk": "Чи можна тому, хто зобов'язаний здійснювати п'ятничну молитву (джума), вирушити в дорогу цього дня до або після полудня, і чи робиться виняток для того, хто встигне на неї в дорозі або боїться відстати від супутників? Обмеження стосується лише тих, хто зобов'язаний її здійснювати."
+        "ar": "هل يجوز لمن تلزمه الجمعة أن يسافر يومها قبل الزوال أو بعده، وهل يُستثنى من يدركها في طريقه أو يخاف فوت رفقته؟",
+        "en": "May someone obliged to attend the Friday prayer (jumuʿah) travel on that day before or after midday, and is an exception made for one who will catch it on his way or fears losing his travel companions?",
+        "ru": "Можно ли тому, кто обязан совершать пятничную молитву (джума), отправиться в путь в этот день до или после полудня, и делается ли исключение для того, кто успеет на неё по дороге или боится отстать от попутчиков?",
+        "es": "¿Puede quien está obligado a la oración del viernes (jumuʿah) viajar ese día antes o después del mediodía, y se exceptúa a quien la alcanzará en su camino o teme perder a sus compañeros de viaje?",
+        "uk": "Чи можна тому, хто зобов'язаний здійснювати п'ятничну молитву (джума), вирушити в дорогу цього дня до або після полудня, і чи робиться виняток для того, хто встигне на неї в дорозі або боїться відстати від супутників?"
       },
       "grades": {
         "hanafi": "makruh",
@@ -4319,8 +4353,8 @@
         "ar": "هل تجب الجمعة على المسافر والمرأة والعبد والمقيم غير المستوطن، وإن صلّوها هل تُجزئهم عن الظهر، وهل يُحسبون في العدد ويؤمّون فيها؟",
         "en": "Is the Friday prayer (jumuʿah) obligatory for the traveler, the woman, the slave and the resident who has not settled permanently; if they pray it, does it replace ẓuhr for them; and are they counted in the required number and may they lead it?",
         "ru": "Обязательна ли пятничная молитва (джума) для путника, женщины, раба и временно проживающего, не поселившегося постоянно; заменяет ли она им полуденную молитву (зухр), если они её совершили; засчитываются ли они в требуемое число и могут ли быть в ней имамом?",
-        "es": "¿Es obligatoria la oración del viernes (yumuʿa) para el viajero, la mujer, el esclavo y el residente que no se ha establecido de forma permanente? Si la rezan, ¿les sustituye el ẓuhr? ¿Se cuentan en el número requerido y pueden dirigirla como imam?",
-        "uk": "Чи обов'язкова п'ятнична молитва (джума) для подорожнього, жінки, раба та тимчасового мешканця, який не оселився назавжди; чи замінює вона їм полуденну молитву (зухр), якщо вони її здійснили; чи зараховуються вони до потрібного числа і чи можуть бути в ній імамом?"
+        "es": "¿Es obligatoria la oración del viernes (jumuʿah) para el viajero, la mujer, el esclavo y el residente que no se ha establecido de forma permanente? Si la rezan, ¿los exime del ẓuhr? ¿Se cuentan en el número requerido y pueden dirigirla como imam?",
+        "uk": "Чи обов'язкова п'ятнична молитва (джума) для подорожнього, жінки, раба та тимчасового мешканця, який не оселився назавжди; чи замінює вона їм полуденну молитву (зугр), якщо вони її здійснили; чи зараховуються вони до потрібного числа і чи можуть бути в ній імамом?"
       }
     },
     {
@@ -4345,9 +4379,9 @@
       "summary": {
         "ar": "ما حكم صيام شهر رمضان، وبِمَ ثبتت فرضيته على المكلَّف؟",
         "en": "What is the ruling on fasting the month of Ramadan, and by what is its obligation upon the accountable individual established?",
-        "ru": "Каково постановление о посте месяца Рамадан, и чем установлена его обязательность для мукалляфа?",
+        "ru": "Каково постановление о посте месяца Рамадан, и чем установлена его обязательность для мукалляфа (совершеннолетнего и вменяемого)?",
         "es": "¿Cuál es la norma del ayuno del mes de Ramadán, y con qué se establece su obligatoriedad para la persona responsable?",
-        "uk": "Яка постанова про піст місяця Рамадан, і чим встановлена його обов'язковість для мукалляфа?"
+        "uk": "Яка постанова про піст місяця Рамадан, і чим встановлена його обов'язковість для мукалляфа (повнолітнього й осудного)?"
       },
       "agreed": true,
       "addedAt": "2026-09-04",
@@ -4372,25 +4406,25 @@
       },
       "title": {
         "ar": "حكم ثبوت هلال رمضان بشهادة عدل واحد أم اثنين",
-        "en": "Ruling on Confirming the Crescent of Ramadan by the Testimony of One or Two Just Witnesses",
+        "en": "Ruling on Confirming the Crescent of Ramadan by the Testimony of One or Two Upright Witnesses",
         "ru": "Постановление об установлении новолуния Рамадана свидетельством одного или двух справедливых свидетелей",
-        "es": "Norma sobre la confirmación de la luna nueva de Ramadán mediante el testimonio de uno o dos testigos justos",
+        "es": "Norma sobre la confirmación de la luna nueva de Ramadán mediante el testimonio de uno o dos testigos íntegros",
         "uk": "Постанова про підтвердження молодика Рамадану свідченням одного або двох справедливих свідків"
       },
       "summary": {
         "ar": "هل يثبت هلال شهر رمضان برؤية عدل واحد أم يشترط اثنان؟",
-        "en": "Is the crescent of Ramadan confirmed by the sighting of a single just witness, or are two required?",
+        "en": "Is the crescent of Ramadan confirmed by the sighting of a single upright witness, or are two required?",
         "ru": "Устанавливается ли новолуние Рамадана свидетельством одного справедливого свидетеля, или требуется двое?",
-        "es": "¿Se confirma la luna nueva de Ramadán con el testimonio de un solo testigo justo, o se requieren dos?",
+        "es": "¿Se confirma la luna nueva de Ramadán con el testimonio de un solo testigo íntegro, o se requieren dos?",
         "uk": "Чи підтверджується молодик Рамадану свідченням одного справедливого свідка, чи потрібно двоє?"
       },
       "revisedAt": "2026-12-21",
       "revisionNote": {
         "ar": "أُضيف أن رؤية العدل الواحد تلزم من لا اعتناء لهم بأمر الهلال عند المالكية.",
-        "en": "Added for the Mālikīs: the sighting of a single just witness is binding on those who give no attention to the matter of the crescent.",
+        "en": "Added for the Mālikīs: the sighting of a single upright witness is binding on those who give no attention to the matter of the crescent.",
         "ru": "Добавлено, что у маликитов сообщение одного справедливого свидетеля обязывает тех, кто не заботится о наблюдении новолуния.",
-        "es": "Se añadió que para los malikíes la noticia de un solo testigo justo obliga a quienes no se ocupan del asunto de la luna nueva.",
-        "uk": "Додано, що в малікітів повідомлення одного справедливого свідка зобов'язує тих, хто не дбає про спостереження півмісяця."
+        "es": "Se añadió que para los malikíes la noticia de un solo testigo íntegro obliga a quienes no se ocupan del asunto de la luna nueva.",
+        "uk": "Додано, що в малікітів повідомлення одного справедливого свідка зобов'язує тих, хто не дбає про спостереження молодика."
       },
       "addedAt": "2026-09-03"
     },
@@ -4416,8 +4450,8 @@
       "summary": {
         "ar": "ما الحكم إذا غمّ هلال رمضان ولم يُرَ ليلة الثلاثين من شعبان؟",
         "en": "What is the ruling if the crescent of Ramadan is obscured and not seen on the thirtieth night of Shaʿbān?",
-        "ru": "Каково постановление, если новолуние Рамадана скрыт и не был увиден в тридцатую ночь Шаабана?",
-        "es": "¿Cuál es la norma si la luna nueva de Ramadán está oculta y no se ve en la trigésima noche?",
+        "ru": "Каково постановление, если новолуние Рамадана скрыто и не было увидено в тридцатую ночь Шаабана?",
+        "es": "¿Cuál es la norma si la luna nueva de Ramadán está oculta y no se ve en la trigésima noche de Shaʿbān?",
         "uk": "Яка постанова, якщо молодик Рамадана прихований і не був побачений на тридцяту ніч Шаабана?"
       },
       "revisedAt": "2026-10-20",
@@ -4657,9 +4691,9 @@
       "revisionNote": {
         "ar": "عند المالكية: قصر الكفّارة على أداء رمضان، وفي غيره من الفرض القضاء وحده. أُضيف العتق إلى الكفّارة وبُيّن أنها على الترتيب لا التخيير عند الحنفية.",
         "en": "For the Mālikīs: the kaffarah was restricted to Ramadan fasted in its due time; in any other obligatory fast only qadaʾ is due. Freeing a slave was added to the kaffarah, and it was made clear that for the Ḥanafīs its options are in fixed order, not a free choice.",
-        "ru": "У маликитов: искупление ограничено самим Рамаданом (а не его возмещением), а в прочих обязательных постах — лишь возмещение. В искупление добавлено освобождение раба, и пояснено, что у ханафитов оно соблюдается по порядку, а не на выбор.",
+        "ru": "У маликитов: искупление ограничено самим Рамаданом (а не его возмещением), а в прочих обязательных постах — лишь возмещение. У ханафитов: в искупление добавлено освобождение раба и пояснено, что оно соблюдается по порядку, а не на выбор.",
         "es": "Para los malikíes: la kaffarah se limitó al ayuno de Ramadán en su tiempo; en los demás ayunos obligatorios solo se debe el qadaʾ. Se añadió la liberación de un esclavo a la kaffarah y se aclaró que para los hanafíes es escalonada, no a elección.",
-        "uk": "У малікітів: спокуту обмежено самим Рамаданом (а не його відшкодуванням), а в інших обов'язкових постах — лише відшкодування. До спокути додано звільнення раба й пояснено, що в ханафітів вона виконується за порядком, а не на вибір."
+        "uk": "У малікітів: спокуту обмежено самим Рамаданом (а не його відшкодуванням), а в інших обов'язкових постах — лише відшкодування. У ханафітів: до спокути додано звільнення раба й пояснено, що вона виконується за порядком, а не на вибір."
       },
       "grades": {
         "hanafi": "haram",
@@ -4695,13 +4729,13 @@
         "es": "¿Cuál es la norma sobre fumar e inhalar intencionalmente vapores y humo durante el día de Ramadán, e invalida el ayuno?",
         "uk": "Яка постанова про куріння та навмисне вдихання парів і диму вдень у Рамадан, і чи псує це піст?"
       },
-      "revisedAt": "2026-12-21",
+      "revisedAt": "2026-12-31",
       "revisionNote": {
-        "ar": "قُيّدت كفّارة شرب الدخان عند الحنفية بأن يظنّه نافعاً أو دافعاً لشهوة البطن.",
-        "en": "For the Ḥanafīs, kaffarah for smoking was restricted to one who thinks it beneficial or a curb on the appetite.",
-        "ru": "У ханафитов искупление за курение табака ограничено случаем, когда курящий считает его полезным или унимающим желание желудка.",
-        "es": "Para los hanafíes, la kaffarah por fumar tabaco se condicionó a que lo crea beneficioso o que aplaca el apetito.",
-        "uk": "У ханафітів спокуту за куріння тютюну обмежено випадком, коли курець вважає його корисним або таким, що вгамовує бажання шлунка."
+        "ar": "الشافعية: دخان البخور ورائحته لا يُفطّران.",
+        "en": "For the Shāfiʿīs: the smoke of incense and its scent do not break the fast.",
+        "ru": "У шафиитов: дым благовоний и их запах не нарушают пост.",
+        "es": "Para los shafiʿíes: el humo del incienso y su olor no invalidan el ayuno.",
+        "uk": "У шафіїтів: дим пахощів та їхній запах не порушують піст."
       },
       "grades": {
         "hanafi": "haram",
@@ -4736,9 +4770,6 @@
         "ru": "Каково постановление относительно того, кто поел или попил по забывчивости днём в Рамадан, портится ли его пост и обязано ли возмещение?",
         "es": "¿Cuál es la norma sobre quien come o bebe por olvido durante el día de Ramadán, invalida su ayuno y le obliga a recuperarlo?",
         "uk": "Яка постанова щодо того, хто поїв чи попив через забудькуватість удень у Рамадан, чи псується його піст і чи вимагається відшкодування?"
-      },
-      "grades": {
-        "maliki": "wajib"
       }
     },
     {
@@ -4767,13 +4798,13 @@
         "es": "¿Cuál es la norma sobre que el pretendiente mire a la mujer antes del contrato, y qué le es lícito mirar?",
         "uk": "Яка постанова про погляд свата на ту, до якої він сватається, до договору, і на що йому дозволено дивитися?"
       },
-      "revisedAt": "2026-12-21",
+      "revisedAt": "2026-12-31",
       "revisionNote": {
-        "ar": "صُحّح حكم نظر الخاطب عند الحنابلة إلى الإباحة، مقيّداً بغلبة ظنّ الإجابة وأمن الشهوة.",
-        "en": "The Ḥanbalī ruling on the suitor's looking was corrected to permissible, conditional on his thinking it likely he will be accepted and on his being safe from desire.",
-        "ru": "У ханбалитов решение о взгляде свата исправлено на дозволенность — при условии, что он преимущественно полагает, что получит согласие, и не опасается страсти.",
-        "es": "Se corrigió la norma hanbalí sobre la mirada del pretendiente: es lícita, con la condición de que crea probable ser aceptado y esté a salvo del deseo.",
-        "uk": "У ханбалітів рішення щодо погляду свата виправлено на дозволеність — за умови, що він переважно вважає, що отримає згоду, і не боїться пристрасті."
+        "ar": "المالكية: ندب النظر مقيّد بعدم قصد اللذّة.",
+        "en": "For the Mālikīs: the recommendation to look is restricted to when pleasure is not sought.",
+        "ru": "У маликитов: желательность взгляда ограничена условием, что он не ищет наслаждения.",
+        "es": "Para los malikíes: la recomendación de mirar se condiciona a que no se busque placer.",
+        "uk": "У малікітів: бажаність погляду обмежено умовою, що він не шукає насолоди."
       },
       "addedAt": "2026-09-17",
       "grades": {
@@ -4851,13 +4882,13 @@
         "es": "¿Cuál es la norma sobre pedir en matrimonio abiertamente a la mujer en su período de espera, y sobre insinuarlo, según el tipo de período?",
         "uk": "Яка постанова про пряме сватання до жінки в період її очікування і про натяк на це залежно від виду періоду очікування?"
       },
-      "revisedAt": "2026-10-20",
+      "revisedAt": "2026-12-31",
       "revisionNote": {
-        "ar": "صُحّح قول الحنفية: يحرم التعريض للمطلّقة البائن أيضاً، ولا يجوز إلا لمعتدّة الوفاة.",
-        "en": "The Ḥanafī position was corrected: hinting is forbidden to the irrevocably divorced woman too, and is permitted only to a widow.",
-        "ru": "Исправлено мнение ханафитов: намёк запрещён и разведённой окончательно и дозволен лишь вдове.",
-        "es": "Se corrigió la postura hanafí: insinuar está prohibido también a la divorciada de modo irrevocable y solo se permite a la viuda.",
-        "uk": "Виправлено думку ханафітів: натяк заборонений і розлученій остаточно та дозволений лише вдові."
+        "ar": "الحنابلة: يُستثنى من تحريم التصريح من أبانها بدون الثلاث.",
+        "en": "For the Ḥanbalīs: the one who divorced her irrevocably by fewer than three divorces is excepted from the prohibition of an open offer.",
+        "ru": "У ханбалитов: из запрета прямого сватовства исключён тот, кто развёлся с ней окончательно, но менее чем тремя разводами.",
+        "es": "Para los hanbalíes: de la prohibición de pedirla abiertamente se exceptúa quien se divorció de ella de modo irrevocable con menos de tres divorcios.",
+        "uk": "У ханбалітів: із заборони прямого сватання виключено того, хто розлучився з нею остаточно, але менш ніж трьома розлученнями."
       },
       "addedAt": "2026-09-17",
       "grades": {
@@ -5014,7 +5045,7 @@
         "ar": "صُحّح قول الشافعية: يزوّج السلطان عند العضل إلا إن تكرّر ثلاثاً ففسق الوليّ فتنتقل الولاية إلى الأبعد، وحُذف من قول الحنابلة مثالٌ مخالف لترتيب الأولياء.",
         "en": "Corrected the Shafiʿi position (the ruler marries her off when the guardian withholds, unless he has done so three times and become a sinner, when guardianship passes to the next guardian) and removed from the Hanbali position an example that contradicted the order of guardians.",
         "ru": "Исправлена позиция шафиитов (при воспрепятствовании её выдаёт правитель, если только опекун не препятствовал трижды и не стал нечестивцем — тогда опекунство переходит к следующему) и убран из позиции ханбалитов пример, противоречащий порядку опекунов.",
-        "es": "Se corrigió la postura shafiʿí (el gobernante la casa cuando el tutor la impide, salvo que lo haya hecho tres veces y se haya vuelto transgresor, en cuyo caso la tutela pasa al siguiente) y se eliminó de la postura hanbalí un ejemplo contrario al orden de los tutores.",
+        "es": "Se corrigió la postura shafiʿí (el gobernante la casa cuando el tutor la impide, salvo que lo haya hecho tres veces y se haya vuelto impío, en cuyo caso la tutela pasa al siguiente) y se eliminó de la postura hanbalí un ejemplo contrario al orden de los tutores.",
         "uk": "Виправлено позицію шафіїтів (при перешкоджанні її видає правитель, хіба що опікун перешкоджав тричі й став нечестивцем — тоді опіка переходить до наступного) і прибрано з позиції ханбалітів приклад, що суперечив порядку опікунів."
       }
     },
@@ -5081,13 +5112,13 @@
         "es": "¿Se concluye el matrimonio solo con los términos de casar y dar en matrimonio, o también con otros como donación, cesión de propiedad y venta?",
         "uk": "Чи укладається шлюб лише словами «нікях» і «тазвідж», чи також іншими словами, як-от дарування, передання у власність і продаж?"
       },
-      "revisedAt": "2026-12-21",
+      "revisedAt": "2026-12-31",
       "revisionNote": {
-        "ar": "عند المالكية: حُسم التردّد في الألفاظ المقتضية للتأبيد كبعت وملّكت: لا ينعقد بها النكاح.",
-        "en": "For the Mālikīs: the hesitation over words implying permanence, such as “I sold” and “I conveyed”, was settled: marriage is not concluded by them.",
-        "ru": "У маликитов: разрешено колебание относительно слов, подразумевающих вечность, как «продал» и «передал во владение», — брак ими не заключается.",
-        "es": "Para los malikíes: se resolvió la vacilación sobre los términos que implican perpetuidad, como «vendí» o «traspasé»: con ellos no se concluye el matrimonio.",
-        "uk": "У малікітів: розв'язано вагання щодо слів, що передбачають довічність, як-от «продав» і «передав у власність», — шлюб ними не укладається."
+        "ar": "الحنفية: تكفي النيّة أو القرينة، ويُشترط فهم الشهود.",
+        "en": "For the Ḥanafīs: either intention or context suffices, and it is a condition that the witnesses understand.",
+        "ru": "У ханафитов: достаточно намерения или указывающего обстоятельства, и требуется, чтобы свидетели понимали смысл.",
+        "es": "Para los hanafíes: basta la intención o el indicio, y se exige que los testigos entiendan.",
+        "uk": "У ханафітів: достатньо наміру або обставини, що вказує на нього, і вимагається, щоб свідки розуміли зміст."
       }
     },
     {
@@ -5153,13 +5184,13 @@
         "es": "¿Se requiere tutor para la validez del contrato, y puede una mujer adulta y cuerda casarse a sí misma o a otra sin él?",
         "uk": "Чи потрібен опікун для дійсності договору, і чи може повнолітня розумна жінка видати заміж себе або іншу без нього?"
       },
-      "revisedAt": "2026-10-20",
+      "revisedAt": "2026-12-31",
       "revisionNote": {
-        "ar": "صُحّح قول الحنفية: تزويج المرأة نفسها من غير كفء لا يصحّ أصلاً على المفتى به.",
-        "en": "The Ḥanafī position was corrected: a woman giving herself in marriage to one who is not a suitable match is not valid at all, per the position for fatwa.",
-        "ru": "Исправлено мнение ханафитов: по фетве брак, в который женщина выдала себя за несоответствующего, вовсе недействителен.",
-        "es": "Se corrigió la postura hanafí: según la opinión para la fetua, que la mujer se case a sí misma con quien no es idóneo no es válido en absoluto.",
-        "uk": "Виправлено думку ханафітів: за фетвою шлюб, у який жінка видала себе за невідповідного, узагалі недійсний."
+        "ar": "الحنفية: بطلان زواجها من غير كفء مقيّد بوجود وليّ عصبة لم يرضَ به.",
+        "en": "For the Ḥanafīs: the invalidity of her marriage to one who is not a suitable match is restricted to when she has an agnatic guardian who did not consent to him.",
+        "ru": "У ханафитов: недействительность её брака с несоответствующим ограничена случаем, когда есть опекун-агнат, не согласившийся на него.",
+        "es": "Para los hanafíes: la invalidez de que se case con quien no es idóneo se condiciona a que haya un tutor agnado que no lo haya aceptado.",
+        "uk": "У ханафітів: недійсність її шлюбу з невідповідним обмежено випадком, коли є опікун-агнат, який не погодився на нього."
       }
     },
     {
@@ -5189,13 +5220,13 @@
         "es": "¿Qué condiciones se consideran en el tutor matrimonial y cómo pasa la tutela entre los agnados hasta terminar en el gobernante?",
         "uk": "Які умови враховуються в опікуні при шлюбі та як опіка переходить між агнатами, доки не завершиться правителем?"
       },
-      "revisedAt": "2026-12-21",
+      "revisedAt": "2026-12-31",
       "revisionNote": {
-        "ar": "أُكمل ترتيب الأولياء عند الحنابلة: أقرب العصبة نسباً، ثم المولى المعتِق وعصبته، قبل السلطان.",
-        "en": "The Ḥanbalī order of guardians was completed: the nearest agnatic relative by lineage, then the emancipating patron and his agnates, before the ruler.",
-        "ru": "Дополнен порядок опекунов у ханбалитов: ближайшие агнаты по родству, затем освободивший её из рабства и его агнаты — прежде правителя.",
-        "es": "Se completó el orden hanbalí de los tutores: el agnado más cercano por linaje, luego el patrono que manumitió y sus agnados, antes que el gobernante.",
-        "uk": "Доповнено порядок опікунів у ханбалітів: найближчі агнати за спорідненістю, потім той, хто звільнив її з рабства, та його агнати — перед правителем."
+        "ar": "الحنفية: الأمّ وسائر الأقارب ومولى الموالاة قبل السلطان.",
+        "en": "For the Ḥanafīs: the mother, the other relatives and the patron by covenant (mawlā al-muwālāh) come before the ruler.",
+        "ru": "У ханафитов: мать, остальные родственники и покровитель по договору — прежде правителя.",
+        "es": "Para los hanafíes: la madre, los demás parientes y el aliado por pacto (mawlā al-muwālāh) van antes que el gobernante.",
+        "uk": "У ханафітів: мати, решта родичів і покровитель за договором — перед правителем."
       }
     },
     {
@@ -5225,13 +5256,13 @@
         "es": "¿Se requieren testigos para la validez del contrato y qué cualidades cuentan en ellos, como la rectitud y el ser varón?",
         "uk": "Чи потрібні свідки для дійсності договору та які якості в них враховуються — праведність, чоловіча стать?"
       },
-      "revisedAt": "2026-12-21",
+      "revisedAt": "2026-12-31",
       "revisionNote": {
-        "ar": "أُضيفت الحرّية إلى شروط شاهدي النكاح عند الشافعية، وأنه تكفي العدالة المستورة.",
-        "en": "For the Shāfiʿīs, freedom was added to the conditions of the two marriage witnesses, along with the point that uprightness known only outwardly (mastūr) suffices.",
-        "ru": "У шафиитов к условиям двух свидетелей брака добавлена свобода, а также то, что достаточно внешней праведности.",
-        "es": "Se añadió la libertad a las condiciones shafiʿíes de los testigos del matrimonio, y que basta la rectitud aparente.",
-        "uk": "У шафіїтів до умов двох свідків шлюбу додано свободу, а також те, що достатньо зовнішньої праведності."
+        "ar": "أُضيف سماع الشاهدين كلام العاقدَين وفهمه عند الحنفية، والسمع والنطق عند الحنابلة.",
+        "en": "Added for the Ḥanafīs: that the two witnesses hear and understand the words of the contracting parties; and for the Ḥanbalīs: hearing and speech.",
+        "ru": "Добавлено, что у ханафитов свидетели должны слышать и понимать слова обеих сторон договора, а у ханбалитов — обладать слухом и речью.",
+        "es": "Se añadió que los dos testigos oigan y entiendan las palabras de los contrayentes para los hanafíes, y que puedan oír y hablar para los hanbalíes.",
+        "uk": "Додано, що в ханафітів свідки мають чути й розуміти слова обох сторін договору, а в ханбалітів — мати слух і мовлення."
       }
     },
     {

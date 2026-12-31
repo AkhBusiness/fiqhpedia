@@ -19,18 +19,18 @@
   },
   "summary": {
     "ar": "هل يرفع الحدث بالماء المتغيّر بمجاور لا يخالطه كالدهن والزيت والشمع؟",
-    "en": "Does water altered by an adjacent substance such as fat, oil, or wax still remove hadath?",
-    "ru": "Устраняет ли хадас вода, изменённая прилегающим веществом — жиром, маслом или воском?",
-    "es": "¿Elimina el hadath el agua alterada por una sustancia contigua como grasa, aceite o cera?",
+    "en": "Does water altered by an adjacent substance that does not blend into it, such as fat, oil, or wax still remove hadath (ritual impurity)?",
+    "ru": "Устраняет ли хадас вода, изменённая прилегающим веществом, не смешивающимся с ней, — например, жиром, маслом или воском?",
+    "es": "¿Elimina el hadath (impureza ritual) el agua alterada por una sustancia contigua que no se mezcla con ella, como grasa, aceite o cera?",
     "uk": "Чи знімає хадас вода, змінена сусідньою речовиною, що з нею не змішується, як жир, олія та віск?"
   },
   "rulings": {
     "hanafi": {
       "text": {
         "ar": "يجوز التوضؤ بالماء المتغيّر بمجاور لا يخالطه كالدهن والزيت والشمع، لأن التغيّر بالمجاورة لا يخرجه عن الإطلاق.",
-        "en": "Ablution is valid with water altered by an adjacent substance such as fat, oil, or wax, since change by mere proximity does not strip it of being absolute water.",
-        "ru": "Омовение действительно водой, изменённой прилегающим веществом — жиром, маслом или воском, — поскольку изменение от соседства не лишает её абсолютности.",
-        "es": "La ablución es válida con agua alterada por una sustancia contigua como grasa, aceite o cera, pues el cambio por mera contigüidad no le quita su carácter absoluto.",
+        "en": "Ablution is valid with water altered by an adjacent substance that does not blend into it, such as fat, oil, or wax, since change by mere proximity does not strip it of being absolute water.",
+        "ru": "Омовение действительно водой, изменённой прилегающим веществом, не смешивающимся с ней, — например, жиром, маслом или воском, — поскольку изменение от соседства не лишает её абсолютности.",
+        "es": "La ablución es válida con agua alterada por una sustancia contigua que no se mezcla con ella, como grasa, aceite o cera, pues el cambio por mera contigüidad no le quita su carácter absoluto.",
         "uk": "Дозволено омивання водою, зміненою сусідньою речовиною, що з нею не змішується, як жир, олія та віск, бо зміна від сусідства не позбавляє її абсолютності."
       },
       "sources": [
@@ -61,9 +61,9 @@
     "maliki": {
       "text": {
         "ar": "يظلّ الماء طهوراً إذا تغيّر ريحه بمجاور لا يلاصقه، كجيفة أو وردٍ قريب منه؛ أمّا الدهن ونحوه إذا لاصق سطح الماء فغيّره فيسلبه الطهورية.",
-        "en": "Water stays tahur if its smell is altered by an adjacent thing not in contact with it, such as a carcass or roses near it; but oil and the like, if it touches the water's surface and alters it, removes its purifying quality.",
+        "en": "Water stays tahur (pure and purifying) if its smell is altered by an adjacent thing not in contact with it, such as a carcass or roses near it; but oil and the like, if it touches the water's surface and alters it, removes its purifying quality.",
         "ru": "Вода остаётся тахур, если её запах изменился от соседнего вещества, не соприкасающегося с ней, — например, от падали или роз поблизости; а жир и подобное ему, соприкоснувшись с поверхностью воды и изменив её, лишают её свойства тахур.",
-        "es": "El agua sigue siendo tahur si su olor se altera por algo contiguo que no la toca, como una carroña o unas rosas cercanas; pero la grasa y lo semejante, si toca la superficie del agua y la altera, le quita la condición de tahur.",
+        "es": "El agua sigue siendo tahur (pura y purificadora) si su olor se altera por algo contiguo que no la toca, como una carroña o unas rosas cercanas; pero la grasa y lo semejante, si toca la superficie del agua y la altera, le quita la condición de tahur.",
         "uk": "Вода залишається очищувальною, якщо її запах змінився від сусідньої речовини, що її не торкається, як-от від падла чи троянд поблизу; а жир і подібне до нього, торкнувшись поверхні води й змінивши її, позбавляють її очищувальної здатності."
       },
       "sources": [
@@ -94,9 +94,9 @@
     "shafii": {
       "text": {
         "ar": "يصح رفع الحدث وإزالة النجاسة بالماء المتغيّر بمجاور لا يخالطه كالدهن والزيت، لأنه تغيّر مجاورة لا مخالطة.",
-        "en": "Hadath and najasah may be removed with water altered by an adjacent substance such as fat or oil, because the change comes from proximity, not from blending.",
-        "ru": "Хадас и наджаса устраняются водой, изменённой прилегающим веществом вроде жира или масла, ибо изменение от соседства, а не от смешения.",
-        "es": "El hadath y la najasah se eliminan con agua alterada por una sustancia contigua como grasa o aceite, pues el cambio viene de la contigüidad, no de la mezcla.",
+        "en": "Hadath and najasah (filth) may be removed with water altered by an adjacent substance that does not blend into it, such as fat or oil, because the change comes from proximity, not from blending.",
+        "ru": "Хадас и наджаса устраняются водой, изменённой прилегающим веществом, не смешивающимся с ней, вроде жира или масла, ибо изменение от соседства, а не от смешения.",
+        "es": "El hadath y la najasah (impureza material) se eliminan con agua alterada por una sustancia contigua que no se mezcla con ella, como grasa o aceite, pues el cambio viene de la contigüidad, no de la mezcla.",
         "uk": "Зняття хадасу та усунення нечистоти дійсні водою, зміненою сусідньою речовиною, що з нею не змішується, як жир та олія, бо це зміна від сусідства, а не від змішування."
       },
       "sources": [
@@ -127,9 +127,9 @@
     "hanbali": {
       "text": {
         "ar": "يكره التطهير بالماء المتغيّر بمجاور لا يخالطه كالدهن والزيت والشمع، ويصح رفع الحدث به لبقاء إطلاقه.",
-        "en": "Purifying with water altered by an adjacent substance such as fat, oil, or wax is disliked, yet it validly removes hadath because it is still called absolute water.",
-        "ru": "Очищение водой, изменённой прилегающим веществом — жиром, маслом или воском, — нежелательно, но действительно устраняет хадас, ибо она остаётся абсолютной.",
-        "es": "Purificarse con agua alterada por una sustancia contigua como grasa, aceite o cera es detestable, pero elimina válidamente el hadath, pues sigue llamándose agua absoluta.",
+        "en": "Purifying with water altered by an adjacent substance that does not blend into it, such as fat, oil, or wax, is disliked, yet it validly removes hadath because it is still called absolute water.",
+        "ru": "Очищение водой, изменённой прилегающим веществом, не смешивающимся с ней, — например, жиром, маслом или воском, — нежелательно, но действительно устраняет хадас, ибо она остаётся абсолютной.",
+        "es": "Purificarse con agua alterada por una sustancia contigua que no se mezcla con ella, como grasa, aceite o cera, es reprobable, pero elimina válidamente el hadath, pues sigue llamándose agua absoluta.",
         "uk": "Небажане очищення водою, зміненою сусідньою речовиною, що з нею не змішується, як жир, олія та віск, але зняття хадасу нею дійсне, бо вона зберігає абсолютність."
       },
       "sources": [

@@ -28,10 +28,10 @@
     "hanafi": {
       "text": {
         "ar": "يشترط لصحة صلاة الجمعة أن تقام في مصر جامع أو في فنائه ولا تصح في القرى.",
-        "en": "For the validity of the Friday prayer it is required that it be held in a town with a congregational mosque or in its outskirts, and it is not valid in villages.",
-        "ru": "Для действительности пятничной молитвы требуется, чтобы она совершалась в городе с соборной мечетью или в его окрестностях, и она недействительна в деревнях.",
-        "es": "Se exige para la validez de la oración del viernes que se celebre en una ciudad con mezquita congregacional o en sus afueras, y no es válida en las aldeas.",
-        "uk": "Для дійсності п'ятничної молитви вимагається, щоб вона здійснювалася у великому місті з соборною мечеттю або в його передмісті, і вона недійсна в селах."
+        "en": "For the validity of the Friday prayer it is required that it be held in a major town (miṣr jāmiʿ) or in its outskirts, and it is not valid in villages.",
+        "ru": "Для действительности пятничной молитвы требуется, чтобы она совершалась в большом городе (миср джами) или в его окрестностях, и она недействительна в деревнях.",
+        "es": "Se exige para la validez de la oración del viernes que se celebre en una ciudad principal (miṣr jāmiʿ) o en sus afueras, y no es válida en las aldeas.",
+        "uk": "Для дійсності п'ятничної молитви вимагається, щоб вона здійснювалася у великому місті (міср джамі) або в його передмісті, і вона недійсна в селах."
       },
       "sources": [
         {
@@ -93,11 +93,11 @@
     },
     "shafii": {
       "text": {
-        "ar": "تصح الجمعة في القرى والأبنية المقامة بشرط استيطان أربعين رجلاً مكلفاً تنعقد بهم الجمعة.",
-        "en": "The Friday prayer is valid in villages and built settlements, on condition that forty legally responsible resident men are present, by whom the Friday prayer is constituted.",
-        "ru": "Пятничная молитва действительна в деревнях и возведённых строениях при условии оседлого проживания сорока дееспособных мужчин, которыми она и совершается.",
-        "es": "La oración del viernes es válida en las aldeas y en los edificios construidos, a condición de que residan cuarenta hombres legalmente responsables con los que se celebre el viernes.",
-        "uk": "П'ятнична молитва дійсна в селах і зведених будівлях за умови осілого проживання сорока повнолітніх чоловіків, якими вона чиниться."
+        "ar": "تصح الجمعة في القرى والأبنية المقامة بشرط استيطان أربعين رجلاً حرّاً مكلّفاً تنعقد بهم الجمعة.",
+        "en": "The Friday prayer is valid in villages and built settlements, on condition that forty free, legally responsible resident men are present, by whom the Friday prayer is constituted.",
+        "ru": "Пятничная молитва действительна в деревнях и возведённых строениях при условии оседлого проживания сорока свободных дееспособных мужчин, которыми она и совершается.",
+        "es": "La oración del viernes es válida en las aldeas y en los edificios construidos, a condición de que residan cuarenta hombres libres y legalmente responsables con los que se celebre el viernes.",
+        "uk": "П'ятнична молитва дійсна в селах і зведених будівлях за умови осілого проживання сорока вільних дієздатних чоловіків, якими вона чиниться."
       },
       "sources": [
         {
@@ -157,5 +157,13 @@
       ],
       "nature": "shart"
     }
+  },
+  "revisedAt": "2026-12-31",
+  "revisionNote": {
+    "ar": "الشافعية: أُضيف شرط الحرّية.",
+    "en": "For the Shāfiʿīs: the condition of freedom was added.",
+    "es": "Para los shafiʿíes: se añadió la condición de ser libre.",
+    "ru": "У шафиитов: добавлено условие свободы.",
+    "uk": "У шафіїтів: додано умову свободи."
   }
 }

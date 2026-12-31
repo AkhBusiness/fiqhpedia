@@ -399,7 +399,7 @@
       "en": "Wudu and prayer step by step, common questions, and the meaning of the terms.",
       "ru": "Омовение и молитва шаг за шагом, частые вопросы и значения терминов.",
       "es": "La forma de la ablución y la oración paso a paso, preguntas frecuentes y el significado de los términos.",
-      "uk": "Омовіння та молитва крок за кроком, часті запитання та значення термінів."
+      "uk": "Омивання та молитва крок за кроком, часті запитання та значення термінів."
     },
     "homeLede": {
       "ar": "موسوعة تعرض المعتمد عند المذاهب الأربعة بمصادره، وأدلة العقيدة، ودليلاً عملياً للعبادة.",
@@ -1211,14 +1211,14 @@
       "en": "ʿAṣr for the Mālikīs, Shāfiʿīs and Ḥanbalīs",
       "ru": "Аср у маликитов, шафиитов и ханбалитов",
       "es": "ʿAṣr para malikíes, shafiíes y hanbalíes",
-      "uk": "Аср у малікітів, шафіїтів і ганбалітів"
+      "uk": "Аср у малікітів, шафіїтів і ханбалітів"
     },
     "timesAsrHanafi": {
       "ar": "العصر عند الحنفية",
       "en": "ʿAṣr for the Ḥanafīs",
       "ru": "Аср у ханафитов",
       "es": "ʿAṣr para los hanafíes",
-      "uk": "Аср у ганафітів"
+      "uk": "Аср у ханафітів"
     },
     "timesFajrEnds": {
       "ar": "(ينتهي به وقت الفجر)",
@@ -1379,7 +1379,7 @@
       "en": "Start here: how to make wudu and pray, step by step, common questions, and what the terms mean.",
       "ru": "Начните здесь: омовение и молитва шаг за шагом, частые вопросы и значения терминов.",
       "es": "Empieza aquí: cómo hacer la ablución y la oración paso a paso, preguntas frecuentes y el significado de los términos.",
-      "uk": "Почніть тут: омовіння та молитва крок за кроком, часті запитання та значення термінів."
+      "uk": "Почніть тут: омивання та молитва крок за кроком, часті запитання та значення термінів."
     },
     "homeNewMuslimAction": {
       "ar": "الدليل العملي",
@@ -1893,11 +1893,11 @@
       "uk": "Перевірте себе"
     },
     "quizIntro": {
-      "ar": "أسئلة من مسائل الموسوعة على مذهبك. بعد كل جواب يظهر حكم المسألة كما في الموسوعة، وفي النهاية نتيجتك وما أخطأت فيه.",
-      "en": "Questions drawn from the encyclopedia's entries, in your school. After each answer you see the ruling as the encyclopedia gives it; at the end, your score and what you missed.",
-      "ru": "Вопросы из статей энциклопедии по вашему мазхабу. После каждого ответа показано положение так, как оно дано в энциклопедии, а в конце — ваш результат и ошибки.",
-      "es": "Preguntas tomadas de las cuestiones de la enciclopedia, según tu escuela. Tras cada respuesta verás la norma tal como la da la enciclopedia; al final, tu resultado y lo que fallaste.",
-      "uk": "Питання зі статей енциклопедії за вашим мазгабом. Після кожної відповіді з'являється положення так, як його подає енциклопедія, а наприкінці — ваш результат і помилки."
+      "ar": "أسئلة من مسائل الموسوعة على مذهبك: مقادير وأوقات وشروط وصور عملية. بعد كل جواب يظهر الصواب وشرحه، وفي النهاية نتيجتك وما أخطأت فيه.",
+      "en": "Questions drawn from the encyclopedia's entries, in your school: amounts, times, conditions and practical cases. After each answer you see the correct one with its explanation; at the end, your score and what you missed.",
+      "ru": "Вопросы по статьям энциклопедии согласно вашему мазхабу: величины, сроки, условия и практические случаи. После каждого ответа показан верный вариант с пояснением, а в конце — ваш результат и ошибки.",
+      "es": "Preguntas tomadas de los artículos de la enciclopedia, según tu escuela: cantidades, tiempos, condiciones y casos prácticos. Tras cada respuesta verás la correcta con su explicación y, al final, tu resultado y lo que fallaste.",
+      "uk": "Запитання зі статей енциклопедії згідно з вашим мазгабом: величини, терміни, умови та практичні випадки. Після кожної відповіді показано правильний варіант із поясненням, а наприкінці — ваш результат і помилки."
     },
     "quizSchool": {
       "ar": "المذهب",
@@ -1963,11 +1963,11 @@
       "uk": "Правильна відповідь: {answer}"
     },
     "quizFromEntry": {
-      "ar": "كما في الموسوعة",
-      "en": "As the encyclopedia gives it",
-      "ru": "Как в энциклопедии",
-      "es": "Tal como lo da la enciclopedia",
-      "uk": "Як в енциклопедії"
+      "ar": "الشرح",
+      "en": "Explanation",
+      "ru": "Пояснение",
+      "es": "Explicación",
+      "uk": "Пояснення"
     },
     "quizReadEntry": {
       "ar": "اقرأ المسألة كاملة",
@@ -2094,13 +2094,6 @@
       "ru": "{p}%",
       "es": "{p}%",
       "uk": "{p}%"
-    },
-    "quizPrompt": {
-      "ar": "ما حكمه عند {school}؟",
-      "en": "What is its ruling in the {school} school?",
-      "ru": "Каково его положение в {school} мазхабе?",
-      "es": "¿Cuál es su norma en la escuela {school}?",
-      "uk": "Яке його положення в {school} мазгабі?"
     },
     "quizSectionDesc": {
       "ar": "أسئلة اختيار من متعدد على مذهبك من مسائل الموسوعة، ونتيجتك في النهاية.",
@@ -2629,9 +2622,9 @@
     },
     "sunnah": {
       "ar": "سنة",
-      "en": "sunnah",
+      "en": "Sunnah",
       "ru": "Сунна",
-      "es": "sunnah",
+      "es": "Sunnah",
       "uk": "Сунна"
     },
     "mandub": {
@@ -2693,7 +2686,7 @@
       "uk": "Мані (перешкода)"
     }
   },
-  "newShare": 0.114,
+  "newShare": 0.0,
   "counts": {
     "proofs": 11,
     "terms": 50

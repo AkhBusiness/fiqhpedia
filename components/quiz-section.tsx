@@ -3,28 +3,20 @@
 import { useEffect, useMemo, useState } from "react"
 import Link from "next/link"
 import { Check, RotateCcw, X } from "lucide-react"
-import { categories, gradeLabels, type Lang, type SchoolKey, schools, ui } from "@/lib/fiqh-data"
+import { categories, type Lang, type SchoolKey, schools, ui } from "@/lib/fiqh-data"
 import { entryPath } from "@/lib/site"
 
 /* ------------------------------------------------------------------ */
-/* The test. Questions come from two places, both built by            */
-/* tools/build_data.py into data/quiz/<lang>.json:                     */
-/*  - auto: every entry with a grade in all four schools becomes       */
-/*    "what is its ruling in your school?", answered with the grade,   */
-/*    explained by the school's ruling text. It grows with the site.   */
-/*  - manual: questions the owner writes in data/content/quiz.json.   */
+/* The test. Every question comes from the bank the owner reviews,     */
+/* data/content/quiz.json, built by tools/build_data.py into           */
+/* data/quiz/<lang>.json. Nothing is generated from the grades: that   */
+/* asked "what is its ruling?" of entries whose answer is a number, a  */
+/* time or a condition, and asked nothing else (owner, 2026-12-24).    */
 /* The reader is tested in one school — his — as the site is built to  */
 /* find one's school, not to weigh the schools against each other.     */
 /* ------------------------------------------------------------------ */
 
-interface AutoQ {
-  ref: string
-  bookId: string
-  title: string
-  grades: Record<SchoolKey, string>
-  ruling: Record<SchoolKey, string>
-}
-interface ManualQ {
+interface BankQ {
   id: string
   school: SchoolKey | "all"
   bookId?: string | null
@@ -35,15 +27,13 @@ interface ManualQ {
   explain: string
 }
 interface QuizData {
-  auto: AutoQ[]
-  manual: ManualQ[]
+  questions: BankQ[]
 }
 
 /** One question as the screen shows it. */
 interface Q {
   key: string
   title: string
-  prompt: string
   options: string[]
   answer: number
   explain: string
@@ -58,29 +48,6 @@ const LOADERS: Record<Lang, () => Promise<{ default: unknown }>> = {
   uk: () => import("@/data/quiz/uk.json"),
 }
 
-const SCHOOL_AR: Record<SchoolKey, string> = { hanafi: "الحنفية", maliki: "المالكية", shafii: "الشافعية", hanbali: "الحنابلة" }
-
-/** "the Hanbali school" in the grammar each language needs inside the prompt. */
-function schoolIn(lang: Lang, key: SchoolKey): string {
-  const name = schools.find((s) => s.key === key)!.name[lang]
-  switch (lang) {
-    case "ar":
-      return SCHOOL_AR[key]
-    case "ru":
-      return name.toLowerCase().replace(/ий$/, "ом")
-    case "uk":
-      return name.toLowerCase().replace(/ий$/, "ому")
-    case "es":
-      return name.toLowerCase()
-    default:
-      return name
-  }
-}
-
-const GRADES = ["fard", "wajib", "sunnah", "mandub", "makruh", "haram", "mubah"]
-/** Near-synonyms outside the Hanafi school: offering both would test vocabulary, not fiqh. */
-const SIBLING: Record<string, string> = { fard: "wajib", wajib: "fard", sunnah: "mandub", mandub: "sunnah" }
-
 function shuffle<T>(xs: T[]): T[] {
   const a = [...xs]
   for (let i = a.length - 1; i > 0; i--) {
@@ -90,72 +57,27 @@ function shuffle<T>(xs: T[]): T[] {
   return a
 }
 
-function buildQuestions(data: QuizData, lang: Lang, school: SchoolKey, book: string, count: number): Q[] {
-  const inBook = (b?: string | null) => book === "all" || !b || b === book
-  const auto: Q[] = data.auto
-    .filter((a) => inBook(a.bookId) && a.grades[school])
-    .map((a) => {
-      const right = a.grades[school]
-      // Outside the Hanafi school, remove BOTH siblings of a pair from the
-      // pool — not just the sibling of the correct answer.  Otherwise
-      // fard+wajib or sunnah+mandub can appear together as wrong options.
-      const pool = school === "hanafi"
-        ? GRADES.filter((g) => g !== right)
-        : GRADES.filter((g) => {
-            if (g === right) return false
-            if (g === SIBLING[right]) return false
-            return true
-          })
-      // From the filtered pool, pick 3.  Then deduplicate sibling pairs
-      // among the picked wrong answers: if both halves of a pair slipped
-      // through (shouldn't happen after the filter above, but safety net),
-      // drop one and re-pick.
-      let wrong = shuffle(pool).slice(0, 3)
-      if (school !== "hanafi") {
-        const seen = new Set<string>()
-        wrong = wrong.filter((g) => {
-          const sib = SIBLING[g]
-          if (sib && seen.has(sib)) return false
-          seen.add(g)
-          return true
-        })
-        // If we dropped one, fill from remaining pool
-        if (wrong.length < 3) {
-          const used = new Set([right, ...wrong])
-          for (const g of shuffle(pool)) {
-            if (!used.has(g) && !wrong.some((w) => SIBLING[w] === g)) {
-              wrong.push(g)
-              if (wrong.length === 3) break
-            }
-          }
-        }
-      }
-      const opts = shuffle([right, ...wrong])
-      return {
-        key: `a-${a.ref}`,
-        title: a.title,
-        prompt: ui.quizPrompt[lang].replace("{school}", schoolIn(lang, school)),
-        options: opts.map((g) => gradeLabels[g]?.[lang] ?? g),
-        answer: opts.indexOf(right),
-        explain: a.ruling[school],
-        ref: a.ref,
-      }
-    })
-  const manual: Q[] = data.manual
-    .filter((m) => (m.school === "all" || m.school === school) && inBook(m.bookId))
+/** How many entries of the bank answer this selection. */
+function selection(data: QuizData, school: SchoolKey, book: string): BankQ[] {
+  return data.questions.filter(
+    (q) => (q.school === "all" || q.school === school) && (book === "all" || !q.bookId || q.bookId === book),
+  )
+}
+
+function buildQuestions(data: QuizData, school: SchoolKey, book: string, count: number): Q[] {
+  return shuffle(selection(data, school, book))
+    .slice(0, count)
     .map((m) => {
       const order = shuffle(m.options.map((_, i) => i))
       return {
-        key: `m-${m.id}`,
+        key: m.id,
         title: m.question,
-        prompt: "",
         options: order.map((i) => m.options[i]),
         answer: order.indexOf(m.answer),
         explain: m.explain,
         ref: m.ref ?? undefined,
       }
     })
-  return shuffle([...auto, ...manual]).slice(0, count)
 }
 
 const BEST_KEY = "fiqh:quiz"
@@ -192,11 +114,14 @@ export function QuizSection({ lang }: { lang: Lang }) {
     }
   }, [lang])
 
-  const available = useMemo(() => (data ? buildQuestions(data, lang, school, book, 1e9).length : 0), [data, lang, school, book])
+  const available = useMemo(() => (data ? selection(data, school, book).length : 0), [data, school, book])
   const books = useMemo(
-    () => categories.filter((c) => data?.auto.some((a) => a.bookId === c.id) || data?.manual.some((m) => m.bookId === c.id)),
+    () => categories.filter((c) => data?.questions.some((q) => q.bookId === c.id)),
     [data],
   )
+  // A short book cannot fill twenty: the sizes offered stop at what it has.
+  const sizes = !data ? [5, 10, 20] : available < 5 ? (available ? [available] : []) : [5, 10, 20].filter((n) => n <= available)
+  const shownCount = [...sizes].reverse().find((n) => n <= count) ?? sizes[0] ?? count
   const bestKey = `${school}|${book}`
 
   const start = (same?: Q[]) => {
@@ -207,7 +132,7 @@ export function QuizSection({ lang }: { lang: Lang }) {
             const order = shuffle(q.options.map((_, i) => i))
             return { ...q, options: order.map((i) => q.options[i]), answer: order.indexOf(q.answer) }
           })
-        : buildQuestions(data, lang, school, book, count),
+        : buildQuestions(data, school, book, shownCount),
     )
     setAt(0)
     setPicks([])
@@ -274,8 +199,8 @@ export function QuizSection({ lang }: { lang: Lang }) {
           <fieldset>
             <legend className="mb-2 text-[13px] font-semibold text-muted-foreground">{ui.quizCount[lang]}</legend>
             <div className="flex flex-wrap gap-2">
-              {[5, 10, 20].map((n) => (
-                <button key={n} type="button" aria-pressed={count === n} onClick={() => setCount(n)} className={chip(count === n)}>
+              {sizes.map((n) => (
+                <button key={n} type="button" aria-pressed={shownCount === n} onClick={() => setCount(n)} className={chip(shownCount === n)}>
                   <span className="tabular-nums">{n}</span>
                 </button>
               ))}
@@ -343,7 +268,6 @@ export function QuizSection({ lang }: { lang: Lang }) {
             {missed.map(({ q, pick }) => (
               <li key={q.key} className="rounded-xl border border-white/10 bg-white/[0.03] p-4">
                 <p className="text-[15px] font-semibold text-foreground">{q.title}</p>
-                {q.prompt ? <p className="mt-1 text-[13px] text-muted-foreground">{q.prompt}</p> : null}
                 <p className="mt-3 flex items-start gap-2 text-sm text-rose-700 dark:text-rose-400">
                   <X className="mt-0.5 size-4 shrink-0" aria-hidden="true" />
                   <span>
@@ -395,9 +319,8 @@ export function QuizSection({ lang }: { lang: Lang }) {
       </div>
 
       <h1 className="mt-8 text-balance text-xl font-bold leading-snug text-foreground sm:text-2xl">{q.title}</h1>
-      {q.prompt ? <p className="mt-2 text-base text-muted-foreground">{q.prompt}</p> : null}
 
-      <div className="mt-6 flex flex-col gap-2" role="group" aria-label={q.prompt || q.title}>
+      <div className="mt-6 flex flex-col gap-2" role="group" aria-label={q.title}>
         {q.options.map((o, i) => {
           const isRight = i === q.answer
           const isPick = i === pick

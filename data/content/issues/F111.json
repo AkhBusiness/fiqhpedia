@@ -61,11 +61,11 @@
     "maliki": {
       "grade": "mandub",
       "text": {
-        "ar": "يُندب النظر إلى وجه المخطوبة وكفّيها فقط قبل العقد، بعلمٍ منها أو من وليّها، ويُكره استغفالها، ولا ينظر إلى غير ذلك من بدنها.",
-        "en": "It is recommended to look at the face and hands only of the woman one seeks to marry, before the contract, with her knowledge or her guardian's; looking at her unawares is disliked, and nothing else of her body is looked at.",
-        "ru": "Желательно посмотреть только на лицо и кисти рук той, к которой сватаются, до договора, с ведома её самой или её опекуна; смотреть на неё тайком нежелательно, а на иное из её тела не смотрят.",
-        "es": "Se recomienda mirar solo el rostro y las manos de la mujer a quien se pretende, antes del contrato, con conocimiento de ella o de su tutor; mirarla a escondidas es reprobable, y no se mira nada más de su cuerpo.",
-        "uk": "Бажано подивитися лише на обличчя та кисті рук тієї, до якої сватаються, до договору, з відома її самої чи її опікуна; дивитися на неї потай небажано, а на інше з її тіла не дивляться."
+        "ar": "يُندب النظر إلى وجه المخطوبة وكفّيها فقط قبل العقد إن لم يقصد لذّة وإلا حرم، بعلمٍ منها أو من وليّها، ويُكره استغفالها، ولا ينظر إلى غير ذلك من بدنها.",
+        "en": "It is recommended to look at the face and hands only of the woman one seeks to marry, before the contract, provided he does not seek pleasure by it, otherwise it is forbidden, and with her knowledge or her guardian's; looking at her unawares is disliked, and nothing else of her body is looked at.",
+        "ru": "Желательно посмотреть только на лицо и кисти рук той, к которой сватаются, до договора, если он не ищет в этом наслаждения, иначе это запрещено, — с ведома её самой или её опекуна; смотреть на неё тайком нежелательно, а на иное из её тела не смотрят.",
+        "es": "Se recomienda mirar solo el rostro y las manos de la mujer a quien se pretende, antes del contrato, si no se busca placer —de lo contrario está prohibido—, con conocimiento de ella o de su tutor; mirarla a escondidas es reprobable, y no se mira nada más de su cuerpo.",
+        "uk": "Бажано подивитися лише на обличчя та кисті рук тієї, до якої сватаються, до договору, якщо він не шукає в цьому насолоди, інакше це заборонено, — з відома її самої чи її опікуна; дивитися на неї потай небажано, а на інше з її тіла не дивляться."
       },
       "sources": [
         {
@@ -95,8 +95,8 @@
       "grade": "sunnah",
       "text": {
         "ar": "يُسنّ للخاطب النظر إلى المخطوبة قبل الخطبة ولو بغير إذنها، ويقتصر على الوجه والكفّين إلى الكوعين، لأنهما ليسا بعورة ويُستدلّ بهما على المحاسن.",
-        "en": "It is a sunnah for a suitor to look at the woman before making his offer, even without her leave, and the looking is confined to the face and the hands as far as the wrists, since these are not ʿawrah and by them her good qualities are judged.",
-        "ru": "Свату сунна посмотреть на ту, к которой он сватается, до сватовства, даже без её позволения, и взгляд ограничивается лицом и кистями до запястий, ибо они не аврат и по ним судят о её достоинствах.",
+        "en": "It is a sunnah for a suitor to look at the woman before making his offer, even without her leave, and the looking is confined to the face and the hands as far as the wrists, since these are not ʿawrah (what must be covered) and by them her good qualities are judged.",
+        "ru": "Свату сунна посмотреть на ту, к которой он сватается, до сватовства, даже без её позволения, и взгляд ограничивается лицом и кистями до запястий, ибо они не аурат и по ним судят о её достоинствах.",
         "es": "Es sunnah que el pretendiente mire a la mujer antes de la petición, aun sin su permiso, y la mirada se limita al rostro y las manos hasta las muñecas, pues no son ʿawrah y por ellas se juzgan sus prendas.",
         "uk": "Сватові сунна подивитися на ту, до якої він сватається, до сватання, навіть без її дозволу, і погляд обмежується обличчям та кистями до зап'ястків, бо вони не аврат і за ними судять про її принади."
       },
@@ -158,12 +158,12 @@
       ]
     }
   },
-  "revisedAt": "2026-12-21",
+  "revisedAt": "2026-12-31",
   "revisionNote": {
-    "ar": "صُحّح حكم نظر الخاطب عند الحنابلة إلى الإباحة، مقيّداً بغلبة ظنّ الإجابة وأمن الشهوة.",
-    "en": "The Ḥanbalī ruling on the suitor's looking was corrected to permissible, conditional on his thinking it likely he will be accepted and on his being safe from desire.",
-    "ru": "У ханбалитов решение о взгляде свата исправлено на дозволенность — при условии, что он преимущественно полагает, что получит согласие, и не опасается страсти.",
-    "es": "Se corrigió la norma hanbalí sobre la mirada del pretendiente: es lícita, con la condición de que crea probable ser aceptado y esté a salvo del deseo.",
-    "uk": "У ханбалітів рішення щодо погляду свата виправлено на дозволеність — за умови, що він переважно вважає, що отримає згоду, і не боїться пристрасті."
+    "ar": "المالكية: ندب النظر مقيّد بعدم قصد اللذّة.",
+    "en": "For the Mālikīs: the recommendation to look is restricted to when pleasure is not sought.",
+    "ru": "У маликитов: желательность взгляда ограничена условием, что он не ищет наслаждения.",
+    "es": "Para los malikíes: la recomendación de mirar se condiciona a que no se busque placer.",
+    "uk": "У малікітів: бажаність погляду обмежено умовою, що він не шукає насолоди."
   }
 }

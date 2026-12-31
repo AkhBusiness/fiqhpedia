@@ -95,11 +95,11 @@
     "shafii": {
       "grade": "wajib",
       "text": {
-        "ar": "تقضيها إذا كان قد مضى من الوقت ما يسع الصلاة وطهارتها وتمكّنت من أدائها فلم تفعل.",
-        "en": "She makes it up if enough of the time had passed to accommodate the prayer and her purification, and she was able to perform it but did not.",
-        "ru": "Она её восполняет, если прошло времени достаточно для молитвы и очищения, и она могла её совершить, но не совершила.",
-        "es": "La recupera si había transcurrido del tiempo lo suficiente para la oración y su purificación, y pudo realizarla pero no lo hizo.",
-        "uk": "Вона її відшкодовує, якщо минуло часу достатньо для молитви й очищення, і вона могла її здійснити, але не здійснила."
+        "ar": "تقضيها إذا كان قد مضى من الوقت ما يسع الفرض بأخفّ ما يمكن، ولا يُعتبر معه زمن الطهارة إلا إن امتنع تقديمها على الوقت كالتيمّم وطهارة صاحب السلس.",
+        "en": "She makes it up if enough of the time had passed to accommodate the obligatory prayer in its lightest possible form; the time for purification is not counted with it unless the purification cannot be done before the prayer time, as with the dry ablution and the purification of one with continuous incontinence.",
+        "ru": "Она её восполняет, если прошло времени достаточно для обязательной молитвы в самом кратком возможном виде; время на очищение к этому не прибавляется, кроме случая, когда его нельзя совершить до наступления времени, как таяммум и очищение страдающего недержанием.",
+        "es": "La recupera si había transcurrido del tiempo lo suficiente para la oración obligatoria en su forma más breve posible, sin contar además el tiempo de la purificación salvo que esta no pueda adelantarse a la entrada del tiempo, como el tayammum (ablución seca) y la purificación de quien padece incontinencia.",
+        "uk": "Вона її відшкодовує, якщо минуло часу достатньо для обов'язкової молитви в найкоротшому можливому вигляді; час на очищення до цього не додається, крім випадку, коли його не можна здійснити до настання часу, як таяммум і очищення того, хто страждає на нетримання."
       },
       "sources": [
         {
@@ -159,12 +159,12 @@
       ]
     }
   },
-  "revisedAt": "2026-12-21",
+  "revisedAt": "2026-12-31",
   "revisionNote": {
-    "ar": "عند المالكية: الحيض الطارئ في الوقت يُسقط الصلاة ولو أخّرتها عامدة.",
-    "en": "For the Mālikīs: menstruation beginning within the prayer time removes the obligation of that prayer, even if she had deliberately delayed it.",
-    "ru": "У маликитов: менструация, начавшаяся в пределах времени молитвы, снимает с женщины эту молитву, даже если она намеренно её откладывала.",
-    "es": "Para los malikíes: la menstruación que sobreviene dentro del tiempo de la oración la exime de ella, aunque la hubiera retrasado deliberadamente.",
-    "uk": "У малікітів: менструація, що почалася в межах часу молитви, знімає з жінки цю молитву, навіть якщо вона навмисно її відкладала."
+    "ar": "الشافعية: المعتبر قدر الفرض، ولا يُحسب زمن الطهارة إلا إن امتنع تقديمها على الوقت.",
+    "en": "For the Shāfiʿīs: what counts is time enough for the obligatory prayer, and the time for purification is not counted unless it cannot be done before the prayer time.",
+    "ru": "У шафиитов: учитывается время, достаточное для обязательной молитвы, а время очищения не засчитывается, если только его нельзя совершить до наступления времени.",
+    "es": "Para los shafiʿíes: lo que cuenta es el tiempo de la oración obligatoria, y el de la purificación no se computa salvo que esta no pueda adelantarse a la entrada del tiempo.",
+    "uk": "У шафіїтів: враховується час, достатній для обов'язкової молитви, а час очищення не зараховується, хіба що його не можна здійснити до настання часу."
   }
 }

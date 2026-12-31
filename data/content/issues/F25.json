@@ -21,7 +21,7 @@
     "ar": "هل يكره أو يبطل التطهير بالماء المسخّن بالطاقة أو الشمس أو بنجس؟",
     "en": "Is purification with water heated by energy, the sun, or something impure disliked or invalid?",
     "ru": "Нежелательно ли очищение водой, нагретой энергией, солнцем или нечистым, или недействительно?",
-    "es": "¿Es detestable o inválida la purificación con agua calentada por energía, el sol o algo impuro?",
+    "es": "¿Es reprobable o inválida la purificación con agua calentada por energía, el sol o algo impuro?",
     "uk": "Чи є небажаним або недійсним очищення водою, нагрітою енергією, сонцем або нечистим?"
   },
   "rulings": {
@@ -60,11 +60,11 @@
     },
     "maliki": {
       "text": {
-        "ar": "يصح التطهير بالماء المسخّن بالنار أو بنجس بلا كراهة ما لم يتغيّر بدخان النجاسة، ويكره المشمّس في الأقطار الحارّة كراهة طبية.",
-        "en": "Purification is valid without dislike using water heated by fire or by something impure, so long as the smoke of the impurity has not altered it; sun-heated water is disliked in hot lands, a dislike on medical grounds.",
-        "ru": "Очищение действительно без нежелательности водой, нагретой огнём или нечистым, если её не изменил дым нечистоты; нагретая солнцем вода нежелательна в жарких краях — по медицинской причине.",
-        "es": "La purificación es válida sin reparo con agua calentada al fuego o con algo impuro, mientras el humo de la impureza no la haya alterado; el agua calentada al sol es detestable en tierras cálidas, por razón médica.",
-        "uk": "Очищення дійсне без небажаності водою, нагрітою вогнем або нечистим, якщо тільки її не змінив дим нечистоти; нагріта сонцем вода небажана в жарких краях — з медичної причини."
+        "ar": "يصح التطهير بالماء المسخّن بالنار أو بنجس بلا كراهة ما لم يتغيّر بدخان النجاسة، فإن اشتدّت حرارته كُره، ويكره المشمّس في الأواني المعدنية المطروقة في الأقطار الحارّة كراهة طبية.",
+        "en": "Purification is valid without dislike using water heated by fire or by something impure, so long as the smoke of the impurity has not altered it; if it is extremely hot, it is disliked; sun-heated water in hammered metal vessels is disliked in hot lands, a dislike on medical grounds.",
+        "ru": "Очищение действительно без нежелательности водой, нагретой огнём или нечистым, если её не изменил дым нечистоты; если же она слишком горяча, это нежелательно; вода, нагретая солнцем в кованых металлических сосудах, нежелательна в жарких краях — по медицинской причине.",
+        "es": "La purificación es válida sin reparo con agua calentada al fuego o con algo impuro, mientras el humo de la impureza no la haya alterado; si su calor es excesivo, es reprobable; el agua calentada al sol en recipientes de metal batido es reprobable en tierras cálidas, por razón médica.",
+        "uk": "Очищення дійсне без небажаності водою, нагрітою вогнем або нечистим, якщо тільки її не змінив дим нечистоти; якщо ж вона надто гаряча, це небажано; вода, нагріта сонцем у кованих металевих посудинах, небажана в жарких краях — з медичної причини."
       },
       "sources": [
         {
@@ -96,7 +96,7 @@
         "ar": "يصح التطهير بالماء المسخّن، ويكره المشمّس في إناء منطبع ببلد حارّ إذا استُعمل في البدن حال حرارته، ولا يكره المسخّن بالنار ولو بنجس.",
         "en": "Purification with heated water is valid; sun-heated water in a beaten-metal vessel in a hot land is disliked when used on the body while still hot, and water heated by fire is not disliked even if the fuel is impure.",
         "ru": "Очищение нагретой водой действительно; нежелательна нагретая солнцем вода в кованом сосуде в жарком краю, если её используют для тела, пока она горячая, а нагретая огнём не нежелательна, даже если топливо нечистое.",
-        "es": "La purificación con agua calentada es válida; se detesta la calentada al sol en un recipiente de metal batido en tierra cálida si se usa en el cuerpo mientras sigue caliente, y la calentada al fuego no es detestable aunque el combustible sea impuro.",
+        "es": "La purificación con agua calentada es válida; es reprobable la calentada al sol en un recipiente de metal batido en tierra cálida si se usa en el cuerpo mientras sigue caliente, y la calentada al fuego no es reprobable aunque el combustible sea impuro.",
         "uk": "Очищення нагрітою водою дійсне; небажана нагріта сонцем вода в кованому посуді в жаркому краї, якщо її використовують для тіла, поки вона гаряча, а нагріта вогнем не є небажаною, навіть якщо паливо нечисте."
       },
       "sources": [
@@ -127,9 +127,9 @@
     "hanbali": {
       "text": {
         "ar": "يكره التطهير بالماء المسخّن بنجس، وبالماء الشديد الحرّ أو البرد، ولا يكره المسخّن بالشمس أو بطاهر، ويصح رفع الحدث به.",
-        "en": "Purifying with water heated by something impure, or with very hot or very cold water, is disliked; water heated by the sun or by something pure is not disliked; and hadath is validly removed with it.",
+        "en": "Purifying with water heated by something impure, or with very hot or very cold water, is disliked; water heated by the sun or by something pure is not disliked; and hadath (ritual impurity) is validly removed with it.",
         "ru": "Нежелательно очищение водой, нагретой нечистым, а также сильно горячей или холодной водой; вода, нагретая солнцем или чистым, не нежелательна, и хадас ею устраняется действительно.",
-        "es": "Purificarse con agua calentada por algo impuro, o con agua muy caliente o muy fría, es reprobable; no lo es la calentada al sol o por algo puro, y el hadath se elimina válidamente con ella.",
+        "es": "Purificarse con agua calentada por algo impuro, o con agua muy caliente o muy fría, es reprobable; no lo es la calentada al sol o por algo puro, y con todas ellas se elimina válidamente el hadath (impureza ritual).",
         "uk": "Небажане очищення водою, нагрітою нечистим, а також дуже гарячою чи холодною водою; вода, нагріта сонцем або чистим, не є небажаною, і зняття хадасу нею дійсне."
       },
       "sources": [
@@ -158,12 +158,12 @@
       "grade": "makruh"
     }
   },
-  "revisedAt": "2026-12-21",
+  "revisedAt": "2026-12-31",
   "revisionNote": {
-    "ar": "الماء المشمَّس مكروه تنزيهاً عند الحنفية. صُحّح عند الحنابلة: لا يكره المسخّن بالشمس، والكراهة لشدّة الحرّ أو البرد في كل ماء.",
-    "en": "Sun-heated water is mildly disliked for the Ḥanafīs. Corrected for the Ḥanbalīs: water heated by the sun is not disliked, and the dislike in any water is due to extreme heat or cold.",
-    "ru": "Вода, нагретая солнцем, у ханафитов нежелательна (макрух танзихан). Исправлено у ханбалитов: нагретая солнцем вода не нежелательна, а нежелательность связана с сильным жаром или холодом любой воды.",
-    "es": "El agua calentada al sol es levemente reprobable (makrūh tanzīhan) para los hanafíes. Se corrigió la posición hanbalí: no es reprobable el agua calentada al sol, y la reprobación se debe al calor o al frío intensos, en cualquier agua.",
-    "uk": "Вода, нагріта сонцем, у ханафітів небажана (макрух танзіган). Виправлено в ханбалітів: нагріта сонцем вода не є небажаною, а небажаність пов'язана з сильною спекою чи холодом будь-якої води."
+    "ar": "المالكية: يُكره المسخّن إن اشتدّت حرارته، وكراهة المشمّس مقيّدة بالأواني المعدنية المطروقة.",
+    "en": "For the Mālikīs: heated water is disliked if it is extremely hot, and the dislike of sun-heated water is restricted to hammered metal vessels.",
+    "ru": "У маликитов: нагретая вода нежелательна, если она слишком горяча, а нежелательность нагретой солнцем ограничена коваными металлическими сосудами.",
+    "es": "Para los malikíes: el agua calentada es reprobable si su calor es excesivo, y la reprobación de la calentada al sol se limita a los recipientes de metal batido.",
+    "uk": "У малікітів: нагріта вода небажана, якщо вона надто гаряча, а небажаність нагрітої сонцем обмежено кованими металевими посудинами."
   }
 }

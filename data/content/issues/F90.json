@@ -62,11 +62,11 @@
     "maliki": {
       "grade": "wajib",
       "text": {
-        "ar": "يصلّي فيه ولا إعادة عليه إن ضاق الوقت، وتُستحبّ له الإعادة في الوقت إن اتّسع.",
-        "en": "He prays in it and does not repeat the prayer if the time is short; repeating it within the time is recommended if the time is ample.",
-        "ru": "Он молится в ней и не повторяет молитву, если время стеснено; повторить её в отведённое время желательно, если времени достаточно.",
-        "es": "Reza con ella y no repite la oración si el tiempo es escaso; se le recomienda repetirla dentro del tiempo si este es amplio.",
-        "uk": "Він молиться в ньому і не повторює молитву, якщо час стиснутий; повторити її у відведений час бажано, якщо часу достатньо."
+        "ar": "يصلّي فيه، وتُستحبّ له الإعادة إن وجد في الوقت ثوباً طاهراً أو ماءً يطهّره به.",
+        "en": "He prays in it, and repeating the prayer is recommended if, within the time, he finds a pure garment or water with which to purify it.",
+        "ru": "Он молится в ней, и желательно повторить молитву, если в пределах времени он нашёл чистую одежду или воду, чтобы очистить ею эту.",
+        "es": "Reza con ella, y se le recomienda repetir la oración si dentro del tiempo encuentra una prenda pura o agua con que purificarla.",
+        "uk": "Він молиться в ньому, і бажано повторити молитву, якщо в межах часу він знайшов чистий одяг або воду, щоб очистити нею цей."
       },
       "sources": [
         {
@@ -159,12 +159,12 @@
       ]
     }
   },
-  "revisedAt": "2026-10-20",
+  "revisedAt": "2026-12-31",
   "revisionNote": {
-    "ar": "صُحّح قول الحنفية بالتفصيل بين طهارة ربع الثوب وما دونه، وقول الشافعية: يصلّي عارياً ولا إعادة، وقول الحنابلة: يُعيد الصلاة.",
-    "en": "Corrected the Hanafi position (a distinction between a quarter of the garment being pure and less), the Shafiʿi position (he prays uncovered and does not repeat) and the Hanbali position (he repeats the prayer).",
-    "ru": "Исправлены позиции ханафитов (различие между чистой четвертью одежды и меньшей частью), шафиитов (молится нагим и не повторяет) и ханбалитов (повторяет молитву).",
-    "es": "Se corrigieron las posturas hanafí (distinción entre que sea puro un cuarto de la prenda o menos), shafiʿí (reza desnudo y no repite) y hanbalí (repite la oración).",
-    "uk": "Виправлено позиції ханафітів (розрізнення між чистою чвертю одягу та меншою частиною), шафіїтів (молиться нагим і не повторює) і ханбалітів (повторює молитву)."
+    "ar": "المالكية: سبب الإعادة وجود ثوب طاهر أو ماء في الوقت، لا سعة الوقت.",
+    "en": "For the Mālikīs: the reason for repeating the prayer is finding a pure garment or water within the time, not the time being ample.",
+    "ru": "У маликитов: причина повторения — наличие чистой одежды или воды в пределах времени, а не достаток времени.",
+    "es": "Para los malikíes: el motivo de repetir la oración es encontrar una prenda pura o agua dentro del tiempo, no que el tiempo sea amplio.",
+    "uk": "У малікітів: причина повторення — наявність чистого одягу або води в межах часу, а не достатність часу."
   }
 }

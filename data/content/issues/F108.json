@@ -127,11 +127,11 @@
     "hanbali": {
       "grade": "haram",
       "text": {
-        "ar": "يحرم التصريح بخطبة المعتدّة بكلّ حال. ويُباح التعريض لمعتدّة الوفاة والبائن، ولا يُباح للرجعية، لأنها زوجة يملك زوجها رجعتها.",
-        "en": "Offering marriage openly to a woman in her waiting period is forbidden in every case. Hinting is permitted to a widow and to an irrevocably divorced woman, and not to a revocably divorced one, since she is a wife whom her husband may still take back.",
-        "ru": "Прямое сватовство к женщине в период ожидания запрещено в любом случае. Намёк дозволен вдове и разведённой окончательно и не дозволен разведённой отзывным разводом, поскольку она жена, которую муж ещё вправе вернуть.",
-        "es": "Pedir abiertamente en matrimonio a la mujer en su período de espera está prohibido en todo caso. Insinuar se permite a la viuda y a la divorciada de modo irrevocable, y no a la divorciada de modo revocable, pues es una esposa a quien su marido aún puede recobrar.",
-        "uk": "Пряме сватання до жінки в період очікування заборонене в будь-якому разі. Натяк дозволений вдові й розлученій остаточно та не дозволений розлученій відкличним розлученням, оскільки вона дружина, яку чоловік ще вправі повернути."
+        "ar": "يحرم التصريح بخطبة المعتدّة، إلا لمن أبانها بدون الثلاث فيُباح له التصريح والتعريض. ويُباح التعريض لمعتدّة الوفاة والبائن، ولا يُباح للرجعية، لأنها زوجة يملك زوجها رجعتها.",
+        "en": "Offering marriage openly to a woman in her waiting period is forbidden, except for the one who divorced her irrevocably by fewer than three divorces, who may offer openly or hint. Hinting is permitted to a widow and to an irrevocably divorced woman, and not to a revocably divorced one, since she is a wife whom her husband may still take back.",
+        "ru": "Прямое сватовство к женщине в период ожидания запрещено, кроме как для того, кто развёлся с ней окончательно, но менее чем тремя разводами: ему дозволены и прямое сватовство, и намёк. Намёк дозволен вдове и разведённой окончательно и не дозволен разведённой отзывным разводом, поскольку она жена, которую муж ещё вправе вернуть.",
+        "es": "Pedir abiertamente en matrimonio a la mujer en su período de espera está prohibido, salvo para quien se divorció de ella de modo irrevocable con menos de tres divorcios, a quien se permite tanto pedirla abiertamente como insinuarlo. Insinuar se permite a la viuda y a la divorciada de modo irrevocable, y no a la divorciada de modo revocable, pues es una esposa a quien su marido aún puede recobrar.",
+        "uk": "Пряме сватання до жінки в період очікування заборонене, крім як для того, хто розлучився з нею остаточно, але менш ніж трьома розлученнями: йому дозволені і пряме сватання, і натяк. Натяк дозволений вдові й розлученій остаточно та не дозволений розлученій відкличним розлученням, оскільки вона дружина, яку чоловік ще вправі повернути."
       },
       "sources": [
         {
@@ -158,12 +158,12 @@
       ]
     }
   },
-  "revisedAt": "2026-10-20",
+  "revisedAt": "2026-12-31",
   "revisionNote": {
-    "ar": "صُحّح قول الحنفية: يحرم التعريض للمطلّقة البائن أيضاً، ولا يجوز إلا لمعتدّة الوفاة.",
-    "en": "The Ḥanafī position was corrected: hinting is forbidden to the irrevocably divorced woman too, and is permitted only to a widow.",
-    "ru": "Исправлено мнение ханафитов: намёк запрещён и разведённой окончательно и дозволен лишь вдове.",
-    "es": "Se corrigió la postura hanafí: insinuar está prohibido también a la divorciada de modo irrevocable y solo se permite a la viuda.",
-    "uk": "Виправлено думку ханафітів: натяк заборонений і розлученій остаточно та дозволений лише вдові."
+    "ar": "الحنابلة: يُستثنى من تحريم التصريح من أبانها بدون الثلاث.",
+    "en": "For the Ḥanbalīs: the one who divorced her irrevocably by fewer than three divorces is excepted from the prohibition of an open offer.",
+    "ru": "У ханбалитов: из запрета прямого сватовства исключён тот, кто развёлся с ней окончательно, но менее чем тремя разводами.",
+    "es": "Para los hanbalíes: de la prohibición de pedirla abiertamente se exceptúa quien se divorció de ella de modo irrevocable con menos de tres divorcios.",
+    "uk": "У ханбалітів: із заборони прямого сватання виключено того, хто розлучився з нею остаточно, але менш ніж трьома розлученнями."
   }
 }

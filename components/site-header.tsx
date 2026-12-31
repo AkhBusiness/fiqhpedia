@@ -1,7 +1,8 @@
 "use client"
 
 import { useEffect, useRef, useState } from "react"
-import { BookOpen, Check, ChevronDown, Globe, Moon, Scale, Search, Sun } from "lucide-react"
+import { Check, ChevronDown, Globe, Moon, Scale, Search, Sun } from "lucide-react"
+import { BrandMark } from "@/components/brand-mark"
 import { Flag } from "@/components/flag"
 import { type Lang, langLabels, ui } from "@/lib/fiqh-data"
 
@@ -30,9 +31,7 @@ export function SiteHeader({
     <header className="sticky top-0 z-30 border-y border-white/10 bg-background/70 backdrop-blur-xl">
       <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-x-2 gap-y-2.5 px-4 py-3 sm:flex-nowrap sm:gap-3 sm:px-6 sm:py-3.5 lg:py-5">
         <div className="flex min-w-0 items-center gap-3">
-          <span className="flex size-10 shrink-0 items-center justify-center rounded-xl border border-white/10 bg-white/5 text-foreground">
-            <BookOpen className="size-5" aria-hidden="true" />
-          </span>
+          <BrandMark className="size-10 shrink-0" />
           <div className="min-w-0">
             <div className="flex items-center gap-2">
               <h1 className="truncate text-base font-bold leading-tight text-foreground sm:text-lg">

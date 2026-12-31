@@ -28,11 +28,11 @@
   "rulings": {
     "hanafi": {
       "text": {
-        "ar": "ينعقد النكاح صريحاً بلفظي النكاح والتزويج، وينعقد كذلك بكلّ لفظ يفيد تمليك العين في الحال على التأبيد — كالبيع والهبة والصدقة والتمليك — إذا قامت قرينة تدلّ على أنّ المراد النكاح.",
-        "en": "Marriage is concluded expressly by the words for marrying and for giving in marriage, and likewise by any word conveying immediate and permanent transfer of a thing itself — sale, gift, alms, conveyance — where the context shows that marriage is what is meant.",
-        "ru": "Брак заключается прямо словами «никах» и «тазвидж», а равно и любым словом, означающим немедленную и вечную передачу самой вещи во владение — продажей, дарением, милостыней, уступкой, — если обстоятельства указывают, что имеется в виду именно брак.",
-        "es": "El matrimonio se concluye de modo expreso con los términos de casar y dar en matrimonio, y asimismo con cualquier término que exprese la cesión inmediata y perpetua de la cosa misma —venta, donación, limosna, traspaso— cuando el contexto muestra que lo que se quiere decir es el matrimonio.",
-        "uk": "Шлюб укладається прямо словами «нікях» і «тазвідж», а так само й будь-яким словом, що означає негайне та довічне передання самої речі у власність — продажем, даруванням, милостинею, поступкою, — якщо обставини вказують, що йдеться саме про шлюб."
+        "ar": "ينعقد النكاح صريحاً بلفظي النكاح والتزويج، وينعقد كذلك بكلّ لفظ يفيد تمليك العين في الحال على التأبيد — كالبيع والهبة والصدقة والتمليك — بشرط نيّة النكاح أو قرينة تدلّ عليه، وفهمِ الشهود المقصود.",
+        "en": "Marriage is concluded expressly by the words for marrying and for giving in marriage, and likewise by any word conveying immediate and permanent transfer of a thing itself — sale, gift, alms, conveyance — on condition that marriage is intended or the context indicates it, and that the witnesses understand what is meant.",
+        "ru": "Брак заключается прямо словами «никах» и «тазвидж», а равно и любым словом, означающим немедленную и вечную передачу самой вещи во владение — продажей, дарением, милостыней, передачей во владение, — при условии намерения заключить брак или обстоятельства, указывающего на него, и при условии, что свидетели понимают, что имеется в виду.",
+        "es": "El matrimonio se concluye de modo expreso con los términos de casar y dar en matrimonio, y asimismo con cualquier término que exprese la cesión inmediata y perpetua de la cosa misma —venta, donación, limosna, traspaso— a condición de que haya intención de matrimonio o un indicio que lo muestre, y de que los testigos entiendan lo que se quiere decir.",
+        "uk": "Шлюб укладається прямо словами «нікях» і «тазвідж», а так само й будь-яким словом, що означає негайне та довічне передання самої речі у власність — продажем, даруванням, милостинею, переданням у власність, — за умови наміру укласти шлюб або обставини, що на нього вказує, і за умови, що свідки розуміють, що мається на увазі."
       },
       "sources": [
         {
@@ -62,9 +62,9 @@
       "text": {
         "ar": "ينعقد النكاح بلفظي الإنكاح والتزويج، وبلفظ الهبة بشرط تسمية الصداق. ولا ينعقد بكل لفظ يقتضي التأبيد كبعت وملّكت ولو مع ذكر الصداق.",
         "en": "Marriage is concluded by the words for marrying and for giving in marriage, and by the word of gift provided the dower is named. It is not concluded by any word implying permanence, such as “I sold” or “I conveyed”, even with the dower named.",
-        "ru": "Брак заключается словами «никах» и «тазвидж», а также словом дарения при условии, что назван брачный дар. Но он не заключается ни одним словом, подразумевающим вечность, как «продал» или «передал во владение», даже при названном даре.",
+        "ru": "Брак заключается словами «инках» и «тазвидж», а также словом дарения при условии, что назван брачный дар. Но он не заключается ни одним словом, подразумевающим вечность, как «продал» или «передал во владение», даже при названном даре.",
         "es": "El matrimonio se concluye con los términos de casar y dar en matrimonio, y con el de donación siempre que se nombre la dote. No se concluye con ningún término que implique perpetuidad, como «vendí» o «traspasé», aunque se nombre la dote.",
-        "uk": "Шлюб укладається словами «нікях» і «тазвідж», а також словом дарування за умови, що названо шлюбний дар. Але він не укладається жодним словом, що передбачає довічність, як-от «продав» чи «передав у власність», навіть із названим даром."
+        "uk": "Шлюб укладається словами «інках» і «тазвідж», а також словом дарування за умови, що названо шлюбний дар. Але він не укладається жодним словом, що передбачає довічність, як-от «продав» чи «передав у власність», навіть із названим даром."
       },
       "sources": [
         {
@@ -94,9 +94,9 @@
       "text": {
         "ar": "لا ينعقد النكاح إلا بلفظ الإنكاح أو التزويج صريحاً كزوّجتك وأنكحتك، ويصحّ لو قال الزوج: زوّجني، فقال الوليّ: زوّجتك. ولا ينعقد بالكناية كالهبة والبيع والتمليك قطعاً ولو ذُكر معها الصداق.",
         "en": "Marriage is concluded only by the express words for marrying or giving in marriage, such as “I have married you to” or “I have given you in marriage”; it is also valid if the groom says “Marry me to her” and the guardian replies “I have married you to her.” It is definitely not concluded by allusive words such as gift, sale or conveyance, even if the dower is named with them.",
-        "ru": "Брак заключается только прямыми словами «инках» или «тазвидж», как «я выдал за тебя» или «я сочетал тебя браком»; он действителен и тогда, когда жених говорит: «Выдай её за меня», а опекун отвечает: «Я выдал её за тебя». Иносказательными словами, такими как дарение, продажа или уступка, он однозначно не заключается, даже если вместе с ними назван брачный дар.",
+        "ru": "Брак заключается только прямыми словами «инках» или «тазвидж», как «я выдал за тебя» или «я сочетал тебя браком»; он действителен и тогда, когда жених говорит: «Выдай её за меня», а опекун отвечает: «Я выдал её за тебя». Иносказательными словами, такими как дарение, продажа или передача во владение, он однозначно не заключается, даже если вместе с ними назван брачный дар.",
         "es": "El matrimonio se concluye únicamente con los términos expresos de casar o dar en matrimonio, como «te he casado con» o «te he dado en matrimonio»; también es válido si el novio dice «cásame con ella» y el tutor responde «te he casado con ella». Con certeza no se concluye con términos alusivos como donación, venta o traspaso, aunque con ellos se nombre la dote.",
-        "uk": "Шлюб укладається лише прямими словами «інках» або «тазвідж», як-от «я видав за тебе» чи «я поєднав тебе шлюбом»; він дійсний і тоді, коли наречений каже: «Видай її за мене», а опікун відповідає: «Я видав її за тебе». Переносними словами, як-от дарування, продаж чи поступка, він однозначно не укладається, навіть якщо разом із ними названо шлюбний дар."
+        "uk": "Шлюб укладається лише прямими словами «інках» або «тазвідж», як-от «я видав за тебе» чи «я поєднав тебе шлюбом»; він дійсний і тоді, коли наречений каже: «Видай її за мене», а опікун відповідає: «Я видав її за тебе». Переносними словами, як-от дарування, продаж чи передання у власність, він однозначно не укладається, навіть якщо разом із ними названо шлюбний дар."
       },
       "sources": [
         {
@@ -125,10 +125,10 @@
     "hanbali": {
       "text": {
         "ar": "ينحصر انعقاد النكاح في لفظي الإنكاح والتزويج ومشتقاتهما الصريحة، فلا ينعقد بالهبة ولا البيع ولا التمليك ولو اقترن بها ذكر الصداق، لأنّ النكاح عقدٌ يتعيّن فيه لفظه الشرعيّ.",
-        "en": "The conclusion of marriage is confined to the express words for marrying and giving in marriage and their derivatives; it is not concluded by gift, sale or conveyance even if the dower is named with them, for marriage is a contract in which its own revealed wording is required.",
-        "ru": "Заключение брака ограничено прямыми словами «инках» и «тазвидж» и производными от них; он не заключается дарением, продажей или уступкой, даже если вместе с ними назван брачный дар, ибо брак есть договор, в котором требуется именно его установленное шариатом слово.",
-        "es": "La conclusión del matrimonio se limita a los términos expresos de casar y dar en matrimonio y sus derivados; no se concluye con donación, venta ni traspaso aunque con ellos se nombre la dote, pues el matrimonio es un contrato en el que se requiere su propio término revelado.",
-        "uk": "Укладення шлюбу обмежене прямими словами «інках» і «тазвідж» та похідними від них; він не укладається даруванням, продажем чи поступкою, навіть якщо разом із ними названо шлюбний дар, бо шлюб є договором, у якому вимагається саме його встановлене шаріатом слово."
+        "en": "The conclusion of marriage is confined to the express words for marrying and giving in marriage and their derivatives; it is not concluded by gift, sale or conveyance even if the dower is named with them, for marriage is a contract in which its own legally prescribed wording is required.",
+        "ru": "Заключение брака ограничено прямыми словами «инках» и «тазвидж» и производными от них; он не заключается дарением, продажей или передачей во владение, даже если вместе с ними назван брачный дар, ибо брак есть договор, в котором требуется именно его установленное шариатом слово.",
+        "es": "La conclusión del matrimonio se limita a los términos expresos de casar y dar en matrimonio y sus derivados; no se concluye con donación, venta ni traspaso aunque con ellos se nombre la dote, pues el matrimonio es un contrato en el que se requiere su propio término legalmente establecido.",
+        "uk": "Укладення шлюбу обмежене прямими словами «інках» і «тазвідж» та похідними від них; він не укладається даруванням, продажем чи переданням у власність, навіть якщо разом із ними названо шлюбний дар, бо шлюб є договором, у якому вимагається саме його встановлене шаріатом слово."
       },
       "sources": [
         {
@@ -155,12 +155,12 @@
       ]
     }
   },
-  "revisedAt": "2026-12-21",
+  "revisedAt": "2026-12-31",
   "revisionNote": {
-    "ar": "عند المالكية: حُسم التردّد في الألفاظ المقتضية للتأبيد كبعت وملّكت: لا ينعقد بها النكاح.",
-    "en": "For the Mālikīs: the hesitation over words implying permanence, such as “I sold” and “I conveyed”, was settled: marriage is not concluded by them.",
-    "ru": "У маликитов: разрешено колебание относительно слов, подразумевающих вечность, как «продал» и «передал во владение», — брак ими не заключается.",
-    "es": "Para los malikíes: se resolvió la vacilación sobre los términos que implican perpetuidad, como «vendí» o «traspasé»: con ellos no se concluye el matrimonio.",
-    "uk": "У малікітів: розв'язано вагання щодо слів, що передбачають довічність, як-от «продав» і «передав у власність», — шлюб ними не укладається."
+    "ar": "الحنفية: تكفي النيّة أو القرينة، ويُشترط فهم الشهود.",
+    "en": "For the Ḥanafīs: either intention or context suffices, and it is a condition that the witnesses understand.",
+    "ru": "У ханафитов: достаточно намерения или указывающего обстоятельства, и требуется, чтобы свидетели понимали смысл.",
+    "es": "Para los hanafíes: basta la intención o el indicio, y se exige que los testigos entiendan.",
+    "uk": "У ханафітів: достатньо наміру або обставини, що вказує на нього, і вимагається, щоб свідки розуміли зміст."
   }
 }

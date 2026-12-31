@@ -14,6 +14,7 @@ import {
   type Issue,
   type Localized,
   type RawIssue,
+  markPartial,
   queryTokens,
   rankIssues,
   matchScore,
@@ -142,7 +143,7 @@ export function searchIndex(
   pool: { issues: Issue[]; articles: Article[] } = { issues, articles },
   any = false,
 ) {
-  const groups = queryTokens(query)
+  const groups = markPartial(pool.issues, queryTokens(query))
   if (!groups.length) return { issues: [] as Issue[], articles: [] as Article[] }
   const articleHay = (a: Article) =>
     [a.ref, ...langParts([a.title, a.excerpt]), ...(a.sections ?? []).flatMap((sec) => langParts([sec.heading, sec.body]))].join(" ")

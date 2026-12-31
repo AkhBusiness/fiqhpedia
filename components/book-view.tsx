@@ -114,7 +114,9 @@ export function BookView({ bookId, lang }: { bookId: string; lang: Lang }) {
                     .filter((i): i is NonNullable<typeof i> => Boolean(i))
                     .sort((a, b) => a.number - b.number)
                     .map((i) => (
-                      <li key={i.id}>
+                      /* Not the bare ref: "#F54" is the old permanent-link form,
+                         and the shell answers it by opening the entry itself. */
+                      <li key={i.id} id={`in-${i.ref}`} className="scroll-mt-40">
                         <Link
                           href={entryPath(lang, i.ref)}
                           className="group flex min-h-11 items-center gap-2.5 rounded-lg px-2 py-1.5 transition-colors hover:bg-white/[0.05]"

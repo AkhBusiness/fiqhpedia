@@ -29,9 +29,9 @@
       "text": {
         "ar": "سجود السهو يكون بعد تسليمة واحدة عن اليمين، لنقص كان أو لزيادة، ويجوز قبل السلام مع كراهة التنزيه.",
         "en": "The prostration of forgetfulness is performed after a single salām to the right, whether for omission or addition, and it is permissible before the salām, though mildly disliked (makrūh tanzīhan).",
-        "ru": "Земной поклон за забывчивость совершается после одного таслима вправо — за упущение или за прибавку; допустим он и до саляма, но это нежелательно (макрух танзихан).",
+        "ru": "Земной поклон за забывчивость совершается после одного таслима вправо — за упущение или за прибавку; допустим он и до таслима, но это нежелательно (макрух танзихан).",
         "es": "La postración por olvido se hace tras un solo saludo hacia la derecha, sea por una omisión o por un añadido; también puede hacerse antes del saludo, aunque es levemente reprobable (makrūh tanzīhan).",
-        "uk": "Земний уклін за забудькуватість здійснюється після одного тасліму праворуч — чи то за упущення, чи за додаток; допустимий він і до саляму, але це небажано (макрух танзіган)."
+        "uk": "Земний уклін за забудькуватість здійснюється після одного тасліму праворуч — чи то за упущення, чи за додаток; допустимий він і до тасліму, але це небажано (макрух танзіган)."
       },
       "sources": [
         {
@@ -61,7 +61,7 @@
       "text": {
         "ar": "يكون سجود السهو قبل السلام للنقص وبعد السلام للزيادة فإن اجتمعا فقبل السلام تغليباً.",
         "en": "Sujūd al-Sahw is before Salām for omissions, after for additions, and before if combined.",
-        "ru": "Поклон за забывчивость делается до таслима при упущении и после при прибавке.",
+        "ru": "Поклон за забывчивость делается до таслима при упущении и после таслима при прибавке; если же они совпали — до таслима, по преобладанию упущения.",
         "es": "La postración por olvido se hace antes del saludo final por omisión y después del saludo por añadido; si se dan ambos, antes del saludo por prevalencia.",
         "uk": "Земний уклін за забудькуватість здійснюється до тасліму за упущення і після тасліму за додаток; якщо ж зійшлися обидва — до тасліму за переважанням."
       },
@@ -92,8 +92,8 @@
     "shafii": {
       "text": {
         "ar": "سجود السهو كله قبل السلام مباشرة في جميع الأحوال والأسباب في المذهب.",
-        "en": "The prostration of forgetfulness is always performed immediately before the Salām in all cases.",
-        "ru": "Земной поклон за забывчивость совершается непосредственно перед таслимом во всех случаях.",
+        "en": "The prostration of forgetfulness is always performed immediately before the Salām in all cases and for all causes, according to the school.",
+        "ru": "Земной поклон за забывчивость совершается непосредственно перед таслимом во всех случаях и по всем причинам в мазхабе.",
         "es": "La postración por olvido se hace toda inmediatamente antes del saludo final, en todos los casos y por todas las causas, en la escuela.",
         "uk": "Земний уклін за забудькуватість здійснюється весь безпосередньо перед таслімом у всіх випадках і з усіх причин у мазгабі."
       },
@@ -124,10 +124,10 @@
     "hanbali": {
       "text": {
         "ar": "يُسنّ سجود السهو قبل السلام إلا إذا سلّم عن نقص ركعة فأكثر فيسجد بعده.",
-        "en": "The prostration of forgetfulness is recommended before the salām, except when one gives the salām having omitted a rakʿah or more, in which case he prostrates after it.",
-        "ru": "Земной поклон за забывчивость желателен до саляма, кроме случая, когда человек дал салям, недосчитав ракаат или более, — тогда он совершает поклон после него.",
-        "es": "La postración por olvido es recomendable antes del salām, salvo cuando da el salām habiendo omitido una rakʿah o más, en cuyo caso se postra después.",
-        "uk": "Земний уклін за забудькуватість бажаний до саляму, окрім випадку, коли людина дала салям, недолічивши ракаат чи більше, — тоді вона робить уклін після нього."
+        "en": "It is sunnah to perform the prostration of forgetfulness before the salām, except when one gives the salām having omitted a rakʿah or more, in which case he prostrates after it.",
+        "ru": "Земной поклон за забывчивость является сунной до таслима, кроме случая, когда человек сделал таслим, недосчитав ракаат или более, — тогда он совершает поклон после него.",
+        "es": "La postración por olvido es sunna antes del salām, salvo cuando da el salām habiendo omitido una rakʿah o más, en cuyo caso se postra después.",
+        "uk": "Земний уклін за забудькуватість є сунною до тасліму, окрім випадку, коли людина зробила таслім, недолічивши ракаат чи більше, — тоді вона робить уклін після нього."
       },
       "sources": [
         {
@@ -158,8 +158,8 @@
   "revisionNote": {
     "ar": "عند الحنابلة: حُذف قول غير معتمد في بناء الإمام على غالب ظنّه؛ والمعتمد أن الشاكّ يبني على اليقين إماماً كان أو منفرداً. بُيّن أن سجود السهو عند الحنفية بعد تسليمة واحدة، وأنه يجوز قبل السلام مع الكراهة.",
     "en": "For the Ḥanbalīs: a view not adopted by the school, that the imam builds on his predominant assumption, was removed; the school's position is that one in doubt builds on certainty, whether imam or praying alone. It was made clear that for the Ḥanafīs the prostration of forgetfulness comes after a single salām, and that it is permissible before the salām, though disliked.",
-    "ru": "У ханбалитов: удалено неопорное мнение о том, что имам исходит из своего преобладающего предположения; опорное мнение — сомневающийся исходит из достоверного, будь он имамом или молящимся в одиночку. Пояснено, что у ханафитов земной поклон за забывчивость совершается после одного таслима и допустим до саляма с нежелательностью.",
+    "ru": "У ханбалитов: удалено неопорное мнение о том, что имам исходит из своего преобладающего предположения; опорное мнение — сомневающийся исходит из достоверного, будь он имамом или молящимся в одиночку. Пояснено, что у ханафитов земной поклон за забывчивость совершается после одного таслима и допустим до таслима с нежелательностью.",
     "es": "Para los hanbalíes: se suprimió una opinión no adoptada sobre el imam que se basa en su suposición predominante; lo adoptado es que quien duda se basa en la certeza, sea imam o rece solo. Se aclaró que para los hanafíes la postración por olvido se hace tras un solo saludo, y que puede hacerse antes del saludo, aunque con reprobación.",
-    "uk": "У ханбалітів: вилучено неопорну думку про те, що імам виходить зі свого переважного припущення; опорна думка — той, хто сумнівається, виходить із достовірного, чи то імам, чи той, хто молиться самотою. Пояснено, що в ханафітів земний уклін за забудькуватість здійснюється після одного тасліму і допустимий до саляму з небажаністю."
+    "uk": "У ханбалітів: вилучено неопорну думку про те, що імам виходить зі свого переважного припущення; опорна думка — той, хто сумнівається, виходить із достовірного, чи то імам, чи той, хто молиться самотою. Пояснено, що в ханафітів земний уклін за забудькуватість здійснюється після одного тасліму і допустимий до тасліму з небажаністю."
   }
 }

@@ -211,7 +211,7 @@ export function ArticleReader({ proof, lang, onClose }: ArticleReaderProps) {
                       href={proof.quran.url}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="font-semibold text-primary underline-offset-4 hover:underline"
+                      className="-my-2 inline-flex min-h-11 items-center font-semibold text-primary underline-offset-4 hover:underline"
                     >
                       {ui.readVerse[lang]}
                     </a>

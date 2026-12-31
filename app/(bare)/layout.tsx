@@ -6,7 +6,6 @@ export const metadata: Metadata = {
   title: 'تبيان | Tibyān',
   description:
     'الإسلام من منابعه — فقهاً وعقيدةً وسيرة، بأربع لغات: العربية والإنجليزية والروسية والإسبانية. Islam from its own sources, in four languages.',
-  generator: 'v0.app',
   icons: {
     icon: [
       {

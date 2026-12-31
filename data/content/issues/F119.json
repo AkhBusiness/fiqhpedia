@@ -28,11 +28,11 @@
   "rulings": {
     "hanafi": {
       "text": {
-        "ar": "يُشترط في الوليّ: العقل، والبلوغ، والحرّية، والإسلام إن كانت الزوجة مسلمة. ولا تُشترط الذكورة ولا العدالة. وترتيب الأولياء على ترتيب العصبات: الابن، ثم الأب، ثم الجدّ، ثم الأخ، فإن لم يوجدوا فذوو الأرحام، ثم السلطان.",
-        "en": "Required in a guardian are: sound mind, majority, freedom, and Islam if the wife is Muslim. Neither being male nor uprightness is required. Guardians follow the agnatic order: the son, then the father, then the grandfather, then the brother; failing them, the uterine relatives, then the ruler.",
-        "ru": "В опекуне требуются: разум, совершеннолетие, свобода и ислам, если жена мусульманка. Ни мужской пол, ни праведность не требуются. Опекуны идут в порядке агнатов: сын, затем отец, затем дед, затем брат; при их отсутствии — родственники по женской линии, затем правитель.",
-        "es": "Se requiere en el tutor: juicio, mayoría de edad, libertad e islam si la esposa es musulmana. No se requiere ser varón ni la rectitud. Los tutores siguen el orden agnaticio: el hijo, luego el padre, luego el abuelo, luego el hermano; a falta de ellos, los parientes uterinos, y después el gobernante.",
-        "uk": "В опікуні вимагаються: розум, повноліття, свобода та іслам, якщо дружина мусульманка. Ні чоловіча стать, ні праведність не вимагаються. Опікуни йдуть у порядку агнатів: син, потім батько, потім дід, потім брат; за їхньої відсутності — родичі по жіночій лінії, потім правитель."
+        "ar": "يُشترط في الوليّ: العقل، والبلوغ، والحرّية، والإسلام إن كانت الزوجة مسلمة. ولا تُشترط الذكورة ولا العدالة. وترتيب الأولياء على ترتيب العصبات: الابن، ثم الأب، ثم الجدّ، ثم الأخ، فإن لم توجد عصبة فالأمّ، ثم سائر الأقارب على ترتيبهم، ثم مولى الموالاة، ثم السلطان.",
+        "en": "Required in a guardian are: sound mind, majority, freedom, and Islam if the wife is Muslim. Neither being male nor uprightness is required. Guardians follow the agnatic order: the son, then the father, then the grandfather, then the brother; failing any agnate, the mother, then the other relatives in their order, then the patron by covenant (mawlā al-muwālāh), then the ruler.",
+        "ru": "В опекуне требуются: разум, совершеннолетие, свобода и ислам, если жена мусульманка. Ни мужской пол, ни праведность не требуются. Опекуны идут в порядке агнатов: сын, затем отец, затем дед, затем брат; при отсутствии агнатов — мать, затем остальные родственники по их порядку, затем покровитель по договору (мауля аль-мувалят), затем правитель.",
+        "es": "Se requiere en el tutor: juicio, mayoría de edad, libertad e islam si la esposa es musulmana. No se requiere ser varón ni la rectitud. Los tutores siguen el orden agnaticio: el hijo, luego el padre, luego el abuelo, luego el hermano; a falta de agnados, la madre, luego los demás parientes según su orden, luego el aliado por pacto (mawlā al-muwālāh), y después el gobernante.",
+        "uk": "В опікуні вимагаються: розум, повноліття, свобода та іслам, якщо дружина мусульманка. Ні чоловіча стать, ні праведність не вимагаються. Опікуни йдуть у порядку агнатів: син, потім батько, потім дід, потім брат; за відсутності агнатів — мати, потім решта родичів за їхнім порядком, потім покровитель за договором (мауля аль-мувалят), потім правитель."
       },
       "sources": [
         {
@@ -64,7 +64,7 @@
         "en": "Required in a guardian are: being male, freedom, majority, sound mind, Islam for a Muslim woman, and not being in iḥrām. The order of guardians other than the compelling guardian runs: the son, then his son, then the father, then the brother, then his son, then the grandfather, then the paternal uncle, then his son, then the patron, then the foster guardian, then the ruler, then the Muslims at large.",
         "ru": "В опекуне требуются: мужской пол, свобода, совершеннолетие, разум, ислам для мусульманки и отсутствие ихрама. Порядок опекунов, кроме принуждающего, таков: сын, затем его сын, затем отец, затем брат, затем его сын, затем дед, затем дядя по отцу, затем его сын, затем покровитель-вольноотпуститель, затем воспитатель, затем правитель, затем мусульмане вообще.",
         "es": "Se requiere en el tutor: ser varón, libertad, mayoría de edad, juicio, islam para una musulmana y no estar en iḥrām. El orden de los tutores distintos del tutor con potestad de obligar es: el hijo, luego su hijo, luego el padre, luego el hermano, luego su hijo, luego el abuelo, luego el tío paterno, luego su hijo, luego el patrono, luego quien la crió, luego el gobernante, luego los musulmanes en general.",
-        "uk": "В опікуні вимагаються: чоловіча стать, свобода, повноліття, розум, іслам для мусульманки та відсутність іхраму. Порядок опікунів, окрім примушувального, такий: син, потім його син, потім батько, потім брат, потім його син, потім дід, потім дядько по батькові, потім його син, потім покровитель-вольновідпускач, потім вихователь, потім правитель, потім мусульмани загалом."
+        "uk": "В опікуні вимагаються: чоловіча стать, свобода, повноліття, розум, іслам для мусульманки та відсутність іхраму. Порядок опікунів, окрім примушувального, такий: син, потім його син, потім батько, потім брат, потім його син, потім дід, потім дядько по батькові, потім його син, потім покровитель (той, хто звільнив її з рабства), потім вихователь, потім правитель, потім мусульмани загалом."
       },
       "sources": [
         {
@@ -94,9 +94,9 @@
       "text": {
         "ar": "يُشترط في الوليّ: الذكورة، والعقل، والبلوغ، والحرّية، والإسلام للمسلمة، والعدالة، والرشد. وترتيب الأولياء: الأب، ثم الجدّ لأب، ثم الأخ الشقيق، ثم الأخ لأب، ثم ابن الأخ، ثم العمّ. ولا ولاية للابن على أمّه إلا بسلطنةٍ أو وكالة.",
         "en": "Required in a guardian are: being male, sound mind, majority, freedom, Islam for a Muslim woman, uprightness, and prudence. The order runs: the father, then the paternal grandfather, then the full brother, then the half-brother by the father, then the brother's son, then the paternal uncle. A son has no guardianship over his mother except as ruler or as her agent.",
-        "ru": "В опекуне требуются: мужской пол, разум, совершеннолетие, свобода, ислам для мусульманки, праведность и рассудительность. Порядок таков: отец, затем дед по отцу, затем единоутробно-единокровный брат, затем брат по отцу, затем сын брата, затем дядя по отцу. У сына нет опекунства над матерью, кроме как в качестве правителя или её поверенного.",
+        "ru": "В опекуне требуются: мужской пол, разум, совершеннолетие, свобода, ислам для мусульманки, праведность и рассудительность. Порядок таков: отец, затем дед по отцу, затем единоутробно-единокровный брат, затем брат по отцу, затем сын брата, затем дядя по отцу. У сына нет опекунства над матерью, кроме как в качестве правителя или по доверенности.",
         "es": "Se requiere en el tutor: ser varón, juicio, mayoría de edad, libertad, islam para una musulmana, rectitud y sensatez. El orden es: el padre, luego el abuelo paterno, luego el hermano de padre y madre, luego el hermano de padre, luego el hijo del hermano, luego el tío paterno. El hijo no tiene tutela sobre su madre salvo como gobernante o como apoderado suyo.",
-        "uk": "В опікуні вимагаються: чоловіча стать, розум, повноліття, свобода, іслам для мусульманки, праведність і розсудливість. Порядок такий: батько, потім дід по батькові, потім рідний брат, потім брат по батькові, потім син брата, потім дядько по батькові. Син не має опіки над матір'ю, крім як правитель або її повірений."
+        "uk": "В опікуні вимагаються: чоловіча стать, розум, повноліття, свобода, іслам для мусульманки, праведність і розсудливість. Порядок такий: батько, потім дід по батькові, потім рідний брат, потім брат по батькові, потім син брата, потім дядько по батькові. Син не має опіки над матір'ю, крім як правитель або за дорученням."
       },
       "sources": [
         {
@@ -155,12 +155,12 @@
       ]
     }
   },
-  "revisedAt": "2026-12-21",
+  "revisedAt": "2026-12-31",
   "revisionNote": {
-    "ar": "أُكمل ترتيب الأولياء عند الحنابلة: أقرب العصبة نسباً، ثم المولى المعتِق وعصبته، قبل السلطان.",
-    "en": "The Ḥanbalī order of guardians was completed: the nearest agnatic relative by lineage, then the emancipating patron and his agnates, before the ruler.",
-    "ru": "Дополнен порядок опекунов у ханбалитов: ближайшие агнаты по родству, затем освободивший её из рабства и его агнаты — прежде правителя.",
-    "es": "Se completó el orden hanbalí de los tutores: el agnado más cercano por linaje, luego el patrono que manumitió y sus agnados, antes que el gobernante.",
-    "uk": "Доповнено порядок опікунів у ханбалітів: найближчі агнати за спорідненістю, потім той, хто звільнив її з рабства, та його агнати — перед правителем."
+    "ar": "الحنفية: الأمّ وسائر الأقارب ومولى الموالاة قبل السلطان.",
+    "en": "For the Ḥanafīs: the mother, the other relatives and the patron by covenant (mawlā al-muwālāh) come before the ruler.",
+    "ru": "У ханафитов: мать, остальные родственники и покровитель по договору — прежде правителя.",
+    "es": "Para los hanafíes: la madre, los demás parientes y el aliado por pacto (mawlā al-muwālāh) van antes que el gobernante.",
+    "uk": "У ханафітів: мати, решта родичів і покровитель за договором — перед правителем."
   }
 }

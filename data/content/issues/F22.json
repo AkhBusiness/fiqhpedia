@@ -12,26 +12,26 @@
   },
   "title": {
     "ar": "حكم الماء الطهور المتغير بطاهر لم يخرجه عن طبيعته",
-    "en": "Ruling on tahur water altered by a pure substance that keeps its nature",
+    "en": "Ruling on tahur water altered by a pure substance that leaves the water's nature intact",
     "ru": "Постановление о воде тахур, изменённой чистым веществом без утраты её природы",
-    "es": "Norma sobre el agua tahur alterada por una sustancia pura que conserva su naturaleza",
+    "es": "Norma sobre el agua tahur alterada por una sustancia pura que no le hace perder su naturaleza",
     "uk": "Постанова про очищувальну воду, змінену чистою речовиною, що не вивела її з природного стану"
   },
   "summary": {
     "ar": "هل يبطل التطهير بالماء المتغير بطاهر لا يخرجه عن طبيعته كالتراب؟",
-    "en": "Is purification invalidated by water altered by a pure substance, such as dust, that keeps its nature?",
-    "ru": "Утрачивает ли вода пригодность для очищения, изменившись чистым веществом вроде пыли, сохранив свою природу?",
-    "es": "¿Se invalida la purificación con agua alterada por una sustancia pura, como la tierra, que conserva su naturaleza?",
+    "en": "Is purification invalid with water altered by a pure substance that leaves the water's nature intact, such as earth?",
+    "ru": "Утрачивает ли вода пригодность для очищения, изменившись чистым веществом вроде земли, сохранив свою природу?",
+    "es": "¿Se invalida la purificación con agua alterada por una sustancia pura que no le hace perder su naturaleza, como la tierra?",
     "uk": "Чи стає недійсним очищення водою, зміненою чистою речовиною, що не виводить її з природного стану, як-от земля?"
   },
   "rulings": {
     "hanafi": {
       "text": {
         "ar": "يصح التوضؤ بالماء المتغير بالتراب والملح المائي وما يقع فيه اتفاقاً كأوراق الشجر لعدم سلبه اسم الماء المطلق.",
-        "en": "Ablution is valid with water altered by dust, water-formed salt, or leaves fallen into it by chance, since the name of absolute water remains.",
-        "ru": "Омовение действительно водой, изменённой пылью, солью водного происхождения или случайно упавшими листьями, поскольку название абсолютной воды сохраняется.",
-        "es": "La ablución es válida con agua alterada por tierra, sal de origen acuático u hojas caídas por azar, pues conserva el nombre de agua absoluta.",
-        "uk": "Омовіння дійсне водою, зміненою землею, кам'яною сіллю або тим, що потрапляє в неї випадково, як листя дерев, бо це не позбавляє її назви абсолютної води."
+        "en": "Ablution is valid with water altered by earth, water-formed salt, or whatever falls into it by chance, such as leaves, since the name of absolute water remains.",
+        "ru": "Омовение действительно водой, изменённой землёй, солью водного происхождения или тем, что случайно в неё попадает, например листьями, поскольку название абсолютной воды сохраняется.",
+        "es": "La ablución es válida con agua alterada por tierra, sal de origen acuático o lo que cae en ella por azar, como las hojas de los árboles, pues conserva el nombre de agua absoluta.",
+        "uk": "Омивання дійсне водою, зміненою землею, сіллю водного походження або тим, що потрапляє в неї випадково, як листя дерев, бо це не позбавляє її назви абсолютної води."
       },
       "sources": [
         {
@@ -60,10 +60,10 @@
     "maliki": {
       "text": {
         "ar": "يبقى الماء طهوراً إذا تغيّر بالتراب أو الملح المائي أو بما يقع فيه اتفاقاً كالورق، ويرفع الحدث ويزيل الخبث.",
-        "en": "Water stays tahur when altered by dust, water-formed salt, or leaves fallen by chance, and it still removes hadath and impurity.",
-        "ru": "Вода остаётся тахур при изменении пылью, солью водного происхождения или случайно упавшими листьями и по-прежнему устраняет хадас и скверну.",
-        "es": "El agua sigue siendo tahur si la altera la tierra, la sal de origen acuático u hojas caídas por azar, y aún elimina el hadath y la impureza.",
-        "uk": "Вода залишається очищувальною, якщо змінилася землею, кам'яною сіллю або тим, що потрапляє в неї випадково, як листя; вона знімає хадас і усуває скверну."
+        "en": "Water stays tahur (pure and purifying) when altered by earth, water-formed salt, or whatever falls into it by chance, such as leaves, and it still removes hadath (ritual impurity) and impurity.",
+        "ru": "Вода остаётся тахур при изменении землёй, солью водного происхождения или тем, что случайно в неё попадает, например листьями и по-прежнему устраняет хадас и скверну.",
+        "es": "El agua sigue siendo tahur (pura y purificadora) si la altera la tierra, la sal de origen acuático o lo que cae en ella por azar, como las hojas, y aún elimina el hadath (impureza ritual) y la impureza.",
+        "uk": "Вода залишається очищувальною, якщо змінилася землею, сіллю водного походження або тим, що потрапляє в неї випадково, як листя; вона знімає хадас і усуває скверну."
       },
       "sources": [
         {
@@ -92,10 +92,10 @@
     "shafii": {
       "text": {
         "ar": "لا يضر تغيّر الماء بالتراب والملح المائي وما يقع فيه اتفاقاً كأوراق الشجر، ويظل طهوراً يرفع الحدث ويزيل النجاسة.",
-        "en": "Alteration by dust, water-formed salt, or leaves fallen by chance does no harm; the water stays tahur, removing hadath and najasah.",
-        "ru": "Изменение пылью, солью водного происхождения или случайно упавшими листьями не вредит: вода остаётся тахур, устраняя хадас и наджасу.",
-        "es": "La alteración por tierra, sal de origen acuático u hojas caídas por azar no perjudica: el agua sigue siendo tahur y elimina el hadath y la najasah.",
-        "uk": "Не шкодить зміна води землею, кам'яною сіллю та тим, що потрапляє в неї випадково, як листя дерев; вона залишається очищувальною, знімає хадас і усуває нечистоту."
+        "en": "Alteration by earth, water-formed salt, or whatever falls into it by chance, such as leaves, does no harm; the water stays tahur, removing hadath and najasah (filth).",
+        "ru": "Изменение землёй, солью водного происхождения или тем, что случайно в неё попадает, например листьями не вредит: вода остаётся тахур, устраняя хадас и наджасу.",
+        "es": "La alteración por tierra, sal de origen acuático o lo que cae en ella por azar, como las hojas de los árboles, no perjudica: el agua sigue siendo tahur y elimina el hadath y la najasah (impureza material).",
+        "uk": "Не шкодить зміна води землею, сіллю водного походження та тим, що потрапляє в неї випадково, як листя дерев; вона залишається очищувальною, знімає хадас і усуває нечистоту."
       },
       "sources": [
         {

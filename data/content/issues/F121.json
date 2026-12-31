@@ -28,11 +28,11 @@
   "rulings": {
     "hanafi": {
       "text": {
-        "ar": "الشهادة شرطٌ لصحّة العقد، ويصحّ بحضور رجلين أو رجلٍ وامرأتين. ويُشترط فيهم: الحرّية، والعقل، والبلوغ، والإسلام إن كان الزوجان مسلمَين. ولا تُشترط العدالة، فينعقد بحضور الفاسقين.",
-        "en": "Witnessing is a condition of the contract's validity, and it is valid in the presence of two men or of one man and two women. Required of them are freedom, sound mind, majority, and Islam if both spouses are Muslim. Uprightness is not required, so it is concluded in the presence of men of open sin.",
-        "ru": "Свидетельство есть условие действительности договора, и он действителен в присутствии двух мужчин либо одного мужчины и двух женщин. От них требуются свобода, разум, совершеннолетие и ислам, если оба супруга мусульмане. Праведность не требуется, и договор заключается в присутствии явных грешников.",
-        "es": "El testimonio es condición de la validez del contrato, y éste vale en presencia de dos hombres o de un hombre y dos mujeres. Se les exige libertad, juicio, mayoría de edad e islam si ambos cónyuges son musulmanes. No se exige la rectitud, de modo que se concluye en presencia de hombres de notoria impiedad.",
-        "uk": "Свідчення є умовою дійсності договору, і він дійсний у присутності двох чоловіків або одного чоловіка та двох жінок. Від них вимагаються свобода, розум, повноліття та іслам, якщо обоє з подружжя мусульмани. Праведність не вимагається, і договір укладається в присутності явних грішників."
+        "ar": "الشهادة شرطٌ لصحّة العقد، ويصحّ بحضور رجلين أو رجلٍ وامرأتين. ويُشترط فيهم: الحرّية، والعقل، والبلوغ، والإسلام إن كانت الزوجة مسلمة، وسماعهم معاً كلام العاقدَين وفهمهم أنه نكاح. ولا تُشترط العدالة، فينعقد بحضور الفاسقين.",
+        "en": "Witnessing is a condition of the contract's validity, and it is valid in the presence of two men or of one man and two women. Required of them are freedom, sound mind, majority, Islam if the wife is Muslim, and that together they hear the words of the two contracting parties and understand that it is marriage. Uprightness is not required, so it is concluded in the presence of men of open sin.",
+        "ru": "Свидетельство есть условие действительности договора, и он действителен в присутствии двух мужчин либо одного мужчины и двух женщин. От них требуются свобода, разум, совершеннолетие и ислам, если жена мусульманка, а также чтобы они вместе слышали слова обеих сторон договора и понимали, что это брак. Праведность не требуется, и договор заключается в присутствии нечестивцев.",
+        "es": "El testimonio es condición de la validez del contrato, y éste vale en presencia de dos hombres o de un hombre y dos mujeres. Se les exige libertad, juicio, mayoría de edad e islam si la esposa es musulmana, y que oigan juntos las palabras de ambos contrayentes y entiendan que se trata de un matrimonio. No se exige la rectitud, de modo que se concluye en presencia de testigos impíos (fāsiq).",
+        "uk": "Свідчення є умовою дійсності договору, і він дійсний у присутності двох чоловіків або одного чоловіка та двох жінок. Від них вимагаються свобода, розум, повноліття та іслам, якщо дружина мусульманка, а також щоб вони разом чули слова обох сторін договору й розуміли, що це шлюб. Праведність не вимагається, і договір укладається в присутності нечестивців."
       },
       "sources": [
         {
@@ -124,11 +124,11 @@
     },
     "hanbali": {
       "text": {
-        "ar": "الشهود شرطٌ لصحّة العقد، فلا يصحّ إلا برجلين مكلَّفَين مسلمَين عدلَين ولو في الظاهر. ولا تصحّ شهادة النساء في النكاح ولا شهادة الفسّاق.",
-        "en": "Witnesses are a condition of the contract's validity, and it is valid only with two men who are legally accountable, Muslim and upright, even if only outwardly. The testimony of women is not valid in marriage, nor that of men of open sin.",
-        "ru": "Свидетели есть условие действительности договора, и он действителен лишь с двумя мужчинами — дееспособными, мусульманами и праведными хотя бы внешне. Свидетельство женщин в браке недействительно, как и свидетельство явных грешников.",
-        "es": "Los testigos son condición de la validez del contrato, y éste sólo vale con dos hombres responsables, musulmanes y rectos, aunque sólo sea en lo aparente. El testimonio de mujeres no vale en el matrimonio, ni el de hombres de notoria impiedad.",
-        "uk": "Свідки є умовою дійсності договору, і він дійсний лише з двома чоловіками — дієздатними, мусульманами і праведними хоча б зовні. Свідчення жінок у шлюбі недійсне, як і свідчення явних грішників."
+        "ar": "الشهود شرطٌ لصحّة العقد، فلا يصحّ إلا برجلين مكلَّفَين مسلمَين سميعَين ناطقَين عدلَين ولو في الظاهر. ولا تصحّ شهادة النساء في النكاح ولا شهادة الفسّاق.",
+        "en": "Witnesses are a condition of the contract's validity, and it is valid only with two men who are legally accountable, Muslim, able to hear and to speak, and upright, even if only outwardly. The testimony of women is not valid in marriage, nor that of men of open sin.",
+        "ru": "Свидетели есть условие действительности договора, и он действителен лишь с двумя мужчинами — дееспособными, мусульманами, слышащими, способными говорить и праведными хотя бы внешне. Свидетельство женщин в браке недействительно, как и свидетельство нечестивцев.",
+        "es": "Los testigos son condición de la validez del contrato, y éste sólo vale con dos hombres responsables, musulmanes, capaces de oír y de hablar, y rectos, aunque sólo sea en lo aparente. El testimonio de mujeres no vale en el matrimonio, ni el de impíos (fāsiq).",
+        "uk": "Свідки є умовою дійсності договору, і він дійсний лише з двома чоловіками — дієздатними, мусульманами, такими, що чують і здатні говорити, і праведними хоча б зовні. Свідчення жінок у шлюбі недійсне, як і свідчення нечестивців."
       },
       "sources": [
         {
@@ -155,12 +155,12 @@
       ]
     }
   },
-  "revisedAt": "2026-12-21",
+  "revisedAt": "2026-12-31",
   "revisionNote": {
-    "ar": "أُضيفت الحرّية إلى شروط شاهدي النكاح عند الشافعية، وأنه تكفي العدالة المستورة.",
-    "en": "For the Shāfiʿīs, freedom was added to the conditions of the two marriage witnesses, along with the point that uprightness known only outwardly (mastūr) suffices.",
-    "ru": "У шафиитов к условиям двух свидетелей брака добавлена свобода, а также то, что достаточно внешней праведности.",
-    "es": "Se añadió la libertad a las condiciones shafiʿíes de los testigos del matrimonio, y que basta la rectitud aparente.",
-    "uk": "У шафіїтів до умов двох свідків шлюбу додано свободу, а також те, що достатньо зовнішньої праведності."
+    "ar": "أُضيف سماع الشاهدين كلام العاقدَين وفهمه عند الحنفية، والسمع والنطق عند الحنابلة.",
+    "en": "Added for the Ḥanafīs: that the two witnesses hear and understand the words of the contracting parties; and for the Ḥanbalīs: hearing and speech.",
+    "ru": "Добавлено, что у ханафитов свидетели должны слышать и понимать слова обеих сторон договора, а у ханбалитов — обладать слухом и речью.",
+    "es": "Se añadió que los dos testigos oigan y entiendan las palabras de los contrayentes para los hanafíes, y que puedan oír y hablar para los hanbalíes.",
+    "uk": "Додано, що в ханафітів свідки мають чути й розуміти слова обох сторін договору, а в ханбалітів — мати слух і мовлення."
   }
 }

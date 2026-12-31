@@ -30,9 +30,9 @@
       "text": {
         "ar": "من أكل أو شرب عمداً في نهار رمضان بلا عذر بطل صومه، وعليه القضاء وكفّارة الظهار: عتق رقبة، فإن لم يجد فصيام شهرين متتابعين، فإن لم يستطع فإطعام ستين مسكيناً.",
         "en": "Whoever deliberately eats or drinks during the day in Ramadan without an excuse invalidates their fast, and they must perform qadaʾ and the kaffarah of ẓihār: freeing a slave; if they cannot find one, fasting two consecutive months; and if they are unable, feeding sixty poor people.",
-        "ru": "Тот, кто намеренно поел или попил днём в Рамадан без уважительной причины, портит свой пост, и на нём лежит возмещение (када) и искупление, как за зихар (каффара): освобождение раба, а если не найдёт — пост двух месяцев подряд, а если не сможет — кормление шестидесяти бедняков.",
+        "ru": "Тот, кто намеренно поел или попил днём в Рамадан без уважительной причины, портит свой пост, и на нём лежит возмещение (када) и искупление (каффара), как за зихар — уподобление жены своей матери: освобождение раба, а если не найдёт — пост двух месяцев подряд, а если не сможет — кормление шестидесяти бедняков.",
         "es": "Quien come o bebe intencionalmente durante el día en Ramadán sin excusa invalida su ayuno, y debe realizar el qadaʾ y la expiación (kaffarah) del ẓihār: liberar a un esclavo; si no lo encuentra, ayunar dos meses consecutivos; y si no puede, alimentar a sesenta pobres.",
-        "uk": "Хто навмисно поїв чи попив удень у Рамадан без поважної причини, псує свій піст, і на ньому лежить відшкодування (када) та спокута, як за зіхар (каффара): звільнення раба, а якщо не знайде — піст двох місяців поспіль, а якщо не зможе — годування шістдесяти бідняків."
+        "uk": "Хто навмисно поїв чи попив удень у Рамадан без поважної причини, псує свій піст, і на ньому лежить відшкодування (када) та спокута (каффара), як за зіхар — уподібнення дружини своїй матері: звільнення раба, а якщо не знайде — піст двох місяців поспіль, а якщо не зможе — годування шістдесяти бідняків."
       },
       "sources": [
         {
@@ -128,10 +128,10 @@
     "hanbali": {
       "text": {
         "ar": "من أكل أو شرب عمداً بلا عذر في نهار رمضان بطل صومه ووجب عليه القضاء والإمساك لحرمة الوقت، ولا تجب عليه الكفّارة، لأنّها تجب بالجماع خاصّة.",
-        "en": "Whoever deliberately eats or drinks without an excuse during the day in Ramadan invalidates their fast and must make it up (qadaʾ) and refrain for the rest of the day; the kaffarah is not obligatory upon them, because it is specific to sexual intercourse.",
-        "ru": "Тот, кто намеренно поел или попил без уважительной причины днём в Рамадан, портит свой пост, и на нём лежит возмещение (када) и воздержание в остаток дня; искупление (каффара) на него не возлагается, так как оно касается только полового акта.",
-        "es": "Quien come o bebe intencionalmente sin excusa durante el día en Ramadán invalida su ayuno y debe realizar el qadaʾ y abstenerse el resto del día; la kaffarah no le es obligatoria, ya que es específica de las relaciones sexuales.",
-        "uk": "Хто навмисно поїв чи попив без поважної причини удень у Рамадан, псує свій піст і зобов'язаний його відшкодувати (када) та утримуватися решту дня; спокута (каффара) на нього не покладається, оскільки вона стосується лише статевого акту."
+        "en": "Whoever deliberately eats or drinks without an excuse during the day in Ramadan invalidates their fast and must make it up (qadaʾ) and refrain for the rest of the day out of respect for the sanctity of the time; the kaffarah is not obligatory upon them, because it is specific to sexual intercourse.",
+        "ru": "Тот, кто намеренно поел или попил без уважительной причины днём в Рамадан, портит свой пост, и на нём лежит возмещение (када) и воздержание в остаток дня из уважения к святости времени; искупление (каффара) на него не возлагается, так как оно касается только полового акта.",
+        "es": "Quien come o bebe intencionalmente sin excusa durante el día en Ramadán invalida su ayuno y debe realizar el qadaʾ y abstenerse el resto del día por respeto a la santidad del tiempo; la kaffarah no le es obligatoria, ya que es específica de las relaciones sexuales.",
+        "uk": "Хто навмисно поїв чи попив без поважної причини удень у Рамадан, псує свій піст і зобов'язаний його відшкодувати (када) та утримуватися решту дня з поваги до святості часу; спокута (каффара) на нього не покладається, оскільки вона стосується лише статевого акту."
       },
       "sources": [
         {
@@ -163,8 +163,8 @@
   "revisionNote": {
     "ar": "عند المالكية: قصر الكفّارة على أداء رمضان، وفي غيره من الفرض القضاء وحده. أُضيف العتق إلى الكفّارة وبُيّن أنها على الترتيب لا التخيير عند الحنفية.",
     "en": "For the Mālikīs: the kaffarah was restricted to Ramadan fasted in its due time; in any other obligatory fast only qadaʾ is due. Freeing a slave was added to the kaffarah, and it was made clear that for the Ḥanafīs its options are in fixed order, not a free choice.",
-    "ru": "У маликитов: искупление ограничено самим Рамаданом (а не его возмещением), а в прочих обязательных постах — лишь возмещение. В искупление добавлено освобождение раба, и пояснено, что у ханафитов оно соблюдается по порядку, а не на выбор.",
+    "ru": "У маликитов: искупление ограничено самим Рамаданом (а не его возмещением), а в прочих обязательных постах — лишь возмещение. У ханафитов: в искупление добавлено освобождение раба и пояснено, что оно соблюдается по порядку, а не на выбор.",
     "es": "Para los malikíes: la kaffarah se limitó al ayuno de Ramadán en su tiempo; en los demás ayunos obligatorios solo se debe el qadaʾ. Se añadió la liberación de un esclavo a la kaffarah y se aclaró que para los hanafíes es escalonada, no a elección.",
-    "uk": "У малікітів: спокуту обмежено самим Рамаданом (а не його відшкодуванням), а в інших обов'язкових постах — лише відшкодування. До спокути додано звільнення раба й пояснено, що в ханафітів вона виконується за порядком, а не на вибір."
+    "uk": "У малікітів: спокуту обмежено самим Рамаданом (а не його відшкодуванням), а в інших обов'язкових постах — лише відшкодування. У ханафітів: до спокути додано звільнення раба й пояснено, що вона виконується за порядком, а не на вибір."
   }
 }

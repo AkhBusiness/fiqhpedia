@@ -19,9 +19,9 @@
   },
   "summary": {
     "ar": "هل يرفع الحدث بالماء المستعمل في طهارة مستحبة كتجديد الوضوء وغسل الجمعة؟",
-    "en": "Does water used in a recommended purification, such as renewing wudu or the Friday bath, still remove hadath?",
+    "en": "Does water used in a recommended purification, such as renewing wudu or the Friday bath, still remove hadath (ritual impurity)?",
     "ru": "Устраняет ли хадас вода, использованная в желательном очищении — обновлении омовения или пятничном гусле?",
-    "es": "¿Elimina el hadath el agua usada en una purificación recomendada, como renovar el wudu o el baño del viernes?",
+    "es": "¿Elimina el hadath (impureza ritual) el agua usada en una purificación recomendada, como renovar la ablución o el baño del viernes?",
     "uk": "Чи знімає хадас вода, використана в бажаному очищенні, як оновлення омивання та п'ятничне обмивання?"
   },
   "rulings": {
@@ -30,7 +30,7 @@
         "ar": "الماء المستعمل في طهارة مستحبة كتجديد الوضوء وغسل الجمعة طاهر غير مطهّر، فلا يصح رفع الحدث به.",
         "en": "Water used in a recommended purification, such as renewing wudu or the Friday bath, is pure but not purifying, so hadath may not be removed with it.",
         "ru": "Вода, использованная в желательном очищении — обновлении омовения или пятничном гусле, — чиста, но неочищающая, и хадас ею не устраняется.",
-        "es": "El agua usada en una purificación recomendada, como renovar el wudu o el baño del viernes, es pura pero no purificadora, y con ella no se elimina el hadath.",
+        "es": "El agua usada en una purificación recomendada, como renovar la ablución o el baño del viernes, es pura pero no purificadora, y con ella no se elimina el hadath.",
         "uk": "Вода, використана в бажаному очищенні, як оновлення омивання та п'ятничне обмивання, чиста, але неочищувальна, тож зняття хадасу нею не дійсне."
       },
       "sources": [
@@ -60,9 +60,9 @@
     "maliki": {
       "text": {
         "ar": "يظل الماء طهوراً يرفع الحدث ويزيل الخبث إذا استُعمل في طهارة مستحبة، وفي كراهته تردد.",
-        "en": "The water stays tahur and still removes hadath and impurity when used in a recommended purification; whether its reuse is disliked is a matter of hesitation among the authorities.",
+        "en": "The water stays tahur (pure and purifying) and still removes hadath and impurity when used in a recommended purification; whether its reuse is disliked is a matter of hesitation among the authorities.",
         "ru": "Вода остаётся тахур и по-прежнему устраняет хадас и скверну, если использована в желательном очищении; нежелательна ли она — в этом у учёных есть колебание.",
-        "es": "El agua sigue siendo tahur y aún elimina el hadath y la impureza si se usó en una purificación recomendada; si reutilizarla es reprobable es objeto de vacilación entre los juristas.",
+        "es": "El agua sigue siendo tahur (pura y purificadora) y aún elimina el hadath y la impureza si se usó en una purificación recomendada; si reutilizarla es reprobable es objeto de vacilación entre los juristas.",
         "uk": "Вода залишається очищувальною, знімає хадас і усуває скверну, якщо була використана в бажаному очищенні; чи є вона небажаною — щодо цього в учених є вагання."
       },
       "sources": [
@@ -92,9 +92,9 @@
     "shafii": {
       "text": {
         "ar": "الماء المستعمل في طهارة مستحبة يظل طهوراً يرفع الحدث ويزيل النجاسة، لأنها طهارة لم ترفع حدثاً.",
-        "en": "Water used in a recommended purification stays tahur, removing hadath and najasah, because that purification lifted no hadath in the first place.",
+        "en": "Water used in a recommended purification stays tahur, removing hadath and najasah (filth), because that purification lifted no hadath in the first place.",
         "ru": "Вода, использованная в желательном очищении, остаётся тахур и устраняет хадас и наджасу, ибо то очищение хадаса не снимало.",
-        "es": "El agua usada en una purificación recomendada sigue siendo tahur y elimina el hadath y la najasah, pues aquella purificación no levantó hadath alguno.",
+        "es": "El agua usada en una purificación recomendada sigue siendo tahur y elimina el hadath y la najasah (impureza material), pues aquella purificación no levantó hadath alguno.",
         "uk": "Вода, використана в бажаному очищенні, залишається очищувальною, знімає хадас і усуває нечистоту, бо це очищення не знімало хадасу."
       },
       "sources": [

@@ -19,7 +19,7 @@
   },
   "summary": {
     "ar": "هل ينقض أكل لحم الإبل ولمس المرأة الأجنبية الوضوء؟",
-    "en": "Do eating camel meat and touching a non-maram woman break ablution?",
+    "en": "Do eating camel meat and touching a non-maḥram woman break ablution?",
     "ru": "Нарушают ли верблюжье мясо и прикосновение к посторонней женщине омовение?",
     "es": "¿Anulan la ablución comer carne de camello y tocar a una mujer ajena (no mahram)?",
     "uk": "Чи порушують омивання вживання верблюжого м'яса та дотик до сторонньої жінки?"
@@ -27,11 +27,11 @@
   "rulings": {
     "hanafi": {
       "text": {
-        "ar": "لا ينقض أكل لحم الإبل الوضوء مطبوخاً كان أو نيئاً، ولا ينقض لمس المرأة إلا بالمباشرة الفاحشة بلا حائل.",
-        "en": "Eating camel meat does not break ablution, cooked or raw; and touching a woman does not break it except through gross direct contact without a barrier.",
-        "ru": "Употребление верблюжьего мяса не нарушает омовение, варёного или сырого; прикосновение к женщине не нарушает, кроме грубого прямого контакта без преграды.",
-        "es": "Comer carne de camello no anula la ablución, cocida o cruda; y tocar a una mujer no la anula salvo mediante un contacto directo indecoroso sin barrera.",
-        "uk": "Уживання верблюжого м'яса не порушує омивання, вареного чи сирого; дотик до жінки не порушує його, крім грубого прямого контакту без перепони."
+        "ar": "لا ينقض أكل لحم الإبل الوضوء مطبوخاً كان أو نيئاً، ولا ينقض لمس المرأة إلا بالمباشرة الفاحشة، وهي تماسّ الفرجين بلا حائل، ويُشترط لنقض وضوء الرجل انتشاره.",
+        "en": "Eating camel meat does not break ablution, cooked or raw; and touching a woman does not break it except through gross direct contact, which is the touching of the two private parts without a barrier; and for the man's ablution to be broken, it is a condition that he have an erection.",
+        "ru": "Употребление верблюжьего мяса не нарушает омовение, варёного или сырого; прикосновение к женщине не нарушает, кроме откровенного телесного контакта (мубашара фахиша), то есть соприкосновения половых органов без преграды; для нарушения омовения мужчины условием является его возбуждение (эрекция).",
+        "es": "Comer carne de camello no anula la ablución, cocida o cruda; y tocar a una mujer no la anula salvo mediante un contacto directo indecoroso, que es el de los genitales de ambos sin barrera; y para que se anule la ablución del hombre es condición que tenga erección.",
+        "uk": "Уживання верблюжого м'яса не порушує омивання, вареного чи сирого; дотик до жінки не порушує його, крім відвертого тілесного контакту (мубашара фахіша), тобто дотику статевих органів без перепони; для порушення омивання чоловіка умовою є його збудження (ерекція)."
       },
       "sources": [
         {
@@ -105,12 +105,12 @@
       ]
     }
   },
-  "revisedAt": "2026-12-21",
+  "revisedAt": "2026-12-31",
   "revisionNote": {
-    "ar": "قُيّد نقض الوضوء بلمس المرأة عند الحنابلة بأن يكون بلا حائل.",
-    "en": "For the Ḥanbalīs, touching a woman was qualified as breaking the ablution only when without a barrier.",
-    "ru": "У ханбалитов нарушение омовения прикосновением к женщине ограничено прикосновением без преграды.",
-    "es": "Para los hanbalíes, que tocar a la mujer anule la ablución se condicionó a que sea sin barrera.",
-    "uk": "У ханбалітів порушення омивання дотиком до жінки обмежено дотиком без перешкоди."
+    "ar": "الحنفية: بُيّن ضابط المباشرة الفاحشة.",
+    "en": "For the Ḥanafīs: what defines gross direct contact was clarified.",
+    "ru": "У ханафитов: пояснён критерий откровенного телесного контакта (мубашара фахиша).",
+    "es": "Para los hanafíes: se aclaró qué define el contacto directo indecoroso.",
+    "uk": "У ханафітів: пояснено критерій відвертого тілесного контакту (мубашара фахіша)."
   }
 }

@@ -59,7 +59,7 @@ export function GradeBadge({ grade, nature, school, issue, lang }: GradeBadgePro
         type="button"
         onClick={() => setOpen(true)}
         title={ui.gradeWhatIs[lang]}
-        className="-mx-1 -my-2.5 flex min-h-11 min-w-11 shrink-0 items-center justify-center gap-1 px-1 transition-opacity hover:opacity-75"
+        className="-mx-1 -my-2.5 flex min-h-11 min-w-11 max-w-full flex-wrap items-center justify-start gap-1 px-1 py-2.5 transition-opacity hover:opacity-75"
       >
         {grade ? (
           <span

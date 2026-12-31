@@ -20,19 +20,19 @@
   "summary": {
     "ar": "ما حكم الصلوات الخمس، وبِمَ ثبتت فرضيتها على المكلَّف؟",
     "en": "What is the ruling on the five daily prayers, and by what is their obligation upon the accountable individual established?",
-    "ru": "Каково постановление о пяти ежедневных молитвах, и чем установлена их обязательность для мукалляфа?",
+    "ru": "Каково постановление о пяти ежедневных молитвах, и чем установлена их обязательность для мукалляфа (совершеннолетнего и вменяемого)?",
     "es": "¿Cuál es la norma de las cinco oraciones diarias, y con qué se establece su obligatoriedad para la persona responsable?",
-    "uk": "Яка постанова про п'ять щоденних молитов, і чим встановлена їхня обов'язковість для мукалляфа?"
+    "uk": "Яка постанова про п'ять щоденних молитов, і чим встановлена їхня обов'язковість для мукалляфа (повнолітнього й осудного)?"
   },
   "agreed": true,
   "rulings": {
     "hanafi": {
       "text": {
         "ar": "الصلوات الخمس فرض عين على كل مسلم بالغ عاقل، ثبتت فرضيتها بنصّ الكتاب والسنة المتواترة.",
-        "en": "The five prayers are a personal obligation upon every sane, adult Muslim, established by the text of the Qurʾān and the mutawatir sunnah.",
-        "ru": "Пять молитв — личная обязанность каждого разумного совершеннолетнего мусульманина, установленная текстом Корана и достоверной Сунной.",
-        "es": "Las cinco oraciones son una obligación personal de todo musulmán adulto en su sano juicio, establecida por el texto del Corán y la sunnah mutawátir.",
-        "uk": "П'ять молитов — особистий обов'язок кожного розумного повнолітнього мусульманина, встановлений текстом Корану та достовірною Сунною."
+        "en": "The five prayers are a personal obligation upon every sane, adult Muslim, established by the text of the Qurʾān and the mass-transmitted (mutawātir) sunnah.",
+        "ru": "Пять молитв — личная обязанность каждого разумного совершеннолетнего мусульманина, установленная текстом Корана и Сунной, переданной множеством передатчиков (мутаватир).",
+        "es": "Las cinco oraciones son una obligación personal de todo musulmán adulto en su sano juicio, establecida por el texto del Corán y la sunnah mutawātir (de transmisión masiva).",
+        "uk": "П'ять молитов — особистий обов'язок кожного розумного повнолітнього мусульманина, встановлений текстом Корану та Сунною, переданою множиною передавачів (мутаватір)."
       },
       "sources": [
         {

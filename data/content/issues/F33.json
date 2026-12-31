@@ -21,17 +21,17 @@
     "ar": "هل سؤر الهرّ وما دونها في الخلقة طاهر، أم يُكره استعماله مع وجود غيره؟",
     "en": "Is water left over by a cat or a smaller creature pure, or is using it disliked when other water is available?",
     "ru": "Чист ли остаток воды после кошки или меньшего существа, или его использование нежелательно при наличии другой воды?",
-    "es": "¿Es puro el sobrante de agua de un gato o de un animal menor, o se detesta usarlo habiendo otra agua?",
+    "es": "¿Es puro el sobrante de agua de un gato o de un animal menor, o es reprobable usarlo habiendo otra agua?",
     "uk": "Чи чистий залишок води після кішки та менших за неї істот, чи його використання небажане за наявності іншої води?"
   },
   "rulings": {
     "hanafi": {
       "text": {
         "ar": "سؤر الهرّ وما دونها في الخلقة طاهر، لكن يكره التوضؤ به مع وجود غيره، فإن لم يوجد توضّأ به ولم يتيمّم.",
-        "en": "Water left over by a cat or a smaller creature is pure, but performing wudu with it is disliked when other water is at hand; if none is, one uses it and does not resort to tayammum.",
-        "ru": "Остаток воды после кошки или меньшего существа чист, но совершать им омовение нежелательно при наличии другой воды; если её нет, им омываются и к таяммуму не прибегают.",
-        "es": "El sobrante de agua de un gato o de un animal menor es puro, pero hacer el wudu con él se detesta si hay otra agua; si no la hay, se usa y no se recurre al tayammum.",
-        "uk": "Залишок води після кішки та менших за неї істот чистий, але робити ним омивання небажано за наявності іншої води; якщо ж її немає, ним роблять омивання і не вдаються до таяммуму."
+        "en": "Water left over by a cat or a smaller creature is pure, but performing wudu with it is disliked when other water is at hand; if none is, one uses it and does not resort to tayammum (dry ablution).",
+        "ru": "Остаток воды после кошки или меньшего существа чист, но совершать им омовение нежелательно при наличии другой воды; если её нет, им омываются и к таяммуму (сухому омовению) не прибегают.",
+        "es": "El sobrante de agua de un gato o de un animal menor es puro, pero hacer la ablución con él es reprobable si hay otra agua; si no la hay, se usa y no se recurre al tayammum (ablución seca).",
+        "uk": "Залишок води після кішки та менших за неї істот чистий, але робити ним омивання небажано за наявності іншої води; якщо ж її немає, ним роблять омивання і не вдаються до таяммуму (сухого омивання)."
       },
       "sources": [
         {
@@ -61,9 +61,9 @@
     "maliki": {
       "text": {
         "ar": "سؤر الهرّ وما دونها طهور يصح رفع الحدث به بلا كراهة، لأنها من الطوّافين علينا والطوّافات.",
-        "en": "Water left over by a cat or a smaller creature is tahur and removes hadath without any dislike, since such animals are among those that go about among us.",
+        "en": "Water left over by a cat or a smaller creature is tahur (pure and purifying) and removes hadath (ritual impurity) without any dislike, since such animals are among those that go about among us.",
         "ru": "Остаток воды после кошки или меньшего существа — тахур, устраняет хадас без нежелательности, ибо эти животные из тех, что снуют среди нас.",
-        "es": "El sobrante de agua de un gato o de un animal menor es tahur y elimina el hadath sin reparo, pues son de los que van y vienen entre nosotros.",
+        "es": "El sobrante de agua de un gato o de un animal menor es tahur (puro y purificador) y elimina el hadath (impureza ritual) sin reparo, pues son de los que van y vienen entre nosotros.",
         "uk": "Залишок води після кішки та менших за неї істот — очищувальний, ним дійсне зняття хадасу без небажаності, бо це ті, що снують серед нас."
       },
       "sources": [
@@ -129,7 +129,7 @@
         "ar": "سؤر الهرّ وما دونها في الخلقة طاهر مطهّر يرفع الحدث، ولا يكره استعماله.",
         "en": "Water left over by a cat or a smaller creature is pure and purifying, removes hadath, and its use is not disliked.",
         "ru": "Остаток воды после кошки или меньшего существа чист и очищающ, устраняет хадас, и его использование не нежелательно.",
-        "es": "El sobrante de agua de un gato o de un animal menor es puro y purificador, elimina el hadath, y su uso no se detesta.",
+        "es": "El sobrante de agua de un gato o de un animal menor es puro y purificador, elimina el hadath, y su uso no es reprobable.",
         "uk": "Залишок води після кішки та менших за неї істот чистий і очищувальний, знімає хадас, і його використання не є небажаним."
       },
       "sources": [

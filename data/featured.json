@@ -1,68 +1,68 @@
 {
   "featured": {
-    "ref": "F51",
-    "id": "sawm-3",
-    "bookId": "sawm",
+    "ref": "F9",
+    "id": "taharah-6",
+    "bookId": "taharah",
     "chapter": {
-      "ar": "وجوب الصيام ورؤية الهلال",
-      "en": "The Obligation of Fasting and Sighting the Crescent",
-      "ru": "Обязательность поста и наблюдение новолуния",
-      "es": "La obligatoriedad del ayuno y el avistamiento de la luna nueva",
-      "uk": "Обов'язковість посту та спостереження молодика"
+      "ar": "باب الآنية",
+      "en": "Chapter of Vessels",
+      "ru": "Раздел о сосудах",
+      "es": "Capítulo de los recipientes",
+      "uk": "Розділ про посуд"
     },
     "title": {
-      "ar": "حكم إتمام شعبان ثلاثين يوماً إذا حُجب الهلال ليلة الثلاثين",
-      "en": "Ruling on Completing Shaʿbān Thirty Days if the Crescent is Blocked on the Thirtieth Night",
-      "ru": "Постановление о завершении Шаабана тридцатью днями при скрытии новолуния в тридцатую ночь",
-      "es": "Norma sobre completar Shaʿbān treinta días si la luna nueva está oculta en la trigésima noche",
-      "uk": "Постанова про завершення Шаабана тридцятьма днями при приховуванні молодика в тридцяту ніч"
+      "ar": "حكم الطهارة بأواني الذهب والفضة",
+      "en": "The ruling on purifying with vessels of gold and silver",
+      "ru": "Постановление об очищении из сосудов из золота и серебра",
+      "es": "La norma sobre la purificación con recipientes de oro y plata",
+      "uk": "Постанова про очищення з посуду із золота та срібла"
     },
     "summary": {
-      "ar": "ما الحكم إذا غمّ هلال رمضان ولم يُرَ ليلة الثلاثين من شعبان؟",
-      "en": "What is the ruling if the crescent of Ramadan is obscured and not seen on the thirtieth night of Shaʿbān?",
-      "ru": "Каково постановление, если новолуние Рамадана скрыт и не был увиден в тридцатую ночь Шаабана?",
-      "es": "¿Cuál es la norma si la luna nueva de Ramadán está oculta y no se ve en la trigésima noche?",
-      "uk": "Яка постанова, якщо молодик Рамадана прихований і не був побачений на тридцяту ніч Шаабана?"
+      "ar": "هل يحرم استعمال أواني الذهب والفضة، وهل تصح الطهارة منها؟",
+      "en": "Is using vessels of gold and silver forbidden, and is purification from them valid?",
+      "ru": "Запрещено ли пользоваться золотыми и серебряными сосудами и действительно ли из них очищение?",
+      "es": "¿Está prohibido usar recipientes de oro y plata, y es válida la purificación con ellos?",
+      "uk": "Чи заборонено користуватися золотим і срібним посудом, і чи дійсне очищення з нього?"
     },
     "rulings": {
       "hanafi": {
-        "grade": "wajib",
+        "grade": "haram",
         "lead": {
-          "ar": "إذا غُمّ الهلال ليلة الثلاثين من شعبان وجب إكمال شعبان ثلاثين يوماً",
-          "en": "If the crescent is obscured on the thirtieth night of Shaʿbān, it is obligatory to complete Shaʿbān as thirty days",
-          "ru": "Если новолуние скрыто в тридцатую ночь Шаабана, обязательно завершить Шаабан тридцатью днями",
-          "es": "Si la luna nueva está oculta en la trigésima noche de Shaʿbān, es obligatorio completar Shaʿbān a treinta días",
-          "uk": "Якщо молодик прихований у тридцяту ніч Шаабана, обов'язково завершити Шаабан тридцятьма днями"
+          "ar": "يحرم استعمال أواني الذهب والفضة في الأكل والشرب والطهارة",
+          "en": "Using gold and silver vessels for eating",
+          "ru": "Использование золотых и серебряных сосудов для еды",
+          "es": "Está prohibido usar recipientes de oro y plata para comer",
+          "uk": "Користування золотим і срібним посудом для їжі"
         }
       },
       "maliki": {
-        "grade": "wajib",
+        "grade": "haram",
         "lead": {
-          "ar": "يجب إتمام شعبان ثلاثين يوماً إذا حال دون رؤية الهلال غيم أو قتر ليلة الثلاثين",
-          "en": "It is obligatory to complete Shaʿbān thirty days if clouds or dust obstruct sighting the crescent on the thirtieth night",
-          "ru": "Обязательно завершить Шаабан тридцатью днями, если облака или пыль препятствуют видимости новолуния в тридцатую ночь",
-          "es": "Es obligatorio completar Shaʿbān treinta días si nubes o polvo impiden ver la luna nueva en la trigésima noche",
-          "uk": "Обов'язково завершити Шаабан тридцятьма днями, якщо хмари чи пил перешкоджають видимості молодика в тридцяту ніч"
+          "ar": "يحرم استعمال آنية الذهب والفضة واقتناؤها ولو لامرأة",
+          "en": "Using and keeping gold and silver vessels is forbidden",
+          "ru": "Использование золотых и серебряных сосудов и хранение их у себя запретны",
+          "es": "Está prohibido usar y poseer recipientes de oro y plata",
+          "uk": "Користування золотим і срібним посудом та його зберігання в себе заборонені"
         }
       },
       "shafii": {
-        "grade": "wajib",
+        "grade": "haram",
         "lead": {
-          "ar": "إذا حال دون رؤية الهلال غيم أو قتر ليلة الثلاثين من شعبان وجب إتمام الشهر ثلاثين يوماً لقوله ﷺ: «فإن غم عليكم فاقدروا له».",
-          "en": "If clouds or dust obstruct sighting the crescent on the thirtieth night of Shaʿbān",
-          "ru": "Если облака или пыль препятствуют видимости новолуния в тридцатую ночь Шаабана",
-          "es": "Si nubes o polvo impiden ver la luna nueva en la trigésima noche de Shaʿbān",
-          "uk": "Якщо хмари чи пил перешкоджають видимості молодика в тридцяту ніч Шаабана"
+          "ar": "يحرم استعمالها في الطهارة وغيرها",
+          "en": "Using them for purification and otherwise is forbidden",
+          "ru": "Их использование для очищения и иного запретно",
+          "es": "Está prohibido usarlos para la purificación y para otros fines",
+          "uk": "Їх використання для очищення та іншого заборонене"
         }
       },
       "hanbali": {
-        "grade": "fard",
+        "grade": "haram",
         "lead": {
-          "ar": "إذا حال ليلة الثلاثين من شعبان غيم أو قتر وجب صومه بنية رمضان احتياطاً ولا يجب إتمام شعبان ثلاثين يوماً.",
-          "en": "If clouds or dust obstruct the thirtieth night of Shaʿbān",
-          "ru": "Если в тридцатую ночь Шаабана мешают облака или пыль",
-          "es": "Si nubes o polvo obstruyen la trigésima noche de Shaʿbān",
-          "uk": "Якщо в тридцяту ніч Шаабана заважають хмари чи пил"
+          "ar": "يحرم استعمال آنية الذهب والفضة في الطهارة وغيرها",
+          "en": "Using gold and silver vessels for purification and otherwise is forbidden",
+          "ru": "Использование золотых и серебряных сосудов для очищения и иного запретно",
+          "es": "Está prohibido usar recipientes de oro y plata para la purificación y para otros fines",
+          "uk": "Користування золотим і срібним посудом для очищення та іншого заборонене"
         }
       }
     }

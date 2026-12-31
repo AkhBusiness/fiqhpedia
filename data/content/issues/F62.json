@@ -94,11 +94,11 @@
     },
     "shafii": {
       "text": {
-        "ar": "التسمية سنة في أول الوضوء بلفظ «بسم الله الرحمن الرحيم»، فإن تركها عمداً أو سهواً لم يبطل وضوؤه.",
-        "en": "Saying the basmalah is a sunnah at the beginning of the ablution, with the wording “Bismillāh al-Raḥmān al-Raḥīm”; if omitted deliberately or forgetfully, the ablution is not invalidated.",
-        "ru": "Произнесение басмалы — сунна в начале омовения, словами «Бисмилляхи-р-Рахмани-р-Рахим»; если её оставить намеренно или по забывчивости, омовение не становится недействительным.",
-        "es": "Decir la basmalah es sunnah al comienzo de la ablución, con la fórmula «Bismillāh al-Raḥmān al-Raḥīm»; si se omite deliberadamente o por olvido, la ablución no se invalida.",
-        "uk": "Виголошення басмали — сунна на початку омивання, словами «Бісміллаг ар-Рахман ар-Рахім»; якщо її пропустити навмисно чи через забудькуватість, омивання не стає недійсним."
+        "ar": "التسمية سنة في أول الوضوء وأقلّها «بسم الله» وأكملها «بسم الله الرحمن الرحيم»، فإن تركها عمداً أو سهواً أتى بها في أثنائه ولم يبطل وضوؤه.",
+        "en": "Saying the basmalah is a sunnah at the beginning of the ablution, the least of it being “Bismillāh” and the most complete “Bismillāh al-Raḥmān al-Raḥīm”; if omitted deliberately or forgetfully, one says it during the ablution, and the ablution is not invalidated.",
+        "ru": "Произнесение басмалы — сунна в начале омовения, самая краткая — «Бисмиллях», самая полная — «Бисмилляхи-р-Рахмани-р-Рахим»; если её оставить намеренно или по забывчивости, её произносят в ходе омовения, и оно не становится недействительным.",
+        "es": "Decir la basmalah es sunnah al comienzo de la ablución, siendo lo mínimo «Bismillāh» y lo más completo «Bismillāh al-Raḥmān al-Raḥīm»; si se omite deliberadamente o por olvido, se dice durante ella y la ablución no se invalida.",
+        "uk": "Виголошення басмали — сунна на початку омивання, найкоротша — «Бісміллаг», найповніша — «Бісміллаг ар-Рахман ар-Рахім»; якщо її пропустити навмисно чи через забудькуватість, її виголошують під час омивання, і воно не стає недійсним."
       },
       "sources": [
         {
@@ -159,12 +159,12 @@
       "grade": "wajib"
     }
   },
-  "revisedAt": "2026-12-21",
+  "revisedAt": "2026-12-31",
   "revisionNote": {
-    "ar": "حُذف سقوط التسمية بالجهل؛ المنصوص عند الحنابلة سقوطها بالسهو وحده.",
-    "en": "Lapsing through ignorance was removed; the stated Ḥanbalī position is that it lapses through forgetfulness alone.",
-    "ru": "Удалено отпадение басмалы по неведению: у ханбалитов прямо установлено, что она отпадает лишь по забывчивости.",
-    "es": "Se suprimió que la basmalah decae por ignorancia; lo establecido por los hanbalíes es que decae solo por olvido.",
-    "uk": "Вилучено відпадання басмали через незнання: у ханбалітів прямо встановлено, що вона відпадає лише через забудькуватість."
+    "ar": "الشافعية: أقلّ التسمية «بسم الله»، ومن تركها أتى بها في أثناء الوضوء.",
+    "en": "For the Shāfiʿīs: the least form of the basmalah is “Bismillāh”, and one who omitted it says it during the ablution.",
+    "ru": "У шафиитов: самая краткая басмала — «Бисмиллях», а кто её оставил, произносит её в ходе омовения.",
+    "es": "Para los shafiʿíes: lo mínimo de la basmalah es «Bismillāh», y quien la omite la dice durante la ablución.",
+    "uk": "У шафіїтів: найкоротша басмала — «Бісміллаг», а хто її пропустив, виголошує її під час омивання."
   }
 }
