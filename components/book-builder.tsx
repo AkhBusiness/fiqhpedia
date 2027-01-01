@@ -37,7 +37,7 @@ export function BookBuilderButton({ lang, initialBook, className }: { lang: Lang
 
   const chip = (on: boolean) =>
     `inline-flex min-h-11 items-center gap-2 rounded-full border px-4 text-[13px] font-semibold transition-colors ${
-      on ? "border-foreground/40 bg-foreground text-background" : "border-white/15 bg-white/5 text-foreground hover:border-white/30"
+      on ? "border-primary bg-primary text-primary-foreground" : "border-white/15 bg-white/5 text-foreground hover:border-white/30"
     }`
 
   return (
@@ -128,7 +128,7 @@ export function BookBuilderButton({ lang, initialBook, className }: { lang: Lang
           {ok ? (
             <Link
               href={href}
-              className="inline-flex min-h-12 items-center justify-center gap-2 rounded-full bg-foreground px-5 text-[15px] font-bold text-background transition-opacity hover:opacity-90"
+              className="inline-flex min-h-12 items-center justify-center gap-2 rounded-full bg-primary px-5 text-[15px] font-bold text-primary-foreground transition-opacity hover:opacity-90"
             >
               <FileDown className="size-4" aria-hidden="true" />
               {ui.builderGo[lang]}

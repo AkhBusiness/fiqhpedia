@@ -235,7 +235,7 @@ export function GlossaryTooltip({ term, lang, children }: GlossaryTooltipProps) 
         onClick={() => setOpen((o) => !o)}
         aria-expanded={open}
         aria-describedby={open ? popId : undefined}
-        className="cursor-help font-semibold text-primary underline decoration-primary/40 decoration-dotted underline-offset-4 transition-colors hover:decoration-primary"
+        className="cursor-help font-semibold text-gold underline decoration-primary/40 decoration-dotted underline-offset-4 transition-colors hover:decoration-primary"
       >
         {children}
       </button>
@@ -247,7 +247,7 @@ export function GlossaryTooltip({ term, lang, children }: GlossaryTooltipProps) 
           className="animate-modal-panel absolute bottom-full left-1/2 z-50 mb-2 w-64 -translate-x-1/2 rounded-2xl border border-white/15 bg-popover/95 p-4 text-start shadow-2xl shadow-black/60 backdrop-blur-2xl"
         >
           <span className="mb-1.5 flex items-center gap-2">
-            <BookOpen className="size-3.5 text-primary" aria-hidden="true" />
+            <BookOpen className="size-3.5 text-gold" aria-hidden="true" />
             <span className="text-sm font-bold text-foreground">{term.term[lang]}</span>
           </span>
           <span className="block text-pretty text-xs leading-relaxed text-muted-foreground">
@@ -257,7 +257,7 @@ export function GlossaryTooltip({ term, lang, children }: GlossaryTooltipProps) 
               اصطلاحاً / شرعاً) lives in the glossary tab. */}
           <a
             href={`/${lang}/glossary#${glossaryAnchor(term.id)}`}
-            className="mt-2 inline-flex items-center gap-1 text-xs font-semibold text-primary underline-offset-4 hover:underline"
+            className="mt-2 inline-flex items-center gap-1 text-xs font-semibold text-gold underline-offset-4 hover:underline"
           >
             {ui.glossaryOpen[lang]}
             <ArrowUpRight className="size-3" aria-hidden="true" />

@@ -26,8 +26,8 @@ interface PlanBook {
 const plan = (booksJson as { books: PlanBook[] }).books
 
 const STATUS: Record<PlanChapter["status"], { key: string; cls: string }> = {
-  "✅": { key: "statusCovered", cls: "border-emerald-500/30 bg-emerald-500/10 text-emerald-800 dark:text-emerald-400" },
-  "⚠️": { key: "statusPartial", cls: "border-amber-500/30 bg-amber-500/10 text-amber-800 dark:text-amber-400" },
+  "✅": { key: "statusCovered", cls: "border-emerald-500/30 bg-emerald-500/10 text-emerald-800 dark:text-emerald-300" },
+  "⚠️": { key: "statusPartial", cls: "border-amber-500/30 bg-amber-500/10 text-amber-800 dark:text-amber-300" },
   "⬜": { key: "statusEmpty", cls: "border-white/15 bg-white/5 text-muted-foreground" },
 }
 
@@ -116,7 +116,7 @@ export function BookView({ bookId, lang }: { bookId: string; lang: Lang }) {
                     .map((i) => (
                       /* Not the bare ref: "#F54" is the old permanent-link form,
                          and the shell answers it by opening the entry itself. */
-                      <li key={i.id} id={`in-${i.ref}`} className="scroll-mt-40">
+                      <li key={i.id} id={`in-${i.ref}`} className="scroll-mt-4">
                         <Link
                           href={entryPath(lang, i.ref)}
                           className="group flex min-h-11 items-center gap-2.5 rounded-lg px-2 py-1.5 transition-colors hover:bg-white/[0.05]"

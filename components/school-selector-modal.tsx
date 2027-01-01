@@ -96,10 +96,10 @@ export function SchoolSelectorModal({
         {withLanguageStep ? (
           <div className="mb-4 flex items-center gap-2" aria-hidden="true">
             <span
-              className={`h-1 flex-1 rounded-full transition-colors ${step === 1 ? "bg-white" : "bg-white/20"}`}
+              className={`h-1 flex-1 rounded-full transition-colors ${step === 1 ? "bg-primary" : "bg-white/20"}`}
             />
             <span
-              className={`h-1 flex-1 rounded-full transition-colors ${step === 2 ? "bg-white" : "bg-white/20"}`}
+              className={`h-1 flex-1 rounded-full transition-colors ${step === 2 ? "bg-primary" : "bg-white/20"}`}
             />
           </div>
         ) : null}
@@ -169,7 +169,7 @@ export function SchoolSelectorModal({
               <button
                 type="button"
                 onClick={() => setStep(1)}
-                className="rounded-full border border-white/10 bg-white/5 px-3 py-1 text-xs font-semibold text-zinc-400 transition-colors hover:text-white"
+                className="rounded-full border border-white/10 bg-white/5 px-3 py-1 text-xs font-semibold text-muted-foreground transition-colors hover:text-white"
               >
                 {ui.back[lang]}
               </button>
@@ -318,7 +318,7 @@ function DualComparisonModal({ open, onBack, lang, onApply }: DualComparisonModa
               <span className="flex-1 text-sm font-semibold text-foreground">{school.name[lang]}</span>
               <span
                 className={`flex size-5 items-center justify-center rounded-full border transition-colors ${
-                  isSelected ? "border-white bg-white text-black" : "border-white/20 text-transparent"
+                  isSelected ? "border-primary bg-primary text-primary-foreground" : "border-white/20 text-transparent"
                 }`}
               >
                 <Check className="size-3.5" aria-hidden="true" />
@@ -332,7 +332,7 @@ function DualComparisonModal({ open, onBack, lang, onApply }: DualComparisonModa
         <button
           type="button"
           onClick={onBack}
-          className="rounded-full border border-white/10 bg-white/5 px-4 py-2 text-sm font-semibold text-zinc-400 transition-colors hover:text-white"
+          className="rounded-full border border-white/10 bg-white/5 px-4 py-2 text-sm font-semibold text-muted-foreground transition-colors hover:text-white"
         >
           {ui.cancel[lang]}
         </button>
@@ -340,7 +340,7 @@ function DualComparisonModal({ open, onBack, lang, onApply }: DualComparisonModa
           type="button"
           disabled={!canApply}
           onClick={() => canApply && onApply([selected[0], selected[1]])}
-          className="rounded-full bg-white px-5 py-2 text-sm font-semibold text-black shadow-md transition-opacity disabled:cursor-not-allowed disabled:opacity-40"
+          className="rounded-full bg-primary px-5 py-2 text-sm font-semibold text-primary-foreground shadow-md transition-opacity disabled:cursor-not-allowed disabled:opacity-40"
         >
           {ui.apply[lang]}
         </button>

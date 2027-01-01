@@ -2143,6 +2143,48 @@
       "ru": "Все мазхабы",
       "es": "Todas",
       "uk": "Усі мазхаби"
+    },
+    "themeLight": {
+      "ar": "فاتح",
+      "en": "Light",
+      "ru": "Светлая",
+      "es": "Claro",
+      "uk": "Світла"
+    },
+    "themeDark": {
+      "ar": "غامق",
+      "en": "Dark",
+      "ru": "Тёмная",
+      "es": "Oscuro",
+      "uk": "Темна"
+    },
+    "navFiqh": {
+      "ar": "الفقه",
+      "en": "Fiqh",
+      "ru": "Фикх",
+      "es": "Fiqh",
+      "uk": "Фікг"
+    },
+    "navAqidah": {
+      "ar": "العقيدة",
+      "en": "Creed",
+      "ru": "Вера",
+      "es": "Credo",
+      "uk": "Віра"
+    },
+    "navLearn": {
+      "ar": "الدليل",
+      "en": "Guide",
+      "ru": "Шаги",
+      "es": "Guía",
+      "uk": "Кроки"
+    },
+    "schoolsFour": {
+      "ar": "الأربعة",
+      "en": "All four",
+      "ru": "Все",
+      "es": "Todas",
+      "uk": "Усі"
     }
   },
   "books": [

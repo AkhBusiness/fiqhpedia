@@ -3,14 +3,6 @@
 import { type Category, categories, type Lang, ui } from "@/lib/fiqh-data"
 import { chaptersOf } from "@/lib/fiqh-index"
 
-/** «كل الأبواب» — نصّ واجهة قصير، أبقيه هنا لا في fiqhData حتى لا يتضخّم. */
-const ALL_CHAPTERS: Record<string, string> = {
-  ar: "كل الأبواب",
-  en: "All chapters",
-  ru: "Все разделы",
-  es: "Todos los capítulos",
-}
-
 interface CategoryTabsProps {
   lang: Lang
   activeId: string
@@ -35,12 +27,12 @@ export function CategoryTabs({
   return (
     <nav
       aria-label={lang === "ar" ? "أبواب الفقه" : lang === "ru" ? "Разделы фикха" : "Fiqh sections"}
-      // الجوال: شريط أفقي لاصق تحت الترويسة.
-      // الشاشة الكبيرة: عمود جانبي يملأ الفراغ الذي كان يضيع على الأطراف.
-      className="sticky top-[134px] z-10 px-3 py-3 sm:px-4 lg:static lg:w-56 lg:shrink-0 lg:px-0 lg:py-0"
+      // الجوال: شريطان أفقيان ينزلان مع الصفحة؛ تثبيتهما تحت الترويسة يأكل ربع الشاشة.
+      // الشاشة الكبيرة: عمود جانبي ثابت، وله تمريره إن طال.
+      className="px-3 pb-1 pt-3 sm:px-6 lg:sticky lg:top-[119px] lg:max-h-[calc(100dvh-119px)] lg:w-60 lg:self-start lg:overflow-y-auto lg:[scrollbar-width:thin] lg:shrink-0 lg:px-0 lg:py-5"
     >
       <div className="mx-auto max-w-6xl lg:max-w-none">
-        <div className="inline-flex max-w-full rounded-full border border-white/10 bg-white/[0.04] p-1 shadow-lg shadow-black/30 backdrop-blur-md lg:sticky lg:top-[150px] lg:block lg:w-full lg:rounded-2xl lg:p-2 lg:shadow-none">
+        <div className="inline-flex max-w-full rounded-full bg-secondary p-1 lg:block lg:w-full lg:rounded-2xl lg:bg-transparent lg:p-0">
           <ul className="flex gap-0.5 overflow-x-auto [scrollbar-width:none] lg:flex-col lg:gap-0.5 lg:overflow-visible [&::-webkit-scrollbar]:hidden">
             {categories.map((cat: Category) => {
               const active = cat.id === activeId
@@ -62,15 +54,15 @@ export function CategoryTabs({
                       active
                         ? "bg-primary font-semibold text-primary-foreground shadow-sm"
                         : count === 0
-                          ? "cursor-default font-medium text-muted-foreground/50"
-                          : "font-medium text-muted-foreground hover:text-foreground"
+                          ? "cursor-default font-medium text-muted-foreground"
+                          : "font-semibold text-foreground hover:text-gold"
                     }`}
                   >
                     <span>{cat.name[lang]}</span>
                     {count > 0 ? (
                       <span
                         className={`text-[13px] font-semibold tabular-nums ${
-                          active ? "text-primary-foreground/60" : "text-muted-foreground"
+                          active ? "text-primary-foreground" : "text-muted-foreground"
                         }`}
                       >
                         {count}
@@ -101,7 +93,7 @@ export function CategoryTabs({
                       : "font-medium text-muted-foreground hover:text-foreground"
                   }`}
                 >
-                  {ALL_CHAPTERS[lang]}
+                  {ui.allChapters[lang]}
                   <span className="ms-1.5 text-[13px] tabular-nums text-muted-foreground">
                     {chapters.reduce((n, c) => n + c.count, 0)}
                   </span>
@@ -117,7 +109,7 @@ export function CategoryTabs({
                       aria-current={on ? "true" : undefined}
                       className={`flex min-h-11 items-center gap-1.5 rounded-full px-3 text-[13px] whitespace-nowrap transition-colors lg:w-full lg:justify-between lg:rounded-lg lg:px-3 ${
                         on
-                          ? "bg-primary font-semibold text-primary-foreground"
+                          ? "bg-secondary font-semibold text-foreground"
                           : "font-medium text-muted-foreground hover:text-foreground"
                       }`}
                     >

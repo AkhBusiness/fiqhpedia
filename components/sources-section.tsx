@@ -70,7 +70,7 @@ export function SourcesSection({ lang }: { lang: Lang }) {
                 <li
                   key={b.ar}
                   id={sourceAnchor(b.ar)}
-                  className={`flex scroll-mt-36 flex-wrap items-baseline justify-between gap-x-4 gap-y-1 rounded-xl border ${s.color.border} bg-white/[0.02] px-4 py-3 target:bg-white/[0.08]`}
+                  className={`flex scroll-mt-4 flex-wrap items-baseline justify-between gap-x-4 gap-y-1 rounded-xl border ${s.color.border} bg-white/[0.02] px-4 py-3 target:bg-white/[0.08]`}
                 >
                   <span className="flex flex-col">
                     <span className="text-[15px] font-semibold text-foreground">{lang === "ar" ? b.ar : b[lang]}</span>

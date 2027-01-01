@@ -1,68 +1,68 @@
 {
   "featured": {
-    "ref": "F9",
-    "id": "taharah-6",
+    "ref": "F24",
+    "id": "taharah-13",
     "bookId": "taharah",
     "chapter": {
-      "ar": "باب الآنية",
-      "en": "Chapter of Vessels",
-      "ru": "Раздел о сосудах",
-      "es": "Capítulo de los recipientes",
-      "uk": "Розділ про посуд"
+      "ar": "باب المياه",
+      "en": "Chapter of Waters",
+      "ru": "Раздел о водах",
+      "es": "Capítulo sobre las aguas",
+      "uk": "Розділ про води"
     },
     "title": {
-      "ar": "حكم الطهارة بأواني الذهب والفضة",
-      "en": "The ruling on purifying with vessels of gold and silver",
-      "ru": "Постановление об очищении из сосудов из золота и серебра",
-      "es": "La norma sobre la purificación con recipientes de oro y plata",
-      "uk": "Постанова про очищення з посуду із золота та срібла"
+      "ar": "حكم الماء الطهور المتغيّر بمجاور لا يخالطه",
+      "en": "Ruling on tahur water altered by an adjacent substance that does not blend",
+      "ru": "Постановление о воде тахур, изменённой прилегающим веществом, не смешивающимся с ней",
+      "es": "Norma sobre el agua tahur alterada por una sustancia contigua que no se mezcla",
+      "uk": "Постанова про очищувальну воду, змінену сусідньою речовиною, що з нею не змішується"
     },
     "summary": {
-      "ar": "هل يحرم استعمال أواني الذهب والفضة، وهل تصح الطهارة منها؟",
-      "en": "Is using vessels of gold and silver forbidden, and is purification from them valid?",
-      "ru": "Запрещено ли пользоваться золотыми и серебряными сосудами и действительно ли из них очищение?",
-      "es": "¿Está prohibido usar recipientes de oro y plata, y es válida la purificación con ellos?",
-      "uk": "Чи заборонено користуватися золотим і срібним посудом, і чи дійсне очищення з нього?"
+      "ar": "هل يرفع الحدث بالماء المتغيّر بمجاور لا يخالطه كالدهن والزيت والشمع؟",
+      "en": "Does water altered by an adjacent substance that does not blend into it, such as fat, oil, or wax still remove hadath (ritual impurity)?",
+      "ru": "Устраняет ли хадас вода, изменённая прилегающим веществом, не смешивающимся с ней, — например, жиром, маслом или воском?",
+      "es": "¿Elimina el hadath (impureza ritual) el agua alterada por una sustancia contigua que no se mezcla con ella, como grasa, aceite o cera?",
+      "uk": "Чи знімає хадас вода, змінена сусідньою речовиною, що з нею не змішується, як жир, олія та віск?"
     },
     "rulings": {
       "hanafi": {
-        "grade": "haram",
+        "grade": "mubah",
         "lead": {
-          "ar": "يحرم استعمال أواني الذهب والفضة في الأكل والشرب والطهارة",
-          "en": "Using gold and silver vessels for eating",
-          "ru": "Использование золотых и серебряных сосудов для еды",
-          "es": "Está prohibido usar recipientes de oro y plata para comer",
-          "uk": "Користування золотим і срібним посудом для їжі"
+          "ar": "يجوز التوضؤ بالماء المتغيّر بمجاور لا يخالطه كالدهن والزيت والشمع",
+          "en": "Ablution is valid with water altered by an adjacent substance that does not blend into it",
+          "ru": "Омовение действительно водой",
+          "es": "La ablución es válida con agua alterada por una sustancia contigua que no se mezcla con ella",
+          "uk": "Дозволено омивання водою"
         }
       },
       "maliki": {
-        "grade": "haram",
+        "grade": "mubah",
         "lead": {
-          "ar": "يحرم استعمال آنية الذهب والفضة واقتناؤها ولو لامرأة",
-          "en": "Using and keeping gold and silver vessels is forbidden",
-          "ru": "Использование золотых и серебряных сосудов и хранение их у себя запретны",
-          "es": "Está prohibido usar y poseer recipientes de oro y plata",
-          "uk": "Користування золотим і срібним посудом та його зберігання в себе заборонені"
+          "ar": "يظلّ الماء طهوراً إذا تغيّر ريحه بمجاور لا يلاصقه",
+          "en": "Water stays tahur (pure and purifying) if its smell is altered by an adjacent thing not in contact with it",
+          "ru": "Вода остаётся тахур, если её запах изменился от соседнего вещества, не соприкасающегося с ней, — например, от падали или роз поблизости",
+          "es": "El agua sigue siendo tahur (pura y purificadora) si su olor se altera por algo contiguo que no la toca",
+          "uk": "Вода залишається очищувальною, якщо її запах змінився від сусідньої речовини, що її не торкається, як-от від падла чи троянд поблизу"
         }
       },
       "shafii": {
-        "grade": "haram",
+        "grade": "mubah",
         "lead": {
-          "ar": "يحرم استعمالها في الطهارة وغيرها",
-          "en": "Using them for purification and otherwise is forbidden",
-          "ru": "Их использование для очищения и иного запретно",
-          "es": "Está prohibido usarlos para la purificación y para otros fines",
-          "uk": "Їх використання для очищення та іншого заборонене"
+          "ar": "يصح رفع الحدث وإزالة النجاسة بالماء المتغيّر بمجاور لا يخالطه كالدهن والزيت",
+          "en": "Hadath and najasah (filth) may be removed with water altered by an adjacent substance that does not blend into it",
+          "ru": "Хадас и наджаса устраняются водой",
+          "es": "El hadath y la najasah (impureza material) se eliminan con agua alterada por una sustancia contigua que no se mezcla con ella",
+          "uk": "Зняття хадасу та усунення нечистоти дійсні водою"
         }
       },
       "hanbali": {
-        "grade": "haram",
+        "grade": "makruh",
         "lead": {
-          "ar": "يحرم استعمال آنية الذهب والفضة في الطهارة وغيرها",
-          "en": "Using gold and silver vessels for purification and otherwise is forbidden",
-          "ru": "Использование золотых и серебряных сосудов для очищения и иного запретно",
-          "es": "Está prohibido usar recipientes de oro y plata para la purificación y para otros fines",
-          "uk": "Користування золотим і срібним посудом для очищення та іншого заборонене"
+          "ar": "يكره التطهير بالماء المتغيّر بمجاور لا يخالطه كالدهن والزيت والشمع",
+          "en": "Purifying with water altered by an adjacent substance that does not blend into it",
+          "ru": "Очищение водой",
+          "es": "Purificarse con agua alterada por una sustancia contigua que no se mezcla con ella",
+          "uk": "Небажане очищення водою"
         }
       }
     }

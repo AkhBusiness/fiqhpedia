@@ -26,8 +26,6 @@ interface HomeSectionProps {
   onGo: (section: Section) => void
   /** Open the site search with this text already typed. */
   onSearch: (query: string) => void
-  /** Kept for the shell; the book tiles now link to the book pages. */
-  onOpenBook?: (bookId: string) => void
 }
 
 interface Featured {
@@ -54,6 +52,8 @@ const featured = (featuredJson as { featured: Featured | null }).featured
 export function HomeSection({ lang, onGo, onSearch }: HomeSectionProps) {
   const counts = bookCounts()
   const [q, setQ] = useState("")
+  // «الإسلام من منابعه — فقهاً وعقيدةً وسيرة»: the claim, then what it covers.
+  const [claim, covers] = ui.appSubtitle[lang].split(/\s—\s|:\s/)
   const isRtl = rtlLangs.includes(lang)
   const Arrow = isRtl ? ArrowLeft : ArrowRight
   const recent = recentlyAdded(5)
@@ -80,70 +80,62 @@ export function HomeSection({ lang, onGo, onSearch }: HomeSectionProps) {
   ]
 
   return (
-    <div className="flex flex-col gap-12">
+    <>
       {/* ── What this is, and the way to ask it something ─────────────── */}
-      <section className="pt-1">
-        <h1 className="text-balance text-3xl font-bold leading-tight text-foreground sm:text-4xl">
-          {ui.appTitle[lang]}
-        </h1>
-        <p className="mt-2 text-pretty text-base text-muted-foreground sm:text-lg">{ui.appSubtitle[lang]}</p>
-
-        <form
-          className="mt-6"
-          onSubmit={(e) => {
-            e.preventDefault()
-            onSearch(q)
-          }}
-        >
-          <label className="relative block">
-            <span className="sr-only">{ui.globalSearch[lang]}</span>
-            <Search
-              className="pointer-events-none absolute inset-y-0 start-4 my-auto size-5 text-muted-foreground"
-              aria-hidden="true"
-            />
-            <input
-              type="search"
-              value={q}
-              onChange={(e) => setQ(e.target.value)}
-              onFocus={() => onSearch(q)}
-              placeholder={ui.homeSearchPlaceholder[lang]}
-              enterKeyHint="search"
-              className="h-14 w-full rounded-2xl border border-white/15 bg-white/[0.06] ps-12 pe-4 text-base text-foreground shadow-lg shadow-black/20 placeholder:text-muted-foreground focus:border-white/30 focus:outline-none focus:ring-2 focus:ring-white/15"
-            />
-          </label>
-          <p className="mt-2 text-[13px] text-muted-foreground">{ui.homeSearchHint[lang]}</p>
-        </form>
+      <section className="dark zellige text-foreground">
+        <div className="mx-auto grid max-w-6xl gap-5 px-4 pb-7 pt-4 sm:px-6 sm:py-12 lg:grid-cols-2 lg:items-center lg:gap-16">
+          <div>
+            <h1 className="text-balance text-4xl font-bold leading-snug text-white sm:text-5xl sm:leading-snug">{claim}</h1>
+            {covers ? <p className="mt-1 text-pretty text-lg text-muted-foreground sm:text-2xl">{covers}</p> : null}
+          </div>
+          <form
+            onSubmit={(e) => {
+              e.preventDefault()
+              onSearch(q)
+            }}
+          >
+            <label className="relative block">
+              <span className="sr-only">{ui.globalSearch[lang]}</span>
+              <Search className="pointer-events-none absolute inset-y-0 start-5 my-auto size-5 text-[#0f463f]" aria-hidden="true" />
+              <input
+                type="search"
+                value={q}
+                onChange={(e) => setQ(e.target.value)}
+                onFocus={() => onSearch(q)}
+                placeholder={ui.homeSearchPlaceholder[lang]}
+                enterKeyHint="search"
+                className="h-14 w-full text-ellipsis rounded-full bg-[#f3f6f1] ps-13 pe-5 text-base text-[#0b2e2b] placeholder:text-[#4a6660] focus:outline-none focus:ring-4 focus:ring-primary sm:h-16"
+              />
+            </label>
+            <p className="mt-2.5 text-sm text-muted-foreground sm:px-5">{ui.homeSearchHint[lang]}</p>
+          </form>
+        </div>
       </section>
 
+    <div className="mx-auto flex max-w-6xl flex-col gap-12 px-4 py-8 sm:px-6 sm:py-11">
       {/* ── What is here: every section, named, counted, one line each ──── */}
       {/* A first visitor saw a search box and one fiqh issue, and nothing to
           say the site also has articles, proofs, a glossary and a quiz.
           NN/g's homepage guidelines: say what the site offers, and give a
           clear starting point for each main task. */}
       <section aria-labelledby="home-contents">
-        <h2 id="home-contents" className="text-lg font-bold text-foreground sm:text-xl">{ui.homeContentsTitle[lang]}</h2>
-        <p className="mt-1 text-sm text-muted-foreground">{ui.homeContentsDesc[lang]}</p>
-        <ul className="mt-4 grid list-none grid-cols-1 gap-2 p-0 sm:grid-cols-2 lg:grid-cols-3">
+        <h2 id="home-contents" className="text-[23px] font-bold leading-snug text-foreground">{ui.homeContentsTitle[lang]}</h2>
+        <p className="mt-0.5 text-[15px] text-muted-foreground">{ui.homeContentsDesc[lang]}</p>
+        <ul className="mt-4 grid list-none grid-cols-2 gap-2.5 p-0 lg:grid-cols-3">
           {contents.map((c) => {
             const Icon = c.icon
             return (
               <li key={c.key}>
                 <Link
                   href={`/${lang}/${c.key}`}
-                  className="group flex h-full items-start gap-3 rounded-2xl border border-white/10 bg-white/[0.03] p-4 transition-colors hover:border-white/25 hover:bg-white/[0.06]"
+                  className="group flex h-full flex-col gap-1 rounded-2xl bg-card p-4 transition-colors hover:bg-accent"
                 >
-                  <span className="flex size-10 shrink-0 items-center justify-center rounded-xl bg-white/[0.06] text-foreground">
-                    <Icon className="size-5" aria-hidden="true" />
+                  <span className="flex items-center justify-between gap-2 text-gold">
+                    <Icon className="size-6.5 shrink-0" aria-hidden="true" />
+                    {c.count ? <span className="tabular-nums text-lg font-bold">{c.count}</span> : null}
                   </span>
-                  <span className="flex min-w-0 flex-1 flex-col gap-0.5">
-                    <span className="flex items-center justify-between gap-2">
-                      <span className="text-base font-bold text-foreground group-hover:underline">{c.label}</span>
-                      {c.count ? (
-                        <span className="shrink-0 tabular-nums text-sm text-muted-foreground">{c.count}</span>
-                      ) : null}
-                    </span>
-                    <span className="text-pretty text-[13px] leading-relaxed text-muted-foreground">{c.desc}</span>
-                  </span>
+                  <span className="mt-1.5 text-pretty text-[17px] font-bold leading-snug text-foreground group-hover:underline">{c.label}</span>
+                  <span className="text-pretty text-sm leading-relaxed text-muted-foreground">{c.desc}</span>
                 </Link>
               </li>
             )
@@ -154,50 +146,39 @@ export function HomeSection({ lang, onGo, onSearch }: HomeSectionProps) {
       {/* ── One real issue, the four schools side by side ──────────────── */}
       {featured ? (
         <section>
-          <h2 className="text-lg font-bold text-foreground sm:text-xl">{ui.homeFeaturedTitle[lang]}</h2>
-          <p className="mt-1 text-sm text-muted-foreground">{ui.homeFeaturedDesc[lang]}</p>
+          <h2 className="text-[23px] font-bold leading-snug text-foreground">{ui.homeFeaturedTitle[lang]}</h2>
+          <p className="mt-0.5 text-[15px] text-muted-foreground">{ui.homeFeaturedDesc[lang]}</p>
 
           <Link
             href={entryPath(lang, featured.ref)}
-            className="group mt-4 block rounded-2xl border border-white/10 bg-white/[0.03] p-5 transition-colors hover:border-white/25"
+            className="group mt-4 block rounded-3xl bg-card p-4 sm:p-6"
           >
-            <span className="mb-2 flex flex-wrap items-center gap-1.5">
-              <span className="rounded-md border border-white/10 bg-white/[0.04] px-1.5 py-0.5 font-mono text-[13px] font-bold text-muted-foreground">
-                {displayRef(featured.ref, lang)}
-              </span>
-              {featured.chapter ? (
-                <span className="rounded-md border border-white/10 bg-white/5 px-2 py-0.5 text-[13px] font-semibold text-foreground/80">
-                  {featured.chapter[lang]}
-                </span>
-              ) : null}
+            <span className="block text-sm text-gold">
+              {displayRef(featured.ref, lang)}
+              {featured.chapter ? ` · ${featured.chapter[lang]}` : null}
             </span>
-            <span className="block text-balance text-lg font-bold leading-snug text-foreground">{featured.title[lang]}</span>
+            <span className="mt-1 block text-balance text-xl font-bold leading-snug text-foreground sm:text-2xl">{featured.title[lang]}</span>
             <span className="mt-1.5 block text-pretty text-sm leading-relaxed text-muted-foreground">
               {featured.summary[lang]}
             </span>
 
-            <span className="mt-4 grid grid-cols-2 gap-2">
+            <span className="mt-4 grid grid-cols-2 gap-2 lg:grid-cols-4">
               {schools.map((s) => {
                 const r = featured.rulings[s.key]
                 if (!r) return null
                 return (
-                  <span key={s.key} className={`flex flex-col gap-1 rounded-xl border ${s.color.border} bg-white/[0.02] p-3`}>
-                    <span className="flex items-center justify-between gap-2">
-                      <span className="flex items-center gap-1.5 text-[13px] font-bold text-foreground">
-                        <span className={`size-2.5 rounded-full ${s.color.dot}`} aria-hidden="true" />
-                        {s.name[lang]}
-                      </span>
-                      <span className="rounded-md border border-white/15 px-1.5 py-0.5 text-[13px] font-semibold text-foreground/90">
-                        {gradeLabels[r.grade]?.[lang] ?? r.grade}
-                      </span>
+                  <span key={s.key} className="flex flex-col gap-1.5 rounded-xl bg-background p-3">
+                    <span className="flex flex-wrap items-center justify-between gap-1.5">
+                      <span className={`rounded-lg px-2 py-0.5 text-sm font-bold ${s.color.solid}`}>{s.name[lang]}</span>
+                      <span className="text-sm font-semibold text-foreground">{gradeLabels[r.grade]?.[lang] ?? r.grade}</span>
                     </span>
-                    <span className="line-clamp-3 text-pretty text-[13px] leading-relaxed text-muted-foreground">{r.lead[lang]}</span>
+                    <span className="line-clamp-4 text-pretty text-[15px] leading-[1.7] text-foreground">{r.lead[lang]}</span>
                   </span>
                 )
               })}
             </span>
 
-            <span className="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-foreground group-hover:underline">
+            <span className="mt-4 inline-flex min-h-8 items-center gap-1.5 text-base font-semibold text-gold group-hover:underline">
               {ui.homeReadFull[lang]}
               <Arrow className="size-4" aria-hidden="true" />
             </span>
@@ -207,17 +188,17 @@ export function HomeSection({ lang, onGo, onSearch }: HomeSectionProps) {
 
       {/* ── The books, with what each holds ────────────────────────────── */}
       <section>
-        <h2 className="text-lg font-bold text-foreground sm:text-xl">{ui.homeBooksTitle[lang]}</h2>
-        <p className="mt-1 text-sm text-muted-foreground">{ui.homeBooksDesc[lang]}</p>
-        <ul className="mt-4 grid list-none grid-cols-2 gap-2 p-0 sm:grid-cols-3">
+        <h2 className="text-[23px] font-bold leading-snug text-foreground">{ui.homeBooksTitle[lang]}</h2>
+        <p className="mt-0.5 text-[15px] text-muted-foreground">{ui.homeBooksDesc[lang]}</p>
+        <ul className="mt-4 grid list-none grid-cols-2 gap-2 p-0 sm:grid-cols-3 lg:grid-cols-5">
           {books.map((c) => (
             <li key={c.id}>
               <Link
                 href={`/${lang}/fiqh/${c.id}`}
-                className="flex min-h-14 w-full items-center justify-between gap-2 rounded-xl border border-white/10 bg-white/[0.03] px-4 text-start transition-colors hover:border-white/25 hover:bg-white/[0.06]"
+                className="flex min-h-14 w-full items-center justify-between gap-2 rounded-xl bg-card px-4 text-start transition-colors hover:bg-accent"
               >
-                <span className="text-sm font-semibold text-foreground">{c.name[lang]}</span>
-                <span className="tabular-nums text-sm text-muted-foreground">{counts[c.id]}</span>
+                <span className="text-base font-semibold text-foreground">{c.name[lang]}</span>
+                <span className="tabular-nums text-base font-semibold text-gold">{counts[c.id]}</span>
               </Link>
             </li>
           ))}
@@ -226,7 +207,7 @@ export function HomeSection({ lang, onGo, onSearch }: HomeSectionProps) {
               <Link
                 href={`/${lang}/fiqh/${c.id}`}
                 title={ui.comingSoon[lang]}
-                className="flex min-h-14 w-full items-center justify-between gap-2 rounded-xl border border-dashed border-white/10 px-4 text-start transition-colors hover:border-white/25"
+                className="flex min-h-14 w-full items-center justify-between gap-2 rounded-xl border border-dashed border-input px-4 text-start transition-colors hover:border-white/25"
               >
                 <span className="text-sm font-medium text-muted-foreground">{c.name[lang]}</span>
                 <span className="rounded-full bg-white/10 px-1.5 py-0.5 text-[13px] font-bold text-muted-foreground">
@@ -238,31 +219,72 @@ export function HomeSection({ lang, onGo, onSearch }: HomeSectionProps) {
         </ul>
       </section>
 
+      <div className="grid gap-12 lg:grid-cols-2 lg:gap-14">
       {/* ── Articles: a first one from each chapter ────────────────────── */}
       {articleStarts.length > 0 ? (
         <section aria-labelledby="home-articles">
-          <h2 id="home-articles" className="text-lg font-bold text-foreground sm:text-xl">{ui.articlesSection[lang]}</h2>
-          <p className="mt-1 text-sm text-muted-foreground">{ui.homeArticlesDesc[lang]}</p>
-          <ul className="mt-4 grid list-none grid-cols-1 gap-2 p-0 sm:grid-cols-2">
+          <h2 id="home-articles" className="text-[23px] font-bold leading-snug text-foreground">{ui.articlesSection[lang]}</h2>
+          <p className="mt-0.5 text-[15px] text-muted-foreground">{ui.homeArticlesDesc[lang]}</p>
+          <ul className="mt-2 flex list-none flex-col p-0">
             {articleStarts.map((a) => (
               <li key={a.ref}>
                 <Link
                   href={entryPath(lang, a.ref)}
-                  className="flex h-full min-h-14 flex-col justify-center gap-0.5 rounded-xl border border-white/10 bg-white/[0.02] px-4 py-3 text-start transition-colors hover:border-white/25 hover:bg-white/[0.06]"
+                  className="flex min-h-16 w-full items-center gap-3 border-b border-border py-2.5 text-start transition-colors hover:text-gold"
                 >
-                  {a.chapter ? <span className="text-[13px] text-muted-foreground">{a.chapter[lang]}</span> : null}
-                  <span className="text-pretty text-sm font-semibold leading-snug text-foreground">{a.title[lang]}</span>
+                  <span className="flex min-w-0 flex-1 flex-col gap-0.5">
+                  {a.chapter ? <span className="text-sm text-gold">{a.chapter[lang]}</span> : null}
+                  <span className="text-pretty text-base font-semibold leading-normal">{a.title[lang]}</span>
+                  </span>
+                  <Arrow className="size-4 shrink-0" aria-hidden="true" />
                 </Link>
               </li>
             ))}
           </ul>
           <Link
             href={`/${lang}/articles`}
-            className="mt-3 inline-flex min-h-11 items-center gap-1.5 text-sm font-semibold text-foreground hover:underline"
+            className="mt-3 inline-flex min-h-11 items-center gap-1.5 text-base font-semibold text-gold hover:underline"
           >
             {ui.homeAllArticles[lang]} ({articles.length})
             <Arrow className="size-4" aria-hidden="true" />
           </Link>
+        </section>
+      ) : null}
+
+      <div className="flex flex-col gap-8">
+      {/* ── Latest ─────────────────────────────────────────────────────── */}
+      {recent.length > 0 ? (
+        <section>
+          <h2 className="text-[23px] font-bold leading-snug text-foreground">{ui.recentTitle[lang]}</h2>
+          <p className="mt-0.5 text-[15px] text-muted-foreground">
+            {ui.recentDesc[lang]}{" "}
+            <Link href={`/${lang}/changelog`} className="font-semibold text-foreground/80 underline decoration-white/20 underline-offset-4 hover:text-foreground">
+              {ui.changelogSection[lang]}
+            </Link>
+          </p>
+          <ul className="mt-2 flex list-none flex-col p-0">
+            {recent.map((i) => (
+              <li key={i.id}>
+                <Link
+                  href={entryPath(lang, i.ref)}
+                  className="flex min-h-16 w-full items-center gap-3 border-b border-border py-2.5 text-start transition-colors hover:text-gold"
+                >
+                  <span className="min-w-0 flex-1">
+                    <span className="block text-base font-semibold leading-normal">{i.title[lang]}</span>
+                    {i.chapter ? (
+                      <span className="block text-sm text-gold">{i.chapter[lang]}</span>
+                    ) : null}
+                  </span>
+                  {clientNow && isRecentlyAdded(i.addedAt, clientNow) ? (
+                    <span className="shrink-0 rounded-md bg-emerald-700 px-2 py-0.5 text-[13px] font-bold text-white dark:bg-emerald-500 dark:text-emerald-950">
+                      {ui.newTag[lang]}
+                    </span>
+                  ) : null}
+                  <Arrow className="size-4 shrink-0" aria-hidden="true" />
+                </Link>
+              </li>
+            ))}
+          </ul>
         </section>
       ) : null}
 
@@ -271,69 +293,33 @@ export function HomeSection({ lang, onGo, onSearch }: HomeSectionProps) {
         <button
           type="button"
           onClick={() => onGo("learn")}
-          className="group flex w-full items-start gap-4 rounded-2xl border border-emerald-500/30 bg-emerald-500/[0.06] p-5 text-start transition-colors hover:border-emerald-500/50"
+          className="group flex w-full flex-col items-start gap-1 rounded-3xl bg-primary p-5 text-start text-primary-foreground sm:px-6"
         >
-          <span className="mt-0.5 flex size-11 shrink-0 items-center justify-center rounded-xl bg-emerald-500/15 text-emerald-500">
-            <GraduationCap className="size-5" aria-hidden="true" />
-          </span>
-          <span className="flex min-w-0 flex-col gap-1">
-            <span className="text-base font-bold text-foreground">{ui.homeNewMuslimTitle[lang]}</span>
-            <span className="text-pretty text-sm leading-relaxed text-muted-foreground">{ui.homeNewMuslimBody[lang]}</span>
-            <span className="mt-1 inline-flex items-center gap-1.5 text-sm font-semibold text-emerald-500 group-hover:underline">
-              {ui.homeNewMuslimAction[lang]}
-              <Arrow className="size-4" aria-hidden="true" />
-            </span>
+          <span className="text-[23px] font-bold leading-snug">{ui.homeNewMuslimTitle[lang]}</span>
+          <span className="text-pretty text-base leading-relaxed">{ui.homeNewMuslimBody[lang]}</span>
+          <span className="mt-1 inline-flex min-h-8 items-center gap-1.5 text-base font-semibold group-hover:underline">
+            {ui.homeNewMuslimAction[lang]}
+            <Arrow className="size-4" aria-hidden="true" />
           </span>
         </button>
       </section>
 
-      {/* ── Latest ─────────────────────────────────────────────────────── */}
-      {recent.length > 0 ? (
-        <section>
-          <h2 className="text-lg font-bold text-foreground sm:text-xl">{ui.recentTitle[lang]}</h2>
-          <p className="mt-1 text-sm text-muted-foreground">
-            {ui.recentDesc[lang]}{" "}
-            <Link href={`/${lang}/changelog`} className="font-semibold text-foreground/80 underline decoration-white/20 underline-offset-4 hover:text-foreground">
-              {ui.changelogSection[lang]}
-            </Link>
-          </p>
-          <ul className="mt-4 flex list-none flex-col gap-1.5 p-0">
-            {recent.map((i) => (
-              <li key={i.id}>
-                <Link
-                  href={entryPath(lang, i.ref)}
-                  className="flex min-h-12 w-full items-center gap-2.5 rounded-xl border border-white/10 bg-white/[0.02] px-4 py-2 text-start transition-colors hover:bg-white/[0.06]"
-                >
-                  <span className="min-w-0 flex-1">
-                    <span className="block text-sm text-foreground">{i.title[lang]}</span>
-                    {i.chapter ? (
-                      <span className="block text-[13px] text-muted-foreground">{i.chapter[lang]}</span>
-                    ) : null}
-                  </span>
-                  {clientNow && isRecentlyAdded(i.addedAt, clientNow) ? (
-                    <span className="shrink-0 rounded-md bg-emerald-700 px-2 py-0.5 text-[13px] font-bold text-white dark:bg-emerald-500 dark:text-emerald-950">
-                      {ui.newTag[lang]}
-                    </span>
-                  ) : null}
-                </Link>
-              </li>
-            ))}
-          </ul>
-        </section>
-      ) : null}
+      </div>
+      </div>
 
       {/* ── The rest of the site, and the two notes that used to lead ───── */}
       <section className="border-t border-white/10 pt-8">
-        <div className="grid gap-6 text-[13px] leading-relaxed text-muted-foreground sm:grid-cols-2">
+        <div className="grid gap-6 text-[15px] leading-[1.8] text-muted-foreground sm:grid-cols-2">
           <p>
-            <strong className="font-semibold text-foreground/80">{ui.homeNotTitle[lang]}</strong> — {ui.homeNotBody[lang]}
+            <strong className="font-semibold text-foreground">{ui.homeNotTitle[lang]}</strong> — {ui.homeNotBody[lang]}
           </p>
           <p>
-            <strong className="font-semibold text-foreground/80">{ui.homeWhyCountryTitle[lang]}</strong> —{" "}
+            <strong className="font-semibold text-foreground">{ui.homeWhyCountryTitle[lang]}</strong> —{" "}
             {ui.homeWhyCountryBody[lang]}
           </p>
         </div>
       </section>
     </div>
+    </>
   )
 }

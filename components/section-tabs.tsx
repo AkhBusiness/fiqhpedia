@@ -1,5 +1,6 @@
 "use client"
 
+import Link from "next/link"
 import { BookMarked, BookOpen, FileText, GraduationCap, Home, Sparkles } from "lucide-react"
 import type { Section } from "@/components/nav-modal"
 import { type Lang, ui } from "@/lib/fiqh-data"
@@ -7,7 +8,6 @@ import { type Lang, ui } from "@/lib/fiqh-data"
 interface SectionTabsProps {
   lang: Lang
   active: Section
-  onSelect: (section: Section) => void
 }
 
 /**
@@ -17,55 +17,45 @@ interface SectionTabsProps {
  * only discoverable after opening a dialog, so most visitors never learned
  * that the creed and new-Muslim sections existed at all.
  *
- * On phones the six sections sit in a 3×2 grid, all of them on screen.
- * The bar used to scroll sideways there, and «مقالات» and the rest sat past
- * the edge where nobody looked — Baymard found the same with horizontal
- * tabs on mobile, and NN/g measured hidden navigation used about half as
- * often as visible. The grid is not sticky below sm (two rows would eat the
- * screen); from sm up the bar is one sticky row as before.
+ * On phones the six sections are a bar at the bottom of the screen, under
+ * the thumb and always there: all six, none behind a "more" button, because
+ * hidden navigation is used about half as often as visible (NN/g). It was a
+ * 3×2 grid at the top, which with the header took a third of the first
+ * screen before any content. From sm up it is the second row of the header.
  */
-export function SectionTabs({ lang, active, onSelect }: SectionTabsProps) {
-  const items: { key: Section; icon: typeof BookOpen; label: string; desc: string }[] = [
+export function SectionTabs({ lang, active }: SectionTabsProps) {
+  const items: { key: Section; icon: typeof BookOpen; label: string; short?: string; desc: string }[] = [
     { key: "home", icon: Home, label: ui.homeSection[lang], desc: ui.homeSectionDesc[lang] },
-    { key: "fiqh", icon: BookOpen, label: ui.fiqhSection[lang], desc: ui.fiqhSectionDesc[lang] },
-    { key: "aqidah", icon: Sparkles, label: ui.aqidahSection[lang], desc: ui.aqidahSectionDesc[lang] },
+    { key: "fiqh", icon: BookOpen, label: ui.fiqhSection[lang], short: ui.navFiqh[lang], desc: ui.fiqhSectionDesc[lang] },
+    { key: "aqidah", icon: Sparkles, label: ui.aqidahSection[lang], short: ui.navAqidah[lang], desc: ui.aqidahSectionDesc[lang] },
     { key: "articles", icon: FileText, label: ui.articlesSection[lang], desc: ui.articlesSectionDesc[lang] },
     { key: "glossary", icon: BookMarked, label: ui.glossarySection[lang], desc: ui.glossarySectionDesc[lang] },
-    { key: "learn", icon: GraduationCap, label: ui.learnSection[lang], desc: ui.learnSectionDesc[lang] },
+    { key: "learn", icon: GraduationCap, label: ui.learnSection[lang], short: ui.navLearn[lang], desc: ui.learnSectionDesc[lang] },
   ]
 
   return (
     <nav
       aria-label={ui.sections[lang]}
-      className="z-20 border-b border-white/10 bg-background/80 backdrop-blur-md sm:sticky sm:top-[69px]"
+      className="fixed inset-x-0 bottom-0 z-30 border-t border-white/15 bg-[#061f1c] pb-[env(safe-area-inset-bottom)] sm:static sm:border-0 sm:bg-transparent sm:pb-0"
     >
-      <div className="mx-auto grid max-w-6xl grid-cols-3 gap-1 px-2 py-2 sm:flex sm:gap-1 sm:px-6 sm:py-0">
+      <div className="mx-auto grid max-w-6xl grid-cols-6 px-1 py-1.5 [scrollbar-width:none] sm:flex sm:gap-5 sm:overflow-x-auto sm:px-6 sm:py-0 lg:gap-8">
         {items.map((item) => {
           const isActive = item.key === active
           const Icon = item.icon
           return (
-            <button
+            <Link
               key={item.key}
-              type="button"
-              onClick={() => onSelect(item.key)}
+              href={item.key === "home" ? `/${lang}` : `/${lang}/${item.key}`}
               aria-current={isActive ? "page" : undefined}
               title={item.desc}
-              className={`relative flex min-h-11 min-w-0 shrink-0 flex-col items-center justify-center gap-1 rounded-xl px-1 py-2 sm:flex-row text-[13px] font-semibold transition-colors sm:justify-start sm:gap-2 sm:rounded-none sm:px-4 sm:py-3.5 sm:text-sm ${
-                isActive
-                  ? "bg-white/10 text-foreground sm:bg-transparent"
-                  : "text-muted-foreground hover:text-foreground"
+              className={`flex min-h-12 min-w-0 flex-col items-center justify-center gap-1 text-[13px] font-semibold transition-colors sm:shrink-0 sm:flex-row sm:gap-2 sm:border-b-[3px] sm:text-[15px] ${
+                isActive ? "border-primary text-gold" : "border-transparent text-muted-foreground hover:text-foreground"
               }`}
             >
-              <Icon className="size-4 shrink-0" aria-hidden="true" />
-              <span className="text-center leading-tight sm:whitespace-nowrap">{item.label}</span>
-              {/* active underline */}
-              <span
-                aria-hidden="true"
-                className={`absolute inset-x-2 bottom-0 hidden h-0.5 rounded-full transition-opacity sm:block ${
-                  isActive ? "bg-foreground opacity-100" : "opacity-0"
-                }`}
-              />
-            </button>
+              <Icon className="size-5 shrink-0 sm:size-4.5" aria-hidden="true" />
+              <span className="max-w-full truncate leading-tight xl:hidden">{item.short ?? item.label}</span>
+              <span className="whitespace-nowrap max-xl:hidden">{item.label}</span>
+            </Link>
           )
         })}
       </div>

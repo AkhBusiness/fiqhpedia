@@ -19,17 +19,17 @@ import { entryPath } from "@/lib/site"
 
 /** Colour by weight: required green, encouraged indigo, discouraged amber. */
 const GRADE_TONE: Record<RulingGrade, string> = {
-  fard: "border-emerald-500/30 bg-emerald-500/10 text-emerald-700 dark:text-emerald-400",
-  wajib: "border-emerald-500/30 bg-emerald-500/10 text-emerald-700 dark:text-emerald-400",
-  sunnah: "border-indigo-500/30 bg-indigo-500/10 text-indigo-700 dark:text-indigo-400",
-  mandub: "border-violet-500/30 bg-violet-500/10 text-violet-700 dark:text-violet-400",
-  mubah: "border-zinc-500/30 bg-zinc-500/10 text-zinc-700 dark:text-zinc-400",
-  makruh: "border-amber-500/30 bg-amber-500/10 text-amber-700 dark:text-amber-400",
-  haram: "border-rose-500/30 bg-rose-500/10 text-rose-700 dark:text-rose-400",
+  fard: "border-emerald-500/30 bg-emerald-500/10 text-emerald-800 dark:text-emerald-300",
+  wajib: "border-emerald-500/30 bg-emerald-500/10 text-emerald-800 dark:text-emerald-300",
+  sunnah: "border-indigo-500/30 bg-indigo-500/10 text-indigo-800 dark:text-indigo-300",
+  mandub: "border-violet-500/30 bg-violet-500/10 text-violet-800 dark:text-violet-300",
+  mubah: "border-zinc-500/30 bg-zinc-500/10 text-muted-foreground",
+  makruh: "border-amber-500/30 bg-amber-500/10 text-amber-800 dark:text-amber-300",
+  haram: "border-rose-500/30 bg-rose-500/10 text-rose-800 dark:text-rose-300",
 }
 
 /** The structural role is shown quieter: it qualifies, it does not rank. */
-const NATURE_TONE = "border-white/15 bg-white/5 text-zinc-600 dark:text-zinc-400"
+const NATURE_TONE = "border-white/15 bg-white/5 text-muted-foreground"
 
 interface GradeBadgeProps {
   /** Absent on questions with no taklīfī grade — timings, measures, definitions. */
@@ -137,6 +137,14 @@ function GradePanel({
     }
   }, [grade, school, issue])
 
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === "Escape") onClose()
+    }
+    window.addEventListener("keydown", onKey)
+    return () => window.removeEventListener("keydown", onKey)
+  }, [onClose])
+
   const acrossSchools = schools.map((s) => ({
     school: s,
     grade: issue.grades?.[s.key] ?? issue.rulings?.[s.key]?.grade,
@@ -183,7 +191,7 @@ function GradePanel({
 
         <div className="min-h-0 flex-1 overflow-y-auto px-5 py-4">
           <section className="mb-5">
-            <h4 className="mb-2 text-[13px] font-bold text-primary">
+            <h4 className="mb-2 text-[13px] font-bold text-gold">
               {ui.gradeWhatIs[lang]}
             </h4>
             {definition ? (
@@ -197,7 +205,7 @@ function GradePanel({
               <a
                 href={`#${glossaryAnchor(term.id)}`}
                 onClick={onClose}
-                className="mt-2 inline-block text-[13px] font-semibold text-primary hover:underline"
+                className="mt-2 inline-block text-[13px] font-semibold text-gold hover:underline"
               >
                 {ui.glossaryOpen[lang]}
               </a>
@@ -205,7 +213,7 @@ function GradePanel({
           </section>
 
           <section className="mb-5">
-            <h4 className="mb-2 text-[13px] font-bold text-primary">
+            <h4 className="mb-2 text-[13px] font-bold text-gold">
               {ui.gradeAcrossSchools[lang]}
             </h4>
             <ul className="flex flex-col gap-1.5">
@@ -230,7 +238,7 @@ function GradePanel({
 
           {sameGrade.length > 0 ? (
             <section>
-              <h4 className="mb-2 text-[13px] font-bold text-primary">
+              <h4 className="mb-2 text-[13px] font-bold text-gold">
                 {ui.gradeSameInChapter[lang]}
               </h4>
               <ul className="flex flex-col gap-1">

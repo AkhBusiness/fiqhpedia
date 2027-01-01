@@ -56,6 +56,7 @@
   --color-secondary: var(--secondary);
   --color-primary-foreground: var(--primary-foreground);
   --color-primary: var(--primary);
+  --color-gold: var(--gold);
   --color-popover-foreground: var(--popover-foreground);
   --color-popover: var(--popover);
   --color-card-foreground: var(--card-foreground);
@@ -73,38 +74,35 @@
 
 :root {
   color-scheme: light;
-  /* Snow (#FFFAFA): a whisper of warmth off pure white. The page is the
-     lightest surface; cards sit a step *below* it rather than above, so
-     they read as panels on a sheet instead of white blocks floating on a
-     tinted ground. */
-  --background: oklch(0.9889 0.0053 17.25);
-  --foreground: oklch(0.22 0.006 20);
-  --card: oklch(0.968 0.005 20);
-  --card-foreground: oklch(0.22 0.006 20);
-  --popover: oklch(0.985 0.004 20);
-  --popover-foreground: oklch(0.22 0.006 20);
-  /* Buttons, active tabs and links. A muted near-black rather than a colour:
-     the page is a warm off-white, and a coloured accent competed with the
-     school accents that already carry meaning on every ruling card. This
-     keeps the chrome quiet so the colour that remains is the colour that
-     says something. */
-  --primary: oklch(0.28 0.006 20);
-  --primary-foreground: oklch(0.99 0.004 20);
-  --secondary: oklch(0.945 0.006 20);
-  --secondary-foreground: oklch(0.28 0.008 20);
-  --muted: oklch(0.95 0.005 20);
-  --muted-foreground: oklch(0.45 0.012 20);
-  --accent: oklch(0.94 0.004 20);
-  --accent-foreground: oklch(0.28 0.006 20);
+  /* The zellige identity (v37): a pale green sheet with white cards on it,
+     and a deep green one in the dark theme. The brand greens and gold come
+     from the channel logo. */
+  --background: #eff5f2;
+  --foreground: #0b2e2b;
+  --card: #ffffff;
+  --card-foreground: #0b2e2b;
+  --popover: #ffffff;
+  --popover-foreground: #0b2e2b;
+  /* Gold is a fill, never text on a light ground: it fails contrast there.
+     Text that should read as gold uses --gold, which darkens in this theme. */
+  --primary: #f0b73f;
+  --primary-foreground: #1e1a08;
+  --secondary: #e2ece8;
+  --secondary-foreground: #0b2e2b;
+  --muted: #e2ece8;
+  --muted-foreground: #456159;
+  --accent: #e2ece8;
+  --accent-foreground: #0b2e2b;
   --destructive: oklch(0.577 0.245 27.325);
-  --border: oklch(0.895 0.006 20);
-  --input: oklch(0.895 0.006 20);
-  --ring: oklch(0.45 0.008 20);
+  --border: #c9dad4;
+  --input: #bfd3cc;
+  --ring: #805300;
   --chart-1: oklch(0.87 0 0);
   --chart-2: oklch(0.556 0 0);
   --chart-3: oklch(0.439 0 0);
   --chart-4: oklch(0.371 0 0);
   --chart-5: oklch(0.269 0 0);
+  --gold: #805300;
   --radius: 0.625rem;
   --sidebar: oklch(0.985 0 0);
   --sidebar-foreground: oklch(0.145 0 0);
@@ -118,24 +116,25 @@
 
 .dark {
   color-scheme: dark;
-  --background: oklch(0.06 0 0);
-  --foreground: oklch(0.985 0 0);
-  --card: oklch(0.13 0 0 / 60%);
-  --card-foreground: oklch(0.985 0 0);
-  --popover: oklch(0.13 0 0);
-  --popover-foreground: oklch(0.985 0 0);
-  --primary: oklch(1 0 0);
-  --primary-foreground: oklch(0.09 0 0);
-  --secondary: oklch(0.2 0 0);
-  --secondary-foreground: oklch(0.985 0 0);
-  --muted: oklch(0.2 0 0);
-  --muted-foreground: oklch(0.72 0 0);
-  --accent: oklch(0.22 0 0);
-  --accent-foreground: oklch(0.985 0 0);
+  --gold: #f0b73f;
+  --background: #0a2a27;
+  --foreground: #f3f6f1;
+  --card: #11403a;
+  --card-foreground: #f3f6f1;
+  --popover: #0e3530;
+  --popover-foreground: #f3f6f1;
+  --primary: #f0b73f;
+  --primary-foreground: #1e1a08;
+  --secondary: #164a43;
+  --secondary-foreground: #f3f6f1;
+  --muted: #164a43;
+  --muted-foreground: #b9cfc8;
+  --accent: #1b534b;
+  --accent-foreground: #f3f6f1;
   --destructive: oklch(0.704 0.191 22.216);
-  --border: oklch(1 0 0 / 10%);
-  --input: oklch(1 0 0 / 15%);
-  --ring: oklch(0.556 0 0);
+  --border: #2c5e56;
+  --input: #3a7168;
+  --ring: #f0b73f;
   --chart-1: oklch(0.87 0 0);
   --chart-2: oklch(0.556 0 0);
   --chart-3: oklch(0.439 0 0);
@@ -154,24 +153,25 @@
 @media (prefers-color-scheme: dark) {
   :root:not(.light) {
     color-scheme: dark;
-    --background: oklch(0.06 0 0);
-    --foreground: oklch(0.985 0 0);
-    --card: oklch(0.13 0 0 / 60%);
-    --card-foreground: oklch(0.985 0 0);
-    --popover: oklch(0.13 0 0);
-    --popover-foreground: oklch(0.985 0 0);
-    --primary: oklch(1 0 0);
-    --primary-foreground: oklch(0.09 0 0);
-    --secondary: oklch(0.2 0 0);
-    --secondary-foreground: oklch(0.985 0 0);
-    --muted: oklch(0.2 0 0);
-    --muted-foreground: oklch(0.72 0 0);
-    --accent: oklch(0.22 0 0);
-    --accent-foreground: oklch(0.985 0 0);
+    --gold: #f0b73f;
+    --background: #0a2a27;
+    --foreground: #f3f6f1;
+    --card: #11403a;
+    --card-foreground: #f3f6f1;
+    --popover: #0e3530;
+    --popover-foreground: #f3f6f1;
+    --primary: #f0b73f;
+    --primary-foreground: #1e1a08;
+    --secondary: #164a43;
+    --secondary-foreground: #f3f6f1;
+    --muted: #164a43;
+    --muted-foreground: #b9cfc8;
+    --accent: #1b534b;
+    --accent-foreground: #f3f6f1;
     --destructive: oklch(0.704 0.191 22.216);
-    --border: oklch(1 0 0 / 10%);
-    --input: oklch(1 0 0 / 15%);
-    --ring: oklch(0.556 0 0);
+    --border: #2c5e56;
+    --input: #3a7168;
+    --ring: #f0b73f;
     --chart-1: oklch(0.87 0 0);
     --chart-2: oklch(0.556 0 0);
     --chart-3: oklch(0.439 0 0);
@@ -201,7 +201,9 @@
      moves the page under the reader. */
   html,
   body {
-    @apply overflow-x-hidden;
+    /* clip, not hidden: hidden makes body a scroll box of its own, and the
+       sticky header then stuck to nothing and scrolled away. */
+    overflow-x: clip;
     max-width: 100%;
   }
   /*
@@ -369,6 +371,44 @@ html:not(.dark) .hover\:text-white:hover {
   border-color: var(--primary);
   }
 
+
+/* Room for the sticky header and the phone's bottom bar, so an anchor or a
+   keyboard-focused control never lands underneath either. */
+html {
+  scroll-padding-top: 76px;
+  scroll-padding-bottom: 80px;
+}
+@media (min-width: 640px) {
+  html {
+    scroll-padding-top: 127px;
+    scroll-padding-bottom: 8px;
+  }
+}
+
+/* ── The zellige band ──────────────────────────────────────────
+   The eight-pointed star of the logo, tiled. Decoration only, so it is a
+   background image and says nothing to a screen reader. */
+.zellige {
+  background-color: #0f463f;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='65' height='65' fill='none' stroke='%238ad0c1' stroke-opacity='.2' stroke-width='1.1'%3E%3Crect x='16.5' y='16.5' width='32' height='32'/%3E%3Crect x='16.5' y='16.5' width='32' height='32' transform='rotate(45 32.5 32.5)'/%3E%3Cpath d='M32.5 0v9.9M32.500 55.100V65M0 32.500h9.900M55.100 32.500H65M0 0l16.500 16.500M65 0L48.500 16.500M0 65l16.500-16.500M65 65L48.500 48.500'/%3E%3C/svg%3E");
+}
+
+/* On green, the translucent white panels are too faint to be cards. */
+.dark .bg-white\/\[0\.02\],
+.dark .bg-white\/\[0\.03\] {
+  background-color: var(--card);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  ::before,
+  ::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
 
 /* ── Print view (/[lang]/print): Paged.js pages on screen, bare on paper ── */
 @media screen {

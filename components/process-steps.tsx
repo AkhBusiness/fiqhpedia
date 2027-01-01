@@ -39,7 +39,7 @@ export function ProcessSteps({ guide, lang }: ProcessStepsProps) {
         <div className="flex items-start justify-between gap-3">
           <div className="min-w-0">
             <div className="flex items-center gap-2">
-              <ListChecks className="size-4 shrink-0 text-emerald-400" aria-hidden="true" />
+              <ListChecks className="size-4 shrink-0 text-emerald-800 dark:text-emerald-300" aria-hidden="true" />
               <h3 className="text-balance text-base font-bold leading-snug text-foreground sm:text-lg">
                 {guide.title[lang]}
               </h3>
@@ -101,7 +101,7 @@ export function ProcessSteps({ guide, lang }: ProcessStepsProps) {
                   isDone
                     ? "border-emerald-500/50 bg-emerald-500 text-white"
                     : isCurrent
-                      ? "border-emerald-500/60 bg-emerald-500/10 text-emerald-400 ring-2 ring-emerald-500/20"
+                      ? "border-emerald-500/60 bg-emerald-500/10 text-emerald-800 dark:text-emerald-300 ring-2 ring-emerald-500/20"
                       : "border-white/15 bg-white/5 text-muted-foreground hover:border-white/30"
                 }`}
               >
@@ -112,7 +112,7 @@ export function ProcessSteps({ guide, lang }: ProcessStepsProps) {
                 <div className="flex flex-wrap items-center gap-2">
                   <h4 className="text-sm font-bold text-foreground">{step.title[lang]}</h4>
                   {isCurrent ? (
-                    <span className="rounded-full border border-emerald-500/30 bg-emerald-500/10 px-2 py-0.5 text-[10px] font-bold uppercase tracking-wide text-emerald-400">
+                    <span className="rounded-full border border-emerald-500/30 bg-emerald-500/10 px-2 py-0.5 text-[10px] font-bold uppercase tracking-wide text-emerald-800 dark:text-emerald-300">
                       {ui.stepOf[lang]} {i + 1}
                     </span>
                   ) : null}

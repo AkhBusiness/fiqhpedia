@@ -120,7 +120,7 @@ export function ArticleReader({ proof, lang, onClose }: ArticleReaderProps) {
           onClick={onClose}
           aria-label={ui.close[lang]}
           title={ui.close[lang]}
-          className="flex size-9 shrink-0 items-center justify-center rounded-full border border-white/10 bg-white/5 text-zinc-400 transition-all duration-200 hover:text-white"
+          className="flex size-9 shrink-0 items-center justify-center rounded-full border border-white/10 bg-white/5 text-muted-foreground transition-all duration-200 hover:text-white"
         >
           <X className="size-4.5" aria-hidden="true" />
         </button>
@@ -211,7 +211,7 @@ export function ArticleReader({ proof, lang, onClose }: ArticleReaderProps) {
                       href={proof.quran.url}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="-my-2 inline-flex min-h-11 items-center font-semibold text-primary underline-offset-4 hover:underline"
+                      className="-my-2 inline-flex min-h-11 items-center font-semibold text-gold underline-offset-4 hover:underline"
                     >
                       {ui.readVerse[lang]}
                     </a>

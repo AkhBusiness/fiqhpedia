@@ -159,7 +159,7 @@ export function QuizSection({ lang }: { lang: Lang }) {
 
   const chip = (on: boolean) =>
     `inline-flex min-h-11 min-w-11 items-center justify-center gap-2 rounded-full border px-4 text-[13px] font-semibold transition-colors ${
-      on ? "border-foreground/40 bg-foreground text-background" : "border-white/15 bg-white/5 text-foreground hover:border-white/30"
+      on ? "border-primary bg-primary text-primary-foreground" : "border-white/15 bg-white/5 text-foreground hover:border-white/30"
     }`
 
   /* ── Setup ─────────────────────────────────────────────── */
@@ -219,7 +219,7 @@ export function QuizSection({ lang }: { lang: Lang }) {
               type="button"
               disabled={!data}
               onClick={() => start()}
-              className="inline-flex min-h-12 items-center justify-center rounded-full bg-foreground px-6 text-[15px] font-bold text-background transition-opacity hover:opacity-90 disabled:opacity-50"
+              className="inline-flex min-h-12 items-center justify-center rounded-full bg-primary px-6 text-[15px] font-bold text-primary-foreground transition-opacity hover:opacity-90 disabled:opacity-50"
             >
               {ui.quizStart[lang]}
             </button>
@@ -242,7 +242,7 @@ export function QuizSection({ lang }: { lang: Lang }) {
             {ui.quizScore[lang].replace("{c}", String(score)).replace("{n}", String(qs.length))}
           </p>
           <div className="mx-auto mt-4 h-2 max-w-xs overflow-hidden rounded-full bg-white/10" aria-hidden="true">
-            <div className="h-full rounded-full bg-foreground" style={{ width: `${pct}%` }} />
+            <div className="h-full rounded-full bg-primary" style={{ width: `${pct}%` }} />
           </div>
           <p className="mt-4 text-pretty text-base text-foreground">{band[lang]}</p>
           {best[bestKey] !== undefined ? (
@@ -268,13 +268,13 @@ export function QuizSection({ lang }: { lang: Lang }) {
             {missed.map(({ q, pick }) => (
               <li key={q.key} className="rounded-xl border border-white/10 bg-white/[0.03] p-4">
                 <p className="text-[15px] font-semibold text-foreground">{q.title}</p>
-                <p className="mt-3 flex items-start gap-2 text-sm text-rose-700 dark:text-rose-400">
+                <p className="mt-3 flex items-start gap-2 text-sm text-rose-800 dark:text-rose-300">
                   <X className="mt-0.5 size-4 shrink-0" aria-hidden="true" />
                   <span>
                     {ui.quizYourAnswer[lang]}: {q.options[pick]}
                   </span>
                 </p>
-                <p className="mt-1 flex items-start gap-2 text-sm text-emerald-700 dark:text-emerald-400">
+                <p className="mt-1 flex items-start gap-2 text-sm text-emerald-800 dark:text-emerald-300">
                   <Check className="mt-0.5 size-4 shrink-0" aria-hidden="true" />
                   <span>
                     {ui.quizRightAnswer[lang]}: {q.options[q.answer]}
@@ -315,7 +315,7 @@ export function QuizSection({ lang }: { lang: Lang }) {
         aria-valuemax={qs.length}
         aria-valuenow={at + (answered ? 1 : 0)}
       >
-        <div className="h-full rounded-full bg-foreground transition-all" style={{ width: `${((at + (answered ? 1 : 0)) / qs.length) * 100}%` }} />
+        <div className="h-full rounded-full bg-primary transition-all" style={{ width: `${((at + (answered ? 1 : 0)) / qs.length) * 100}%` }} />
       </div>
 
       <h1 className="mt-8 text-balance text-xl font-bold leading-snug text-foreground sm:text-2xl">{q.title}</h1>
@@ -341,8 +341,8 @@ export function QuizSection({ lang }: { lang: Lang }) {
               className={`flex min-h-12 items-center justify-between gap-3 rounded-xl border px-4 py-3 text-start text-[15px] font-semibold text-foreground transition-colors ${state}`}
             >
               <span>{o}</span>
-              {answered && isRight ? <Check className="size-5 shrink-0 text-emerald-700 dark:text-emerald-400" aria-hidden="true" /> : null}
-              {answered && isPick && !isRight ? <X className="size-5 shrink-0 text-rose-700 dark:text-rose-400" aria-hidden="true" /> : null}
+              {answered && isRight ? <Check className="size-5 shrink-0 text-emerald-800 dark:text-emerald-300" aria-hidden="true" /> : null}
+              {answered && isPick && !isRight ? <X className="size-5 shrink-0 text-rose-800 dark:text-rose-300" aria-hidden="true" /> : null}
             </button>
           )
         })}
@@ -351,7 +351,7 @@ export function QuizSection({ lang }: { lang: Lang }) {
       <div aria-live="polite">
         {answered ? (
           <div className="mt-6 rounded-2xl border border-white/10 bg-white/[0.03] p-5">
-            <p className={`text-[15px] font-bold ${pick === q.answer ? "text-emerald-700 dark:text-emerald-400" : "text-rose-700 dark:text-rose-400"}`}>
+            <p className={`text-[15px] font-bold ${pick === q.answer ? "text-emerald-800 dark:text-emerald-300" : "text-rose-800 dark:text-rose-300"}`}>
               {pick === q.answer ? ui.quizCorrect[lang] : ui.quizWrong[lang].replace("{answer}", q.options[q.answer])}
             </p>
             <p className="mt-3 text-[13px] font-semibold text-muted-foreground">{ui.quizFromEntry[lang]}</p>
@@ -369,7 +369,7 @@ export function QuizSection({ lang }: { lang: Lang }) {
         <button
           type="button"
           onClick={() => setAt((n) => n + 1)}
-          className="mt-6 inline-flex min-h-12 w-full items-center justify-center rounded-full bg-foreground px-6 text-[15px] font-bold text-background transition-opacity hover:opacity-90"
+          className="mt-6 inline-flex min-h-12 w-full items-center justify-center rounded-full bg-primary px-6 text-[15px] font-bold text-primary-foreground transition-opacity hover:opacity-90"
         >
           {last ? ui.quizSeeResult[lang] : ui.quizNext[lang]}
         </button>

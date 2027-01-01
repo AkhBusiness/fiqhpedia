@@ -28,7 +28,7 @@ export function AboutSection({ lang }: { lang: Lang }) {
       <p className="mt-3 text-pretty text-base leading-relaxed text-muted-foreground">{ui.aboutIntro[lang]}</p>
 
       {blocks.map((b) => (
-        <section key={b.id} id={`about-${b.id}`} className="mt-10 scroll-mt-36">
+        <section key={b.id} id={`about-${b.id}`} className="mt-10 scroll-mt-4">
           <h2 className="mb-3 text-lg font-bold text-foreground sm:text-xl">{b.heading[lang]}</h2>
           <Prose text={b.body[lang]} lang={lang} />
         </section>

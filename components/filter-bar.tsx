@@ -59,7 +59,7 @@ export function FilterBar({
           onChange={(e) => onQueryChange(e.target.value)}
           placeholder={ui.searchPlaceholder[lang]}
           aria-label={ui.searchPlaceholder[lang]}
-          className="h-11 w-full rounded-full border border-white/10 bg-white/[0.06] ps-10 pe-10 text-base text-foreground placeholder:text-muted-foreground/70 backdrop-blur-md transition-colors focus:border-white/25 focus:outline-none focus:ring-2 focus:ring-white/10"
+          className="h-11 w-full rounded-full border border-white/10 bg-white/[0.06] ps-10 pe-32 text-ellipsis text-base text-foreground placeholder:text-muted-foreground transition-colors focus:border-white/25 focus:outline-none focus:ring-2 focus:ring-white/10"
         />
         {query ? (
           <button
@@ -89,7 +89,7 @@ export function FilterBar({
           onClick={() => onScopeChange("all")}
           aria-pressed={scope === "all"}
           className={`flex items-center gap-1.5 rounded-full min-h-11 px-4 text-sm font-semibold transition-all duration-200 ${
-            scope === "all" ? "bg-primary text-primary-foreground shadow-sm" : "text-zinc-400 hover:text-white"
+            scope === "all" ? "bg-primary text-primary-foreground shadow-sm" : "text-muted-foreground hover:text-white"
           }`}
         >
           <LayoutList className="size-4" aria-hidden="true" />
@@ -100,7 +100,7 @@ export function FilterBar({
           onClick={() => onScopeChange("saved")}
           aria-pressed={scope === "saved"}
           className={`flex items-center gap-1.5 rounded-full min-h-11 px-4 text-sm font-semibold transition-all duration-200 ${
-            scope === "saved" ? "bg-primary text-primary-foreground shadow-sm" : "text-zinc-400 hover:text-white"
+            scope === "saved" ? "bg-primary text-primary-foreground shadow-sm" : "text-muted-foreground hover:text-white"
           }`}
         >
           <Bookmark className={`size-4 ${scope === "saved" ? "fill-current" : ""}`} aria-hidden="true" />
@@ -108,7 +108,7 @@ export function FilterBar({
           {savedCount > 0 ? (
             <span
               className={`text-[11px] font-semibold tabular-nums ${
-                scope === "saved" ? "text-black/50" : "text-zinc-500"
+                scope === "saved" ? "text-primary-foreground" : "text-muted-foreground"
               }`}
             >
               {savedCount}
@@ -139,7 +139,7 @@ export function FilterBar({
               className={`max-w-[14rem] truncate rounded-full min-h-11 px-3.5 text-[13px] font-semibold transition-all duration-200 ${
                 searchScope === sc.key
                   ? "bg-primary text-primary-foreground shadow-sm"
-                  : "text-zinc-400 hover:text-white"
+                  : "text-muted-foreground hover:text-white"
               }`}
             >
               {sc.label}

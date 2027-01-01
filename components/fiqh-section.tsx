@@ -134,7 +134,7 @@ export function FiqhSection({ lang, go, filterLabel, onOpenSchoolModal }: FiqhSe
             }}
           />
 
-          <main className="mx-auto w-full max-w-6xl px-4 py-6 sm:px-6 sm:py-8 lg:min-w-0 lg:flex-1 lg:px-0 lg:pt-0">
+          <main className="mx-auto w-full max-w-6xl px-4 pb-6 pt-3 sm:px-6 sm:pb-8 sm:pt-5 lg:min-w-0 lg:flex-1 lg:px-0 lg:pt-0">
             <FilterBar
               lang={lang}
               query={query}
@@ -151,7 +151,7 @@ export function FiqhSection({ lang, go, filterLabel, onOpenSchoolModal }: FiqhSe
 
             <div className="mb-6 flex flex-wrap items-end justify-between gap-3">
               <div>
-                <h2 className="text-xl font-bold text-foreground sm:text-2xl">{activeCategoryName}</h2>
+                <h1 className="text-[27px] font-bold leading-snug text-foreground sm:text-3xl">{activeCategoryName}</h1>
                 <p className="mt-0.5 text-sm text-muted-foreground">
                   {visibleIssues.length} {ui.issuesCount[lang]}
                   {scope !== "saved" && !(searching && searchScope === "all") ? (
@@ -174,7 +174,7 @@ export function FiqhSection({ lang, go, filterLabel, onOpenSchoolModal }: FiqhSe
                   <button
                     type="button"
                     onClick={() => setFilter({ mode: "all" })}
-                    className="flex items-center gap-1.5 rounded-full border border-white/10 bg-white/5 px-3 py-2 text-[13px] font-semibold text-zinc-400 transition-colors hover:text-white"
+                    className="flex items-center gap-1.5 rounded-full border border-white/10 bg-white/5 px-3 py-2 text-[13px] font-semibold text-muted-foreground transition-colors hover:text-white"
                   >
                     <RotateCcw className="size-3.5" aria-hidden="true" />
                     {ui.resetView[lang]}
@@ -213,7 +213,7 @@ export function FiqhSection({ lang, go, filterLabel, onOpenSchoolModal }: FiqhSe
             ) : null}
 
             {visibleIssues.length > 0 ? (
-              <ul className="flex list-none flex-col gap-3 p-0">
+              <ul className="grid list-none gap-2.5 p-0 xl:grid-cols-2">
                 {visibleIssues.map((issue) => (
                   <IssueRow
                     key={issue.id}

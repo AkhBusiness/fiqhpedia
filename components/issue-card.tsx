@@ -1,8 +1,8 @@
 "use client"
 
 import { reportHref } from "@/lib/report"
-import { useEffect, useRef, useState } from "react"
-import { BookMarked, Bookmark, Check, Copy, Lightbulb, MessageSquareWarning, Pause, Share2, Volume2 } from "lucide-react"
+import { type ReactNode, useEffect, useRef, useState } from "react"
+import { BookMarked, Bookmark, Check, ChevronLeft, ChevronRight, Copy, Lightbulb, MessageSquareWarning, Pause, Share2, Volume2 } from "lucide-react"
 import { GradeBadge } from "@/components/grade-badge"
 import dynamic from "next/dynamic"
 import Link from "next/link"
@@ -13,6 +13,7 @@ import {
   type FullIssue,
   type Issue,
   type Lang,
+  rtlLangs,
   type SchoolKey,
   schools,
   ui, displayRef } from "@/lib/fiqh-data"
@@ -36,6 +37,8 @@ interface IssueCardProps {
   bookmarked: boolean
   onToggleBookmark: (id: string) => void
   onShare?: (issue: FullIssue) => void
+  /** All four / one school, shown beside the actions. */
+  schoolTabs?: ReactNode
 }
 
 export function IssueCard({
@@ -47,6 +50,7 @@ export function IssueCard({
   bookmarked,
   onToggleBookmark,
   onShare,
+  schoolTabs,
 }: IssueCardProps) {
   const shownSchools = visibleSchools ? schools.filter((s) => visibleSchools.includes(s.key)) : schools
   const simplified = viewMode === "simplified"
@@ -127,36 +131,32 @@ export function IssueCard({
       ? "grid-cols-1"
       : shownSchools.length === 2
         ? "grid-cols-1 sm:grid-cols-2"
-        : "grid-cols-1 sm:grid-cols-2 lg:grid-cols-4"
+        : "grid-cols-1 lg:grid-cols-2"
 
   const actionBtn =
-    "inline-flex min-h-11 items-center justify-center gap-1 rounded-full border border-white/10 bg-white/5 px-1.5 text-[13px] font-semibold text-muted-foreground sm:gap-1.5 sm:px-3.5 transition-all duration-200 hover:border-white/25 hover:text-foreground"
+    "flex min-h-14 min-w-0 flex-col items-center justify-center gap-1 rounded-xl px-1 text-[13px] font-semibold text-foreground transition-colors hover:bg-white/10 sm:min-h-11 sm:flex-row sm:gap-2 sm:px-3.5 sm:text-[15px]"
+  const Back = rtlLangs.includes(lang) ? ChevronRight : ChevronLeft
 
   return (
-    <article
-      id={issue.ref}
-      className="scroll-mt-40 overflow-hidden rounded-2xl border border-white/10 bg-card backdrop-blur-md"
-    >
-      <div className="border-b border-white/10 p-4 sm:p-5">
-        <div className="flex flex-wrap items-center gap-2">
-          <span
-            className="rounded-md border border-white/10 bg-white/[0.04] px-1.5 py-0.5 font-mono text-[13px] font-bold text-muted-foreground"
-            title={ui.refHint[lang]}
+    <article id={issue.ref} className="scroll-mt-4">
+      <div className="dark zellige text-foreground">
+        <div className="mx-auto max-w-6xl px-4 pb-6 pt-2 sm:px-6 sm:pb-8 sm:pt-4">
+        <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
+          <Link
+            href={`/${lang}/fiqh`}
+            title={ui.backToIndex[lang]}
+            className="inline-flex min-h-11 items-center gap-1 text-[15px] font-semibold text-muted-foreground underline-offset-4 hover:text-foreground hover:underline"
           >
-            {displayRef(issue.ref, lang)}
-          </span>
-          {issue.chapter ? (
-            <Link
-              href={`/${lang}/fiqh/${issue.categoryId}#in-${issue.ref}`}
-              /* 44px to the finger, unchanged to the eye: the link is tall,
-                 the chip inside it is not. */
-              className="group/chapter -my-2.5 inline-flex min-h-11 items-center"
-            >
-              <span className="rounded-md border border-white/10 bg-white/5 px-2 py-0.5 text-[13px] font-semibold text-foreground/80 transition-colors group-hover/chapter:bg-white/10">
-                {issue.chapter[lang]}
-              </span>
-            </Link>
-          ) : null}
+            <Back className="size-4 shrink-0" aria-hidden="true" />
+            {ui.navFiqh[lang]}
+          </Link>
+          <span className="text-muted-foreground" aria-hidden="true">/</span>
+          <Link
+            href={`/${lang}/fiqh/${issue.categoryId}#in-${issue.ref}`}
+            className="inline-flex min-h-11 items-center text-[15px] font-semibold text-gold underline-offset-4 hover:underline"
+          >
+            {issue.chapter ? issue.chapter[lang] : bookName}
+          </Link>
           {fresh ? (
             <span
               title={ui.newTagTitle[lang]}
@@ -186,26 +186,34 @@ export function IssueCard({
               {ui.revisedTag[lang]}
             </Link>
           ) : null}
+          <span className="ms-auto text-[15px] font-semibold text-muted-foreground" title={ui.refHint[lang]}>
+            {displayRef(issue.ref, lang)}
+          </span>
         </div>
 
         {/* The title takes the whole width. It used to share its row with
             four round buttons, which on a phone left it a third of the
             screen and three lines tall. */}
-        <h2 className="mt-2 text-balance text-xl font-bold leading-snug text-foreground sm:text-2xl">
+        <h1 className="mt-1 max-w-4xl text-balance text-2xl font-bold leading-normal text-foreground sm:text-4xl sm:leading-snug">
           {issue.title[lang]}
-        </h2>
+        </h1>
         {!simplified ? (
-          <p className="mt-2 text-pretty text-[15px] leading-[1.6] text-muted-foreground">
+          <p className="mt-2 max-w-4xl text-pretty text-base leading-[1.7] text-muted-foreground sm:text-lg">
             <GlossaryText text={issue.summary[lang]} lang={lang} />
           </p>
         ) : null}
 
+        </div>
+      </div>
+
+      <div className="mx-auto max-w-6xl px-4 sm:px-6">
+        <div className="flex flex-col gap-3 border-b border-white/10 py-2 sm:flex-row sm:flex-wrap sm:items-center sm:justify-between sm:border-0 sm:py-5">
         {/* Labelled, not icon-only: a reader should not have to guess what
             a speaker glyph does to a fiqh ruling. */}
-        <div className="mt-4 grid grid-cols-2 gap-1.5 min-[480px]:grid-cols-4 sm:flex sm:flex-wrap sm:gap-2">
+        <div className="grid grid-cols-4 gap-1 sm:order-2 sm:flex sm:flex-wrap">
           <button type="button" onClick={handleCopy} aria-live="polite" className={actionBtn}>
             {copied ? (
-              <Check className="size-4 text-emerald-400" aria-hidden="true" />
+              <Check className="size-4 text-emerald-800 dark:text-emerald-300" aria-hidden="true" />
             ) : (
               <Copy className="size-4" aria-hidden="true" />
             )}
@@ -213,7 +221,7 @@ export function IssueCard({
           </button>
           <button type="button" onClick={handleListen} className={actionBtn}>
             {speaking ? (
-              <Pause className="size-4 text-cyan-400" aria-hidden="true" />
+              <Pause className="size-4 text-cyan-800 dark:text-cyan-300" aria-hidden="true" />
             ) : (
               <Volume2 className="size-4" aria-hidden="true" />
             )}
@@ -229,25 +237,23 @@ export function IssueCard({
             type="button"
             onClick={() => onToggleBookmark(issue.id)}
             aria-pressed={bookmarked}
-            className={`inline-flex min-h-11 items-center justify-center gap-1 rounded-full border px-1.5 text-[13px] font-semibold transition-all duration-200 sm:gap-1.5 sm:px-3.5 ${
-              bookmarked
-                ? "border-amber-500/40 bg-amber-500/15 text-amber-500"
-                : "border-white/10 bg-white/5 text-muted-foreground hover:border-white/25 hover:text-foreground"
-            }`}
+            className={`${actionBtn} ${bookmarked ? "text-gold" : ""}`}
           >
             <Bookmark className={`size-4 ${bookmarked ? "fill-current" : ""}`} aria-hidden="true" />
             {bookmarked ? ui.bookmarked[lang] : ui.bookmark[lang]}
           </button>
         </div>
-      </div>
+        {schoolTabs}
+        </div>
+        <p className="pb-3 text-[13px] text-muted-foreground max-sm:pt-3">{ui.entryShareHint[lang]}</p>
 
       {/* Essential takeaway banner (simplified mode) */}
       {simplified ? (
-        <div className="border-b border-white/10 px-4 py-3 sm:px-5">
+        <div className="pb-4">
           <div className="flex items-start gap-2.5 rounded-xl border border-amber-500/25 bg-amber-500/[0.07] p-3">
-            <Lightbulb className="mt-0.5 size-4 shrink-0 text-amber-400" aria-hidden="true" />
+            <Lightbulb className="mt-0.5 size-4 shrink-0 text-amber-800 dark:text-amber-300" aria-hidden="true" />
             <div className="min-w-0">
-              <span className="block text-[13px] font-bold text-amber-400/90">
+              <span className="block text-[13px] font-bold text-gold">
                 {ui.essentialTakeaway[lang]}
               </span>
               <p className="mt-0.5 text-pretty text-[15px] leading-[1.6] text-foreground/90">
@@ -258,41 +264,38 @@ export function IssueCard({
         </div>
       ) : null}
 
-      <div className={`grid gap-3 p-4 sm:p-5 ${gridCols}`}>
+      <div className={`grid gap-3 sm:gap-4 ${gridCols}`}>
         {shownSchools.map((school) => {
           const r = issue.rulings[school.key]
           return (
             <div
               key={school.key}
-              className={`flex flex-col rounded-xl border ${school.color.border} bg-white/[0.02] p-3.5 transition-all duration-300 ${school.color.ring} ${school.color.glow}`}
+              className="flex flex-col rounded-2xl bg-card"
             >
-              {/* Sticky column header (synchronized across split columns) */}
-              <div
-                className={`mb-3 flex flex-wrap items-center gap-2 ${
-                  isSplit
-                    ? "sticky top-[118px] z-10 -mx-3.5 -mt-3.5 rounded-t-xl bg-popover/90 px-3.5 py-2.5 backdrop-blur-md"
-                    : ""
+              {/* The school's colour is the head of its card, dark text on a
+                  solid fill, so the four are told apart at a glance. Sticky
+                  across the split columns. */}
+              <h2
+                className={`rounded-t-2xl px-4 py-2 font-bold ${school.color.solid} ${
+                  isSplit ? "sticky top-[68px] z-10 text-base sm:top-[119px]" : "text-lg"
                 }`}
               >
-                <span className={`size-2.5 rounded-full ${school.color.dot}`} aria-hidden="true" />
-                <span
-                  className={`rounded-md px-2 py-0.5 text-[13px] font-bold ${school.color.badgeBg} ${school.color.badgeText}`}
-                >
-                  {school.name[lang]}
-                </span>
-                {/* The grade sits beside the school name, not in the body, so
-                    it reads as a property of this school's answer. Absent on
-                    questions that carry no grade. */}
+                {school.name[lang]}
+              </h2>
+              <div className="flex flex-1 flex-col gap-3 p-4">
+              {/* The grade opens the body, so it reads as this school's answer.
+                  Absent on questions that carry no grade. */}
+              <div className="empty:hidden">
                 <GradeBadge grade={r.grade} nature={r.nature} school={school.key} issue={issue} lang={lang} />
               </div>
 
-              <p className="flex-1 text-pretty text-base leading-[1.6] text-foreground/90">
+              <p className="flex-1 text-pretty text-[17px] leading-[1.8] text-foreground">
                 <GlossaryText text={r.ruling[lang]} lang={lang} />
               </p>
 
               {/* Classical citation — academic mode only */}
               {!simplified && r.references.length > 0 ? (
-                <div className="mt-3 flex items-start gap-1.5 border-t border-white/10 pt-2.5">
+                <div className="flex items-start gap-1.5 border-t border-white/10 pt-2.5">
                   <BookMarked className={`mt-0.5 size-3.5 shrink-0 ${school.color.text}`} aria-hidden="true" />
                   <div className="min-w-0">
                     <span className="text-[13px] leading-normal text-muted-foreground">
@@ -313,6 +316,7 @@ export function IssueCard({
                   </div>
                 </div>
               ) : null}
+              </div>
             </div>
           )
         })}
@@ -329,6 +333,7 @@ export function IssueCard({
           already squeezes the title into a sliver on a phone, and reporting
           is something a reader reaches for after reading, not before. */}
       <ReportLink issue={issue} lang={lang} />
+      </div>
     </article>
   )
 }
@@ -362,7 +367,7 @@ function ReportLink({ issue, lang }: { issue: FullIssue; lang: Lang }) {
         href={href}
         target="_blank"
         rel="noopener noreferrer"
-        className="inline-flex items-center gap-1.5 min-h-11 rounded-lg px-2.5 text-[13px] text-zinc-500 transition-colors hover:bg-white/5 hover:text-foreground"
+        className="inline-flex items-center gap-1.5 min-h-11 rounded-lg px-2.5 text-[13px] text-muted-foreground transition-colors hover:bg-white/5 hover:text-foreground"
       >
         <MessageSquareWarning className="size-3.5" aria-hidden="true" />
         {ui.reportError[lang]}

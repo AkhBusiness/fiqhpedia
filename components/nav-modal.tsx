@@ -48,7 +48,7 @@ export function NavModal({ open, onClose, lang, active, onSelect }: NavModalProp
             >
               <span
                 className={`flex size-11 shrink-0 items-center justify-center rounded-xl border border-white/10 ${
-                  isActive ? "bg-white text-black" : "bg-white/5 text-foreground"
+                  isActive ? "bg-primary text-primary-foreground" : "bg-white/5 text-foreground"
                 }`}
               >
                 <Icon className="size-5" aria-hidden="true" />

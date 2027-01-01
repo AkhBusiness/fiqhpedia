@@ -111,6 +111,8 @@ export interface School {
     badgeBg: string
     badgeText: string
     dot: string
+    /** The accent as a solid fill with dark text, for the head of a ruling card. */
+    solid: string
     ring: string
     glow: string
   }
@@ -435,37 +437,41 @@ const data = uiData as unknown as RawData
 
 const SCHOOL_COLORS: Record<SchoolKey, School["color"]> = {
   hanafi: {
-    text: "text-amber-800 dark:text-amber-500",
+    text: "text-amber-800 dark:text-amber-300",
     border: "border-amber-500/40",
     badgeBg: "bg-amber-500/15",
-    badgeText: "text-amber-800 dark:text-amber-500",
+    badgeText: "text-amber-800 dark:text-amber-300",
+    solid: "bg-[#f7b84b] text-[#0b1f1d]",
     dot: "bg-amber-500",
     ring: "hover:border-amber-500/70",
     glow: "hover:shadow-[0_0_24px_-6px] hover:shadow-amber-500/40",
   },
   maliki: {
-    text: "text-emerald-800 dark:text-emerald-500",
+    text: "text-emerald-800 dark:text-emerald-300",
     border: "border-emerald-500/40",
     badgeBg: "bg-emerald-500/15",
-    badgeText: "text-emerald-800 dark:text-emerald-500",
+    badgeText: "text-emerald-800 dark:text-emerald-300",
+    solid: "bg-[#6fd8a4] text-[#0b1f1d]",
     dot: "bg-emerald-500",
     ring: "hover:border-emerald-500/70",
     glow: "hover:shadow-[0_0_24px_-6px] hover:shadow-emerald-500/40",
   },
   shafii: {
-    text: "text-blue-700 dark:text-blue-400",
+    text: "text-blue-800 dark:text-blue-300",
     border: "border-blue-500/40",
     badgeBg: "bg-blue-500/15",
-    badgeText: "text-blue-700 dark:text-blue-400",
+    badgeText: "text-blue-800 dark:text-blue-300",
+    solid: "bg-[#93bbff] text-[#0b1f1d]",
     dot: "bg-blue-500",
     ring: "hover:border-blue-500/70",
     glow: "hover:shadow-[0_0_24px_-6px] hover:shadow-blue-500/40",
   },
   hanbali: {
-    text: "text-cyan-800 dark:text-cyan-500",
+    text: "text-cyan-800 dark:text-cyan-300",
     border: "border-cyan-500/40",
     badgeBg: "bg-cyan-500/15",
-    badgeText: "text-cyan-800 dark:text-cyan-500",
+    badgeText: "text-cyan-800 dark:text-cyan-300",
+    solid: "bg-[#6fddee] text-[#0b1f1d]",
     dot: "bg-cyan-500",
     ring: "hover:border-cyan-500/70",
     glow: "hover:shadow-[0_0_24px_-6px] hover:shadow-cyan-500/40",
@@ -485,7 +491,7 @@ const SCHOOL_COLORS: Record<SchoolKey, School["color"]> = {
 export const CHAPTER_ACCENTS: Record<string, TheologyProof["accent"]> = {
   // الإلهيات — إثبات الخالق ووحدانيته
   ilahiyyat: {
-    text: "text-amber-800 dark:text-amber-400",
+    text: "text-amber-800 dark:text-amber-300",
     border: "border-amber-500/40",
     dot: "bg-amber-500",
     ring: "hover:border-amber-500/70",
@@ -493,7 +499,7 @@ export const CHAPTER_ACCENTS: Record<string, TheologyProof["accent"]> = {
   },
   // النبوّات — الحاجة إليها ووحدة مصدرها
   nubuwwat: {
-    text: "text-emerald-600 dark:text-emerald-400",
+    text: "text-emerald-800 dark:text-emerald-300",
     border: "border-emerald-500/40",
     dot: "bg-emerald-500",
     ring: "hover:border-emerald-500/70",
@@ -501,7 +507,7 @@ export const CHAPTER_ACCENTS: Record<string, TheologyProof["accent"]> = {
   },
   // القرآن وصلة العبد بربّه
   quran_sila: {
-    text: "text-blue-600 dark:text-blue-400",
+    text: "text-blue-800 dark:text-blue-300",
     border: "border-blue-500/40",
     dot: "bg-blue-500",
     ring: "hover:border-blue-500/70",
@@ -518,11 +524,12 @@ export const DEFAULT_PROOF_ACCENT: TheologyProof["accent"] = {
 }
 
 const DEFAULT_SCHOOL_COLOR: School["color"] = {
-  text: "text-zinc-300",
+  text: "text-muted-foreground",
   border: "border-white/20",
   badgeBg: "bg-white/10",
   badgeText: "text-zinc-200",
   dot: "bg-zinc-400",
+  solid: "bg-zinc-300 text-[#0b1f1d]",
   ring: "hover:border-white/40",
   glow: "hover:shadow-[0_0_24px_-6px] hover:shadow-white/20",
 }

@@ -22,7 +22,7 @@ export function ArticlesSection({ lang }: ArticlesSectionProps) {
   return (
     <section aria-label={ui.articlesSection[lang]}>
       <div className="mb-6">
-        <h2 className="text-xl font-bold text-foreground sm:text-2xl">{ui.articlesSection[lang]}</h2>
+        <h1 className="text-[27px] font-bold leading-snug text-foreground sm:text-3xl">{ui.articlesSection[lang]}</h1>
         <p className="mt-0.5 text-sm text-muted-foreground">
           {shown.length} {ui.articlesCount[lang]}
         </p>
@@ -62,7 +62,7 @@ export function ArticlesSection({ lang }: ArticlesSectionProps) {
 
       <ul className="grid list-none grid-cols-1 gap-4 p-0 lg:grid-cols-2">
         {shown.map((article) => (
-          <li key={article.id} id={article.ref} className="scroll-mt-40">
+          <li key={article.id} id={article.ref} className="scroll-mt-4">
             <Link
               href={entryPath(lang, article.ref)}
               className="flex h-full flex-col rounded-2xl border border-white/10 bg-white/[0.02] p-5 backdrop-blur-sm transition-colors duration-300 hover:border-white/20"

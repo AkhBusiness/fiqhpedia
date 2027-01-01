@@ -64,7 +64,7 @@ export function TheologySection({ lang }: TheologySectionProps) {
   return (
     <section aria-label={ui.aqidahSection[lang]}>
       <div className="mb-6">
-        <h2 className="text-xl font-bold text-foreground sm:text-2xl">{ui.aqidahSection[lang]}</h2>
+        <h1 className="text-[27px] font-bold leading-snug text-foreground sm:text-3xl">{ui.aqidahSection[lang]}</h1>
         <p className="mt-0.5 text-sm text-muted-foreground">
           {theologyProofs.length} {ui.proofsCount[lang]}
         </p>
@@ -186,7 +186,7 @@ export function TheologySection({ lang }: TheologySectionProps) {
                       href={active.quran.url}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="-my-2 inline-flex min-h-11 items-center font-semibold text-primary underline-offset-4 hover:underline"
+                      className="-my-2 inline-flex min-h-11 items-center font-semibold text-gold underline-offset-4 hover:underline"
                     >
                       {ui.readVerse[lang]}
                     </a>

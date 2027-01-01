@@ -186,7 +186,7 @@ export function GlobalSearch({ lang, open, onClose, onNavigate, onOpenEntry, ini
             onChange={(e) => setQuery(e.target.value)}
             placeholder={ui.globalSearchPlaceholder[lang]}
             aria-label={ui.globalSearchPlaceholder[lang]}
-            className="h-14 w-full bg-transparent ps-11 pe-14 text-base text-foreground placeholder:text-muted-foreground/70 focus:outline-none [&::-webkit-search-cancel-button]:appearance-none"
+            className="h-14 w-full bg-transparent ps-11 pe-14 text-base text-foreground placeholder:text-muted-foreground focus:outline-none [&::-webkit-search-cancel-button]:appearance-none"
           />
           <button
             type="button"
@@ -242,7 +242,7 @@ export function GlobalSearch({ lang, open, onClose, onNavigate, onOpenEntry, ini
                     }}
                     className="flex w-full flex-col gap-1 px-5 py-3 text-start transition-colors hover:bg-white/[0.06]"
                   >
-                    <span className="text-[13px] font-bold text-primary">
+                    <span className="text-[13px] font-bold text-gold">
                       {h.sectionLabel}
                     </span>
                     <span className="text-[15px] font-semibold text-foreground">{h.title}</span>

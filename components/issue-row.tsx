@@ -1,8 +1,8 @@
 "use client"
 
 import Link from "next/link"
-import { Bookmark, BookMarked, ChevronLeft, ChevronRight } from "lucide-react"
-import { type Issue, type Lang, displayRef, rtlLangs, ui } from "@/lib/fiqh-data"
+import { Bookmark, BookMarked } from "lucide-react"
+import { type Issue, type Lang, displayRef, ui } from "@/lib/fiqh-data"
 import { useIsRecent } from "@/lib/use-is-recent"
 import { entryPath } from "@/lib/site"
 
@@ -22,14 +22,12 @@ interface IssueRowProps {
  * what each school answers. One tap between them, and both load fast.
  */
 export function IssueRow({ issue, lang, bookmarked, onToggleBookmark }: IssueRowProps) {
-  const isRtl = rtlLangs.includes(lang)
-  const Arrow = isRtl ? ChevronLeft : ChevronRight
   const { fresh, revised } = useIsRecent(issue.addedAt, issue.revisedAt)
 
   return (
     <li
       id={issue.ref}
-      className="scroll-mt-40 flex items-stretch gap-2 rounded-2xl border border-white/10 bg-white/[0.02] transition-colors hover:border-white/20"
+      className="scroll-mt-4 flex items-stretch gap-2 rounded-2xl bg-card transition-colors hover:bg-accent"
     >
       <Link
         href={entryPath(lang, issue.ref)}
@@ -37,17 +35,10 @@ export function IssueRow({ issue, lang, bookmarked, onToggleBookmark }: IssueRow
       >
         <span className="min-w-0 flex-1">
           <span className="mb-1.5 flex flex-wrap items-center gap-1.5">
-            <span
-              className="rounded-md border border-white/10 bg-white/[0.04] px-1.5 py-0.5 font-mono text-[13px] font-bold text-muted-foreground"
-              title={ui.refHint[lang]}
-            >
-              {displayRef(issue.ref, lang)}
+            <span className="text-sm text-gold">
+              <span title={ui.refHint[lang]}>{displayRef(issue.ref, lang)}</span>
+              {issue.chapter ? ` · ${issue.chapter[lang]}` : null}
             </span>
-            {issue.chapter ? (
-              <span className="rounded-md border border-white/10 bg-white/5 px-2 py-0.5 text-[13px] font-semibold text-foreground/80">
-                {issue.chapter[lang]}
-              </span>
-            ) : null}
             {fresh ? (
               <span className="rounded-md bg-emerald-700 px-2 py-0.5 text-[13px] font-bold text-white dark:bg-emerald-500 dark:text-emerald-950">
                 {ui.newTag[lang]}
@@ -61,14 +52,13 @@ export function IssueRow({ issue, lang, bookmarked, onToggleBookmark }: IssueRow
               </span>
             ) : null}
           </span>
-          <span className="block text-balance text-base font-bold leading-snug text-foreground">
+          <span className="block text-balance text-[17px] font-bold leading-normal text-foreground">
             {issue.title[lang]}
           </span>
-          <span className="mt-1 line-clamp-2 block text-pretty text-sm leading-relaxed text-muted-foreground">
+          <span className="mt-1 line-clamp-2 block text-pretty text-[15px] leading-relaxed text-muted-foreground">
             {issue.summary[lang]}
           </span>
         </span>
-        <Arrow className="size-5 shrink-0 text-muted-foreground" aria-hidden="true" />
       </Link>
       <button
         type="button"
@@ -76,10 +66,10 @@ export function IssueRow({ issue, lang, bookmarked, onToggleBookmark }: IssueRow
         aria-pressed={bookmarked}
         aria-label={bookmarked ? ui.bookmarked[lang] : ui.bookmark[lang]}
         title={bookmarked ? ui.bookmarked[lang] : ui.bookmark[lang]}
-        className={`me-2 my-2 flex size-11 shrink-0 items-center justify-center self-center rounded-full border transition-colors ${
+        className={`me-2 my-2 flex size-11 shrink-0 items-center justify-center self-center rounded-full transition-colors ${
           bookmarked
-            ? "border-primary/40 bg-primary/15 text-primary"
-            : "border-white/10 bg-white/5 text-zinc-400 hover:text-foreground"
+            ? "text-gold"
+            : "text-muted-foreground hover:text-foreground"
         }`}
       >
         {bookmarked ? (

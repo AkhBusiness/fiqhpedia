@@ -5,7 +5,8 @@ import { useRouter } from "next/navigation"
 import dynamic from "next/dynamic"
 import Link from "next/link"
 import { ChevronLeft, ChevronRight } from "lucide-react"
-import { SiteHeader } from "@/components/site-header"
+import { SchoolTabs } from "@/components/school-tabs"
+import { SiteHeader, ThemeSwitch } from "@/components/site-header"
 import type { ViewMode } from "@/components/issue-card"
 import type { Section } from "@/components/nav-modal"
 import { SectionTabs } from "@/components/section-tabs"
@@ -171,6 +172,8 @@ export function AppShell({ lang, section, entry }: AppShellProps) {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [])
 
+  const toggleTheme = () => setTheme(theme === "dark" ? "light" : "dark")
+
   const visibleSchools = useMemo(() => {
     if (filter.mode === "single") return [filter.school]
     if (filter.mode === "dual") return filter.schools
@@ -186,11 +189,7 @@ export function AppShell({ lang, section, entry }: AppShellProps) {
   }, [filter, lang])
 
   return (
-    <div dir={dir} className={`relative min-h-dvh bg-background font-sans text-foreground`}>
-      <div
-        aria-hidden="true"
-        className="pointer-events-none fixed inset-x-0 top-0 -z-10 h-[420px] bg-[radial-gradient(60%_100%_at_50%_0%,rgba(255,255,255,0.06),transparent_70%)]"
-      />
+    <div dir={dir} className="relative min-h-dvh bg-background pb-[calc(4rem+env(safe-area-inset-bottom))] font-sans text-foreground sm:pb-0">
       <GlobalSearch
         lang={lang}
         open={globalSearchOpen}
@@ -228,62 +227,66 @@ export function AppShell({ lang, section, entry }: AppShellProps) {
         }}
       />
 
-      <SiteHeader
-        lang={lang}
-        onLangChange={setLang}
-        onOpenSearch={() => setGlobalSearchOpen(true)}
-        theme={theme}
-        onThemeToggle={() => setTheme(theme === "dark" ? "light" : "dark")}
-        schoolLabel={filter.mode === "all" ? ui.allSchoolsShort[lang] : filterLabel}
-        onOpenSchool={() => setSchoolModalOpen(true)}
-      />
+      {/* The masthead is the deep green in both themes, so it carries the dark
+          token set itself; everything inside reads its colours from there. */}
+      <div className="dark sticky top-0 z-30 bg-[#0a2f2b] text-foreground">
+        <SiteHeader
+          lang={lang}
+          onLangChange={setLang}
+          onOpenSearch={() => setGlobalSearchOpen(true)}
+          theme={theme}
+          onThemeToggle={toggleTheme}
+          schoolLabel={filter.mode === "all" ? ui.allSchoolsShort[lang] : filterLabel}
+          schoolShort={filter.mode === "all" ? ui.schoolsFour[lang] : filterLabel}
+          onOpenSchool={() => setSchoolModalOpen(true)}
+        />
+        <SectionTabs lang={lang} active={section} />
+      </div>
 
-      <SectionTabs lang={lang} active={section} onSelect={go} />
-
-      {entry ? (
+      {entry?.kind === "issue" ? (
+        <main>
+          <IssueCard
+            issue={entry.issue}
+            lang={lang}
+            visibleSchools={visibleSchools}
+            layout={filter.mode === "dual" ? "split" : "grid"}
+            viewMode={viewMode}
+            bookmarked={isBookmarked(entry.issue.id)}
+            onToggleBookmark={toggle}
+            onShare={setShareIssue}
+            schoolTabs={<SchoolTabs lang={lang} filter={filter} onChange={setFilter} />}
+          />
+          <div className="mx-auto w-full max-w-6xl px-4 pb-8 sm:px-6">
+            <ChapterNav lang={lang} prev={entry.prev} next={entry.next} />
+          </div>
+        </main>
+      ) : entry ? (
         <main className="mx-auto w-full max-w-6xl px-4 py-6 sm:px-6 sm:py-8">
           {entry.kind !== "book" ? <EntryNav lang={lang} entry={entry} /> : null}
           {entry.kind === "book" ? (
             <BookView bookId={entry.bookId} lang={lang} />
-          ) : entry.kind === "issue" ? (
-            <IssueCard
-              issue={entry.issue}
-              lang={lang}
-              visibleSchools={visibleSchools}
-              layout={filter.mode === "dual" ? "split" : "grid"}
-              viewMode={viewMode}
-              bookmarked={isBookmarked(entry.issue.id)}
-              onToggleBookmark={toggle}
-              onShare={setShareIssue}
-            />
           ) : entry.kind === "article" ? (
             <ArticleView article={entry.article} lang={lang} />
           ) : (
             <ProofView proof={entry.proof} lang={lang} />
           )}
-          {entry.kind === "issue" ? <ChapterNav lang={lang} prev={entry.prev} next={entry.next} /> : null}
+        </main>
+      ) : section === "home" ? (
+        <main>
+          <HomeSection
+            lang={lang}
+            onGo={go}
+            onSearch={(q) => {
+              setSearchSeed(q)
+              setGlobalSearchOpen(true)
+            }}
+          />
         </main>
       ) : section === "fiqh" ? (
         <FiqhSection lang={lang} go={go} filterLabel={filterLabel} onOpenSchoolModal={() => setSchoolModalOpen(true)} />
       ) : (
         <main className="mx-auto max-w-6xl px-4 py-6 sm:px-6 sm:py-8">
-          {section === "home" ? (
-            <HomeSection
-              lang={lang}
-              onGo={go}
-              onSearch={(q) => {
-                setSearchSeed(q)
-                setGlobalSearchOpen(true)
-              }}
-              onOpenBook={(id) => {
-                setActiveCategory(id)
-                setActiveChapter("")
-                setScope("all")
-                setQuery("")
-                go("fiqh")
-              }}
-            />
-          ) : section === "aqidah" ? (
+          {section === "aqidah" ? (
             <TheologySection lang={lang} />
           ) : section === "articles" ? (
             <ArticlesSection lang={lang} />
@@ -305,6 +308,11 @@ export function AppShell({ lang, section, entry }: AppShellProps) {
 
       <footer className="mt-4 border-t border-white/10">
         <div className="mx-auto max-w-6xl px-4 py-6 sm:px-6">
+          <ThemeSwitch lang={lang} theme={theme} onThemeToggle={toggleTheme} className="mx-auto mb-4 w-fit lg:hidden" />
+          <p className="mb-3 text-center text-[13px] text-muted-foreground sm:hidden">
+            <span className="me-1.5 rounded-full border border-current px-2 py-0.5 font-semibold text-gold">{ui.betaTag[lang]}</span>
+            {ui.betaNote[lang]}
+          </p>
           <nav className="mb-3 flex flex-wrap justify-center gap-x-5 gap-y-1" aria-label={ui.aboutSection[lang]}>
             <Link href={`/${lang}/about`} className="inline-flex min-h-11 min-w-11 items-center justify-center text-[13px] font-semibold text-muted-foreground hover:text-foreground">
               {ui.aboutSection[lang]}
@@ -412,7 +420,7 @@ function entryRef(entry: Entry): string {
 }
 
 /** The way back to the list the entry belongs to, and the view controls an issue needs. */
-function EntryNav({ lang, entry }: { lang: Lang; entry: Exclude<Entry, { kind: "book" }> }) {
+function EntryNav({ lang, entry }: { lang: Lang; entry: Exclude<Entry, { kind: "book" | "issue" }> }) {
   const isRtl = rtlLangs.includes(lang)
   const Back = isRtl ? ChevronRight : ChevronLeft
   const ref = entryRef(entry)

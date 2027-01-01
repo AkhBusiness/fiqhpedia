@@ -63,7 +63,7 @@ export function CountryPicker({ lang, selected, onPick, onSkip }: CountryPickerP
         <button
           type="button"
           onClick={() => setPendingManual(null)}
-          className="mt-1 self-start rounded-full border border-white/10 bg-white/5 px-3 py-1.5 text-xs font-semibold text-zinc-400 transition-colors hover:text-white"
+          className="mt-1 self-start rounded-full border border-white/10 bg-white/5 px-3 py-1.5 text-xs font-semibold text-muted-foreground transition-colors hover:text-white"
         >
           {ui.back[lang]}
         </button>
@@ -124,7 +124,7 @@ export function CountryPicker({ lang, selected, onPick, onSkip }: CountryPickerP
                       </span>
                     </span>
                     {isActive ? (
-                      <span className="flex size-5 shrink-0 items-center justify-center rounded-full bg-white text-black">
+                      <span className="flex size-5 shrink-0 items-center justify-center rounded-full bg-primary text-primary-foreground">
                         <Check className="size-3.5" aria-hidden="true" />
                       </span>
                     ) : null}
@@ -142,7 +142,7 @@ export function CountryPicker({ lang, selected, onPick, onSkip }: CountryPickerP
         <button
           type="button"
           onClick={onSkip}
-          className="self-start rounded-full border border-white/10 bg-white/5 px-3 py-1.5 text-xs font-semibold text-zinc-400 transition-colors hover:text-white"
+          className="self-start rounded-full border border-white/10 bg-white/5 px-3 py-1.5 text-xs font-semibold text-muted-foreground transition-colors hover:text-white"
         >
           {ui.skipCountry[lang]}
         </button>

@@ -54,7 +54,7 @@ export function PrayerTimesPanel({ lang, prayer }: PrayerTimesPanelProps) {
     return (
       <div className="mt-4 rounded-xl border border-white/10 bg-white/[0.02] p-4">
         <div className="flex items-start gap-3">
-          <Sun className="mt-0.5 size-4 shrink-0 text-primary" aria-hidden="true" />
+          <Sun className="mt-0.5 size-4 shrink-0 text-gold" aria-hidden="true" />
           <div className="min-w-0 flex-1">
             <p className="text-sm font-semibold text-foreground">{ui.timesTitle[lang]}</p>
             <p className="mt-1 text-xs leading-relaxed text-muted-foreground">
@@ -118,7 +118,7 @@ export function PrayerTimesPanel({ lang, prayer }: PrayerTimesPanelProps) {
   return (
     <div className="mt-4 rounded-xl border border-white/10 bg-white/[0.02] p-4">
       <div className="mb-3 flex items-center gap-2">
-        <Sun className="size-4 text-primary" aria-hidden="true" />
+        <Sun className="size-4 text-gold" aria-hidden="true" />
         <span className="text-sm font-semibold text-foreground">{ui.timesToday[lang]}</span>
       </div>
 

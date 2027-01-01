@@ -124,7 +124,7 @@ export function ArticleView({ article, lang }: { article: FullArticle; lang: Lan
         <p className="mt-3 text-pretty text-base leading-relaxed text-muted-foreground">{article.excerpt[lang]}</p>
 
         {article.sections.map((s) => (
-          <section key={s.id} id={`article-${s.id}`} className="mt-8 scroll-mt-36">
+          <section key={s.id} id={`article-${s.id}`} className="mt-8 scroll-mt-4">
             {s.heading[lang] ? (
               <h2 className="mb-3 text-lg font-bold text-foreground sm:text-xl">{s.heading[lang]}</h2>
             ) : null}

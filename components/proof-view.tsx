@@ -60,7 +60,7 @@ export function ProofView({ proof, lang }: { proof: TheologyProof; lang: Lang })
                 href={proof.quran.url}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="-my-2 inline-flex min-h-11 items-center font-semibold text-primary underline-offset-4 hover:underline"
+                className="-my-2 inline-flex min-h-11 items-center font-semibold text-gold underline-offset-4 hover:underline"
               >
                 {ui.readVerse[lang]}
               </a>

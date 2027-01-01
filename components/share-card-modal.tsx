@@ -9,10 +9,10 @@ import { categories, type FullIssue, type Issue, type Lang, type SchoolKey, rtlL
 
 /** Concrete hex accents (html-to-image resolves these reliably). */
 const HEX: Record<SchoolKey, string> = {
-  hanafi: "#f59e0b",
-  maliki: "#10b981",
-  shafii: "#3b82f6",
-  hanbali: "#06b6d4",
+  hanafi: "#f7b84b",
+  maliki: "#6fd8a4",
+  shafii: "#93bbff",
+  hanbali: "#6fddee",
 }
 
 interface ShareCardModalProps {
@@ -42,7 +42,7 @@ export function ShareCardModal({ issue, lang, visibleSchools, onClose }: ShareCa
       const dataUrl = await toPng(cardRef.current, {
         pixelRatio: 2,
         cacheBust: true,
-        backgroundColor: "#09090b",
+        backgroundColor: "#0a2f2b",
       })
       const link = document.createElement("a")
       link.download = `fiqh-${issue.id}.png`
@@ -72,9 +72,9 @@ export function ShareCardModal({ issue, lang, visibleSchools, onClose }: ShareCa
             dir={isRtl ? "rtl" : "ltr"}
             className="relative overflow-hidden rounded-2xl p-6"
             style={{
-              background: "linear-gradient(160deg, #111113 0%, #09090b 60%, #0b0b0d 100%)",
+              background: "#0f463f",
               border: "1px solid rgba(255,255,255,0.10)",
-              color: "#fafafa",
+              color: "#f3f6f1",
               fontFamily: "var(--font-sans, system-ui, sans-serif)",
             }}
           >
@@ -87,10 +87,10 @@ export function ShareCardModal({ issue, lang, visibleSchools, onClose }: ShareCa
                 <BrandMark dark className="size-7" />
               </span>
               <div className="min-w-0">
-                <div className="text-sm font-bold leading-tight" style={{ color: "#fafafa" }}>
+                <div className="text-sm font-bold leading-tight" style={{ color: "#f3f6f1" }}>
                   {ui.appTitle[lang]}
                 </div>
-                <div className="text-[11px]" style={{ color: "#a1a1aa" }}>
+                <div className="text-[11px]" style={{ color: "#b9cfc8" }}>
                   {bookName}
                   {issue.chapter ? ` — ${issue.chapter[lang]}` : ""}
                 </div>
@@ -98,10 +98,10 @@ export function ShareCardModal({ issue, lang, visibleSchools, onClose }: ShareCa
             </div>
 
             {/* Title */}
-            <h3 className="mt-4 text-balance text-lg font-bold leading-snug" style={{ color: "#fafafa" }}>
+            <h3 className="mt-4 text-balance text-lg font-bold leading-snug" style={{ color: "#f3f6f1" }}>
               {issue.title[lang]}
             </h3>
-            <p className="mt-1.5 text-pretty text-sm leading-relaxed" style={{ color: "#a1a1aa" }}>
+            <p className="mt-1.5 text-pretty text-sm leading-relaxed" style={{ color: "#b9cfc8" }}>
               {issue.summary[lang]}
             </p>
 
@@ -114,7 +114,7 @@ export function ShareCardModal({ issue, lang, visibleSchools, onClose }: ShareCa
                   <div
                     key={s.key}
                     className="rounded-xl p-3"
-                    style={{ background: "rgba(255,255,255,0.03)", border: `1px solid ${hex}55` }}
+                    style={{ background: "#0a2f2b", border: `1px solid ${hex}55` }}
                   >
                     <div className="mb-1 flex items-center gap-2">
                       <span className="size-2 rounded-full" style={{ background: hex }} aria-hidden="true" />
@@ -122,11 +122,11 @@ export function ShareCardModal({ issue, lang, visibleSchools, onClose }: ShareCa
                         {s.name[lang]}
                       </span>
                     </div>
-                    <p className="text-pretty text-[13px] leading-relaxed" style={{ color: "#e4e4e7" }}>
+                    <p className="text-pretty text-[13px] leading-relaxed" style={{ color: "#f3f6f1" }}>
                       {r.ruling[lang]}
                     </p>
                     {r.references.length > 0 ? (
-                      <p className="mt-1 text-[10px]" style={{ color: "#71717a" }}>
+                      <p className="mt-1 text-[10px]" style={{ color: "#b9cfc8" }}>
                         {ui.reference[lang]}: {r.references.map((ref) => ref[lang]).join(" — ")}
                       </p>
                     ) : null}
@@ -140,10 +140,10 @@ export function ShareCardModal({ issue, lang, visibleSchools, onClose }: ShareCa
               className="mt-4 flex items-center justify-between"
               style={{ borderTop: "1px solid rgba(255,255,255,0.08)", paddingTop: "12px" }}
             >
-              <span className="text-[11px] font-semibold" style={{ color: "#a1a1aa" }}>
+              <span className="text-[11px] font-semibold" style={{ color: "#b9cfc8" }}>
                 {ui.appSubtitle[lang]}
               </span>
-              <span className="text-[11px] font-bold" style={{ color: "#fafafa" }}>
+              <span className="text-[11px] font-bold" style={{ color: "#f3f6f1" }}>
                 {ui.issue[lang]} {issue.number}
               </span>
             </div>
