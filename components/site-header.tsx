@@ -199,7 +199,7 @@ function LanguageMenu({
                     <Flag code={l.flagCode} size={18} />
                   </span>
                   <span className="flex-1 opacity-60">{l.label}</span>
-                  <span className="rounded-full bg-white/10 px-1.5 py-0.5 text-[10px] font-bold text-muted-foreground">
+                  <span className="rounded-full bg-white/10 px-1.5 py-0.5 text-[13px] font-bold text-muted-foreground">
                     {ui.comingSoon[lang]}
                   </span>
                 </div>

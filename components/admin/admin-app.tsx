@@ -1,0 +1,972 @@
+"use client"
+
+import { type ReactNode, useCallback, useEffect, useMemo, useRef, useState } from "react"
+import dynamic from "next/dynamic"
+import {
+  AlertTriangle,
+  BarChart3,
+  BookMarked,
+  BookOpen,
+  Bookmark,
+  Check,
+  ChevronRight,
+  ExternalLink,
+  Eye,
+  FileText,
+  ListChecks,
+  Loader2,
+  LogOut,
+  Menu,
+  Plus,
+  RefreshCw,
+  Search,
+  Sparkles,
+  Trash2,
+  X,
+} from "lucide-react"
+import { useAppState } from "@/components/app-state"
+import { BrandMark } from "@/components/brand-mark"
+import { Modal } from "@/components/modal"
+import { ThemeSwitch } from "@/components/site-header"
+import { btn, btnGold, EditCtx, input } from "@/components/admin/fields"
+import { blankItem, type ChapterRow, ItemForm } from "@/components/admin/forms"
+import {
+  canWrite,
+  type Draft,
+  dropDraft,
+  GitHubError,
+  listDir,
+  loadDrafts,
+  MAIN,
+  readJson,
+  saveDraft,
+  TOKEN_KEY,
+  writeJson,
+} from "@/components/admin/github"
+import {
+  check,
+  emptyLoc,
+  getAt,
+  type Item,
+  isWritten,
+  keepLocal,
+  type Kind,
+  KINDS,
+  type Lang,
+  LANG_LABEL,
+  LANGS,
+  type Loc,
+  locsOf,
+  merge,
+  readLocals,
+  sameItem,
+  setAt,
+  staleOf,
+  titleOf,
+  type Work,
+} from "@/components/admin/model"
+import { StatsView } from "@/components/admin/stats"
+import { displayRef } from "@/lib/fiqh-data"
+
+const Preview = dynamic(() => import("@/components/admin/preview").then((m) => m.Preview))
+
+type View = "stats" | Kind
+const NAV: { key: View; label: string; Icon: typeof BookOpen }[] = [
+  { key: "stats", label: "الإحصائيات", Icon: BarChart3 },
+  { key: "issues", label: "المسائل", Icon: BookOpen },
+  { key: "articles", label: "المقالات", Icon: FileText },
+  { key: "theology", label: "البراهين", Icon: Sparkles },
+  { key: "glossary", label: "المفردات", Icon: BookMarked },
+  { key: "quiz", label: "أسئلة الاختبار", Icon: ListChecks },
+]
+
+/** One line in a list. */
+interface Entry {
+  /** Unique across kinds, and the draft's file name: F54, M1, glossary-hadath. */
+  key: string
+  ref: string
+  title: string
+  revised?: boolean
+  /** Revised in the last month: worth a mark in the list. */
+  recent?: boolean
+  hidden?: boolean
+  search: string
+}
+/** The item open in the editor. */
+interface Open {
+  kind: Kind
+  key: string
+  /** As published; null when it never was. */
+  base: Item | null
+  /** The key its draft was saved under, when the number had to change. */
+  was?: string
+  sha?: string
+  nl?: boolean
+  /** As last saved, published or draft. What "unsaved" is measured against. */
+  saved: Item | null
+  now: Item
+}
+interface Index {
+  issues: (Item & { ref: string; bookId: string; id: string; chapter?: Loc; revisedAt?: string })[]
+  articles: (Item & { ref: string; chapter?: Loc })[]
+}
+
+const today = () => new Date(Date.now() + 3 * 3600e3).toISOString().slice(0, 10)
+const numOf = (s: string) => parseInt(s.replace(/\D/g, ""), 10) || 0
+const fold = (s: string) => s.replace(/[\u064B-\u0652\u0640]/g, "").replace(/[أإآ]/g, "ا").replace(/ى/g, "ي").replace(/ة/g, "ه").toLowerCase()
+const says = (e: unknown) => (e instanceof Error ? e.message : "حدث خطأ غير متوقّع")
+const entryOf = (kind: Kind, i: Item): Entry => {
+  const filed = Boolean(KINDS[kind].dir)
+  const ref = filed || kind === "theology" ? displayRef(String(i.ref), "ar") : kind === "quiz" ? displayRef(String(i.ref), "ar") : ""
+  return {
+    key: filed ? String(i.ref) : `${kind}-${i.id}`,
+    ref,
+    title: titleOf(i),
+    revised: Boolean(i.revisedAt),
+    recent: Date.parse(String(i.revisedAt ?? "")) > Date.now() - 30 * 86400e3,
+    hidden: Boolean(i.draft),
+    search: fold(`${ref} ${i.ref ?? ""} ${i.id} ${titleOf(i)} ${(i.chapter as Loc | undefined)?.ar ?? ""}`),
+  }
+}
+
+export function AdminApp() {
+  const { theme, setTheme } = useAppState()
+  const [token, setToken] = useState<string | null | undefined>(undefined)
+
+  useEffect(() => {
+    document.documentElement.classList.toggle("dark", theme === "dark")
+    document.documentElement.classList.toggle("light", theme === "light")
+  }, [theme])
+  useEffect(() => {
+    try {
+      setToken(localStorage.getItem(TOKEN_KEY))
+    } catch {
+      setToken(null)
+    }
+  }, [])
+
+  const themeSwitch = <ThemeSwitch lang="ar" theme={theme} onThemeToggle={() => setTheme(theme === "dark" ? "light" : "dark")} className="w-fit" />
+  if (token === undefined) return <div className="min-h-dvh bg-background" />
+  if (!token) return <SignIn onIn={setToken} themeSwitch={themeSwitch} />
+  return (
+    <Workbench
+      token={token}
+      themeSwitch={themeSwitch}
+      onOut={() => {
+        localStorage.removeItem(TOKEN_KEY)
+        setToken(null)
+      }}
+    />
+  )
+}
+
+function SignIn({ onIn, themeSwitch }: { onIn: (t: string) => void; themeSwitch: ReactNode }) {
+  const [text, setText] = useState("")
+  const [busy, setBusy] = useState(false)
+  const [error, setError] = useState<string | null>(null)
+  return (
+    <main className="flex min-h-dvh flex-col items-center justify-center gap-6 bg-background p-4 text-foreground">
+      <form
+        className="w-full max-w-md overflow-hidden rounded-3xl bg-card"
+        onSubmit={async (e) => {
+          e.preventDefault()
+          const t = text.trim()
+          setBusy(true)
+          setError(null)
+          try {
+            if (!(await canWrite(t))) throw new Error("هذا المفتاح لا يملك صلاحية الكتابة على الموقع.")
+            localStorage.setItem(TOKEN_KEY, t)
+            onIn(t)
+          } catch (err) {
+            setError(says(err))
+            setBusy(false)
+          }
+        }}
+      >
+        <div className="dark zellige flex items-center gap-3 p-6 text-foreground">
+          <BrandMark className="size-12" />
+          <div>
+            <h1 className="text-2xl font-bold text-white">تبيان</h1>
+            <p className="text-base text-muted-foreground">لوحة الإدارة</p>
+          </div>
+        </div>
+        <div className="flex flex-col gap-4 p-6">
+          <label className="flex flex-col gap-1.5 text-base font-semibold">
+            مفتاح GitHub
+            <input
+              type="password"
+              dir="ltr"
+              autoComplete="current-password"
+              value={text}
+              onChange={(e) => setText(e.target.value)}
+              placeholder="github_pat_…"
+              className={`${input} min-h-12`}
+            />
+          </label>
+          {error ? <p role="alert" className="text-base text-red-800 dark:text-red-300">{error}</p> : null}
+          <button type="submit" disabled={!text.trim() || busy} className={`${btnGold} min-h-12`}>
+            {busy ? <Loader2 className="size-5 animate-spin" aria-hidden="true" /> : null}
+            ادخل
+          </button>
+          <p className="text-sm leading-relaxed text-muted-foreground">
+            يُحفظ في هذا المتصفح وحده. ويُرسل إلى GitHub لحفظ التعديلات، وإلى خادم الموقع ليتأكد أنك صاحبه قبل عرض الإحصائيات، ولا يُخزَّن هناك.
+          </p>
+        </div>
+      </form>
+      {themeSwitch}
+    </main>
+  )
+}
+
+const FILTERS = [
+  ["all", "الكل"],
+  ["drafts", "مسودّات"],
+  ["stale", "تحتاج ترجمة"],
+  ["revised", "معدّلة"],
+] as const
+
+function Workbench({ token, themeSwitch, onOut }: { token: string; themeSwitch: ReactNode; onOut: () => void }) {
+  const [view, setView] = useState<View>("stats")
+  const [menu, setMenu] = useState(false)
+  const [index, setIndex] = useState<Index | null>(null)
+  const [lists, setLists] = useState<Partial<Record<Kind, Entry[]>>>({})
+  const [drafts, setDrafts] = useState<Record<string, Draft>>({})
+  const [stale, setStale] = useState<Record<string, boolean>>({})
+  const [open, setOpen] = useState<Open | null>(null)
+  const [query, setQuery] = useState("")
+  const [filter, setFilter] = useState<(typeof FILTERS)[number][0]>("all")
+  const [busy, setBusy] = useState(false)
+  const [error, setError] = useState<string | null>(null)
+  const [done, setDone] = useState<string | null>(null)
+  const [locals, setLocals] = useState<Record<string, Work>>({})
+  const editorTop = useRef<HTMLDivElement>(null)
+
+  /** Runs one thing at a time, and turns a failure into a sentence on screen. */
+  const run = useCallback(async (job: () => Promise<void>) => {
+    setBusy(true)
+    setError(null)
+    setDone(null)
+    try {
+      await job()
+    } catch (e) {
+      setError(says(e))
+    } finally {
+      setBusy(false)
+    }
+  }, [])
+
+  useEffect(() => {
+    void import("@/data/fiqhIndex.json").then((m) => setIndex(m.default as unknown as Index))
+  }, [])
+  useEffect(() => {
+    void run(async () => setDrafts(await loadDrafts(token)))
+  }, [token, run])
+
+  const readShared = useCallback(
+    async (kind: Kind) => {
+      const { file, field } = KINDS[kind]
+      const f = await readJson<Record<string, unknown>>(token, file!, MAIN)
+      return { ...f, items: f.data[field!] as Item[] }
+    },
+    [token],
+  )
+
+  const load = useCallback(
+    async (kind: Kind) => {
+      if (!index) return
+      const k = KINDS[kind]
+      let rows: Entry[]
+      if (k.dir) {
+        const known = new Map((kind === "issues" ? index.issues : index.articles).map((i) => [i.ref, i as Item]))
+        const files = (await listDir(token, k.dir, MAIN)).map((f) => f.name.replace(/\.json$/, ""))
+        // Hidden issues, and ones published since this page was built, are not in the index.
+        const extra = await Promise.all(files.filter((r) => !known.has(r)).map((r) => readJson<Item>(token, `${k.dir}/${r}.json`, MAIN)))
+        for (const e of extra) known.set(String(e.data.ref), e.data)
+        rows = files.sort((a, b) => numOf(a) - numOf(b)).map((r) => entryOf(kind, known.get(r)!))
+      } else rows = (await readShared(kind)).items.map((i) => entryOf(kind, i))
+      setLists((l) => ({ ...l, [kind]: rows }))
+    },
+    [index, token, readShared],
+  )
+
+  const kind = view === "stats" ? null : view
+  useEffect(() => {
+    if (kind && index && !lists[kind]) void run(() => load(kind))
+  }, [kind, index, lists, load, run])
+
+  const readPublished = useCallback(
+    async (kind: Kind, key: string): Promise<Pick<Open, "base" | "sha" | "nl">> => {
+      const { dir } = KINDS[kind]
+      if (!dir) return { base: (await readShared(kind)).items.find((i) => `${kind}-${i.id}` === key) ?? null }
+      try {
+        const f = await readJson<Item>(token, `${dir}/${key}.json`, MAIN)
+        return { base: f.data, sha: f.sha, nl: f.nl }
+      } catch (e) {
+        if (e instanceof GitHubError && e.status === 404) return { base: null }
+        throw e
+      }
+    },
+    [token, readShared],
+  )
+
+  // Which drafts still wait for a translation: each is compared with what is published.
+  const draftKeys = Object.values(drafts).map((d) => d.key + d.savedAt).join()
+  useEffect(() => {
+    let alive = true
+    void (async () => {
+      const out: Record<string, boolean> = {}
+      for (const d of Object.values(drafts)) {
+        const k = kindOf(d.key)
+        try {
+          const { base } = await readPublished(k, d.key)
+          out[d.key] = staleOf(base, d.data).length > 0 || locsOf(d.data).some((x) => x.loc.ar?.trim() && LANGS.some((l) => !x.loc[l]?.trim()))
+        } catch {
+          /* shown as an ordinary draft */
+        }
+      }
+      if (alive) setStale(out)
+    })()
+    return () => {
+      alive = false
+    }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [draftKeys])
+
+  const dirty = open ? !sameItem(open.now, open.saved) : false
+  // Every keystroke is kept in this browser until it is saved or dropped, new items included.
+  useEffect(() => {
+    if (open) keepLocal(open.key, dirty && (open.base || isWritten(open.now)) ? { data: open.now, from: open.base } : null)
+  }, [open, dirty])
+  const openKeyNow = open?.key
+  useEffect(() => setLocals(readLocals()), [openKeyNow, view, busy])
+  useEffect(() => {
+    // Keeps a focused field clear of the action bar at the foot of the screen.
+    const root = document.documentElement
+    root.style.scrollPaddingBottom = "110px"
+    return () => {
+      root.style.scrollPaddingBottom = ""
+    }
+  }, [])
+
+  const show = (o: Open) => {
+    setOpen(o)
+    requestAnimationFrame(() => {
+      window.scrollTo({ top: 0 })
+      editorTop.current?.focus({ preventScroll: true })
+    })
+  }
+
+  /** The next free number, counting files, drafts, and what is still only in this browser. */
+  const nextRef = async (kind: Kind) => {
+    const prefix = kind === "issues" ? "F" : "M"
+    const mine = [...Object.keys(drafts), ...Object.keys(readLocals())].filter((k) => new RegExp(`^${prefix}\\d+$`).test(k))
+    const used = [...(await listDir(token, KINDS[kind].dir!, MAIN)).map((f) => f.name), ...mine]
+    return `${prefix}${Math.max(0, ...used.map(numOf)) + 1}`
+  }
+
+  const openKey = (kind: Kind, key: string) =>
+    run(async () => {
+      const pub = await readPublished(kind, key)
+      const draft = drafts[key]
+      const work: Work | undefined = readLocals()[key] ?? draft
+      if (!work) {
+        if (!pub.base) throw new Error("لم تُوجد هذه المادة.")
+        return show({ kind, key, ...pub, saved: pub.base, now: pub.base })
+      }
+      if (!work.from && pub.base) {
+        // Written here as new, and meanwhile someone published another under its number.
+        const ref = await nextRef(kind)
+        const now = { ...work.data, ref, id: kind === "issues" ? "" : work.data.id }
+        keepLocal(key, null)
+        show({ kind, key: ref, was: draft && key, base: null, saved: null, now })
+        return setError(`الرقم ${displayRef(key, "ar")} أخذته مادة أخرى نُشرت، فصار رقم مادتك ${displayRef(ref, "ar")}. احفظها أو انشرها.`)
+      }
+      const { value, clashes } = merge(work.from, work.data, pub.base)
+      const now = value as Item
+      show({ kind, key, ...pub, saved: draft && sameItem(draft.data, now) ? draft.data : draft ? null : pub.base, now })
+      if (clashes.length) setError(`نُشر تعديل آخر على هذه المادة وأنت تعدّلها. المعروض كلامك أنت في: ${clashes.join("، ")}. راجعه مع المنشور قبل النشر.`)
+      else if (!sameItem(work.from, pub.base)) setDone("نُشر تعديل آخر على هذه المادة، ودمجناه مع تعديلك.")
+      else if (readLocals()[key]) setDone("رجّعنا لك تعديلات ما حفظتها من قبل.")
+    })
+
+  const create = (kind: Kind, title = "") =>
+    run(async () => {
+      const ref = await nextRef(kind)
+      setView(kind)
+      show({ kind, key: ref, base: null, saved: null, now: blankItem(kind, ref, title) })
+    })
+
+  /** An issue's id is its book and the next free number, as the builder expects. */
+  const withId = (o: Open): Item => {
+    if (o.kind !== "issues" || o.base || !index) return o.now
+    const book = String(o.now.bookId)
+    if (String(o.now.id).startsWith(`${book}-`)) return o.now
+    const taken = [...index.issues, ...Object.values(drafts).map((d) => d.data)].filter((i) => i.bookId === book && String(i.id).startsWith(`${book}-`))
+    // Hidden issues are not in the index; the number of files is a floor that clears them.
+    return { ...o.now, id: `${book}-${Math.max(lists.issues?.length ?? 0, ...taken.map((i) => numOf(String(i.id)))) + 1}` }
+  }
+
+  /** What was sent is now saved. Anything typed while it was on its way stays, and stays unsaved. */
+  const settle = (sent: Open, data: Item, patch: Partial<Open>) =>
+    setOpen((o) => o && (o.key === sent.key ? { ...o, ...patch, was: undefined, now: sameItem(o.now, sent.now) ? data : { ...o.now, id: data.id } } : o))
+
+  const removeDraft = async (key: string) => {
+    const draft = drafts[key]
+    if (!draft) return
+    await dropDraft(token, draft)
+    setDrafts(({ [key]: _, ...rest }) => rest)
+  }
+
+  const save = () =>
+    open &&
+    run(async () => {
+      const data = withId(open)
+      const d = await saveDraft(token, { key: open.key, savedAt: new Date().toISOString(), from: open.base, data, sha: drafts[open.key]?.sha })
+      setDrafts((all) => ({ ...all, [open.key]: d }))
+      settle(open, data, { saved: data })
+      setDone("حُفظت المسودّة. الموقع ما تغيّر.")
+      if (open.was) await removeDraft(open.was)
+    })
+
+  const publish = (note: Loc | null) =>
+    open &&
+    run(async () => {
+      let data = withId(open)
+      if (note) data = { ...data, revisedAt: today(), revisionNote: note }
+      const k = KINDS[open.kind]
+      const message = `${open.base ? "تعديل" : "إضافة"} ${open.key} (${k.one}): ${titleOf(data)}`
+      let sha = open.sha
+      try {
+        if (k.dir) sha = await writeJson(token, `${k.dir}/${open.key}.json`, MAIN, data, message, { sha, nl: open.nl })
+        else {
+          // The file is shared: take it as it is now, and change this one entry in it.
+          const f = await readShared(open.kind)
+          const at = f.items.findIndex((i) => i.id === data.id)
+          if (at < 0 || !sameItem(f.items[at], open.base))
+            throw new GitHubError(409, "نُشر تعديل آخر على هذه المادة بعد أن فتحتها. تعديلك محفوظ: افتحها من القائمة من جديد وندمج الاثنين.")
+          await writeJson(token, k.file!, MAIN, setAt(f.data, [k.field!, at], data), message, { sha: f.sha, nl: f.nl })
+        }
+      } catch (e) {
+        // The line dropped: it may have arrived and only the answer been lost. Ask before calling it a failure.
+        if (!(e instanceof GitHubError) || e.status !== 0) throw e
+        const now = await readPublished(open.kind, open.key)
+        if (!sameItem(now.base, data)) throw e
+        sha = now.sha
+      }
+      settle(open, data, { base: data, saved: data, sha })
+      setLists((l) => {
+        const row = entryOf(open.kind, data)
+        const old = l[open.kind] ?? []
+        return { ...l, [open.kind]: old.some((e) => e.key === row.key) ? old.map((e) => (e.key === row.key ? row : e)) : [...old, row] }
+      })
+      setDone("نُشرت. تظهر في الموقع خلال دقيقتين تقريباً.")
+      try {
+        await removeDraft(open.key)
+        if (open.was) await removeDraft(open.was)
+      } catch {
+        setDone("نُشرت، وبقيت مسودّتها القديمة في القائمة لأن الاتصال انقطع. احذفها من داخل المادة.")
+      }
+    })
+
+  const discard = () => {
+    if (!open) return
+    const draft = drafts[open.key]
+    if (!window.confirm(draft ? "تحذف المسودّة والتعديلات؟ المنشور في الموقع لا يتأثر." : "تلغي التعديلات التي لم تحفظها؟")) return
+    void run(async () => {
+      await removeDraft(open.key)
+      keepLocal(open.key, null)
+      setOpen(open.base ? { ...open, saved: open.base, now: open.base } : null)
+      setDone("رجعت كما كانت.")
+    })
+  }
+
+  const go = (v: View) => {
+    setView(v)
+    setOpen(null)
+    setQuery("")
+    setFilter("all")
+    setMenu(false)
+    setError(null)
+    setDone(null)
+  }
+
+  const chapters = useMemo<ChapterRow[]>(() => {
+    const seen = new Map<string, ChapterRow>()
+    for (const [rows, article] of [[index?.issues, false], [index?.articles, true]] as const)
+      for (const i of rows ?? []) {
+        const bookId = article ? "" : String(i.bookId)
+        if (i.chapter && !seen.has(bookId + i.chapter.ar)) seen.set(bookId + i.chapter.ar, { bookId, name: i.chapter })
+      }
+    return [...seen.values()]
+  }, [index])
+  const titles = useMemo(
+    () => Object.fromEntries([...(index?.issues ?? []), ...(index?.articles ?? [])].map((i) => [i.ref, titleOf(i)])),
+    [index],
+  )
+
+  const rows = useMemo(() => {
+    if (!kind || !lists[kind]) return null
+    const published = lists[kind]!
+    const mine: Record<string, Work> = { ...drafts, ...locals }
+    const fresh = Object.keys(mine).filter((k) => kindOf(k) === kind && !published.some((e) => e.key === k))
+    const words = fold(query).split(/\s+/).filter(Boolean)
+    return [...fresh.map((k) => entryOf(kind, mine[k].data)), ...published].filter(
+      (e) =>
+        words.every((w) => e.search.includes(w)) &&
+        (filter === "all" ||
+          (filter === "drafts" && (drafts[e.key] || locals[e.key] || e.hidden)) ||
+          (filter === "stale" && stale[e.key]) ||
+          (filter === "revised" && e.revised)),
+    )
+  }, [kind, lists, drafts, locals, stale, query, filter])
+
+  const nav = (
+    <nav aria-label="أقسام الإدارة" className="flex flex-col gap-1">
+      {NAV.map(({ key, label, Icon }) => (
+        <button
+          key={key}
+          type="button"
+          aria-current={view === key ? "page" : undefined}
+          onClick={() => go(key)}
+          className={`flex min-h-12 items-center gap-3 rounded-xl px-3.5 text-start text-base font-semibold transition-colors ${
+            view === key ? "bg-primary text-primary-foreground" : "text-foreground hover:bg-white/10"
+          }`}
+        >
+          <Icon className="size-5" aria-hidden="true" />
+          <span className="flex-1">{label}</span>
+          {key !== "stats" && lists[key] ? <span className="text-sm tabular-nums">{lists[key]!.length}</span> : null}
+        </button>
+      ))}
+    </nav>
+  )
+  const links = (
+    <div className="flex flex-col items-center gap-1">
+      {themeSwitch}
+      <a href="/ar" target="_blank" rel="noreferrer" className="inline-flex min-h-11 items-center gap-2 text-[15px] text-foreground hover:underline">
+        <ExternalLink className="size-4" aria-hidden="true" />
+        افتح الموقع
+      </a>
+      <button type="button" onClick={onOut} className="inline-flex min-h-11 items-center gap-2 text-[15px] text-foreground hover:underline">
+        <LogOut className="size-4" aria-hidden="true" />
+        خروج
+      </button>
+    </div>
+  )
+
+  return (
+    <div className="min-h-dvh bg-background text-foreground lg:flex">
+      <aside className="dark sticky top-0 z-30 bg-[#0a2f2b] text-foreground lg:flex lg:h-dvh lg:w-60 lg:shrink-0 lg:flex-col lg:gap-6 lg:overflow-y-auto lg:p-3.5">
+        <div className="flex items-center gap-3 px-3.5 py-3 lg:px-2">
+          <BrandMark className="size-9 lg:size-11" />
+          <div className="flex-1">
+            <p className="text-lg font-bold leading-tight text-white lg:text-2xl">تبيان</p>
+            <p className="text-sm text-muted-foreground">لوحة الإدارة</p>
+          </div>
+          <button
+            type="button"
+            aria-expanded={menu}
+            aria-label="القائمة"
+            onClick={() => setMenu(!menu)}
+            className="flex size-11 items-center justify-center rounded-full border border-white/15 bg-white/5 lg:hidden"
+          >
+            {menu ? <X className="size-5" aria-hidden="true" /> : <Menu className="size-5" aria-hidden="true" />}
+          </button>
+        </div>
+        <div className={`${menu ? "flex" : "hidden"} flex-col gap-4 px-3.5 pb-4 lg:flex lg:flex-1 lg:justify-between lg:p-0`}>
+          {nav}
+          {links}
+        </div>
+      </aside>
+
+      <main className="min-w-0 flex-1 px-4 py-5 lg:px-8 lg:py-7">
+        <div aria-live="polite">
+          {error ? (
+            <div className="mb-4 flex items-start gap-3 rounded-2xl border border-red-800/40 bg-red-500/10 p-4 text-base text-red-800 dark:border-red-300/40 dark:text-red-300">
+              <AlertTriangle className="mt-1 size-5 shrink-0" aria-hidden="true" />
+              <span className="flex-1">{error}</span>
+              <button type="button" onClick={() => setError(null)} aria-label="إغلاق" className="-m-2 flex size-11 shrink-0 items-center justify-center">
+                <X className="size-5" aria-hidden="true" />
+              </button>
+            </div>
+          ) : done ? (
+            <p className="mb-4 flex items-center gap-3 rounded-2xl bg-secondary p-4 text-base">
+              <Check className="size-5 shrink-0 text-gold" aria-hidden="true" />
+              {done}
+            </p>
+          ) : null}
+        </div>
+
+        {!kind ? (
+          <div className="mx-auto flex max-w-6xl flex-col gap-4">
+            <StatsView token={token} titles={titles} onWrite={(t) => void create("issues", t)} />
+          </div>
+        ) : (
+          <div className="mx-auto flex max-w-[1180px] gap-7">
+            <section className={`w-full xl:block xl:w-96 xl:shrink-0 ${open ? "hidden" : ""}`}>
+              <div className="flex items-center justify-between gap-2">
+                <h1 className="text-[27px] font-bold">{KINDS[kind].label}</h1>
+                <div className="flex items-center gap-2">
+                  <button
+                    type="button"
+                    disabled={busy}
+                    aria-label="حدّث القائمة"
+                    title="حدّث القائمة"
+                    onClick={() =>
+                      void run(async () => {
+                        setDrafts(await loadDrafts(token))
+                        await load(kind)
+                      })
+                    }
+                    className={`${btn} w-11 px-0`}
+                  >
+                    <RefreshCw className={`size-4.5 shrink-0 ${busy ? "animate-spin" : ""}`} aria-hidden="true" />
+                  </button>
+                  {KINDS[kind].canAdd ? (
+                    <button type="button" disabled={busy || !index} onClick={() => void create(kind)} className={btn}>
+                      <Plus className="size-4.5" aria-hidden="true" />
+                      جديدة
+                    </button>
+                  ) : null}
+                </div>
+              </div>
+              <label className="relative mt-3 block">
+                <span className="sr-only">ابحث في القائمة</span>
+                <Search className="pointer-events-none absolute inset-y-0 start-4 my-auto size-5 text-muted-foreground" aria-hidden="true" />
+                <input
+                  type="search"
+                  value={query}
+                  onChange={(e) => setQuery(e.target.value)}
+                  placeholder="ابحث برقم أو كلمة"
+                  className={`${input} min-h-12 rounded-full ps-12`}
+                />
+              </label>
+              <div role="group" aria-label="اعرض" className="mt-3 flex flex-wrap gap-1.5">
+                {FILTERS.filter(([f]) => f !== "revised" || kind === "issues").map(([f, n]) => (
+                  <button
+                    key={f}
+                    type="button"
+                    aria-pressed={filter === f}
+                    onClick={() => setFilter(f)}
+                    className={`min-h-11 rounded-full px-3.5 text-[15px] font-semibold ${filter === f ? "bg-primary text-primary-foreground" : "bg-secondary"}`}
+                  >
+                    {n}
+                  </button>
+                ))}
+              </div>
+              {rows ? (
+                <ul className="mt-3 flex list-none flex-col gap-1 p-0 xl:max-h-[calc(100dvh-15rem)] xl:overflow-y-auto xl:[scrollbar-width:thin]">
+                  {rows.map((e) => {
+                    const mark = locals[e.key] ? "لم تُحفظ" : stale[e.key] ? "تحتاج ترجمة" : drafts[e.key] ? "مسودّة" : e.hidden ? "مخفيّة" : e.recent ? "معدّلة" : ""
+                    return (
+                      <li key={e.key}>
+                        <button
+                          type="button"
+                          disabled={busy}
+                          aria-current={open?.key === e.key || undefined}
+                          onClick={() => void openKey(kind, e.key)}
+                          className={`flex w-full flex-col gap-0.5 rounded-xl border px-3.5 py-2.5 text-start transition-colors ${
+                            open?.key === e.key ? "border-primary bg-card" : "border-transparent hover:bg-card"
+                          }`}
+                        >
+                          {e.ref || mark ? (
+                            <span className="flex justify-between gap-2 text-sm text-gold">
+                              <span>{e.ref}</span>
+                              <span>{mark}</span>
+                            </span>
+                          ) : null}
+                          <span className="text-base font-semibold leading-normal">{e.title || "بلا عنوان"}</span>
+                        </button>
+                      </li>
+                    )
+                  })}
+                  {rows.length ? null : <li className="p-4 text-base text-muted-foreground">لا شيء هنا.</li>}
+                </ul>
+              ) : (
+                <p className="mt-6 flex items-center gap-2 text-base text-muted-foreground">
+                  {error ? "لم تُحمّل القائمة. اضغط زرّ التحديث." : "لحظة…"}
+                </p>
+              )}
+            </section>
+            <div ref={editorTop} tabIndex={-1} className={`min-w-0 flex-1 outline-none ${open ? "" : "hidden xl:block"}`}>
+              {open ? (
+                <Editor
+                  key={open.key}
+                  open={open}
+                  busy={busy}
+                  dirty={dirty}
+                  hasDraft={Boolean(drafts[open.key])}
+                  chapters={chapters}
+                  onChange={(now) => {
+                    setDone(null)
+                    setOpen((o) => o && { ...o, now })
+                  }}
+                  onBack={() => {
+                    setOpen(null)
+                    setDone(null)
+                  }}
+                  onSave={() => void save()}
+                  onPublish={(n) => void publish(n)}
+                  onDiscard={discard}
+                />
+              ) : (
+                <p className="mt-24 text-center text-lg text-muted-foreground">اختر من القائمة لتعدّل.</p>
+              )}
+            </div>
+          </div>
+        )}
+      </main>
+    </div>
+  )
+}
+
+function kindOf(key: string): Kind {
+  if (/^F\d+$/.test(key)) return "issues"
+  if (/^M\d+$/.test(key)) return "articles"
+  return key.split("-")[0] as Kind
+}
+
+function Editor({
+  open,
+  busy,
+  dirty,
+  hasDraft,
+  chapters,
+  onChange,
+  onBack,
+  onSave,
+  onPublish,
+  onDiscard,
+}: {
+  open: Open
+  busy: boolean
+  dirty: boolean
+  hasDraft: boolean
+  chapters: ChapterRow[]
+  onChange: (i: Item) => void
+  onBack: () => void
+  onSave: () => void
+  onPublish: (note: Loc | null) => void
+  onDiscard: () => void
+}) {
+  const { kind, now, base } = open
+  const [lang, setLang] = useState<Lang>("ar")
+  const [preview, setPreview] = useState(false)
+  const [asking, setAsking] = useState(false)
+
+  const problems = useMemo(() => {
+    // What is already live with a fault must not lock the owner out of correcting something else in it.
+    const old = new Set(base ? check(kind, base).map((p) => p.msg) : [])
+    return check(kind, now)
+      .filter((p) => base || p.msg !== "المعرّف ناقص" || kind !== "issues")
+      .map((p) => (old.has(p.msg) ? { ...p, hard: false } : p))
+  }, [kind, now, base])
+  const hard = problems.filter((p) => p.hard)
+  const stale = useMemo(() => staleOf(base, now), [base, now])
+  const changed = !sameItem(base, now)
+  const canPreview = kind === "issues" || kind === "articles"
+  const state = busy ? "لحظة…" : dirty ? "تعديلات لم تُحفظ" : hasDraft ? "مسودّة محفوظة" : base ? "منشورة" : "جديدة"
+  const where = [now.ref ? displayRef(String(now.ref), "ar") : "", (now.chapter as Loc | undefined)?.ar].filter(Boolean).join(" · ")
+
+  const set = (path: (string | number)[], value: unknown) => {
+    const next = setAt(now, path, value)
+    // An emptied choice leaves no key behind, so the file reads as if it was never set.
+    if (value === undefined) {
+      const parent = getAt(next, path.slice(0, -1)) as Record<string | number, unknown>
+      delete parent[path[path.length - 1]]
+    }
+    onChange(next)
+  }
+
+  return (
+    <EditCtx.Provider value={{ item: now, lang, set }}>
+      <div className="flex flex-col gap-4 pb-28 lg:pb-8">
+        <button type="button" onClick={onBack} className="inline-flex min-h-11 items-center gap-1 self-start text-base font-semibold text-gold hover:underline xl:hidden">
+          <ChevronRight className="size-5" aria-hidden="true" />
+          كل {KINDS[kind].label}
+        </button>
+        <div className="flex flex-wrap items-center justify-between gap-3">
+          <h2 className="text-base">
+            {where ? <strong className="text-gold">{where} · </strong> : null}
+            <span className="text-muted-foreground">{state}</span>
+          </h2>
+          <div className="fixed inset-x-0 bottom-0 z-20 flex gap-2 border-t border-border bg-background p-3 pb-[calc(0.75rem+env(safe-area-inset-bottom))] lg:static lg:border-0 lg:p-0 *:flex-1 lg:*:flex-none">
+            {canPreview ? (
+              <button type="button" onClick={() => setPreview(true)} className={btn}>
+                <Eye className="size-4.5" aria-hidden="true" />
+                معاينة
+              </button>
+            ) : null}
+            <button type="button" disabled={busy || !dirty} onClick={onSave} className={btn}>
+              <Bookmark className="size-4.5" aria-hidden="true" />
+              مسودّة
+            </button>
+            <button type="button" disabled={busy || !changed} onClick={() => setAsking(true)} className={btnGold}>
+              <Check className="size-4.5" aria-hidden="true" />
+              انشر
+            </button>
+          </div>
+        </div>
+
+        <div role="group" aria-label="لغة التحرير" className="flex gap-1 overflow-x-auto border-b border-border [scrollbar-width:none] sm:gap-4">
+          {LANGS.map((l) => {
+            const bad = hard.filter((p) => p.lang === l).length + stale.filter((s) => s.lang === l).length
+            return (
+              <button
+                key={l}
+                type="button"
+                aria-pressed={lang === l}
+                onClick={() => setLang(l)}
+                className={`inline-flex min-h-12 shrink-0 items-center gap-1.5 border-b-[3px] px-2 text-base font-semibold ${
+                  lang === l ? "border-primary" : "border-transparent text-muted-foreground"
+                }`}
+              >
+                {LANG_LABEL[l]}
+                {bad ? (
+                  <span className="min-w-5.5 rounded-full bg-red-700 px-1.5 text-center text-[13px] font-bold text-white dark:bg-red-300 dark:text-[#0b1f1d]">
+                    {bad}
+                    <span className="sr-only"> تحتاج إكمالاً</span>
+                  </span>
+                ) : (
+                  <Check className="size-4 text-gold" aria-hidden="true" />
+                )}
+              </button>
+            )
+          })}
+        </div>
+        {stale.some((s) => s.lang === lang) ? (
+          <p className="rounded-2xl bg-secondary p-4 text-base">
+            <strong>تحتاج تحديث:</strong> تغيّر العربي وبقيت {LANG_LABEL[lang]} على النصّ القديم في{" "}
+            {stale.filter((s) => s.lang === lang).map((s) => s.where).join("، ")}.
+          </p>
+        ) : null}
+
+        <ItemForm kind={kind} isNew={!base} chapters={chapters} />
+
+        <section className="rounded-2xl bg-card p-4 sm:p-5">
+          <h3 className="text-base font-bold">قبل النشر</h3>
+          {stale.length ? (
+            <p className="mt-2 flex items-start gap-2 text-[15px] text-red-800 dark:text-red-300">
+              <AlertTriangle className="mt-1 size-4 shrink-0" aria-hidden="true" />
+              تغيّر العربي، وتحتاج تحديث: {[...new Set(stale.map((s) => LANG_LABEL[s.lang]))].join("، ")}.
+            </p>
+          ) : null}
+          {problems.length ? (
+            <ul className="mt-2 flex list-none flex-col gap-1.5 p-0 text-[15px]">
+              {problems.map((p, i) => (
+                <li key={i} className={`flex items-start gap-2 ${p.hard ? "text-red-800 dark:text-red-300" : "text-muted-foreground"}`}>
+                  <AlertTriangle className="mt-1 size-4 shrink-0" aria-hidden="true" />
+                  <span>{p.msg}</span>
+                </li>
+              ))}
+            </ul>
+          ) : stale.length ? null : (
+            <p className="mt-2 flex items-center gap-2 text-[15px]">
+              <Check className="size-4.5 text-gold" aria-hidden="true" />
+              كل شيء مكتمل باللغات الخمس.
+            </p>
+          )}
+        </section>
+        {hasDraft || dirty ? (
+          <button type="button" disabled={busy} onClick={onDiscard} className="inline-flex min-h-11 items-center gap-2 self-start text-[15px] font-semibold text-red-800 hover:underline dark:text-red-300">
+            <Trash2 className="size-4.5" aria-hidden="true" />
+            {hasDraft ? "احذف المسودّة" : "ألغِ التعديلات"}
+          </button>
+        ) : null}
+      </div>
+
+      {preview ? <Preview kind={kind} item={now} lang={lang} onClose={() => setPreview(false)} /> : null}
+      {asking ? (
+        <PublishSheet
+          open={open}
+          hard={hard.length}
+          stale={stale}
+          onClose={() => setAsking(false)}
+          onSave={
+            dirty
+              ? () => {
+                  setAsking(false)
+                  onSave()
+                }
+              : null
+          }
+          onPublish={(n) => {
+            setAsking(false)
+            onPublish(n)
+          }}
+        />
+      ) : null}
+    </EditCtx.Provider>
+  )
+}
+
+/** The last question before it goes live: is anything missing, and should readers be told? */
+function PublishSheet({
+  open,
+  hard,
+  stale,
+  onClose,
+  onSave,
+  onPublish,
+}: {
+  open: Open
+  hard: number
+  stale: { lang: Lang; where: string }[]
+  onClose: () => void
+  onSave: (() => void) | null
+  onPublish: (note: Loc | null) => void
+}) {
+  const [fine, setFine] = useState(false)
+  const [tell, setTell] = useState(false)
+  const [note, setNote] = useState<Loc>(emptyLoc())
+  const canTell = open.kind === "issues" && Boolean(open.base)
+  const ready = !hard && (!stale.length || fine) && (!tell || LANGS.every((l) => note[l].trim()))
+  const langs = LANGS.filter((l) => stale.some((s) => s.lang === l))
+  return (
+    <Modal open onClose={onClose} title={open.base ? "نشر التعديل" : `نشر ${KINDS[open.kind].one} جديدة`} closeLabel="إغلاق">
+      <div className="flex flex-col gap-4 text-base">
+        {hard ? (
+          <p>{hard === 1 ? "باقي ملاحظة واحدة تمنع النشر" : `باقي ${hard} ملاحظات تمنع النشر`}، وهي مكتوبة بالأحمر آخر الصفحة.</p>
+        ) : stale.length ? (
+          <div className="flex flex-col gap-3 rounded-2xl bg-secondary p-4">
+            <p>
+              غيّرت العربي، وباقي على النصّ القديم: <strong>{langs.map((l) => LANG_LABEL[l]).join("، ")}</strong>.
+            </p>
+            <p className="text-muted-foreground">احفظها مسودّة ليترجمها الفريق، ثم انشر الخمس معاً.</p>
+            <label className="flex min-h-11 items-center gap-3">
+              <input type="checkbox" checked={fine} onChange={(e) => setFine(e.target.checked)} className="size-5 shrink-0 accent-[#f0b73f]" />
+              التعديل إملائي، والترجمات صحيحة كما هي
+            </label>
+          </div>
+        ) : (
+          <p>ينشر اللغات الخمس معاً، ويظهر في الموقع خلال دقيقتين تقريباً.</p>
+        )}
+        {canTell && !hard ? (
+          <>
+            <label className="flex min-h-11 items-center gap-3">
+              <input type="checkbox" checked={tell} onChange={(e) => setTell(e.target.checked)} className="size-5 shrink-0 accent-[#f0b73f]" />
+              تغيّر الحكم أو المرجع: أظهر للزوار «معدّلة» مع السبب
+            </label>
+            {tell
+              ? LANGS.map((l) => (
+                  <label key={l} className="flex flex-col gap-1 text-[15px] font-semibold">
+                    السبب ({LANG_LABEL[l]})
+                    <textarea rows={2} dir={l === "ar" ? "rtl" : "ltr"} value={note[l]} onChange={(e) => setNote({ ...note, [l]: e.target.value })} className={`${input} font-normal`} />
+                  </label>
+                ))
+              : null}
+          </>
+        ) : null}
+        <div className="flex flex-wrap gap-2 *:flex-1">
+          {onSave ? (
+            <button type="button" onClick={onSave} className={btn}>
+              احفظ مسودّة
+            </button>
+          ) : null}
+          <button type="button" disabled={!ready} onClick={() => onPublish(tell ? note : null)} className={btnGold}>
+            انشر الآن
+          </button>
+        </div>
+      </div>
+    </Modal>
+  )
+}

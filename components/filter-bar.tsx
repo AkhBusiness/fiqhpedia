@@ -107,7 +107,7 @@ export function FilterBar({
           {ui.savedItems[lang]}
           {savedCount > 0 ? (
             <span
-              className={`text-[11px] font-semibold tabular-nums ${
+              className={`text-[13px] font-semibold tabular-nums ${
                 scope === "saved" ? "text-primary-foreground" : "text-muted-foreground"
               }`}
             >
@@ -122,7 +122,7 @@ export function FilterBar({
         quiet during ordinary browsing. */}
     {searching ? (
       <div className="flex flex-wrap items-center gap-2">
-        <span className="text-xs font-medium text-muted-foreground">
+        <span className="text-[13px] font-medium text-muted-foreground">
           {ui.searchScopeLabel[lang]}
         </span>
         <div
@@ -146,7 +146,7 @@ export function FilterBar({
             </button>
           ))}
         </div>
-        <span className="text-xs text-muted-foreground/70">{ui.searchFiqhOnly[lang]}</span>
+        <span className="text-[13px] text-muted-foreground/70">{ui.searchFiqhOnly[lang]}</span>
       </div>
     ) : null}
     </div>

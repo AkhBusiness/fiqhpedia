@@ -122,7 +122,7 @@ export function SchoolSelectorModal({
           />
         ) : showLanguageStep ? (
           <div className="flex flex-col gap-3">
-            <span className="text-[11px] font-semibold uppercase tracking-wide text-muted-foreground">
+            <span className="text-[13px] font-semibold uppercase tracking-wide text-muted-foreground">
               {ui.stepLabel[lang]} 1 / 2
             </span>
             {langLabels.map((l) => {
@@ -148,7 +148,7 @@ export function SchoolSelectorModal({
                   <Flag code={l.flagCode} size={36} />
                   <span className="min-w-0 flex-1">
                     <span className="block text-base font-bold text-foreground">{l.label}</span>
-                    <span className="mt-0.5 block text-xs font-medium text-muted-foreground">{l.short}</span>
+                    <span className="mt-0.5 block text-[13px] font-medium text-muted-foreground">{l.short}</span>
                   </span>
                   {active ? (
                     <span className="flex size-5 items-center justify-center rounded-full bg-primary text-primary-foreground">
@@ -163,13 +163,13 @@ export function SchoolSelectorModal({
         <div className="flex flex-col gap-3">
           {withLanguageStep ? (
             <div className="flex items-center justify-between gap-2">
-              <span className="text-[11px] font-semibold uppercase tracking-wide text-muted-foreground">
+              <span className="text-[13px] font-semibold uppercase tracking-wide text-muted-foreground">
                 {ui.stepLabel[lang]} 2 / 2
               </span>
               <button
                 type="button"
                 onClick={() => setStep(1)}
-                className="rounded-full border border-white/10 bg-white/5 px-3 py-1 text-xs font-semibold text-muted-foreground transition-colors hover:text-white"
+                className="min-h-11 rounded-full border border-white/10 bg-white/5 px-4 py-1 text-[13px] font-semibold text-muted-foreground transition-colors hover:text-white"
               >
                 {ui.back[lang]}
               </button>
@@ -187,7 +187,7 @@ export function SchoolSelectorModal({
               </span>
               <span className="min-w-0 flex-1">
                 <span className="block text-sm font-bold text-foreground">{ui.chooseCountry[lang]}</span>
-                <span className="mt-0.5 block text-pretty text-xs leading-relaxed text-muted-foreground">
+                <span className="mt-0.5 block text-pretty text-[13px] leading-relaxed text-muted-foreground">
                   {ui.chooseCountryDesc[lang]}
                 </span>
               </span>
@@ -208,7 +208,7 @@ export function SchoolSelectorModal({
             </span>
             <span className="min-w-0 flex-1">
               <span className="block text-sm font-bold text-foreground">{ui.showAllSchools[lang]}</span>
-              <span className="mt-0.5 block text-pretty text-xs leading-relaxed text-muted-foreground">
+              <span className="mt-0.5 block text-pretty text-[13px] leading-relaxed text-muted-foreground">
                 {ui.showAllSchoolsDesc[lang]}
               </span>
             </span>
@@ -229,7 +229,7 @@ export function SchoolSelectorModal({
                     onApply({ mode: "single", school: school.key })
                     onClose()
                   }}
-                  className={`flex items-center gap-2 rounded-xl border ${school.color.border} bg-white/[0.02] px-3 py-2.5 text-start text-sm font-semibold transition-all duration-200 ${school.color.ring} ${school.color.glow}`}
+                  className={`flex min-h-11 items-center gap-2 rounded-xl border ${school.color.border} bg-white/[0.02] px-3 py-2.5 text-start text-sm font-semibold transition-all duration-200 ${school.color.ring} ${school.color.glow}`}
                 >
                   <span className={`size-2.5 shrink-0 rounded-full ${school.color.dot}`} aria-hidden="true" />
                   <span className="truncate text-foreground">{school.name[lang]}</span>
@@ -249,7 +249,7 @@ export function SchoolSelectorModal({
             </span>
             <span className="min-w-0 flex-1">
               <span className="block text-sm font-bold text-foreground">{ui.dualComparison[lang]}</span>
-              <span className="mt-0.5 block text-pretty text-xs leading-relaxed text-muted-foreground">
+              <span className="mt-0.5 block text-pretty text-[13px] leading-relaxed text-muted-foreground">
                 {ui.dualComparisonDesc[lang]}
               </span>
             </span>

@@ -306,7 +306,7 @@ export function IssueCard({
                           <Link
                             href={`/${lang}/sources#${sourceAnchor(ref.ar)}`}
                             title={ui.sourceLinkTitle[lang]}
-                            className="underline decoration-white/20 decoration-dotted underline-offset-4 hover:text-foreground hover:decoration-current"
+                            className="inline-block py-1.5 underline decoration-white/20 decoration-dotted underline-offset-4 hover:text-foreground hover:decoration-current"
                           >
                             {ref[lang]}
                           </Link>

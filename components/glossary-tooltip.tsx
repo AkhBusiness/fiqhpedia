@@ -250,14 +250,14 @@ export function GlossaryTooltip({ term, lang, children }: GlossaryTooltipProps) 
             <BookOpen className="size-3.5 text-gold" aria-hidden="true" />
             <span className="text-sm font-bold text-foreground">{term.term[lang]}</span>
           </span>
-          <span className="block text-pretty text-xs leading-relaxed text-muted-foreground">
+          <span className="block text-pretty text-[13px] leading-relaxed text-muted-foreground">
             {term.definition[lang]}
           </span>
           {/* The popover gives the one-line gloss; the full entry (لغةً /
               اصطلاحاً / شرعاً) lives in the glossary tab. */}
           <a
             href={`/${lang}/glossary#${glossaryAnchor(term.id)}`}
-            className="mt-2 inline-flex items-center gap-1 text-xs font-semibold text-gold underline-offset-4 hover:underline"
+            className="mt-2 inline-flex items-center gap-1 text-[13px] font-semibold text-gold underline-offset-4 hover:underline"
           >
             {ui.glossaryOpen[lang]}
             <ArrowUpRight className="size-3" aria-hidden="true" />

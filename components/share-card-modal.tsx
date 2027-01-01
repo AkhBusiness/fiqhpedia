@@ -90,7 +90,7 @@ export function ShareCardModal({ issue, lang, visibleSchools, onClose }: ShareCa
                 <div className="text-sm font-bold leading-tight" style={{ color: "#f3f6f1" }}>
                   {ui.appTitle[lang]}
                 </div>
-                <div className="text-[11px]" style={{ color: "#b9cfc8" }}>
+                <div className="text-[13px]" style={{ color: "#b9cfc8" }}>
                   {bookName}
                   {issue.chapter ? ` — ${issue.chapter[lang]}` : ""}
                 </div>
@@ -118,7 +118,7 @@ export function ShareCardModal({ issue, lang, visibleSchools, onClose }: ShareCa
                   >
                     <div className="mb-1 flex items-center gap-2">
                       <span className="size-2 rounded-full" style={{ background: hex }} aria-hidden="true" />
-                      <span className="text-xs font-bold" style={{ color: hex }}>
+                      <span className="text-[13px] font-bold" style={{ color: hex }}>
                         {s.name[lang]}
                       </span>
                     </div>
@@ -126,7 +126,7 @@ export function ShareCardModal({ issue, lang, visibleSchools, onClose }: ShareCa
                       {r.ruling[lang]}
                     </p>
                     {r.references.length > 0 ? (
-                      <p className="mt-1 text-[10px]" style={{ color: "#b9cfc8" }}>
+                      <p className="mt-1 text-[13px]" style={{ color: "#b9cfc8" }}>
                         {ui.reference[lang]}: {r.references.map((ref) => ref[lang]).join(" — ")}
                       </p>
                     ) : null}
@@ -140,10 +140,10 @@ export function ShareCardModal({ issue, lang, visibleSchools, onClose }: ShareCa
               className="mt-4 flex items-center justify-between"
               style={{ borderTop: "1px solid rgba(255,255,255,0.08)", paddingTop: "12px" }}
             >
-              <span className="text-[11px] font-semibold" style={{ color: "#b9cfc8" }}>
+              <span className="text-[13px] font-semibold" style={{ color: "#b9cfc8" }}>
                 {ui.appSubtitle[lang]}
               </span>
-              <span className="text-[11px] font-bold" style={{ color: "#f3f6f1" }}>
+              <span className="text-[13px] font-bold" style={{ color: "#f3f6f1" }}>
                 {ui.issue[lang]} {issue.number}
               </span>
             </div>

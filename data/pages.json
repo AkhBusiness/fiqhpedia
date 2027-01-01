@@ -84,6 +84,23 @@
         "es": "Tibyān presenta lo que una escuela ha establecido sobre una cuestión en su forma general. Su situación puede tener un detalle que cambie el dictamen. Pregunte a un sabio de confianza en su lugar de residencia sobre lo que le concierne, y lleve a esa conversación lo que lea aquí.\n\nSi detecta un error — en un dictamen, una atribución o una traducción —, al pie de cada entrada hay un enlace para informar, y cada aviso se examina.",
         "uk": "«Тібьян» викладає рішення мазгабу з питання в його загальному вигляді. У вашій ситуації може бути деталь, що змінює рішення. Запитайте вченого, якому довіряєте, там, де ви живете, а прочитане тут принесіть із собою як запитання.\n\nЯкщо ви помітили помилку — у рішенні, в атрибуції чи в перекладі, — внизу кожної статті є посилання для повідомлення, і кожне повідомлення розглядається."
       }
+    },
+    {
+      "id": "counting",
+      "heading": {
+        "ar": "ماذا نعدّ من الزيارات؟",
+        "en": "What we count",
+        "ru": "Что мы считаем",
+        "es": "Qué contamos",
+        "uk": "Що ми рахуємо"
+      },
+      "body": {
+        "ar": "نعدّ الزوار وما يُقرأ من المسائل، بلا أسماء ولا ملفات تتبّع ولا إعلانات. والرمز الذي يميّز الزائر في يومه يتبدّل كل يوم، فلا يُعرف به صاحبه.\n\nونحفظ عبارات البحث التي لم نجد لها نتيجة، بلا صاحبها، لنعرف ما ينقص الموقع.",
+        "en": "We count visitors and which entries are read, with no names, no tracking cookies and no advertising. The code that tells one visitor from another changes every day, so it cannot identify anyone.\n\nWe also keep search phrases that found nothing, without who typed them, to learn what the site is missing.",
+        "ru": "Мы считаем посетителей и то, какие статьи читают, — без имён, без файлов слежения и без рекламы. Код, отличающий одного посетителя от другого, меняется каждый день, и узнать по нему человека нельзя.\n\nМы также сохраняем поисковые запросы, по которым ничего не нашлось, не сохраняя, кто их ввёл, — чтобы знать, чего не хватает сайту.",
+        "es": "Contamos los visitantes y qué entradas se leen, sin nombres, sin archivos de rastreo y sin publicidad. El código que distingue a un visitante de otro cambia cada día, de modo que no identifica a nadie.\n\nTambién guardamos las búsquedas que no dieron resultado, sin quién las escribió, para saber qué le falta al sitio.",
+        "uk": "Ми рахуємо відвідувачів і те, які статті читають, — без імен, без файлів стеження та без реклами. Код, що відрізняє одного відвідувача від іншого, змінюється щодня, тож упізнати за ним людину неможливо.\n\nМи також зберігаємо пошукові запити, за якими нічого не знайшлося, не зберігаючи, хто їх увів, — щоб знати, чого бракує сайту."
+      }
     }
   ]
 }

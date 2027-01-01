@@ -3,6 +3,7 @@
 import { useEffect, useMemo, useRef, useState } from "react"
 import { Search, X } from "lucide-react"
 import { categories, glossaryAnchor, type Lang, type SearchResults, ui } from "@/lib/fiqh-data"
+import { count } from "@/lib/count"
 import { entryPath } from "@/lib/site"
 import type { Section } from "@/components/nav-modal"
 
@@ -157,6 +158,20 @@ export function GlobalSearch({ lang, open, onClose, onNavigate, onOpenEntry, ini
     }
     return { hits: out, near }
   }, [query, lang, full])
+
+  // A search that settled on nothing is a question the site has not answered.
+  // Only once the typing stops, and not again for the same words.
+  const missed = useRef("")
+  const q = query.trim()
+  const empty = open && !!full && q.length >= 3 && (hits.length === 0 || near)
+  useEffect(() => {
+    if (!empty || missed.current === q) return
+    const id = setTimeout(() => {
+      missed.current = q
+      count({ lang, miss: q })
+    }, 2500)
+    return () => clearTimeout(id)
+  }, [empty, q, lang])
 
   if (!open) return null
 

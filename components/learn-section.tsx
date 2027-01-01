@@ -37,7 +37,7 @@ export function LearnSection({ lang }: LearnSectionProps) {
           <HelpCircle className="size-4 text-blue-800 dark:text-blue-300" aria-hidden="true" />
           <div>
             <h3 className="text-sm font-bold uppercase tracking-wide text-foreground">{ui.faqTitle[lang]}</h3>
-            <p className="mt-0.5 text-xs text-muted-foreground">{ui.faqSubtitle[lang]}</p>
+            <p className="mt-0.5 text-[13px] text-muted-foreground">{ui.faqSubtitle[lang]}</p>
           </div>
         </div>
         <FaqAccordion faqs={faqs} lang={lang} />

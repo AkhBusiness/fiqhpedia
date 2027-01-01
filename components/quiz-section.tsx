@@ -91,7 +91,7 @@ function readBest(): Record<string, number> {
 
 export function QuizSection({ lang }: { lang: Lang }) {
   const [data, setData] = useState<QuizData | null>(null)
-  const [school, setSchool] = useState<SchoolKey>("hanbali")
+  const [school, setSchool] = useState<SchoolKey | null>(null)
   const [book, setBook] = useState("all")
   const [count, setCount] = useState(10)
   const [qs, setQs] = useState<Q[] | null>(null)
@@ -114,18 +114,19 @@ export function QuizSection({ lang }: { lang: Lang }) {
     }
   }, [lang])
 
-  const available = useMemo(() => (data ? selection(data, school, book).length : 0), [data, school, book])
+  // No school is assumed: a reader who has not chosen one chooses it here.
+  const available = useMemo(() => (data && school ? selection(data, school, book).length : 0), [data, school, book])
   const books = useMemo(
     () => categories.filter((c) => data?.questions.some((q) => q.bookId === c.id)),
     [data],
   )
   // A short book cannot fill twenty: the sizes offered stop at what it has.
-  const sizes = !data ? [5, 10, 20] : available < 5 ? (available ? [available] : []) : [5, 10, 20].filter((n) => n <= available)
+  const sizes = !data || !school ? [5, 10, 20] : available < 5 ? (available ? [available] : []) : [5, 10, 20].filter((n) => n <= available)
   const shownCount = [...sizes].reverse().find((n) => n <= count) ?? sizes[0] ?? count
   const bestKey = `${school}|${book}`
 
   const start = (same?: Q[]) => {
-    if (!data) return
+    if (!data || !school) return
     setQs(
       same
         ? same.map((q) => {
@@ -208,16 +209,16 @@ export function QuizSection({ lang }: { lang: Lang }) {
           </fieldset>
 
           <p className="text-[13px] text-muted-foreground" aria-live="polite">
-            {data ? ui.quizAvailable[lang].replace("{n}", String(available)) : "…"}
+            {!school ? ui.chooseSchool[lang] : data ? ui.quizAvailable[lang].replace("{n}", String(available)) : "…"}
             {best[bestKey] !== undefined ? ` · ${ui.quizBest[lang].replace("{p}", String(best[bestKey]))}` : ""}
           </p>
 
-          {data && available === 0 ? (
+          {data && school && available === 0 ? (
             <p className="text-sm text-muted-foreground">{ui.quizNone[lang]}</p>
           ) : (
             <button
               type="button"
-              disabled={!data}
+              disabled={!data || !school}
               onClick={() => start()}
               className="inline-flex min-h-12 items-center justify-center rounded-full bg-primary px-6 text-[15px] font-bold text-primary-foreground transition-opacity hover:opacity-90 disabled:opacity-50"
             >

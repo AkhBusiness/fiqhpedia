@@ -55,7 +55,7 @@ export function NavModal({ open, onClose, lang, active, onSelect }: NavModalProp
               </span>
               <span className="min-w-0 flex-1">
                 <span className="block text-sm font-bold text-foreground">{item.title}</span>
-                <span className="mt-0.5 block text-pretty text-xs leading-relaxed text-muted-foreground">
+                <span className="mt-0.5 block text-pretty text-[13px] leading-relaxed text-muted-foreground">
                   {item.desc}
                 </span>
               </span>

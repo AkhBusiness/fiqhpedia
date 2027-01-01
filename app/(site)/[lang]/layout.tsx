@@ -1,6 +1,7 @@
 import { preload } from "react-dom"
 import type { Metadata, Viewport } from "next"
 import "@/app/globals.css"
+import { VisitCounter } from "@/components/visit-counter"
 import { AppStateProvider } from "@/components/app-state"
 import { LANGS, type Lang, rtlLangs } from "@/lib/fiqh-data"
 import { SITE_URL } from "@/lib/site"
@@ -63,6 +64,7 @@ export default async function LangLayout({
     <html lang={l} dir={dir} className="dark bg-background">
       <body className="antialiased">
         <AppStateProvider>{children}</AppStateProvider>
+        <VisitCounter lang={l} />
       </body>
     </html>
   )

@@ -50,7 +50,7 @@ export function ProcessSteps({ guide, lang }: ProcessStepsProps) {
             <button
               type="button"
               onClick={() => setDone(new Set())}
-              className="flex shrink-0 items-center gap-1.5 rounded-full border border-white/10 bg-white/5 px-3 py-1.5 text-xs font-semibold text-muted-foreground transition-colors hover:text-foreground"
+              className="flex shrink-0 items-center gap-1.5 rounded-full border border-white/10 bg-white/5 px-3 py-1.5 text-[13px] font-semibold text-muted-foreground transition-colors hover:text-foreground"
             >
               <RotateCcw className="size-3.5" aria-hidden="true" />
               {ui.resetView[lang]}
@@ -60,7 +60,7 @@ export function ProcessSteps({ guide, lang }: ProcessStepsProps) {
 
         {/* Progress */}
         <div className="mt-4">
-          <div className="mb-1.5 flex items-center justify-between text-[11px] font-semibold text-muted-foreground">
+          <div className="mb-1.5 flex items-center justify-between text-[13px] font-semibold text-muted-foreground">
             <span>
               {completed} / {total} {ui.stepsLabel[lang]}
             </span>
@@ -112,7 +112,7 @@ export function ProcessSteps({ guide, lang }: ProcessStepsProps) {
                 <div className="flex flex-wrap items-center gap-2">
                   <h4 className="text-sm font-bold text-foreground">{step.title[lang]}</h4>
                   {isCurrent ? (
-                    <span className="rounded-full border border-emerald-500/30 bg-emerald-500/10 px-2 py-0.5 text-[10px] font-bold uppercase tracking-wide text-emerald-800 dark:text-emerald-300">
+                    <span className="rounded-full border border-emerald-500/30 bg-emerald-500/10 px-2 py-0.5 text-[13px] font-bold uppercase tracking-wide text-emerald-800 dark:text-emerald-300">
                       {ui.stepOf[lang]} {i + 1}
                     </span>
                   ) : null}

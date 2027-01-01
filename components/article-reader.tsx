@@ -109,7 +109,7 @@ export function ArticleReader({ proof, lang, onClose }: ArticleReaderProps) {
             <Sparkles className="size-4.5" aria-hidden="true" />
           </span>
           <div className="min-w-0">
-            <span className="block text-[11px] font-semibold uppercase tracking-wide text-muted-foreground">
+            <span className="block text-[13px] font-semibold uppercase tracking-wide text-muted-foreground">
               {ui.deepDive[lang]}
             </span>
             <h2 className="truncate text-sm font-bold text-foreground sm:text-base">{proof.title[lang]}</h2>
@@ -130,7 +130,7 @@ export function ArticleReader({ proof, lang, onClose }: ArticleReaderProps) {
         {/* Sticky mini table of contents */}
         <aside className="hidden w-56 shrink-0 py-8 lg:block">
           <nav className="sticky top-0" aria-label={ui.contents[lang]}>
-            <span className="mb-3 block text-[11px] font-semibold uppercase tracking-wide text-muted-foreground">
+            <span className="mb-3 block text-[13px] font-semibold uppercase tracking-wide text-muted-foreground">
               {ui.contents[lang]}
             </span>
             <ul className="flex flex-col gap-1">

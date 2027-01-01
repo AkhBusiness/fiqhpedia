@@ -157,7 +157,7 @@ export function FiqhSection({ lang, go, filterLabel, onOpenSchoolModal }: FiqhSe
                   {scope !== "saved" && !(searching && searchScope === "all") ? (
                     <>
                       {" · "}
-                      <Link href={`/${lang}/fiqh/${activeCategory}`} className="font-semibold text-foreground/80 underline decoration-white/20 underline-offset-4 hover:text-foreground">
+                      <Link href={`/${lang}/fiqh/${activeCategory}`} className="inline-flex min-h-11 items-center font-semibold text-foreground/80 underline decoration-white/20 underline-offset-4 hover:text-foreground">
                         {ui.bookMapTitle[lang]}
                       </Link>
                     </>

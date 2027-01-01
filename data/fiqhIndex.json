@@ -2766,13 +2766,13 @@
         "es": "¿Cuáles son los tiempos en que se prohíbe la oración, y cuántos son en cada escuela?",
         "uk": "Які часи, в які заборонена молитва, і скільки їх у кожному мазгабі?"
       },
-      "revisedAt": "2026-12-31",
+      "revisedAt": "2027-01-01",
       "revisionNote": {
-        "ar": "الحنفية: الكراهة تبدأ من طلوع الفجر، وتشمل الواجب لغيره. وأُضيفت مستثنيات المالكية والشافعية والحنابلة.",
-        "en": "For the Ḥanafīs: the dislike begins at the break of dawn and includes prayer that is wājib on account of something else. The exceptions of the Mālikīs, Shāfiʿīs and Ḥanbalīs were added.",
-        "ru": "У ханафитов: нежелательность начинается с наступления зари и охватывает обязательное в силу внешней причины. Добавлены исключения у маликитов, шафиитов и ханбалитов.",
-        "es": "Para los hanafíes: la reprobación comienza al despuntar el alba e incluye la oración obligatoria por causa externa (wājib li-ghayrihi). Se añadieron las excepciones malikíes, shafiʿíes y hanbalíes.",
-        "uk": "У ханафітів: небажаність починається з настання зорі та охоплює обов'язкове через зовнішню причину. Додано винятки в малікітів, шафіїтів і ханбалітів."
+        "ar": "الحنفية: الكراهة تبدأ من طلوع الفجر، وتشمل الواجب لغيره. وأُضيفت مستثنيات المالكية والشافعية والحنابلة. المالكية: قُيّد استثناء وِرد الليل بعد الفجر بمن اعتاد تأخيره فغلبه النوم عنه ولم يخف فوات الجماعة ولا الإسفار.",
+        "en": "For the Ḥanafīs: the dislike begins at the break of dawn and includes prayer that is wājib on account of something else. The exceptions of the Mālikīs, Shāfiʿīs and Ḥanbalīs were added. For the Mālikīs: the exception of the night devotion (wird) after dawn is restricted to one who habitually delays it and was overcome by sleep, and who fears neither missing the congregation nor the brightening of the morning.",
+        "ru": "У ханафитов: нежелательность начинается с наступления зари и охватывает обязательное в силу внешней причины. Добавлены исключения у маликитов, шафиитов и ханбалитов. У маликитов: исключение для ночной урочной молитвы (вирд) после зари ограничено тем, кто обычно откладывает её и кого одолел сон, если он не опасается пропустить общую молитву или наступления посветления.",
+        "es": "Para los hanafíes: la reprobación comienza al despuntar el alba e incluye la oración obligatoria por causa externa (wājib li-ghayrihi). Se añadieron las excepciones malikíes, shafiʿíes y hanbalíes. Para los malikíes: la excepción de las oraciones nocturnas habituales (wird) tras el alba se limita a quien suele retrasarlas y fue vencido por el sueño, si no teme perder la oración en congregación ni que claree.",
+        "uk": "У ханафітів: небажаність починається з настання зорі та охоплює обов'язкове через зовнішню причину. Додано винятки в малікітів, шафіїтів і ханбалітів. У малікітів: виняток для нічної урочної молитви (вірд) після зорі обмежено тим, хто зазвичай відкладає її і кого здолав сон, якщо він не побоюється пропустити спільну молитву чи настання посвітління."
       },
       "grades": {
         "hanafi": "makruh",
@@ -5004,13 +5004,13 @@
         "es": "¿Qué cualidades se consideran en la idoneidad entre los cónyuges, a quién pertenece ese derecho y qué efecto tiene su ausencia en el contrato?",
         "uk": "Які якості враховуються у відповідності подружжя, кому належить право на неї та як її відсутність впливає на шлюбний договір?"
       },
-      "revisedAt": "2026-10-20",
+      "revisedAt": "2027-01-01",
       "revisionNote": {
-        "ar": "صُحّح قولا الحنفية والشافعية: المفتى به عند الحنفية عدم صحّة تزويجها نفسها من غير كفء بلا رضا وليّها، ولا يصحّ عند الشافعية في الأظهر تزويجها غيرَ كفء دون رضاها أو رضا الأولياء المستوين.",
-        "en": "The Hanafi and Shafiʿi positions were corrected: the Hanafi fatwa is that her marrying herself to an unsuitable man without her guardian's consent is not valid, and for the Shafiʿis marrying her to an unsuitable man without her consent or that of the guardians of equal rank is not valid on the more evident view.",
-        "ru": "Исправлены мнения ханафитов и шафиитов: по ханафитской фетве её брак с несоответствующим без согласия опекуна недействителен, а у шафиитов по более явному мнению недействительна выдача её за несоответствующего без её согласия или согласия опекунов равной степени.",
-        "es": "Se corrigieron las posiciones hanafí y shafiʿí: según la fetua hanafí no es válido que se case por sí misma con quien no es idóneo sin el consentimiento de su tutor, y para los shafiʿíes no es válido, según la opinión más evidente, casarla con quien no es idóneo sin su consentimiento o el de los tutores del mismo grado.",
-        "uk": "Виправлено погляди ханафітів і шафіїтів: за ханафітською фетвою її шлюб із невідповідним без згоди опікуна недійсний, а в шафіїтів за найочевиднішим поглядом недійсна видача її за невідповідного без її згоди чи згоди опікунів рівного ступеня."
+        "ar": "الحنفية: عدم صحّة زواجها من غير كفء مقيّد بوجود وليّ عصبة لم يرضَ به قبل العقد.",
+        "en": "For the Ḥanafīs: the invalidity of her marriage to one who is not a suitable match is restricted to when she has an agnatic guardian who did not consent to him before the contract.",
+        "ru": "У ханафитов: недействительность её брака с несоответствующим ограничена случаем, когда есть опекун-агнат, не согласившийся на него до договора.",
+        "es": "Para los hanafíes: la invalidez de que se case con quien no es idóneo se condiciona a que haya un tutor agnado que no lo haya aceptado antes del contrato.",
+        "uk": "У ханафітів: недійсність її шлюбу з невідповідним обмежено випадком, коли є опікун-агнат, який не погодився на нього до договору."
       }
     },
     {

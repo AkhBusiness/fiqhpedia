@@ -64,7 +64,7 @@ export function Modal({
             onClick={onClose}
             aria-label={closeLabel}
             title={closeLabel}
-            className="flex size-9 shrink-0 items-center justify-center rounded-full border border-white/10 bg-white/5 text-muted-foreground transition-all duration-200 hover:text-white"
+            className="flex size-11 shrink-0 items-center justify-center rounded-full border border-white/10 bg-white/5 text-muted-foreground transition-all duration-200 hover:text-white"
           >
             <X className="size-4.5" aria-hidden="true" />
           </button>

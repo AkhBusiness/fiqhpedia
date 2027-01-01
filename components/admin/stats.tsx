@@ -1,0 +1,244 @@
+"use client"
+
+import { useEffect, useState } from "react"
+import { Plus } from "lucide-react"
+import { displayRef, schools } from "@/lib/fiqh-data"
+import { card } from "@/components/admin/fields"
+import { LANG_LABEL, type Lang } from "@/components/admin/model"
+
+interface Row {
+  k: string | number
+  n: number
+}
+interface Stats {
+  setup?: boolean
+  days: number
+  dates: string[]
+  series: Row[]
+  visitors: number
+  views: number
+  reads: Row[]
+  misses: Row[]
+  schools: Row[]
+  langs: Row[]
+  total: number
+  since: string | null
+}
+
+const num = (n: number) => n.toLocaleString("en")
+const times = (n: number) => (n === 1 ? "مرّة" : n === 2 ? "مرّتان" : n <= 10 ? `${n} مرّات` : `${num(n)} مرّة`)
+const noon = (d: string) => new Date(`${d}T12:00:00Z`)
+const weekday = (d: string) => noon(d).toLocaleDateString("ar", { weekday: "long", timeZone: "UTC" })
+const monthDay = (d: string) => noon(d).toLocaleDateString("ar-u-nu-latn", { day: "numeric", month: "numeric", timeZone: "UTC" })
+
+export function StatsView({ token, titles, onWrite }: { token: string; titles: Record<string, string>; onWrite: (title: string) => void }) {
+  const [days, setDays] = useState(7)
+  const [data, setData] = useState<Stats | null>(null)
+  const [error, setError] = useState<string | null>(null)
+  const [all, setAll] = useState(false)
+
+  useEffect(() => {
+    let alive = true
+    setError(null)
+    fetch(`/api/stats?days=${days}`, { headers: { Authorization: `Bearer ${token}` } })
+      .then(async (r) => {
+        if (r.status === 401) throw new Error("هذا المفتاح لا يملك صلاحية على المستودع.")
+        if (!r.ok || !r.headers.get("Content-Type")?.includes("json")) throw new Error("العدّاد لا يردّ الآن. حاول بعد قليل.")
+        return r.json()
+      })
+      .then((d) => alive && setData(d))
+      .catch((e) => alive && setError(e instanceof TypeError ? "تعذّر الاتصال. تأكد من الإنترنت." : e.message))
+    return () => {
+      alive = false
+    }
+  }, [days, token])
+
+  const head = (
+    <div className="flex flex-wrap items-center justify-between gap-3">
+      <h1 className="text-[27px] font-bold sm:text-3xl">الإحصائيات</h1>
+      {data?.setup ? null : (
+        <div role="group" aria-label="المدّة" className="flex rounded-full bg-secondary p-0.5">
+          {([[1, "اليوم"], [7, "٧ أيام"], [30, "٣٠ يوماً"]] as const).map(([d, n]) => (
+            <button
+              key={d}
+              type="button"
+              aria-pressed={days === d}
+              onClick={() => setDays(d)}
+              className={`min-h-11 rounded-full px-4 text-[15px] font-semibold ${days === d ? "bg-primary text-primary-foreground" : ""}`}
+            >
+              {n}
+            </button>
+          ))}
+        </div>
+      )}
+    </div>
+  )
+
+  if (error)
+    return (
+      <>
+        {head}
+        <p role="alert" className={`${card} text-base`}>{error}</p>
+      </>
+    )
+  if (!data)
+    return (
+      <>
+        {head}
+        <p className="text-base text-muted-foreground">لحظة، نجمع الأرقام…</p>
+      </>
+    )
+  if (data.setup)
+    return (
+      <>
+        {head}
+        <section className={`${card} flex flex-col gap-3 text-base leading-relaxed`}>
+          <h2 className="text-xl font-bold">باقي خطوة واحدة: قاعدة البيانات</h2>
+          <p>العدّاد جاهز، وينتظر مكاناً يحفظ فيه الأرقام. من حسابك في Cloudflare:</p>
+          <ol className="flex list-decimal flex-col gap-2 ps-6">
+            <li>
+              Storage &amp; databases، ثم D1، ثم Create. الاسم: <strong dir="ltr">tibyan</strong>
+            </li>
+            <li>
+              Workers &amp; Pages، ثم fiqhpedia، ثم Settings، ثم Bindings، ثم Add، ثم D1 database. اسم المتغيّر:{" "}
+              <strong dir="ltr">DB</strong>، والقاعدة tibyan
+            </li>
+            <li>Deployments، ثم آخر نشر، ثم Retry deployment</li>
+          </ol>
+          <p className="text-muted-foreground">ويبدأ العدّ من أول زيارة بعدها. الجداول تُنشأ وحدها.</p>
+        </section>
+      </>
+    )
+
+  const at = new Map(data.series.map((r) => [String(r.k), r.n]))
+  const cols =
+    data.days === 1
+      ? Array.from({ length: 24 }, (_, h) => ({ key: String(h), label: h % 6 === 0 ? `${h}:00` : "", full: `الساعة ${h}:00` }))
+      : data.dates.map((d, i) => ({
+          key: d,
+          label: data.days === 7 ? weekday(d) : i % 7 === 1 ? monthDay(d) : "",
+          full: data.days === 7 ? weekday(d) : monthDay(d),
+        }))
+  const top = Math.max(1, ...cols.map((c) => at.get(c.key) ?? 0))
+  const school = (k: string) => schools.find((s) => s.key === k)
+
+  return (
+    <>
+      {head}
+      <dl className="grid grid-cols-2 gap-3 xl:grid-cols-4">
+        {[
+          ["الزوار", data.visitors, data.days === 1 ? "بلا أسماء ولا تتبّع" : "من زار في يومين يُعدّ مرّتين"],
+          ["المشاهدات", data.views, "فتح مسألة أو مقالة أو برهان"],
+          ["بحث بلا نتيجة", data.misses.reduce((s, r) => s + r.n, 0), "كلمات تحتاج مسألة"],
+          ["المشاهدات منذ البداية", data.total, data.since ? `من ${monthDay(data.since)}` : "لم يبدأ العدّ بعد"],
+        ].map(([t, v, d]) => (
+          <div key={t} className={`${card} flex flex-col gap-1`}>
+            <dt className="text-base text-muted-foreground">{t}</dt>
+            <dd className="text-3xl font-bold tabular-nums sm:text-4xl">{num(v as number)}</dd>
+            <dd className="text-sm text-muted-foreground">{d}</dd>
+          </div>
+        ))}
+      </dl>
+
+      <section className={card}>
+        <h2 className="text-xl font-bold">{data.days === 1 ? "الزوار اليوم، حسب ساعة دخولهم" : `الزوار في آخر ${data.days === 7 ? "٧ أيام" : "٣٠ يوماً"}`}</h2>
+        <ul className="mt-5 flex h-52 list-none items-end gap-[3px] p-0 sm:gap-1.5">
+          {cols.map((c) => {
+            const n = at.get(c.key) ?? 0
+            return (
+              <li key={c.key} title={`${c.full}: ${num(n)}`} className="flex h-full min-w-0 flex-1 flex-col items-center justify-end gap-1.5">
+                <span className="sr-only">{c.full}:</span>
+                <span className={`text-sm font-semibold tabular-nums ${data.days === 7 ? "" : "sr-only"}`}>{num(n)}</span>
+                <span
+                  className="w-full max-w-16 shrink-0 rounded-t-lg bg-[#2f8a7b] dark:bg-[#41a08f]"
+                  style={{ height: n ? `max(4px, ${(n / top) * 70}%)` : "1px" }}
+                />
+                <span aria-hidden="true" className="flex h-5 w-0 justify-center whitespace-nowrap text-[13px] text-muted-foreground">
+                  {c.label}
+                </span>
+              </li>
+            )
+          })}
+        </ul>
+      </section>
+
+      <div className="grid items-start gap-3 xl:grid-cols-2">
+        <section className={card}>
+          <h2 className="text-xl font-bold">الأكثر قراءة</h2>
+          <Bars
+            rows={(all ? data.reads : data.reads.slice(0, 7)).map((r) => ({
+              t: `${displayRef(String(r.k), "ar")} · ${titles[String(r.k)] ?? ""}`,
+              n: r.n,
+              href: `/ar/${String(r.k)[0] === "F" ? "fiqh" : String(r.k)[0] === "M" ? "articles" : "aqidah"}/${r.k}`,
+            }))}
+          />
+          {data.reads.length > 7 ? (
+            <button type="button" onClick={() => setAll(!all)} className="mt-3 min-h-11 text-base font-semibold text-gold hover:underline">
+              {all ? "اعرض أول سبعة" : `اعرض الكل (${data.reads.length})`}
+            </button>
+          ) : null}
+        </section>
+        <section className={card}>
+          <h2 className="text-xl font-bold">بحثوا عنه وما لقوه</h2>
+          <p className="text-[15px] text-muted-foreground">كل بحث هنا مسألة تستحق أن تُكتب.</p>
+          {data.misses.length ? (
+            <ul className="mt-2 list-none p-0">
+              {data.misses.map((r) => (
+                <li key={r.k} className="flex min-h-13 items-center gap-3 border-b border-border text-base last:border-0">
+                  <span dir="auto" className="min-w-0 flex-1 break-words">{r.k}</span>
+                  <span className="shrink-0 text-[15px] text-muted-foreground">{times(r.n)}</span>
+                  <button
+                    type="button"
+                    onClick={() => onWrite(String(r.k))}
+                    className="inline-flex min-h-11 shrink-0 items-center gap-1 text-[15px] font-semibold text-gold hover:underline"
+                  >
+                    <Plus className="size-4" aria-hidden="true" />
+                    اكتبها
+                  </button>
+                </li>
+              ))}
+            </ul>
+          ) : (
+            <Empty />
+          )}
+        </section>
+        <section className={card}>
+          <h2 className="text-xl font-bold">مذاهب الزوار</h2>
+          <Bars rows={data.schools.map((r) => ({ t: school(String(r.k))?.name.ar ?? "كل المذاهب", n: r.n, color: school(String(r.k))?.color.solid }))} />
+        </section>
+        <section className={card}>
+          <h2 className="text-xl font-bold">لغات الزوار</h2>
+          <Bars rows={data.langs.map((r) => ({ t: LANG_LABEL[r.k as Lang], n: r.n }))} />
+        </section>
+      </div>
+    </>
+  )
+}
+
+const Empty = () => <p className="mt-3 text-base text-muted-foreground">لا شيء في هذه المدّة.</p>
+
+function Bars({ rows }: { rows: { t: string; n: number; href?: string; color?: string }[] }) {
+  if (!rows.length) return <Empty />
+  const top = Math.max(...rows.map((r) => r.n))
+  return (
+    <ul className="mt-3 flex list-none flex-col gap-3 p-0">
+      {rows.map((r) => (
+        <li key={r.t} className="flex flex-col gap-1.5">
+          <span className="flex items-baseline justify-between gap-3 text-base">
+            {r.href ? (
+              <a href={r.href} target="_blank" rel="noreferrer" className="min-w-0 hover:underline">
+                {r.t}
+              </a>
+            ) : (
+              <span className="min-w-0">{r.t}</span>
+            )}
+            <span className="shrink-0 font-semibold tabular-nums">{num(r.n)}</span>
+          </span>
+          <span className="h-2 rounded-full bg-background">
+            <span className={`block h-full rounded-full ${r.color ?? "bg-primary"}`} style={{ width: `${(r.n / top) * 100}%` }} />
+          </span>
+        </li>
+      ))}
+    </ul>
+  )
+}

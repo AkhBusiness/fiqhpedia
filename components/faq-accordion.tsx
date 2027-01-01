@@ -36,7 +36,7 @@ export function FaqAccordion({ faqs, lang }: FaqAccordionProps) {
                 className="flex w-full items-center gap-3 p-4 text-start sm:p-5"
               >
                 <span className="min-w-0 flex-1">
-                  <span className="mb-1.5 inline-flex rounded-full border border-white/10 bg-white/5 px-2.5 py-0.5 text-[10px] font-bold uppercase tracking-wide text-muted-foreground">
+                  <span className="mb-1.5 inline-flex rounded-full border border-white/10 bg-white/5 px-2.5 py-0.5 text-[13px] font-bold uppercase tracking-wide text-muted-foreground">
                     {faq.category[lang]}
                   </span>
                   <span className="block text-balance text-sm font-bold leading-snug text-foreground sm:text-base">

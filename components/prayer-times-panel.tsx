@@ -57,20 +57,20 @@ export function PrayerTimesPanel({ lang, prayer }: PrayerTimesPanelProps) {
           <Sun className="mt-0.5 size-4 shrink-0 text-gold" aria-hidden="true" />
           <div className="min-w-0 flex-1">
             <p className="text-sm font-semibold text-foreground">{ui.timesTitle[lang]}</p>
-            <p className="mt-1 text-xs leading-relaxed text-muted-foreground">
+            <p className="mt-1 text-[13px] leading-relaxed text-muted-foreground">
               {ui.timesIntro[lang]}
             </p>
             <button
               type="button"
               onClick={locate}
               disabled={state === "asking"}
-              className="mt-3 flex items-center gap-1.5 rounded-full bg-primary px-3.5 py-1.5 text-xs font-bold text-primary-foreground transition-opacity hover:opacity-90 disabled:opacity-60"
+              className="mt-3 flex items-center gap-1.5 rounded-full bg-primary px-3.5 py-1.5 text-[13px] font-bold text-primary-foreground transition-opacity hover:opacity-90 disabled:opacity-60"
             >
               <MapPin className="size-3.5" aria-hidden="true" />
               {state === "asking" ? ui.timesLocating[lang] : ui.timesLocate[lang]}
             </button>
             {state === "denied" ? (
-              <p className="mt-2 text-xs text-muted-foreground">{ui.timesDenied[lang]}</p>
+              <p className="mt-2 text-[13px] text-muted-foreground">{ui.timesDenied[lang]}</p>
             ) : null}
           </div>
         </div>
@@ -128,7 +128,7 @@ export function PrayerTimesPanel({ lang, prayer }: PrayerTimesPanelProps) {
             <dt className="min-w-0 text-sm text-muted-foreground">
               {r.label}
               {r.note ? (
-                <span className="ms-1.5 text-[11px] text-muted-foreground/70">{r.note}</span>
+                <span className="ms-1.5 text-[13px] text-muted-foreground/70">{r.note}</span>
               ) : null}
             </dt>
             <dd className="shrink-0 font-mono text-base font-bold tabular-nums text-foreground">
@@ -139,12 +139,12 @@ export function PrayerTimesPanel({ lang, prayer }: PrayerTimesPanelProps) {
       </dl>
 
       {gap !== null ? (
-        <p className="mt-3 border-t border-white/10 pt-3 text-xs leading-relaxed text-muted-foreground">
+        <p className="mt-3 border-t border-white/10 pt-3 text-[13px] leading-relaxed text-muted-foreground">
           {ui.timesAsrGap[lang].replace("{n}", String(gap))}
         </p>
       ) : null}
 
-      <p className="mt-3 text-[11px] leading-relaxed text-muted-foreground/70">
+      <p className="mt-3 text-[13px] leading-relaxed text-muted-foreground/70">
         {ui.timesDisclaimer[lang]}
       </p>
     </div>

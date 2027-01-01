@@ -1319,18 +1319,18 @@
       "uk": "Ця стаття має постійне посилання, яким можна поділитися."
     },
     "homeSearchPlaceholder": {
-      "ar": "ابحث عن مسألة… مثل: حكم الخلوة بالمخطوبة",
-      "en": "Search a question… e.g. being alone with one's fiancée",
-      "ru": "Найти вопрос… например: уединение с невестой",
-      "es": "Busca una cuestión… p. ej. estar a solas con la prometida",
-      "uk": "Знайти питання… наприклад: усамітнення з нареченою"
+      "ar": "ابحث عن مسألة…",
+      "en": "Search a question…",
+      "ru": "Найти вопрос…",
+      "es": "Busca una cuestión…",
+      "uk": "Знайти питання…"
     },
     "homeSearchHint": {
-      "ar": "بأيّ لغة من الخمس. تبحث في المسائل والمقالات والمفردات معاً.",
-      "en": "In any of the five languages. Searches rulings, articles and glossary at once.",
-      "ru": "На любом из пяти языков. Ищет сразу в решениях, статьях и глоссарии.",
-      "es": "En cualquiera de los cinco idiomas. Busca a la vez en normas, artículos y glosario.",
-      "uk": "Будь-якою з п'яти мов. Шукає одразу в рішеннях, статтях і глосарії."
+      "ar": "مثل: حكم الخلوة بالمخطوبة. بأيّ لغة من الخمس، في المسائل والمقالات والمفردات معاً.",
+      "en": "For example: being alone with one’s fiancée. In any of the five languages, across rulings, articles and glossary.",
+      "ru": "Например: уединение с невестой. На любом из пяти языков, сразу в решениях, статьях и глоссарии.",
+      "es": "Por ejemplo: estar a solas con la prometida. En cualquiera de los cinco idiomas, en normas, artículos y glosario a la vez.",
+      "uk": "Наприклад: усамітнення з нареченою. Будь-якою з п'яти мов, одразу в рішеннях, статтях і глосарії."
     },
     "homeFeaturedTitle": {
       "ar": "مثال على ما تجده هنا",
@@ -20729,11 +20729,11 @@
         "maliki": {
           "grade": "makruh",
           "text": {
-            "ar": "يُمنع النفل وقت طلوع الشمس وغروبها وحال خطبة الجمعة، ويُكره من طلوع الفجر حتى ترتفع الشمس قِيدَ رمح وبعد فرض العصر حتى تُصلَّى المغرب، إلا ركعتي الفجر والشفع والوتر، ووِرد الليل قبل الصبح لمن نام عنه، والجنازة وسجود التلاوة قبل الإسفار والاصفرار.",
-            "en": "Voluntary prayer is prohibited at sunrise, at sunset, and during the Friday sermon; it is disliked from the break of dawn until the sun has risen the height of a spear, and after the obligatory ʿaṣr until the maghrib is prayed, except the two rakʿahs of fajr, the shafʿ and the witr, the night devotion (wird) before the ṣubḥ prayer for one who slept through it, and the funeral prayer and the prostration of recitation before the morning brightens and before the sun yellows.",
-            "ru": "Добровольная молитва запрещена при восходе солнца, при его закате и во время пятничной хутбы; она нежелательна с наступления зари, пока солнце не поднимется на высоту копья, и после обязательной послеполуденной молитвы (аср), пока не будет совершена вечерняя (магриб), — кроме двух ракаатов фаджра, молитв шаф и витр, ночной урочной молитвы (вирд) перед утренней молитвой для того, кто её проспал, а также погребальной молитвы и земного поклона при чтении Корана до посветления и до пожелтения солнца.",
-            "es": "La oración voluntaria está prohibida al salir el sol, al ponerse y durante el sermón del viernes; es reprobable desde el despuntar del alba hasta que el sol se eleve la altura de una lanza, y tras el ʿaṣr obligatorio hasta que se rece el maghrib, salvo las dos rakʿahs del fajr, el shafʿ y el witr, las oraciones nocturnas habituales (wird) antes del ṣubḥ para quien se quedó dormido sin hacerlas, y la oración fúnebre y la postración de la recitación antes de que claree y antes de que el sol amarillee.",
-            "uk": "Добровільна молитва заборонена при сході сонця, при його заході та під час п'ятничної хутби; вона небажана від настання зорі, доки сонце не підніметься на висоту списа, і після обов'язкової післяполуденної молитви (аср), доки не буде здійснено вечірню (маґріб), — крім двох ракаатів фаджру, молитов шаф і вітр, нічної урочної молитви (вірд) перед ранковою молитвою для того, хто її проспав, а також поховальної молитви та земного уклону при читанні Корану до посвітління і до пожовтіння сонця."
+            "ar": "يُمنع النفل وقت طلوع الشمس وغروبها وحال خطبة الجمعة، ويُكره من طلوع الفجر حتى ترتفع الشمس قِيدَ رمح وبعد فرض العصر حتى تُصلَّى المغرب، إلا ركعتي الفجر والشفع والوتر، ووِرد الليل قبل الصبح لمن اعتاد تأخيره فغلبه النوم عنه ولم يخف فوات الجماعة ولا الإسفار، والجنازة وسجود التلاوة قبل الإسفار والاصفرار.",
+            "en": "Voluntary prayer is prohibited at sunrise, at sunset, and during the Friday sermon; it is disliked from the break of dawn until the sun has risen the height of a spear, and after the obligatory ʿaṣr until the maghrib is prayed, except the two rakʿahs of fajr, the shafʿ and the witr, the night devotion (wird) before the ṣubḥ prayer for one who habitually delays it and was overcome by sleep, provided he fears neither missing the congregation nor the brightening of the morning, and the funeral prayer and the prostration of recitation before the morning brightens and before the sun yellows.",
+            "ru": "Добровольная молитва запрещена при восходе солнца, при его закате и во время пятничной хутбы; она нежелательна с наступления зари, пока солнце не поднимется на высоту копья, и после обязательной послеполуденной молитвы (аср), пока не будет совершена вечерняя (магриб), — кроме двух ракаатов фаджра, молитв шаф и витр, ночной урочной молитвы (вирд) перед утренней молитвой для того, кто обычно откладывает её и кого одолел сон, если он не опасается пропустить общую молитву или наступления посветления, а также погребальной молитвы и земного поклона при чтении Корана до посветления и до пожелтения солнца.",
+            "es": "La oración voluntaria está prohibida al salir el sol, al ponerse y durante el sermón del viernes; es reprobable desde el despuntar del alba hasta que el sol se eleve la altura de una lanza, y tras el ʿaṣr obligatorio hasta que se rece el maghrib, salvo las dos rakʿahs del fajr, el shafʿ y el witr, las oraciones nocturnas habituales (wird) antes del ṣubḥ para quien suele retrasarlas y fue vencido por el sueño, si no teme perder la oración en congregación ni que claree, y la oración fúnebre y la postración de la recitación antes de que claree y antes de que el sol amarillee.",
+            "uk": "Добровільна молитва заборонена при сході сонця, при його заході та під час п'ятничної хутби; вона небажана від настання зорі, доки сонце не підніметься на висоту списа, і після обов'язкової післяполуденної молитви (аср), доки не буде здійснено вечірню (маґріб), — крім двох ракаатів фаджру, молитов шаф і вітр, нічної урочної молитви (вірд) перед ранковою молитвою для того, хто зазвичай відкладає її і кого здолав сон, якщо він не побоюється пропустити спільну молитву чи настання посвітління, а також поховальної молитви та земного уклону при читанні Корану до посвітління і до пожовтіння сонця."
           },
           "sources": [
             {
@@ -20826,13 +20826,13 @@
           ]
         }
       },
-      "revisedAt": "2026-12-31",
+      "revisedAt": "2027-01-01",
       "revisionNote": {
-        "ar": "الحنفية: الكراهة تبدأ من طلوع الفجر، وتشمل الواجب لغيره. وأُضيفت مستثنيات المالكية والشافعية والحنابلة.",
-        "en": "For the Ḥanafīs: the dislike begins at the break of dawn and includes prayer that is wājib on account of something else. The exceptions of the Mālikīs, Shāfiʿīs and Ḥanbalīs were added.",
-        "ru": "У ханафитов: нежелательность начинается с наступления зари и охватывает обязательное в силу внешней причины. Добавлены исключения у маликитов, шафиитов и ханбалитов.",
-        "es": "Para los hanafíes: la reprobación comienza al despuntar el alba e incluye la oración obligatoria por causa externa (wājib li-ghayrihi). Se añadieron las excepciones malikíes, shafiʿíes y hanbalíes.",
-        "uk": "У ханафітів: небажаність починається з настання зорі та охоплює обов'язкове через зовнішню причину. Додано винятки в малікітів, шафіїтів і ханбалітів."
+        "ar": "الحنفية: الكراهة تبدأ من طلوع الفجر، وتشمل الواجب لغيره. وأُضيفت مستثنيات المالكية والشافعية والحنابلة. المالكية: قُيّد استثناء وِرد الليل بعد الفجر بمن اعتاد تأخيره فغلبه النوم عنه ولم يخف فوات الجماعة ولا الإسفار.",
+        "en": "For the Ḥanafīs: the dislike begins at the break of dawn and includes prayer that is wājib on account of something else. The exceptions of the Mālikīs, Shāfiʿīs and Ḥanbalīs were added. For the Mālikīs: the exception of the night devotion (wird) after dawn is restricted to one who habitually delays it and was overcome by sleep, and who fears neither missing the congregation nor the brightening of the morning.",
+        "ru": "У ханафитов: нежелательность начинается с наступления зари и охватывает обязательное в силу внешней причины. Добавлены исключения у маликитов, шафиитов и ханбалитов. У маликитов: исключение для ночной урочной молитвы (вирд) после зари ограничено тем, кто обычно откладывает её и кого одолел сон, если он не опасается пропустить общую молитву или наступления посветления.",
+        "es": "Para los hanafíes: la reprobación comienza al despuntar el alba e incluye la oración obligatoria por causa externa (wājib li-ghayrihi). Se añadieron las excepciones malikíes, shafiʿíes y hanbalíes. Para los malikíes: la excepción de las oraciones nocturnas habituales (wird) tras el alba se limita a quien suele retrasarlas y fue vencido por el sueño, si no teme perder la oración en congregación ni que claree.",
+        "uk": "У ханафітів: небажаність починається з настання зорі та охоплює обов'язкове через зовнішню причину. Додано винятки в малікітів, шафіїтів і ханбалітів. У малікітів: виняток для нічної урочної молитви (вірд) після зорі обмежено тим, хто зазвичай відкладає її і кого здолав сон, якщо він не побоюється пропустити спільну молитву чи настання посвітління."
       }
     },
     {
@@ -30742,11 +30742,11 @@
       "rulings": {
         "hanafi": {
           "text": {
-            "ar": "الكفاءة حقٌّ للمرأة وأوليائها، وتُعتبر في جانب الرجل في ستّة أمور: النسب، وإسلام الآباء، والحرّية، والديانة، والمال، والحِرفة. فإن زوّجت نفسها من غير كفء بلا رضا وليّها لم يصحّ العقد أصلاً.",
-            "en": "Suitability is a right of the woman and her guardians, and it is reckoned on the man's side in six matters: lineage, the Islam of his forebears, freedom, religion, means, and trade. If she marries herself to one who is unsuitable without her guardian's consent, the contract is not valid at all.",
-            "ru": "Соответствие есть право женщины и её опекунов и учитывается со стороны мужчины в шести вещах: происхождении, исламе предков, свободе, религии, достатке и ремесле. Если она выдала себя замуж за несоответствующего без согласия опекуна, то договор вовсе недействителен.",
-            "es": "La idoneidad es un derecho de la mujer y de sus tutores, y se considera del lado del varón en seis aspectos: linaje, islam de sus antepasados, libertad, religión, medios y oficio. Si ella se casa por sí misma con quien no es idóneo sin el consentimiento de su tutor, el contrato no es válido en absoluto.",
-            "uk": "Відповідність є правом жінки та її опікунів і враховується з боку чоловіка в шести речах: походженні, ісламі предків, свободі, релігії, статках і ремеслі. Якщо вона видала себе заміж за невідповідного без згоди опікуна, то договір зовсім недійсний."
+            "ar": "الكفاءة حقٌّ للمرأة وأوليائها، وتُعتبر في جانب الرجل في ستّة أمور: النسب، وإسلام الآباء، والحرّية، والديانة، والمال، والحِرفة. فإن زوّجت نفسها من غير كفء ولها وليّ عصبة لم يرضَ به قبل العقد لم يصحّ العقد أصلاً.",
+            "en": "Suitability is a right of the woman and her guardians, and it is reckoned on the man's side in six matters: lineage, the Islam of his forebears, freedom, religion, means, and trade. If she marries herself to one who is unsuitable, and has an agnatic guardian who did not consent to him before the contract, the contract is not valid at all.",
+            "ru": "Соответствие есть право женщины и её опекунов и учитывается со стороны мужчины в шести вещах: происхождении, исламе предков, свободе, религии, достатке и ремесле. Если она выдала себя замуж за несоответствующего, имея опекуна-агната, который не согласился на это до договора, то договор вовсе недействителен.",
+            "es": "La idoneidad es un derecho de la mujer y de sus tutores, y se considera del lado del varón en seis aspectos: linaje, islam de sus antepasados, libertad, religión, medios y oficio. Si ella se casa por sí misma con quien no es idóneo teniendo un tutor agnado que no lo haya aceptado antes del contrato, el contrato no es válido en absoluto.",
+            "uk": "Відповідність є правом жінки та її опікунів і враховується з боку чоловіка в шести речах: походженні, ісламі предків, свободі, релігії, статках і ремеслі. Якщо вона видала себе заміж за невідповідного, маючи опікуна-агната, який не погодився на це до договору, то договір зовсім недійсний."
           },
           "sources": [
             {
@@ -30869,13 +30869,13 @@
           ]
         }
       },
-      "revisedAt": "2026-10-20",
+      "revisedAt": "2027-01-01",
       "revisionNote": {
-        "ar": "صُحّح قولا الحنفية والشافعية: المفتى به عند الحنفية عدم صحّة تزويجها نفسها من غير كفء بلا رضا وليّها، ولا يصحّ عند الشافعية في الأظهر تزويجها غيرَ كفء دون رضاها أو رضا الأولياء المستوين.",
-        "en": "The Hanafi and Shafiʿi positions were corrected: the Hanafi fatwa is that her marrying herself to an unsuitable man without her guardian's consent is not valid, and for the Shafiʿis marrying her to an unsuitable man without her consent or that of the guardians of equal rank is not valid on the more evident view.",
-        "ru": "Исправлены мнения ханафитов и шафиитов: по ханафитской фетве её брак с несоответствующим без согласия опекуна недействителен, а у шафиитов по более явному мнению недействительна выдача её за несоответствующего без её согласия или согласия опекунов равной степени.",
-        "es": "Se corrigieron las posiciones hanafí y shafiʿí: según la fetua hanafí no es válido que se case por sí misma con quien no es idóneo sin el consentimiento de su tutor, y para los shafiʿíes no es válido, según la opinión más evidente, casarla con quien no es idóneo sin su consentimiento o el de los tutores del mismo grado.",
-        "uk": "Виправлено погляди ханафітів і шафіїтів: за ханафітською фетвою її шлюб із невідповідним без згоди опікуна недійсний, а в шафіїтів за найочевиднішим поглядом недійсна видача її за невідповідного без її згоди чи згоди опікунів рівного ступеня."
+        "ar": "الحنفية: عدم صحّة زواجها من غير كفء مقيّد بوجود وليّ عصبة لم يرضَ به قبل العقد.",
+        "en": "For the Ḥanafīs: the invalidity of her marriage to one who is not a suitable match is restricted to when she has an agnatic guardian who did not consent to him before the contract.",
+        "ru": "У ханафитов: недействительность её брака с несоответствующим ограничена случаем, когда есть опекун-агнат, не согласившийся на него до договора.",
+        "es": "Para los hanafíes: la invalidez de que se case con quien no es idóneo se condiciona a que haya un tutor agnado que no lo haya aceptado antes del contrato.",
+        "uk": "У ханафітів: недійсність її шлюбу з невідповідним обмежено випадком, коли є опікун-агнат, який не погодився на нього до договору."
       }
     },
     {

@@ -63,7 +63,7 @@ export function CountryPicker({ lang, selected, onPick, onSkip }: CountryPickerP
         <button
           type="button"
           onClick={() => setPendingManual(null)}
-          className="mt-1 self-start rounded-full border border-white/10 bg-white/5 px-3 py-1.5 text-xs font-semibold text-muted-foreground transition-colors hover:text-white"
+          className="mt-1 self-start rounded-full border border-white/10 bg-white/5 px-3 py-1.5 text-[13px] font-semibold text-muted-foreground transition-colors hover:text-white"
         >
           {ui.back[lang]}
         </button>
@@ -119,7 +119,7 @@ export function CountryPicker({ lang, selected, onPick, onSkip }: CountryPickerP
                       <span className="block truncate text-sm font-bold text-foreground">
                         {c.name[lang]}
                       </span>
-                      <span className="mt-0.5 block truncate text-xs text-muted-foreground">
+                      <span className="mt-0.5 block truncate text-[13px] text-muted-foreground">
                         {schoolName ?? ui.pickSchoolForCountry[lang]}
                       </span>
                     </span>
@@ -136,13 +136,13 @@ export function CountryPicker({ lang, selected, onPick, onSkip }: CountryPickerP
         )}
       </div>
 
-      <p className="text-[11px] leading-relaxed text-muted-foreground">{ui.countryNote[lang]}</p>
+      <p className="text-[13px] leading-relaxed text-muted-foreground">{ui.countryNote[lang]}</p>
 
       {onSkip ? (
         <button
           type="button"
           onClick={onSkip}
-          className="self-start rounded-full border border-white/10 bg-white/5 px-3 py-1.5 text-xs font-semibold text-muted-foreground transition-colors hover:text-white"
+          className="self-start rounded-full border border-white/10 bg-white/5 px-3 py-1.5 text-[13px] font-semibold text-muted-foreground transition-colors hover:text-white"
         >
           {ui.skipCountry[lang]}
         </button>
