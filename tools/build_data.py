@@ -23,7 +23,6 @@
 كما هي، والترقيم يُشتقّ عند البناء.
 """
 import json
-import shutil
 import re
 import sys
 from collections import OrderedDict
@@ -460,17 +459,6 @@ def main() -> int:
     with (ROOT / "data" / "synonyms.json").open("w", encoding="utf-8") as fh:
         json.dump(synonyms, fh, ensure_ascii=False, indent=2)
         fh.write("\n")
-
-    # نسخة من المحتوى الخام بجانب الموقع: تقرأ منها لوحة الإدارة بلا GitHub.
-    public = ROOT / "public" / "admin-content"
-    shutil.rmtree(public, ignore_errors=True)
-    listing = {}
-    for kind in ("issues", "articles"):
-        shutil.copytree(SRC / kind, public / kind)
-        listing[kind] = sorted((f.stem for f in (SRC / kind).glob("*.json")), key=lambda r: int(r[1:]))
-    for name in ("core.json", "quiz.json"):
-        shutil.copy(SRC / name, public / name)
-    (public / "index.json").write_text(json.dumps(listing), encoding="utf-8")
 
     print(f"{OUT.relative_to(ROOT)} — {len(ordered)} مسألة · {len(articles)} مقالة · فهرس {INDEX.stat().st_size // 1024} ك.ب من {OUT.stat().st_size // 1024}")
     return 0

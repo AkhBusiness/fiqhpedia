@@ -42,6 +42,7 @@ const AboutSection = dynamic(() => import("@/components/about-section").then((m)
 const SourcesSection = dynamic(() => import("@/components/sources-section").then((m) => m.SourcesSection))
 const ChangelogSection = dynamic(() => import("@/components/changelog-section").then((m) => m.ChangelogSection))
 const QuizSection = dynamic(() => import("@/components/quiz-section").then((m) => m.QuizSection))
+const AccountSection = dynamic(() => import("@/components/account-section").then((m) => m.AccountSection))
 const LearnSection = dynamic(() => import("@/components/learn-section").then((m) => m.LearnSection))
 const GlobalSearch = dynamic(() => import("@/components/global-search").then((m) => m.GlobalSearch), { ssr: false })
 const ShareCardModal = dynamic(() => import("@/components/share-card-modal").then((m) => m.ShareCardModal), { ssr: false })
@@ -304,6 +305,8 @@ export function AppShell({ lang, section, entry: built }: AppShellProps) {
             <SourcesSection lang={lang} />
           ) : section === "changelog" ? (
             <ChangelogSection lang={lang} />
+          ) : section === "account" ? (
+            <AccountSection lang={lang} onLang={setLang} />
           ) : section === "quiz" ? (
             <QuizSection lang={lang} />
           ) : (

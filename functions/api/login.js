@@ -1,6 +1,9 @@
 import { codeOf, dayOf, json, prepare, saltOf } from "./_db.js"
 import { closeSession, fromSite, isAdmin, openSession, passwordOf, same, trouble } from "./_session.js"
 
+/** The owner's user name, exactly so. */
+const NAME = "Admin"
+
 /** Wrong passwords allowed from one address in a day. */
 const MAX_TRIES = 10
 
@@ -21,20 +24,20 @@ export async function onRequestGet({ request, env }) {
   return json({ in: await isAdmin(request, env), trouble: trouble(env) })
 }
 
-/** POST /api/login — { password } */
+/** POST /api/login — { name, password } */
 export async function onRequestPost({ request, env }) {
   if (!fromSite(request)) return json({ error: "origin" }, 403)
   if (trouble(env)) return json({ error: "setup" }, 503)
-  let password
+  let name, password
   try {
-    password = (await request.json()).password
+    ;({ name, password } = await request.json())
   } catch {
     /* answered as a wrong password */
   }
   // Counted before the password is looked at, so tries sent all at once are counted too.
   const { n, forget } = await tried(request, env)
   if (n > MAX_TRIES) return json({ error: "locked" }, 429)
-  if (typeof password !== "string" || password.length > 200 || !(await same(password, passwordOf(env)))) return json({ error: "wrong" }, 401)
+  if (name !== NAME || typeof password !== "string" || password.length > 200 || !(await same(password, passwordOf(env)))) return json({ error: "wrong" }, 401)
   await forget()
   const res = json({ in: true })
   res.headers.append("Set-Cookie", await openSession(env))

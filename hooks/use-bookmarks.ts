@@ -61,5 +61,5 @@ export function useBookmarks() {
 
   const isBookmarked = useCallback((id: string) => ids.includes(id), [ids])
 
-  return { ids, count: ids.length, toggle, isBookmarked, hydrated }
+  return { ids, count: ids.length, toggle, isBookmarked, hydrated, replace: persist }
 }

@@ -6,7 +6,7 @@ import { LANGS, type Lang, ui } from "@/lib/fiqh-data"
 import { SITE_URL } from "@/lib/site"
 
 /** Sections that get their own path. "home" is the bare /{lang}. */
-const SECTIONS = ["fiqh", "aqidah", "articles", "glossary", "learn", "about", "sources", "changelog", "quiz"] as const
+const SECTIONS = ["fiqh", "aqidah", "articles", "glossary", "learn", "about", "sources", "changelog", "quiz", "account"] as const
 
 /**
  * One static page per language × section, so /ar/articles is a real file and
@@ -27,6 +27,7 @@ const TITLE_KEY: Record<(typeof SECTIONS)[number], string> = {
   sources: "sourcesSection",
   changelog: "changelogSection",
   quiz: "quizSection",
+  account: "accountSection",
 }
 const DESC_KEY: Record<(typeof SECTIONS)[number], string> = {
   fiqh: "fiqhSectionDesc",
@@ -38,6 +39,7 @@ const DESC_KEY: Record<(typeof SECTIONS)[number], string> = {
   sources: "sourcesIntro",
   changelog: "changelogIntro",
   quiz: "quizSectionDesc",
+  account: "accountSectionDesc",
 }
 
 export async function generateMetadata({ params }: { params: Promise<{ lang: string; section: string }> }): Promise<Metadata> {

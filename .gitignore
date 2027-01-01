@@ -25,6 +25,3 @@ pnpm-workspace.yaml
 *.tgz
 *.rar
 *.7z
-
-# Copied from data/content at build time, for the admin to read.
-/public/admin-content/

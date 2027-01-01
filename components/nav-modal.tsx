@@ -4,7 +4,7 @@ import { BookOpen, ChevronLeft, ChevronRight, GraduationCap, ListChecks, Sparkle
 import { Modal } from "@/components/modal"
 import { type Lang, rtlLangs, ui } from "@/lib/fiqh-data"
 
-export type Section = "home" | "fiqh" | "aqidah" | "articles" | "glossary" | "learn" | "about" | "sources" | "changelog" | "quiz"
+export type Section = "home" | "fiqh" | "aqidah" | "articles" | "glossary" | "learn" | "about" | "sources" | "changelog" | "quiz" | "account"
 
 interface NavModalProps {
   open: boolean

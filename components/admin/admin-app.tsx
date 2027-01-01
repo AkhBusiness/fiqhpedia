@@ -16,12 +16,14 @@ import {
   ListChecks,
   Loader2,
   LogOut,
+  Mail,
   Menu,
   Plus,
   RefreshCw,
   Search,
   Sparkles,
   Trash2,
+  Users,
   X,
 } from "lucide-react"
 import { useAppState } from "@/components/app-state"
@@ -53,6 +55,7 @@ import {
   titleOf,
   type Work,
 } from "@/components/admin/model"
+import { type InboxData, InboxView, loadInbox, UsersView } from "@/components/admin/inbox"
 import { StatsView } from "@/components/admin/stats"
 import { ADMIN_MARK } from "@/lib/count"
 import { isBaked } from "@/lib/live"
@@ -60,7 +63,7 @@ import { displayRef } from "@/lib/fiqh-data"
 
 const Preview = dynamic(() => import("@/components/admin/preview").then((m) => m.Preview))
 
-type View = "stats" | Kind
+type View = "stats" | "inbox" | "users" | Kind
 const NAV: { key: View; label: string; Icon: typeof BookOpen }[] = [
   { key: "stats", label: "الإحصائيات", Icon: BarChart3 },
   { key: "issues", label: "المسائل", Icon: BookOpen },
@@ -68,6 +71,8 @@ const NAV: { key: View; label: string; Icon: typeof BookOpen }[] = [
   { key: "theology", label: "البراهين", Icon: Sparkles },
   { key: "glossary", label: "المفردات", Icon: BookMarked },
   { key: "quiz", label: "أسئلة الاختبار", Icon: ListChecks },
+  { key: "inbox", label: "الأسئلة والرسائل", Icon: Mail },
+  { key: "users", label: "المسجّلون", Icon: Users },
 ]
 
 /** One line in a list. */
@@ -186,6 +191,7 @@ function markBrowser(on: boolean) {
 }
 
 function SignIn({ setup, trouble, onIn, themeSwitch }: { setup: "none" | "short" | null; trouble: string | null; onIn: () => void; themeSwitch: ReactNode }) {
+  const [name, setName] = useState("")
   const [text, setText] = useState("")
   const [busy, setBusy] = useState(false)
   const [error, setError] = useState<string | null>(trouble)
@@ -216,12 +222,12 @@ function SignIn({ setup, trouble, onIn, themeSwitch }: { setup: "none" | "short"
               setBusy(true)
               setError(null)
               try {
-                const r = await fetch("/api/login", { method: "POST", body: JSON.stringify({ password: text }) })
+                const r = await fetch("/api/login", { method: "POST", body: JSON.stringify({ name: name.trim(), password: text }) })
                 const d = await r.json().catch(() => ({}))
                 if (r.ok) return onIn()
                 setError(
                   d.error === "wrong"
-                    ? "كلمة السر غلط."
+                    ? "اسم المستخدم أو كلمة السر غلط."
                     : d.error === "locked"
                       ? "محاولات كثيرة من هذا الاتصال. جرّب بكرة، أو من شبكة ثانية."
                       : "الخادم لا يردّ الآن. حاول بعد قليل.",
@@ -232,8 +238,21 @@ function SignIn({ setup, trouble, onIn, themeSwitch }: { setup: "none" | "short"
               setBusy(false)
             }}
           >
-            {/* For password managers, which file a password under a name. */}
-            <input type="text" name="username" autoComplete="username" value="tibyan" readOnly hidden />
+            <label className="flex flex-col gap-1.5 text-base font-semibold">
+              اسم المستخدم
+              <input
+                type="text"
+                name="username"
+                dir="ltr"
+                autoComplete="username"
+                autoCapitalize="words"
+                autoCorrect="off"
+                spellCheck={false}
+                value={name}
+                onChange={(e) => setName(e.target.value)}
+                className={`${input} min-h-12`}
+              />
+            </label>
             <label className="flex flex-col gap-1.5 text-base font-semibold">
               كلمة السر
               <input
@@ -247,7 +266,7 @@ function SignIn({ setup, trouble, onIn, themeSwitch }: { setup: "none" | "short"
               />
             </label>
             {error ? <p role="alert" className="text-base text-red-800 dark:text-red-300">{error}</p> : null}
-            <button type="submit" disabled={!text || busy} className={`${btnGold} min-h-12`}>
+            <button type="submit" disabled={!name.trim() || !text || busy} className={`${btnGold} min-h-12`}>
               {busy ? <Loader2 className="size-5 animate-spin" aria-hidden="true" /> : null}
               ادخل
             </button>
@@ -276,6 +295,7 @@ function Workbench({ themeSwitch, onOut }: { themeSwitch: ReactNode; onOut: () =
   /** Published from here, and newer than this build. */
   const [live, setLive] = useState<Record<string, Draft> | null>(null)
   const [db, setDb] = useState(true)
+  const [inbox, setInbox] = useState<InboxData | null>(null)
   const [stale, setStale] = useState<Record<string, boolean>>({})
   const [open, setOpen] = useState<Open | null>(null)
   const [query, setQuery] = useState("")
@@ -311,7 +331,10 @@ function Workbench({ themeSwitch, onOut }: { themeSwitch: ReactNode; onOut: () =
     return got.live
   }, [])
   useEffect(() => {
-    void run(async () => void (await loadAll()))
+    void run(async () => {
+      await loadAll()
+      setInbox(await loadInbox())
+    })
   }, [run, loadAll])
 
   const load = useCallback(
@@ -337,7 +360,7 @@ function Workbench({ themeSwitch, onOut }: { themeSwitch: ReactNode; onOut: () =
     [index],
   )
 
-  const kind = view === "stats" ? null : view
+  const kind = view === "stats" || view === "inbox" || view === "users" ? null : view
   useEffect(() => {
     if (kind && index && live && !lists[kind]) void run(() => load(kind, live))
   }, [kind, index, live, lists, load, run])
@@ -552,6 +575,8 @@ function Workbench({ themeSwitch, onOut }: { themeSwitch: ReactNode; onOut: () =
     )
   }, [kind, lists, drafts, locals, stale, query, filter])
 
+  const badge = (v: View) =>
+    v === "stats" ? 0 : v === "inbox" ? (inbox?.notes.filter((n) => !n.closed).length ?? 0) : v === "users" ? (inbox?.users.length ?? 0) : (lists[v]?.length ?? 0)
   const nav = (
     <nav aria-label="أقسام الإدارة" className="flex flex-col gap-1">
       {NAV.map(({ key, label, Icon }) => (
@@ -566,7 +591,7 @@ function Workbench({ themeSwitch, onOut }: { themeSwitch: ReactNode; onOut: () =
         >
           <Icon className="size-5" aria-hidden="true" />
           <span className="flex-1">{label}</span>
-          {key !== "stats" && lists[key] ? <span className="text-sm tabular-nums">{lists[key]!.length}</span> : null}
+          {badge(key) ? <span className="text-sm tabular-nums">{badge(key)}</span> : null}
         </button>
       ))}
     </nav>
@@ -632,7 +657,13 @@ function Workbench({ themeSwitch, onOut }: { themeSwitch: ReactNode; onOut: () =
 
         {!kind ? (
           <div className="mx-auto flex max-w-6xl flex-col gap-4">
-            <StatsView titles={titles} onWrite={(t) => void create("issues", t)} />
+            {view === "inbox" ? (
+              <InboxView data={inbox} onData={setInbox} onWrite={(t) => void create("issues", t)} />
+            ) : view === "users" ? (
+              <UsersView data={inbox} />
+            ) : (
+              <StatsView titles={titles} onWrite={(t) => void create("issues", t)} />
+            )}
           </div>
         ) : (
           <div className="mx-auto flex max-w-[1180px] gap-7">

@@ -1,6 +1,5 @@
 "use client"
 
-import { reportHref } from "@/lib/report"
 import { type ReactNode, useEffect, useRef, useState } from "react"
 import { BookMarked, Bookmark, Check, ChevronLeft, ChevronRight, Copy, Lightbulb, MessageSquareWarning, Pause, Share2, Volume2 } from "lucide-react"
 import { GradeBadge } from "@/components/grade-badge"
@@ -352,26 +351,17 @@ const TIMED_ISSUES: Record<string, "fajr" | "dhuhr" | "asr" | "maghrib" | "isha"
   F43: "isha",
 }
 
-/**
- * Rendered only after mount: the link carries the page's own address, which
- * the static HTML does not know, and a link that changes on hydration would
- * flash or mismatch. Absent entirely when no destination is configured.
- */
+/** Opens the message form of the reader's account on this issue. */
 function ReportLink({ issue, lang }: { issue: FullIssue; lang: Lang }) {
-  const [href, setHref] = useState<string | null>(null)
-  useEffect(() => setHref(reportHref(issue, lang)), [issue, lang])
-  if (!href) return null
   return (
     <div className="mt-4 flex justify-end border-t border-white/5 pt-3">
-      <a
-        href={href}
-        target="_blank"
-        rel="noopener noreferrer"
-        className="inline-flex items-center gap-1.5 min-h-11 rounded-lg px-2.5 text-[13px] text-muted-foreground transition-colors hover:bg-white/5 hover:text-foreground"
+      <Link
+        href={`/${lang}/account?report=${issue.ref}`}
+        className="inline-flex min-h-11 items-center gap-1.5 rounded-lg px-2.5 text-[13px] text-muted-foreground transition-colors hover:bg-white/5 hover:text-foreground"
       >
         <MessageSquareWarning className="size-3.5" aria-hidden="true" />
         {ui.reportError[lang]}
-      </a>
+      </Link>
     </div>
   )
 }

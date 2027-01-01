@@ -2,7 +2,8 @@
 
 import { useEffect, useRef, useState } from "react"
 import Link from "next/link"
-import { Check, ChevronDown, Globe, Moon, Scale, Search, Sun } from "lucide-react"
+import { Check, ChevronDown, Globe, Moon, Scale, Search, Sun, UserRound } from "lucide-react"
+import { useAccount } from "@/components/account-context"
 import { BrandMark } from "@/components/brand-mark"
 import { Flag } from "@/components/flag"
 import { type Lang, langLabels, ui } from "@/lib/fiqh-data"
@@ -31,14 +32,15 @@ export function SiteHeader({
   onOpenSchool,
   onOpenSearch,
 }: SiteHeaderProps) {
+  const { user } = useAccount()
   const round =
     "flex size-11 shrink-0 items-center justify-center rounded-full border border-white/15 bg-white/5 text-foreground transition-colors hover:border-white/40"
   return (
     <header>
-      <div className="mx-auto flex max-w-6xl items-center gap-1.5 px-3.5 py-3 sm:gap-2.5 sm:px-6">
+      <div className="mx-auto flex max-w-6xl items-center gap-1 px-3 py-3 min-[400px]:gap-1.5 sm:gap-2.5 sm:px-6">
         <Link href={`/${lang}`} className="me-auto flex min-h-11 shrink-0 items-center gap-1.5 sm:gap-3">
           <BrandMark className="size-8 shrink-0 sm:size-11" />
-          <span className="whitespace-nowrap text-lg font-bold leading-tight text-white sm:text-2xl">{ui.appTitle[lang]}</span>
+          <span className="whitespace-nowrap text-lg font-bold leading-tight text-white max-[399px]:sr-only sm:text-2xl">{ui.appTitle[lang]}</span>
           <span
             title={ui.betaNote[lang]}
             className="shrink-0 rounded-full border border-primary px-2 py-0.5 text-[13px] font-semibold text-gold max-sm:hidden"
@@ -58,7 +60,7 @@ export function SiteHeader({
           aria-haspopup="dialog"
           aria-label={`${ui.schoolLabel[lang]}: ${schoolLabel}`}
           title={ui.chooseSchool[lang]}
-          className="flex h-11 min-w-0 max-w-28 shrink items-center justify-center gap-1.5 rounded-full border border-white/15 bg-white/5 px-3 text-foreground transition-colors hover:border-white/40 sm:max-w-56 sm:px-4"
+          className="flex h-11 min-w-11 max-w-28 shrink items-center justify-center gap-1.5 rounded-full border border-white/15 bg-white/5 px-2.5 text-foreground transition-colors hover:border-white/40 sm:max-w-56 sm:px-4"
         >
           <Scale className="size-4 shrink-0 text-muted-foreground max-sm:hidden" aria-hidden="true" />
           <span className="truncate text-sm font-semibold max-sm:hidden">{schoolLabel}</span>
@@ -75,6 +77,20 @@ export function SiteHeader({
         <button type="button" onClick={onOpenSearch} aria-label={ui.globalSearch[lang]} title={ui.globalSearch[lang]} className={round}>
           <Search className="size-4.5" aria-hidden="true" />
         </button>
+
+        <Link
+          href={`/${lang}/account`}
+          aria-label={user ? `${ui.accountSection[lang]}: ${user.name}${user.unread ? ` (${user.unread})` : ""}` : ui.accountSection[lang]}
+          title={ui.accountSection[lang]}
+          className={`relative ${user ? round.replace("bg-white/5 text-foreground", "bg-primary text-primary-foreground") : round}`}
+        >
+          {user ? (
+            <span className="text-base font-bold" aria-hidden="true">{[...user.name][0].toUpperCase()}</span>
+          ) : (
+            <UserRound className="size-4.5" aria-hidden="true" />
+          )}
+          {user?.unread ? <span aria-hidden="true" className="absolute -end-0.5 -top-0.5 size-3.5 rounded-full border-2 border-[#0a2f2b] bg-red-400" /> : null}
+        </Link>
       </div>
     </header>
   )
