@@ -15,6 +15,8 @@ const TABLES = [
   "CREATE TABLE IF NOT EXISTS misses (day TEXT, q TEXT, lang TEXT, n INTEGER DEFAULT 1, PRIMARY KEY (day, q, lang)) WITHOUT ROWID",
   // One address, one day: how much it has sent. The same kind of code as a visitor's, and dropped the next day.
   "CREATE TABLE IF NOT EXISTS senders (day TEXT, code TEXT, hits INTEGER DEFAULT 1, visitors INTEGER DEFAULT 0, phrases INTEGER DEFAULT 0, PRIMARY KEY (day, code)) WITHOUT ROWID",
+  // Admin sign-ins tried from one address today. Dropped the next day.
+  "CREATE TABLE IF NOT EXISTS tries (day TEXT, code TEXT, n INTEGER DEFAULT 1, PRIMARY KEY (day, code)) WITHOUT ROWID",
   "CREATE TABLE IF NOT EXISTS salts (day TEXT PRIMARY KEY, salt TEXT) WITHOUT ROWID",
 ]
 
@@ -45,6 +47,7 @@ export async function saltOf(db, day) {
     db.prepare("INSERT OR IGNORE INTO salts (day, salt) VALUES (?, ?)").bind(day, hex(crypto.getRandomValues(new Uint8Array(16)))),
     db.prepare("DELETE FROM salts WHERE day < ?").bind(day),
     db.prepare("DELETE FROM senders WHERE day < ?").bind(day),
+    db.prepare("DELETE FROM tries WHERE day < ?").bind(day),
     db.prepare("DELETE FROM visits WHERE day < ?").bind(old),
     db.prepare("DELETE FROM misses WHERE day < ?").bind(old),
   ])

@@ -30,19 +30,7 @@ import { Modal } from "@/components/modal"
 import { ThemeSwitch } from "@/components/site-header"
 import { btn, btnGold, EditCtx, input } from "@/components/admin/fields"
 import { blankItem, type ChapterRow, ItemForm } from "@/components/admin/forms"
-import {
-  canWrite,
-  type Draft,
-  dropDraft,
-  GitHubError,
-  listDir,
-  loadDrafts,
-  MAIN,
-  readJson,
-  saveDraft,
-  TOKEN_KEY,
-  writeJson,
-} from "@/components/admin/github"
+import { builtList, builtRefs, type Draft, dropDraft, loadSaved, NO_DB, readBuilt, readPublished, saveEdit } from "@/components/admin/store"
 import {
   check,
   emptyLoc,
@@ -66,6 +54,8 @@ import {
   type Work,
 } from "@/components/admin/model"
 import { StatsView } from "@/components/admin/stats"
+import { ADMIN_MARK } from "@/lib/count"
+import { isBaked } from "@/lib/live"
 import { displayRef } from "@/lib/fiqh-data"
 
 const Preview = dynamic(() => import("@/components/admin/preview").then((m) => m.Preview))
@@ -100,8 +90,8 @@ interface Open {
   base: Item | null
   /** The key its draft was saved under, when the number had to change. */
   was?: string
-  sha?: string
-  nl?: boolean
+  /** The newest save of it that this editor has seen. The server refuses to write over a newer one. */
+  seen: string | null
   /** As last saved, published or draft. What "unsaved" is measured against. */
   saved: Item | null
   now: Item
@@ -131,7 +121,9 @@ const entryOf = (kind: Kind, i: Item): Entry => {
 
 export function AdminApp() {
   const { theme, setTheme } = useAppState()
-  const [token, setToken] = useState<string | null | undefined>(undefined)
+  const [state, setState] = useState<"wait" | "in" | "out">("wait")
+  const [trouble, setTrouble] = useState<"none" | "short" | null>(null)
+  const [error, setError] = useState<string | null>(null)
 
   useEffect(() => {
     document.documentElement.classList.toggle("dark", theme === "dark")
@@ -139,50 +131,67 @@ export function AdminApp() {
   }, [theme])
   useEffect(() => {
     try {
-      setToken(localStorage.getItem(TOKEN_KEY))
+      localStorage.removeItem("tibyan-admin-token")
     } catch {
-      setToken(null)
+      /* storage blocked */
     }
+    fetch("/api/login", { cache: "no-store" })
+      .then((r) => r.json())
+      .then((d) => {
+        setTrouble(d.trouble)
+        setState(d.in ? "in" : "out")
+        markBrowser(d.in)
+      })
+      .catch(() => {
+        setError("الخادم لا يردّ الآن. تأكد من الإنترنت وحدّث الصفحة.")
+        setState("out")
+      })
   }, [])
 
   const themeSwitch = <ThemeSwitch lang="ar" theme={theme} onThemeToggle={() => setTheme(theme === "dark" ? "light" : "dark")} className="w-fit" />
-  if (token === undefined) return <div className="min-h-dvh bg-background" />
-  if (!token) return <SignIn onIn={setToken} themeSwitch={themeSwitch} />
+  if (state === "wait") return <div className="min-h-dvh bg-background" />
+  if (state === "out")
+    return (
+      <SignIn
+        setup={trouble}
+        trouble={error}
+        themeSwitch={themeSwitch}
+        onIn={() => {
+          markBrowser(true)
+          setState("in")
+        }}
+      />
+    )
   return (
     <Workbench
-      token={token}
       themeSwitch={themeSwitch}
       onOut={() => {
-        localStorage.removeItem(TOKEN_KEY)
-        setToken(null)
+        void fetch("/api/login", { method: "DELETE" }).finally(() => {
+          markBrowser(false)
+          setState("out")
+        })
       }}
     />
   )
 }
 
-function SignIn({ onIn, themeSwitch }: { onIn: (t: string) => void; themeSwitch: ReactNode }) {
+/** The owner's own visits are not counted: lib/count.ts looks for this mark. */
+function markBrowser(on: boolean) {
+  try {
+    if (on) localStorage.setItem(ADMIN_MARK, "1")
+    else localStorage.removeItem(ADMIN_MARK)
+  } catch {
+    /* storage blocked */
+  }
+}
+
+function SignIn({ setup, trouble, onIn, themeSwitch }: { setup: "none" | "short" | null; trouble: string | null; onIn: () => void; themeSwitch: ReactNode }) {
   const [text, setText] = useState("")
   const [busy, setBusy] = useState(false)
-  const [error, setError] = useState<string | null>(null)
+  const [error, setError] = useState<string | null>(trouble)
   return (
     <main className="flex min-h-dvh flex-col items-center justify-center gap-6 bg-background p-4 text-foreground">
-      <form
-        className="w-full max-w-md overflow-hidden rounded-3xl bg-card"
-        onSubmit={async (e) => {
-          e.preventDefault()
-          const t = text.trim()
-          setBusy(true)
-          setError(null)
-          try {
-            if (!(await canWrite(t))) throw new Error("هذا المفتاح لا يملك صلاحية الكتابة على الموقع.")
-            localStorage.setItem(TOKEN_KEY, t)
-            onIn(t)
-          } catch (err) {
-            setError(says(err))
-            setBusy(false)
-          }
-        }}
-      >
+      <div className="w-full max-w-md overflow-hidden rounded-3xl bg-card">
         <div className="dark zellige flex items-center gap-3 p-6 text-foreground">
           <BrandMark className="size-12" />
           <div>
@@ -190,29 +199,62 @@ function SignIn({ onIn, themeSwitch }: { onIn: (t: string) => void; themeSwitch:
             <p className="text-base text-muted-foreground">لوحة الإدارة</p>
           </div>
         </div>
-        <div className="flex flex-col gap-4 p-6">
-          <label className="flex flex-col gap-1.5 text-base font-semibold">
-            مفتاح GitHub
-            <input
-              type="password"
-              dir="ltr"
-              autoComplete="current-password"
-              value={text}
-              onChange={(e) => setText(e.target.value)}
-              placeholder="github_pat_…"
-              className={`${input} min-h-12`}
-            />
-          </label>
-          {error ? <p role="alert" className="text-base text-red-800 dark:text-red-300">{error}</p> : null}
-          <button type="submit" disabled={!text.trim() || busy} className={`${btnGold} min-h-12`}>
-            {busy ? <Loader2 className="size-5 animate-spin" aria-hidden="true" /> : null}
-            ادخل
-          </button>
-          <p className="text-sm leading-relaxed text-muted-foreground">
-            يُحفظ في هذا المتصفح وحده. ويُرسل إلى GitHub لحفظ التعديلات، وإلى خادم الموقع ليتأكد أنك صاحبه قبل عرض الإحصائيات، ولا يُخزَّن هناك.
-          </p>
-        </div>
-      </form>
+        {setup ? (
+          <div className="flex flex-col gap-3 p-6 text-base leading-relaxed">
+            <h2 className="text-xl font-bold">{setup === "short" ? "كلمة السر قصيرة" : "باقي كلمة السر"}</h2>
+            <p>
+              {setup === "short" ? "خلّها ١٢ حرفاً أو أكثر في " : "أضفها في Cloudflare باسم "}
+              <strong dir="ltr" className="text-gold">ADMIN_PASS</strong>
+              {setup === "short" ? "، ثم أعد النشر." : " (Settings، ثم Variables and Secrets)، ١٢ حرفاً أو أكثر، ثم أعد النشر."}
+            </p>
+          </div>
+        ) : (
+          <form
+            className="flex flex-col gap-4 p-6"
+            onSubmit={async (e) => {
+              e.preventDefault()
+              setBusy(true)
+              setError(null)
+              try {
+                const r = await fetch("/api/login", { method: "POST", body: JSON.stringify({ password: text }) })
+                const d = await r.json().catch(() => ({}))
+                if (r.ok) return onIn()
+                setError(
+                  d.error === "wrong"
+                    ? "كلمة السر غلط."
+                    : d.error === "locked"
+                      ? "محاولات كثيرة من هذا الاتصال. جرّب بكرة، أو من شبكة ثانية."
+                      : "الخادم لا يردّ الآن. حاول بعد قليل.",
+                )
+              } catch {
+                setError("تعذّر الاتصال. تأكد من الإنترنت.")
+              }
+              setBusy(false)
+            }}
+          >
+            {/* For password managers, which file a password under a name. */}
+            <input type="text" name="username" autoComplete="username" value="tibyan" readOnly hidden />
+            <label className="flex flex-col gap-1.5 text-base font-semibold">
+              كلمة السر
+              <input
+                type="password"
+                name="password"
+                dir="ltr"
+                autoComplete="current-password"
+                value={text}
+                onChange={(e) => setText(e.target.value)}
+                className={`${input} min-h-12`}
+              />
+            </label>
+            {error ? <p role="alert" className="text-base text-red-800 dark:text-red-300">{error}</p> : null}
+            <button type="submit" disabled={!text || busy} className={`${btnGold} min-h-12`}>
+              {busy ? <Loader2 className="size-5 animate-spin" aria-hidden="true" /> : null}
+              ادخل
+            </button>
+            <p className="text-sm leading-relaxed text-muted-foreground">تبقى داخلاً ٣٠ يوماً في هذا المتصفح. في جهاز غيرك اضغط «خروج» بعد ما تخلص.</p>
+          </form>
+        )}
+      </div>
       {themeSwitch}
     </main>
   )
@@ -225,12 +267,15 @@ const FILTERS = [
   ["revised", "معدّلة"],
 ] as const
 
-function Workbench({ token, themeSwitch, onOut }: { token: string; themeSwitch: ReactNode; onOut: () => void }) {
+function Workbench({ themeSwitch, onOut }: { themeSwitch: ReactNode; onOut: () => void }) {
   const [view, setView] = useState<View>("stats")
   const [menu, setMenu] = useState(false)
   const [index, setIndex] = useState<Index | null>(null)
   const [lists, setLists] = useState<Partial<Record<Kind, Entry[]>>>({})
   const [drafts, setDrafts] = useState<Record<string, Draft>>({})
+  /** Published from here, and newer than this build. */
+  const [live, setLive] = useState<Record<string, Draft> | null>(null)
+  const [db, setDb] = useState(true)
   const [stale, setStale] = useState<Record<string, boolean>>({})
   const [open, setOpen] = useState<Open | null>(null)
   const [query, setQuery] = useState("")
@@ -258,59 +303,47 @@ function Workbench({ token, themeSwitch, onOut }: { token: string; themeSwitch: 
   useEffect(() => {
     void import("@/data/fiqhIndex.json").then((m) => setIndex(m.default as unknown as Index))
   }, [])
+  const loadAll = useCallback(async () => {
+    const got = await loadSaved()
+    setDb(got.db)
+    setDrafts(got.drafts)
+    setLive(got.live)
+    return got.live
+  }, [])
   useEffect(() => {
-    void run(async () => setDrafts(await loadDrafts(token)))
-  }, [token, run])
-
-  const readShared = useCallback(
-    async (kind: Kind) => {
-      const { file, field } = KINDS[kind]
-      const f = await readJson<Record<string, unknown>>(token, file!, MAIN)
-      return { ...f, items: f.data[field!] as Item[] }
-    },
-    [token],
-  )
+    void run(async () => void (await loadAll()))
+  }, [run, loadAll])
 
   const load = useCallback(
-    async (kind: Kind) => {
+    async (kind: Kind, live: Record<string, Draft>) => {
       if (!index) return
-      const k = KINDS[kind]
-      let rows: Entry[]
-      if (k.dir) {
+      let items: Item[]
+      if (kind === "issues" || kind === "articles") {
         const known = new Map((kind === "issues" ? index.issues : index.articles).map((i) => [i.ref, i as Item]))
-        const files = (await listDir(token, k.dir, MAIN)).map((f) => f.name.replace(/\.json$/, ""))
-        // Hidden issues, and ones published since this page was built, are not in the index.
-        const extra = await Promise.all(files.filter((r) => !known.has(r)).map((r) => readJson<Item>(token, `${k.dir}/${r}.json`, MAIN)))
-        for (const e of extra) known.set(String(e.data.ref), e.data)
-        rows = files.sort((a, b) => numOf(a) - numOf(b)).map((r) => entryOf(kind, known.get(r)!))
-      } else rows = (await readShared(kind)).items.map((i) => entryOf(kind, i))
+        const refs = await builtRefs(kind)
+        // Hidden issues are not in the index.
+        for (const i of await Promise.all(refs.filter((r) => !known.has(r)).map((r) => readBuilt(kind, r)))) known.set(String(i.ref), i)
+        items = refs.map((r) => known.get(r)!)
+      } else items = await builtList(kind)
+      const rows = items.map((i) => entryOf(kind, i))
+      for (const d of Object.values(live)) {
+        if (kindOf(d.key) !== kind || isBaked(d.key, d.saved)) continue
+        const at = rows.findIndex((e) => e.key === d.key)
+        if (at < 0) rows.push(entryOf(kind, d.data))
+        else rows[at] = entryOf(kind, d.data)
+      }
       setLists((l) => ({ ...l, [kind]: rows }))
     },
-    [index, token, readShared],
+    [index],
   )
 
   const kind = view === "stats" ? null : view
   useEffect(() => {
-    if (kind && index && !lists[kind]) void run(() => load(kind))
-  }, [kind, index, lists, load, run])
-
-  const readPublished = useCallback(
-    async (kind: Kind, key: string): Promise<Pick<Open, "base" | "sha" | "nl">> => {
-      const { dir } = KINDS[kind]
-      if (!dir) return { base: (await readShared(kind)).items.find((i) => `${kind}-${i.id}` === key) ?? null }
-      try {
-        const f = await readJson<Item>(token, `${dir}/${key}.json`, MAIN)
-        return { base: f.data, sha: f.sha, nl: f.nl }
-      } catch (e) {
-        if (e instanceof GitHubError && e.status === 404) return { base: null }
-        throw e
-      }
-    },
-    [token, readShared],
-  )
+    if (kind && index && live && !lists[kind]) void run(() => load(kind, live))
+  }, [kind, index, live, lists, load, run])
 
   // Which drafts still wait for a translation: each is compared with what is published.
-  const draftKeys = Object.values(drafts).map((d) => d.key + d.savedAt).join()
+  const draftKeys = Object.values(drafts).map((d) => d.key + d.saved).join()
   useEffect(() => {
     let alive = true
     void (async () => {
@@ -318,7 +351,7 @@ function Workbench({ token, themeSwitch, onOut }: { token: string; themeSwitch: 
       for (const d of Object.values(drafts)) {
         const k = kindOf(d.key)
         try {
-          const { base } = await readPublished(k, d.key)
+          const base = await readPublished(k, d.key, live?.[d.key])
           out[d.key] = staleOf(base, d.data).length > 0 || locsOf(d.data).some((x) => x.loc.ar?.trim() && LANGS.some((l) => !x.loc[l]?.trim()))
         } catch {
           /* shown as an ordinary draft */
@@ -335,7 +368,7 @@ function Workbench({ token, themeSwitch, onOut }: { token: string; themeSwitch: 
   const dirty = open ? !sameItem(open.now, open.saved) : false
   // Every keystroke is kept in this browser until it is saved or dropped, new items included.
   useEffect(() => {
-    if (open) keepLocal(open.key, dirty && (open.base || isWritten(open.now)) ? { data: open.now, from: open.base } : null)
+    if (open) keepLocal(open.key, dirty && (open.base || isWritten(open.now)) ? { data: open.now, from: open.base, seen: open.seen } : null)
   }, [open, dirty])
   const openKeyNow = open?.key
   useEffect(() => setLocals(readLocals()), [openKeyNow, view, busy])
@@ -360,32 +393,45 @@ function Workbench({ token, themeSwitch, onOut }: { token: string; themeSwitch: 
   const nextRef = async (kind: Kind) => {
     const prefix = kind === "issues" ? "F" : "M"
     const mine = [...Object.keys(drafts), ...Object.keys(readLocals())].filter((k) => new RegExp(`^${prefix}\\d+$`).test(k))
-    const used = [...(await listDir(token, KINDS[kind].dir!, MAIN)).map((f) => f.name), ...mine]
+    const used = [...(await builtRefs(kind as "issues" | "articles")), ...Object.keys(live ?? {}).filter((k) => k.startsWith(prefix)), ...mine]
     return `${prefix}${Math.max(0, ...used.map(numOf)) + 1}`
   }
 
+  /** The newest save this browser has seen, so the server can tell if another device saved since. */
+  const seen = (key: string) => [drafts[key]?.saved, live?.[key]?.saved].filter(Boolean).sort().pop() ?? null
+
   const openKey = (kind: Kind, key: string) =>
     run(async () => {
-      const pub = await readPublished(kind, key)
-      const draft = drafts[key]
-      const work: Work | undefined = readLocals()[key] ?? draft
-      if (!work) {
-        if (!pub.base) throw new Error("لم تُوجد هذه المادة.")
-        return show({ kind, key, ...pub, saved: pub.base, now: pub.base })
+      const base = await readPublished(kind, key, live?.[key])
+      const draft: Draft | undefined = drafts[key]
+      const local = readLocals()[key]
+      let work: Work | undefined = local ?? draft
+      let crossed: string[] = []
+      if (local && draft && local.seen !== draft.saved) {
+        // Unsaved here, and meanwhile a newer draft came from another device.
+        const both = merge(local.from, local.data, draft.data)
+        work = { data: both.value as Item, from: draft.from }
+        crossed = both.clashes
       }
-      if (!work.from && pub.base) {
+      if (!work) {
+        if (!base) throw new Error("لم تُوجد هذه المادة.")
+        return show({ kind, key, base, seen: seen(key), saved: base, now: base })
+      }
+      if (!work.from && base) {
         // Written here as new, and meanwhile someone published another under its number.
         const ref = await nextRef(kind)
         const now = { ...work.data, ref, id: kind === "issues" ? "" : work.data.id }
         keepLocal(key, null)
-        show({ kind, key: ref, was: draft && key, base: null, saved: null, now })
+        show({ kind, key: ref, was: draft && key, base: null, seen: null, saved: null, now })
         return setError(`الرقم ${displayRef(key, "ar")} أخذته مادة أخرى نُشرت، فصار رقم مادتك ${displayRef(ref, "ar")}. احفظها أو انشرها.`)
       }
-      const { value, clashes } = merge(work.from, work.data, pub.base)
+      const met = merge(work.from, work.data, base)
+      const { value } = met
+      const clashes = [...new Set([...crossed, ...met.clashes])]
       const now = value as Item
-      show({ kind, key, ...pub, saved: draft && sameItem(draft.data, now) ? draft.data : draft ? null : pub.base, now })
+      show({ kind, key, base, seen: seen(key), saved: draft && sameItem(draft.data, now) ? draft.data : draft ? null : base, now })
       if (clashes.length) setError(`نُشر تعديل آخر على هذه المادة وأنت تعدّلها. المعروض كلامك أنت في: ${clashes.join("، ")}. راجعه مع المنشور قبل النشر.`)
-      else if (!sameItem(work.from, pub.base)) setDone("نُشر تعديل آخر على هذه المادة، ودمجناه مع تعديلك.")
+      else if (!sameItem(work.from, base)) setDone("نُشر تعديل آخر على هذه المادة، ودمجناه مع تعديلك.")
       else if (readLocals()[key]) setDone("رجّعنا لك تعديلات ما حفظتها من قبل.")
     })
 
@@ -393,7 +439,7 @@ function Workbench({ token, themeSwitch, onOut }: { token: string; themeSwitch: 
     run(async () => {
       const ref = await nextRef(kind)
       setView(kind)
-      show({ kind, key: ref, base: null, saved: null, now: blankItem(kind, ref, title) })
+      show({ kind, key: ref, base: null, seen: null, saved: null, now: blankItem(kind, ref, title) })
     })
 
   /** An issue's id is its book and the next free number, as the builder expects. */
@@ -401,7 +447,7 @@ function Workbench({ token, themeSwitch, onOut }: { token: string; themeSwitch: 
     if (o.kind !== "issues" || o.base || !index) return o.now
     const book = String(o.now.bookId)
     if (String(o.now.id).startsWith(`${book}-`)) return o.now
-    const taken = [...index.issues, ...Object.values(drafts).map((d) => d.data)].filter((i) => i.bookId === book && String(i.id).startsWith(`${book}-`))
+    const taken = [...index.issues, ...Object.values({ ...live, ...drafts }).map((d) => d.data)].filter((i) => i.bookId === book && String(i.id).startsWith(`${book}-`))
     // Hidden issues are not in the index; the number of files is a floor that clears them.
     return { ...o.now, id: `${book}-${Math.max(lists.issues?.length ?? 0, ...taken.map((i) => numOf(String(i.id)))) + 1}` }
   }
@@ -411,9 +457,8 @@ function Workbench({ token, themeSwitch, onOut }: { token: string; themeSwitch: 
     setOpen((o) => o && (o.key === sent.key ? { ...o, ...patch, was: undefined, now: sameItem(o.now, sent.now) ? data : { ...o.now, id: data.id } } : o))
 
   const removeDraft = async (key: string) => {
-    const draft = drafts[key]
-    if (!draft) return
-    await dropDraft(token, draft)
+    if (!drafts[key]) return
+    await dropDraft(key)
     setDrafts(({ [key]: _, ...rest }) => rest)
   }
 
@@ -421,9 +466,9 @@ function Workbench({ token, themeSwitch, onOut }: { token: string; themeSwitch: 
     open &&
     run(async () => {
       const data = withId(open)
-      const d = await saveDraft(token, { key: open.key, savedAt: new Date().toISOString(), from: open.base, data, sha: drafts[open.key]?.sha })
+      const d = await saveEdit({ key: open.key, live: false, from: open.base, data, seen: open.seen })
       setDrafts((all) => ({ ...all, [open.key]: d }))
-      settle(open, data, { saved: data })
+      settle(open, data, { saved: data, seen: d.saved })
       setDone("حُفظت المسودّة. الموقع ما تغيّر.")
       if (open.was) await removeDraft(open.was)
     })
@@ -433,39 +478,26 @@ function Workbench({ token, themeSwitch, onOut }: { token: string; themeSwitch: 
     run(async () => {
       let data = withId(open)
       if (note) data = { ...data, revisedAt: today(), revisionNote: note }
-      const k = KINDS[open.kind]
-      const message = `${open.base ? "تعديل" : "إضافة"} ${open.key} (${k.one}): ${titleOf(data)}`
-      let sha = open.sha
-      try {
-        if (k.dir) sha = await writeJson(token, `${k.dir}/${open.key}.json`, MAIN, data, message, { sha, nl: open.nl })
-        else {
-          // The file is shared: take it as it is now, and change this one entry in it.
-          const f = await readShared(open.kind)
-          const at = f.items.findIndex((i) => i.id === data.id)
-          if (at < 0 || !sameItem(f.items[at], open.base))
-            throw new GitHubError(409, "نُشر تعديل آخر على هذه المادة بعد أن فتحتها. تعديلك محفوظ: افتحها من القائمة من جديد وندمج الاثنين.")
-          await writeJson(token, k.file!, MAIN, setAt(f.data, [k.field!, at], data), message, { sha: f.sha, nl: f.nl })
-        }
-      } catch (e) {
-        // The line dropped: it may have arrived and only the answer been lost. Ask before calling it a failure.
-        if (!(e instanceof GitHubError) || e.status !== 0) throw e
-        const now = await readPublished(open.kind, open.key)
-        if (!sameItem(now.base, data)) throw e
-        sha = now.sha
-      }
-      settle(open, data, { base: data, saved: data, sha })
+      // Measured from the built text, not from the last edit: that is what it will be merged into.
+      const before = live?.[open.key]
+      const from = before && !isBaked(open.key, before.saved) ? before.from : open.base
+      const d = await saveEdit({ key: open.key, live: true, from, data, seen: open.seen })
+      setLive((all) => ({ ...all, [open.key]: d }))
+      setDrafts(({ [open.key]: _, ...rest }) => rest)
+      settle(open, data, { base: data, saved: data, seen: d.saved })
       setLists((l) => {
         const row = entryOf(open.kind, data)
         const old = l[open.kind] ?? []
         return { ...l, [open.kind]: old.some((e) => e.key === row.key) ? old.map((e) => (e.key === row.key ? row : e)) : [...old, row] }
       })
-      setDone("نُشرت. تظهر في الموقع خلال دقيقتين تقريباً.")
-      try {
-        await removeDraft(open.key)
-        if (open.was) await removeDraft(open.was)
-      } catch {
-        setDone("نُشرت، وبقيت مسودّتها القديمة في القائمة لأن الاتصال انقطع. احذفها من داخل المادة.")
-      }
+      setDone(
+        !open.base
+          ? "حُفظت في السيرفر. صفحتها تُفتح للزوار مع النسخة القادمة من الموقع."
+          : open.kind === "glossary" || open.kind === "quiz"
+            ? "حُفظت في السيرفر. تظهر للزوار مع النسخة القادمة من الموقع."
+            : "انحفظت، وصفحتها في الموقع تغيّرت الآن.",
+      )
+      if (open.was) await removeDraft(open.was)
     })
 
   const discard = () => {
@@ -596,9 +628,11 @@ function Workbench({ token, themeSwitch, onOut }: { token: string; themeSwitch: 
           ) : null}
         </div>
 
+        {db ? null : <p className="mb-4 rounded-2xl bg-secondary p-4 text-base">{NO_DB}</p>}
+
         {!kind ? (
           <div className="mx-auto flex max-w-6xl flex-col gap-4">
-            <StatsView token={token} titles={titles} onWrite={(t) => void create("issues", t)} />
+            <StatsView titles={titles} onWrite={(t) => void create("issues", t)} />
           </div>
         ) : (
           <div className="mx-auto flex max-w-[1180px] gap-7">
@@ -613,8 +647,7 @@ function Workbench({ token, themeSwitch, onOut }: { token: string; themeSwitch: 
                     title="حدّث القائمة"
                     onClick={() =>
                       void run(async () => {
-                        setDrafts(await loadDrafts(token))
-                        await load(kind)
+                        await load(kind, await loadAll())
                       })
                     }
                     className={`${btn} w-11 px-0`}
@@ -938,7 +971,7 @@ function PublishSheet({
             </label>
           </div>
         ) : (
-          <p>ينشر اللغات الخمس معاً، ويظهر في الموقع خلال دقيقتين تقريباً.</p>
+          <p>تُحفظ اللغات الخمس معاً في السيرفر.</p>
         )}
         {canTell && !hard ? (
           <>

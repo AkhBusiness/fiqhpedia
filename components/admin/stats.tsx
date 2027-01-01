@@ -4,6 +4,7 @@ import { useEffect, useState } from "react"
 import { Plus } from "lucide-react"
 import { displayRef, schools } from "@/lib/fiqh-data"
 import { card } from "@/components/admin/fields"
+import { SIGNED_OUT } from "@/components/admin/store"
 import { LANG_LABEL, type Lang } from "@/components/admin/model"
 
 interface Row {
@@ -31,7 +32,7 @@ const noon = (d: string) => new Date(`${d}T12:00:00Z`)
 const weekday = (d: string) => noon(d).toLocaleDateString("ar", { weekday: "long", timeZone: "UTC" })
 const monthDay = (d: string) => noon(d).toLocaleDateString("ar-u-nu-latn", { day: "numeric", month: "numeric", timeZone: "UTC" })
 
-export function StatsView({ token, titles, onWrite }: { token: string; titles: Record<string, string>; onWrite: (title: string) => void }) {
+export function StatsView({ titles, onWrite }: { titles: Record<string, string>; onWrite: (title: string) => void }) {
   const [days, setDays] = useState(7)
   const [data, setData] = useState<Stats | null>(null)
   const [error, setError] = useState<string | null>(null)
@@ -40,9 +41,9 @@ export function StatsView({ token, titles, onWrite }: { token: string; titles: R
   useEffect(() => {
     let alive = true
     setError(null)
-    fetch(`/api/stats?days=${days}`, { headers: { Authorization: `Bearer ${token}` } })
+    fetch(`/api/stats?days=${days}`, { cache: "no-store" })
       .then(async (r) => {
-        if (r.status === 401) throw new Error("هذا المفتاح لا يملك صلاحية على المستودع.")
+        if (r.status === 401) throw new Error(SIGNED_OUT)
         if (!r.ok || !r.headers.get("Content-Type")?.includes("json")) throw new Error("العدّاد لا يردّ الآن. حاول بعد قليل.")
         return r.json()
       })
@@ -51,12 +52,11 @@ export function StatsView({ token, titles, onWrite }: { token: string; titles: R
     return () => {
       alive = false
     }
-  }, [days, token])
+  }, [days])
 
   const head = (
     <div className="flex flex-wrap items-center justify-between gap-3">
       <h1 className="text-[27px] font-bold sm:text-3xl">الإحصائيات</h1>
-      {data?.setup ? null : (
         <div role="group" aria-label="المدّة" className="flex rounded-full bg-secondary p-0.5">
           {([[1, "اليوم"], [7, "٧ أيام"], [30, "٣٠ يوماً"]] as const).map(([d, n]) => (
             <button
@@ -70,7 +70,6 @@ export function StatsView({ token, titles, onWrite }: { token: string; titles: R
             </button>
           ))}
         </div>
-      )}
     </div>
   )
 
@@ -92,21 +91,9 @@ export function StatsView({ token, titles, onWrite }: { token: string; titles: R
     return (
       <>
         {head}
-        <section className={`${card} flex flex-col gap-3 text-base leading-relaxed`}>
-          <h2 className="text-xl font-bold">باقي خطوة واحدة: قاعدة البيانات</h2>
-          <p>العدّاد جاهز، وينتظر مكاناً يحفظ فيه الأرقام. من حسابك في Cloudflare:</p>
-          <ol className="flex list-decimal flex-col gap-2 ps-6">
-            <li>
-              Storage &amp; databases، ثم D1، ثم Create. الاسم: <strong dir="ltr">tibyan</strong>
-            </li>
-            <li>
-              Workers &amp; Pages، ثم fiqhpedia، ثم Settings، ثم Bindings، ثم Add، ثم D1 database. اسم المتغيّر:{" "}
-              <strong dir="ltr">DB</strong>، والقاعدة tibyan
-            </li>
-            <li>Deployments، ثم آخر نشر، ثم Retry deployment</li>
-          </ol>
-          <p className="text-muted-foreground">ويبدأ العدّ من أول زيارة بعدها. الجداول تُنشأ وحدها.</p>
-        </section>
+        <p className={`${card} text-base leading-relaxed`}>
+          العدّاد يحتاج قاعدة بيانات، اربط قاعدة <strong dir="ltr">tibyan</strong> بالمشروع في Cloudflare باسم <strong dir="ltr">DB</strong>، وأعد النشر.
+        </p>
       </>
     )
 

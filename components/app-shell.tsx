@@ -11,7 +11,11 @@ import type { ViewMode } from "@/components/issue-card"
 import type { Section } from "@/components/nav-modal"
 import { SectionTabs } from "@/components/section-tabs"
 import type { SchoolFilter } from "@/components/school-selector-modal"
-import { type FullArticle, type FullIssue, type Lang, type Localized, rtlLangs, schools, type TheologyProof, ui } from "@/lib/fiqh-data"
+import { type FullArticle, type FullIssue, type Lang, type Localized, rtlLangs, schools, type TheologyProof, ui,
+  type RawIssue,
+  toIssue,
+} from "@/lib/fiqh-data"
+import { useLive } from "@/lib/live"
 import { entryPath, sectionPath } from "@/lib/site"
 import { useBookmarks } from "@/hooks/use-bookmarks"
 import { usePreference } from "@/hooks/use-preference"
@@ -79,8 +83,10 @@ interface AppShellProps {
  * shared link reopens the same section in the same language. Changing either
  * is a navigation, which is what makes the back button work between tabs.
  */
-export function AppShell({ lang, section, entry }: AppShellProps) {
+export function AppShell({ lang, section, entry: built }: AppShellProps) {
   const router = useRouter()
+  const edited = useLive(built && built.kind !== "book" ? liveKey(built) : null)
+  const entry = built && edited ? withEdit(built, edited) : built
 
   /** Navigate to a section, keeping the current language. */
   const go = (next: Section) =>
@@ -407,6 +413,19 @@ function ChapterNav({ lang, prev, next }: { lang: Lang; prev: Neighbour | null; 
       )}
     </nav>
   )
+}
+
+const liveKey = (entry: Exclude<Entry, { kind: "book" }>) => (entry.kind === "proof" ? `theology-${entry.proof.id}` : entryRef(entry))
+
+/** The entry with the owner's published edit in it, when the page was built before he made it. */
+function withEdit(entry: Entry, data: Record<string, unknown>): Entry {
+  if (entry.kind === "issue") {
+    const { number, addedAt } = entry.issue
+    return { ...entry, issue: { ...toIssue({ addedAt, ...data, number } as unknown as RawIssue), ref: entry.issue.ref } as FullIssue }
+  }
+  if (entry.kind === "article") return { ...entry, article: { ...entry.article, ...data } as typeof entry.article }
+  if (entry.kind === "proof") return { ...entry, proof: { ...entry.proof, ...data } as typeof entry.proof }
+  return entry
 }
 
 function entryRef(entry: Entry): string {

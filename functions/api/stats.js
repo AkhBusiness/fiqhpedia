@@ -1,25 +1,9 @@
 import { dayOf, json, prepare } from "./_db.js"
-
-const REPO = "AkhBusiness/fiqhpedia"
-
-/**
- * The admin signs in with a GitHub key, so GitHub is asked who it belongs to:
- * only someone who can write to the repository reads the numbers. Checked here,
- * on the server; a check in the page could be skipped.
- */
-async function isOwner(request) {
-  const auth = request.headers.get("Authorization") ?? ""
-  if (!/^Bearer \S{20,300}$/.test(auth)) return false
-  const res = await fetch(`https://api.github.com/repos/${REPO}`, {
-    headers: { Authorization: auth, Accept: "application/vnd.github+json", "User-Agent": "tibyan-admin" },
-  })
-  if (!res.ok) return false
-  return (await res.json()).permissions?.push === true
-}
+import { isAdmin } from "./_session.js"
 
 /** GET /api/stats?days=1|7|30 */
 export async function onRequestGet({ request, env }) {
-  if (!(await isOwner(request))) return json({ error: "auth" }, 401)
+  if (!(await isAdmin(request, env))) return json({ error: "auth" }, 401)
   if (!env.DB) return json({ setup: true })
   const asked = Number(new URL(request.url).searchParams.get("days"))
   const days = [1, 7, 30].includes(asked) ? asked : 7

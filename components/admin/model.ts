@@ -313,6 +313,8 @@ const LOCAL = "tibyan-admin-edit:"
 export interface Work {
   data: Item
   from: Item | null
+  /** The newest save of the item when this edit was made. */
+  seen?: string | null
 }
 
 export function keepLocal(key: string, work: Work | null) {
