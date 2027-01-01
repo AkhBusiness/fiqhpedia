@@ -3,6 +3,7 @@ import type { Metadata, Viewport } from "next"
 import "@/app/globals.css"
 import { VisitCounter } from "@/components/visit-counter"
 import { AccountProvider } from "@/components/account-context"
+import { SiteStateProvider } from "@/components/site-state"
 import { AppStateProvider } from "@/components/app-state"
 import { LANGS, type Lang, rtlLangs } from "@/lib/fiqh-data"
 import { SITE_URL } from "@/lib/site"
@@ -65,7 +66,9 @@ export default async function LangLayout({
     <html lang={l} dir={dir} className="dark bg-background">
       <body className="antialiased">
         <AppStateProvider>
-          <AccountProvider>{children}</AccountProvider>
+          <SiteStateProvider>
+            <AccountProvider>{children}</AccountProvider>
+          </SiteStateProvider>
         </AppStateProvider>
         <VisitCounter lang={l} />
       </body>

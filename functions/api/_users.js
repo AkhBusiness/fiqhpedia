@@ -12,6 +12,9 @@ const TABLES = [
   "CREATE INDEX IF NOT EXISTS sessions_user ON sessions (user)",
   "CREATE TABLE IF NOT EXISTS notes (id INTEGER PRIMARY KEY AUTOINCREMENT, user TEXT, kind TEXT, ref TEXT, text TEXT, lang TEXT, sent TEXT, reply TEXT, refs TEXT DEFAULT '[]', replied TEXT, seen INTEGER DEFAULT 0, closed INTEGER DEFAULT 0)",
   "CREATE INDEX IF NOT EXISTS notes_user ON notes (user)",
+  // A forgotten password: the new one waits here until the owner agrees.
+  "CREATE TABLE IF NOT EXISTS resets (id INTEGER PRIMARY KEY AUTOINCREMENT, user TEXT, salt TEXT, hash TEXT, text TEXT, sent TEXT)",
+  "CREATE INDEX IF NOT EXISTS resets_user ON resets (user)",
 ]
 const COOKIE = "tibyan_user"
 const DAYS = 90

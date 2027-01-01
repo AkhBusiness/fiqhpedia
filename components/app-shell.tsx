@@ -19,6 +19,7 @@ import { useLive } from "@/lib/live"
 import { entryPath, sectionPath } from "@/lib/site"
 import { useBookmarks } from "@/hooks/use-bookmarks"
 import { usePreference } from "@/hooks/use-preference"
+import { useSite } from "@/components/site-state"
 import { useAppState } from "@/components/app-state"
 
 /*
@@ -123,6 +124,7 @@ export function AppShell({ lang, section, entry: built }: AppShellProps) {
   } = useAppState()
   const [shareIssue, setShareIssue] = useState<FullIssue | null>(null)
   const { count: savedCount, toggle, isBookmarked } = useBookmarks()
+  const { off } = useSite()
   const { pref, hydrated: prefHydrated, save: savePref } = usePreference()
   const dir = rtlLangs.includes(lang) ? "rtl" : "ltr"
 
@@ -250,7 +252,13 @@ export function AppShell({ lang, section, entry: built }: AppShellProps) {
         <SectionTabs lang={lang} active={section} />
       </div>
 
-      {entry?.kind === "issue" ? (
+      {entry?.kind === "issue" && off.has(entry.issue.ref) ? (
+        <main className="mx-auto flex min-h-72 w-full max-w-6xl flex-col items-center justify-center gap-4 px-4 text-center">
+          <meta name="robots" content="noindex" />
+          <h1 className="text-2xl font-bold">{ui.issueHidden[lang]}</h1>
+          <Link href={`/${lang}/fiqh`} className="inline-flex min-h-12 items-center rounded-full bg-primary px-6 text-base font-bold text-primary-foreground">{ui.fiqhSection[lang]}</Link>
+        </main>
+      ) : entry?.kind === "issue" ? (
         <main>
           <IssueCard
             issue={entry.issue}
@@ -264,7 +272,7 @@ export function AppShell({ lang, section, entry: built }: AppShellProps) {
             schoolTabs={<SchoolTabs lang={lang} filter={filter} onChange={setFilter} />}
           />
           <div className="mx-auto w-full max-w-6xl px-4 pb-8 sm:px-6">
-            <ChapterNav lang={lang} prev={entry.prev} next={entry.next} />
+            <ChapterNav lang={lang} prev={entry.prev && off.has(entry.prev.ref) ? null : entry.prev} next={entry.next && off.has(entry.next.ref) ? null : entry.next} />
           </div>
         </main>
       ) : entry ? (

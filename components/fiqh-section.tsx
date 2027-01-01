@@ -9,10 +9,11 @@ import { IssueRow } from "@/components/issue-row"
 import type { Section } from "@/components/nav-modal"
 import { ViewModeToggle } from "@/components/view-mode-toggle"
 import { BookBuilderButton } from "@/components/book-builder"
+import { useSite } from "@/components/site-state"
 import { useAppState } from "@/components/app-state"
 import { useBookmarks } from "@/hooks/use-bookmarks"
 import { categories, issueMatchesQuery, type Lang, ui } from "@/lib/fiqh-data"
-import { bookCounts, issues } from "@/lib/fiqh-index"
+import { bookCounts, issues as allIssues } from "@/lib/fiqh-index"
 
 interface FiqhSectionProps {
   lang: Lang
@@ -38,7 +39,9 @@ export function FiqhSection({ lang, go, filterLabel, onOpenSchoolModal }: FiqhSe
     viewMode, setViewMode,
   } = useAppState()
   const { count: savedCount, toggle, isBookmarked } = useBookmarks()
-  const counts = useMemo(() => bookCounts(), [])
+  const { off } = useSite()
+  const issues = useMemo(() => allIssues.filter((i) => !off.has(i.ref)), [off])
+  const counts = useMemo(() => bookCounts(off), [off])
 
   const searching = query.trim().length > 0
 
@@ -79,7 +82,7 @@ export function FiqhSection({ lang, go, filterLabel, onOpenSchoolModal }: FiqhSe
           (bookOrder.get(a.categoryId) ?? 0) - (bookOrder.get(b.categoryId) ?? 0) ||
           a.number - b.number,
       )
-  }, [activeCategory, activeChapter, scope, query, searching, searchScope, isBookmarked])
+  }, [issues, activeCategory, activeChapter, scope, query, searching, searchScope, isBookmarked])
 
   /**
    * Matches outside the fiqh tab, so a search is never silently partial.

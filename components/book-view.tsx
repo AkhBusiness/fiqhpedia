@@ -5,6 +5,7 @@ import { ArrowLeft, ArrowRight } from "lucide-react"
 import booksJson from "@/data/books.json"
 import { categories, displayRef, type Lang, type Localized, rtlLangs, ui } from "@/lib/fiqh-data"
 import { issues } from "@/lib/fiqh-index"
+import { useSite } from "@/components/site-state"
 import { entryPath } from "@/lib/site"
 import { BookBuilderButton } from "@/components/book-builder"
 
@@ -39,11 +40,12 @@ const STATUS: Record<PlanChapter["status"], { key: string; cls: string }> = {
  * no entries yet to carry its translations.
  */
 export function BookView({ bookId, lang }: { bookId: string; lang: Lang }) {
+  const { off } = useSite()
   const cat = categories.find((c) => c.id === bookId)
   const book = plan.find((b) => b.id === bookId)
   if (!cat) return null
   const Arrow = rtlLangs.includes(lang) ? ArrowLeft : ArrowRight
-  const byRef = new Map(issues.map((i) => [i.ref, i]))
+  const byRef = new Map(issues.filter((i) => !off.has(i.ref)).map((i) => [i.ref, i]))
   const written = book?.written ?? 0
   const planned = book?.planned ?? null
   const pct = planned ? Math.min(100, Math.round((written / planned) * 100)) : null

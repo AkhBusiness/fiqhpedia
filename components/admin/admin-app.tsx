@@ -12,6 +12,7 @@ import {
   ChevronRight,
   ExternalLink,
   Eye,
+  EyeOff,
   FileText,
   ListChecks,
   Loader2,
@@ -32,7 +33,7 @@ import { Modal } from "@/components/modal"
 import { ThemeSwitch } from "@/components/site-header"
 import { btn, btnGold, EditCtx, input } from "@/components/admin/fields"
 import { blankItem, type ChapterRow, ItemForm } from "@/components/admin/forms"
-import { builtList, builtRefs, type Draft, dropDraft, loadSaved, NO_DB, readBuilt, readPublished, saveEdit } from "@/components/admin/store"
+import { builtList, builtRefs, type Draft, dropDraft, loadSaved, NO_DB, readBuilt, readPublished, saveEdit, SIGNED_OUT } from "@/components/admin/store"
 import {
   check,
   emptyLoc,
@@ -56,10 +57,12 @@ import {
   type Work,
 } from "@/components/admin/model"
 import { type InboxData, InboxView, loadInbox, UsersView } from "@/components/admin/inbox"
+import { type Badge, NO_STATE, type NumberKey, type SiteState } from "@/components/site-state"
+import { api } from "@/lib/account"
 import { StatsView } from "@/components/admin/stats"
 import { ADMIN_MARK } from "@/lib/count"
 import { isBaked } from "@/lib/live"
-import { displayRef } from "@/lib/fiqh-data"
+import { displayRef, isRecentlyAdded, isRecentlyRevised } from "@/lib/fiqh-data"
 
 const Preview = dynamic(() => import("@/components/admin/preview").then((m) => m.Preview))
 
@@ -106,6 +109,7 @@ interface Index {
   articles: (Item & { ref: string; chapter?: Loc })[]
 }
 
+const OFFLINE = "لم يتمّ الطلب. تأكد من الإنترنت وحاول مرة ثانية."
 const today = () => new Date(Date.now() + 3 * 3600e3).toISOString().slice(0, 10)
 const numOf = (s: string) => parseInt(s.replace(/\D/g, ""), 10) || 0
 const fold = (s: string) => s.replace(/[\u064B-\u0652\u0640]/g, "").replace(/[أإآ]/g, "ا").replace(/ى/g, "ي").replace(/ة/g, "ه").toLowerCase()
@@ -283,6 +287,7 @@ const FILTERS = [
   ["all", "الكل"],
   ["drafts", "مسودّات"],
   ["stale", "تحتاج ترجمة"],
+  ["hidden", "مخفيّة"],
   ["revised", "معدّلة"],
 ] as const
 
@@ -295,6 +300,7 @@ function Workbench({ themeSwitch, onOut }: { themeSwitch: ReactNode; onOut: () =
   /** Published from here, and newer than this build. */
   const [live, setLive] = useState<Record<string, Draft> | null>(null)
   const [db, setDb] = useState(true)
+  const [site, setSite] = useState<SiteState>(NO_STATE)
   const [inbox, setInbox] = useState<InboxData | null>(null)
   const [stale, setStale] = useState<Record<string, boolean>>({})
   const [open, setOpen] = useState<Open | null>(null)
@@ -333,7 +339,9 @@ function Workbench({ themeSwitch, onOut }: { themeSwitch: ReactNode; onOut: () =
   useEffect(() => {
     void run(async () => {
       await loadAll()
-      setInbox(await loadInbox())
+      const [box, state] = await Promise.all([loadInbox(), api<SiteState>("/api/site").catch(() => Promise.reject(new Error(OFFLINE)))])
+      setInbox(box)
+      setSite(state)
     })
   }, [run, loadAll])
 
@@ -569,14 +577,35 @@ function Workbench({ themeSwitch, onOut }: { themeSwitch: ReactNode; onOut: () =
       (e) =>
         words.every((w) => e.search.includes(w)) &&
         (filter === "all" ||
-          (filter === "drafts" && (drafts[e.key] || locals[e.key] || e.hidden)) ||
+          (filter === "drafts" && (drafts[e.key] || locals[e.key])) ||
+          (filter === "hidden" && (site.hidden.includes(e.key) || (e.hidden && !site.shown.includes(e.key)))) ||
           (filter === "stale" && stale[e.key]) ||
           (filter === "revised" && e.revised)),
     )
-  }, [kind, lists, drafts, locals, stale, query, filter])
+  }, [kind, lists, drafts, locals, stale, query, filter, site])
+
+  /** Takes effect on the live site at once: no draft, no publishing. */
+  const change = (body: { ref: string; hidden?: boolean | null; badge?: Badge | null } | { numbers: NumberKey[] }, said: string) =>
+    run(async () => {
+      try {
+        setSite(await api<SiteState>("/api/site", "PUT", body))
+      } catch (e) {
+        throw new Error(says(e) === "session" ? SIGNED_OUT : OFFLINE)
+      }
+      setDone(said)
+    })
+  /** Hidden by the switch, or in the file itself and not shown since. */
+  const isOff = (ref: string, inFile?: boolean) => site.hidden.includes(ref) || Boolean(inFile && !site.shown.includes(ref))
+  const toggle = (ref: string, title: string, inFile?: boolean) => {
+    const off = isOff(ref, inFile)
+    void change(
+      { ref, hidden: inFile ? (off ? false : null) : off ? null : true },
+      off ? (inFile ? `«${title}»: تظهر للزوار مع النسخة القادمة من الموقع.` : `«${title}» ظاهرة للزوار الآن.`) : `«${title}» مخفيّة عن الزوار الآن.`,
+    )
+  }
 
   const badge = (v: View) =>
-    v === "stats" ? 0 : v === "inbox" ? (inbox?.notes.filter((n) => !n.closed).length ?? 0) : v === "users" ? (inbox?.users.length ?? 0) : (lists[v]?.length ?? 0)
+    v === "stats" ? 0 : v === "inbox" ? (inbox ? inbox.notes.filter((n) => !n.closed).length + inbox.resets.length : 0) : v === "users" ? (inbox?.users.length ?? 0) : (lists[v]?.length ?? 0)
   const nav = (
     <nav aria-label="أقسام الإدارة" className="flex flex-col gap-1">
       {NAV.map(({ key, label, Icon }) => (
@@ -662,7 +691,7 @@ function Workbench({ themeSwitch, onOut }: { themeSwitch: ReactNode; onOut: () =
             ) : view === "users" ? (
               <UsersView data={inbox} />
             ) : (
-              <StatsView titles={titles} onWrite={(t) => void create("issues", t)} />
+              <StatsView numbers={site.numbers} onNumbers={(numbers) => void change({ numbers }, numbers.length ? "تغيّر ما يراه الزوار من الأرقام." : "الأرقام كلها مخفيّة عن الزوار.")} busy={busy} titles={titles} onWrite={(t) => void create("issues", t)} />
             )}
           </div>
         ) : (
@@ -705,7 +734,7 @@ function Workbench({ themeSwitch, onOut }: { themeSwitch: ReactNode; onOut: () =
                 />
               </label>
               <div role="group" aria-label="اعرض" className="mt-3 flex flex-wrap gap-1.5">
-                {FILTERS.filter(([f]) => f !== "revised" || kind === "issues").map(([f, n]) => (
+                {FILTERS.filter(([f]) => (f !== "revised" && f !== "hidden") || kind === "issues").map(([f, n]) => (
                   <button
                     key={f}
                     type="button"
@@ -720,15 +749,15 @@ function Workbench({ themeSwitch, onOut }: { themeSwitch: ReactNode; onOut: () =
               {rows ? (
                 <ul className="mt-3 flex list-none flex-col gap-1 p-0 xl:max-h-[calc(100dvh-15rem)] xl:overflow-y-auto xl:[scrollbar-width:thin]">
                   {rows.map((e) => {
-                    const mark = locals[e.key] ? "لم تُحفظ" : stale[e.key] ? "تحتاج ترجمة" : drafts[e.key] ? "مسودّة" : e.hidden ? "مخفيّة" : e.recent ? "معدّلة" : ""
+                    const mark = locals[e.key] ? "لم تُحفظ" : stale[e.key] ? "تحتاج ترجمة" : drafts[e.key] ? "مسودّة" : kind === "issues" && isOff(e.key, e.hidden) ? "مخفيّة" : e.recent ? "معدّلة" : ""
                     return (
-                      <li key={e.key}>
+                      <li key={e.key} className="flex items-center gap-1">
                         <button
                           type="button"
                           disabled={busy}
                           aria-current={open?.key === e.key || undefined}
                           onClick={() => void openKey(kind, e.key)}
-                          className={`flex w-full flex-col gap-0.5 rounded-xl border px-3.5 py-2.5 text-start transition-colors ${
+                          className={`flex min-w-0 flex-1 flex-col gap-0.5 rounded-xl border px-3.5 py-2.5 text-start transition-colors ${
                             open?.key === e.key ? "border-primary bg-card" : "border-transparent hover:bg-card"
                           }`}
                         >
@@ -740,6 +769,18 @@ function Workbench({ themeSwitch, onOut }: { themeSwitch: ReactNode; onOut: () =
                           ) : null}
                           <span className="text-base font-semibold leading-normal">{e.title || "بلا عنوان"}</span>
                         </button>
+                        {kind === "issues" && lists.issues?.some((x) => x.key === e.key) ? (
+                          <button
+                            type="button"
+                            disabled={busy}
+                            onClick={() => toggle(e.key, e.title, e.hidden)}
+                            aria-label={`${isOff(e.key, e.hidden) ? "أظهر" : "أخفِ"} ${e.ref}`}
+                            title={isOff(e.key, e.hidden) ? "أظهرها للزوار" : "أخفِها عن الزوار"}
+                            className={`flex size-11 shrink-0 items-center justify-center rounded-full hover:bg-card ${isOff(e.key, e.hidden) ? "text-gold" : "text-muted-foreground"}`}
+                          >
+                            {isOff(e.key, e.hidden) ? <EyeOff className="size-5" aria-hidden="true" /> : <Eye className="size-5" aria-hidden="true" />}
+                          </button>
+                        ) : null}
                       </li>
                     )
                   })}
@@ -760,6 +801,16 @@ function Workbench({ themeSwitch, onOut }: { themeSwitch: ReactNode; onOut: () =
                   dirty={dirty}
                   hasDraft={Boolean(drafts[open.key])}
                   chapters={chapters}
+                  site={
+                    open.kind === "issues" && open.base
+                      ? {
+                          off: isOff(open.key, Boolean(open.base.draft)),
+                          onToggle: () => toggle(open.key, titleOf(open.base!), Boolean(open.base!.draft)),
+                          badge: site.badges[open.key] ?? null,
+                          onBadge: (b) => void change({ ref: open.key, badge: b }, "تغيّر الوسم في الموقع."),
+                        }
+                      : null
+                  }
                   onChange={(now) => {
                     setDone(null)
                     setOpen((o) => o && { ...o, now })
@@ -783,6 +834,12 @@ function Workbench({ themeSwitch, onOut }: { themeSwitch: ReactNode; onOut: () =
   )
 }
 
+/** What the dates alone would show on the site today. */
+const autoBadge = (i: Item) => {
+  const [added, revised] = [i.addedAt as string | undefined, i.revisedAt as string | undefined]
+  return isRecentlyAdded(added) ? "جديد" : isRecentlyRevised(revised, added) ? "معدّلة" : "بلا وسم"
+}
+
 function kindOf(key: string): Kind {
   if (/^F\d+$/.test(key)) return "issues"
   if (/^M\d+$/.test(key)) return "articles"
@@ -800,7 +857,9 @@ function Editor({
   onSave,
   onPublish,
   onDiscard,
+  site,
 }: {
+  site: { off: boolean; onToggle: () => void; badge: Badge | null; onBadge: (b: Badge | null) => void } | null
   open: Open
   busy: boolean
   dirty: boolean
@@ -870,6 +929,28 @@ function Editor({
             </button>
           </div>
         </div>
+
+        {site ? (
+          <section aria-label="في الموقع" className="grid gap-x-8 gap-y-2 rounded-2xl bg-card p-4 sm:grid-cols-2 sm:p-5">
+            <div className="flex min-h-12 items-center justify-between gap-3 text-base font-semibold">
+              <span id="seen">ظاهرة للزوار</span>
+              <button type="button" role="switch" aria-checked={!site.off} aria-labelledby="seen" disabled={busy} onClick={site.onToggle} className="flex h-11 w-16 shrink-0 items-center">
+                <span className={`flex h-8 w-16 items-center rounded-full p-1 ${site.off ? "justify-start bg-[#6b7f7b]" : "justify-end bg-[#2a7f70]"}`}>
+                  <span className="size-6 rounded-full bg-white" />
+                </span>
+              </button>
+            </div>
+            <label className="flex min-h-12 items-center justify-between gap-3 text-base font-semibold">
+              الوسم
+              <select value={site.badge ?? ""} disabled={busy} onChange={(e) => site.onBadge((e.target.value || null) as Badge | null)} className="min-h-11 rounded-xl border border-input bg-background px-3 text-base font-normal">
+                <option value="">تلقائي (الآن: {autoBadge(now)})</option>
+                <option value="new">جديد</option>
+                <option value="revised">معدّلة</option>
+                <option value="none">بلا وسم</option>
+              </select>
+            </label>
+          </section>
+        ) : null}
 
         <div role="group" aria-label="لغة التحرير" className="flex gap-1 overflow-x-auto border-b border-border [scrollbar-width:none] sm:gap-4">
           {LANGS.map((l) => {

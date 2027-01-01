@@ -1,6 +1,7 @@
 "use client"
 
 import { useEffect, useState } from "react"
+import { type Badge, useSite } from "@/components/site-state"
 import { isRecentlyAdded, isRecentlyRevised } from "@/lib/fiqh-data"
 
 /**
@@ -15,7 +16,8 @@ import { isRecentlyAdded, isRecentlyRevised } from "@/lib/fiqh-data"
  * first client render (matching the static HTML), then updates to the
  * real values in a useEffect — after hydration is done.
  */
-export function useIsRecent(addedAt?: string, revisedAt?: string) {
+export function useIsRecent(ref: string, addedAt?: string, revisedAt?: string) {
+  const set: Badge | undefined = useSite().badges[ref]
   const [state, setState] = useState({ fresh: false, revised: false })
   useEffect(() => {
     const now = new Date()
@@ -24,5 +26,6 @@ export function useIsRecent(addedAt?: string, revisedAt?: string) {
       revised: isRecentlyRevised(revisedAt, addedAt, now),
     })
   }, [addedAt, revisedAt])
-  return state
+  // The owner's choice, when he made one in the admin; otherwise the dates decide.
+  return set ? { fresh: set === "new", revised: set === "revised" } : state
 }

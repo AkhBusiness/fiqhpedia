@@ -22,7 +22,7 @@ interface IssueRowProps {
  * what each school answers. One tap between them, and both load fast.
  */
 export function IssueRow({ issue, lang, bookmarked, onToggleBookmark }: IssueRowProps) {
-  const { fresh, revised } = useIsRecent(issue.addedAt, issue.revisedAt)
+  const { fresh, revised } = useIsRecent(issue.ref, issue.addedAt, issue.revisedAt)
 
   return (
     <li

@@ -107,14 +107,14 @@ function IssueForm({ isNew, chapters }: FormProps) {
           <ChapterField chapters={chapters.filter((c) => c.bookId === item.bookId).map((c) => c.name)} />
           <Plain name="seq" label="الترتيب داخل الباب" number />
         </div>
-        <label className="flex min-h-11 items-center gap-3 text-base">
+        <label className={`min-h-11 items-center gap-3 text-base ${isNew ? "flex" : "hidden"}`}>
           <input
             type="checkbox"
             checked={Boolean(item.draft)}
             onChange={(e) => set(["draft"], e.target.checked || undefined)}
             className="size-5 accent-[#f0b73f]"
           />
-          أخفِها عن الزوار حتى بعد النشر
+          انشرها مخفيّة عن الزوار
         </label>
       </Details>
     </>

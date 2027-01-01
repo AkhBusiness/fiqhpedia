@@ -3,13 +3,15 @@
  * `DB`. The tables create themselves on first use, so the owner's only step is
  * making the database and binding it.
  *
- * What is stored, and nothing else: a per-day visitor code, the language and
- * school, how many times an entry was opened, and searches that found nothing.
+ * What is stored, and nothing else: a per-day visitor code, the country,
+ * language and school, how many times an entry was opened, and searches that found nothing.
  * The code is a hash of the address and browser with a random salt that is
  * thrown away the next day, so yesterday's codes cannot be tied to anyone, nor
  * to today's.
  */
 const TABLES = [
+  // Finished days, counted and nameless: these stay when the codes are dropped. Kinds: v (all), school, lang, country.
+  "CREATE TABLE IF NOT EXISTS daily (day TEXT, kind TEXT, k TEXT, n INTEGER, PRIMARY KEY (day, kind, k)) WITHOUT ROWID",
   "CREATE TABLE IF NOT EXISTS visits (day TEXT, code TEXT, hour INTEGER, lang TEXT, school TEXT, hits INTEGER DEFAULT 1, PRIMARY KEY (day, code)) WITHOUT ROWID",
   "CREATE TABLE IF NOT EXISTS views (day TEXT, ref TEXT, n INTEGER DEFAULT 1, PRIMARY KEY (day, ref)) WITHOUT ROWID",
   "CREATE TABLE IF NOT EXISTS misses (day TEXT, q TEXT, lang TEXT, n INTEGER DEFAULT 1, PRIMARY KEY (day, q, lang)) WITHOUT ROWID",
@@ -27,7 +29,26 @@ let ready = false
 export async function prepare(db) {
   if (ready) return
   await db.batch(TABLES.map((t) => db.prepare(t)))
+  // Added after the table was first made.
+  const { results } = await db.prepare("PRAGMA table_info(visits)").all()
+  if (!results.some((c) => c.name === "country"))
+    await db
+      .prepare("ALTER TABLE visits ADD COLUMN country TEXT")
+      .run()
+      .catch((e) => {
+        if (!/duplicate/i.test(String(e))) throw e
+      })
   ready = true
+}
+
+/** Sums up the days that have ended, once each. */
+export async function rollUp(db, today) {
+  const last = (await db.prepare("SELECT MAX(day) AS d FROM daily").first("d")) ?? ""
+  const add = (kind, col) =>
+    db
+      .prepare(`INSERT OR IGNORE INTO daily (day, kind, k, n) SELECT day, '${kind}', ${col}, COUNT(*) FROM visits WHERE day > ? AND day < ? GROUP BY day, 3`)
+      .bind(last, today)
+  await db.batch([add("v", "''"), add("school", "COALESCE(school, '')"), add("lang", "COALESCE(lang, '')"), add("country", "COALESCE(country, '')")])
 }
 
 /** The date in Riyadh, where the owner reads the numbers. Offset in days. */
@@ -42,6 +63,7 @@ const hex = (buf) => [...new Uint8Array(buf)].map((b) => b.toString(16).padStart
 export async function saltOf(db, day) {
   const row = await db.prepare("SELECT salt FROM salts WHERE day = ?").bind(day).first()
   if (row) return row.salt
+  await rollUp(db, day)
   const old = dayOf(-KEEP_DAYS)
   await db.batch([
     db.prepare("INSERT OR IGNORE INTO salts (day, salt) VALUES (?, ?)").bind(day, hex(crypto.getRandomValues(new Uint8Array(16)))),

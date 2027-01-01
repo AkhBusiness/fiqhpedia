@@ -95,9 +95,9 @@ export function chaptersOf(categoryId: string): { key: string; name: Localized; 
 }
 
 /** Entries added most recently first — for a "what's new" list. */
-export function recentlyAdded(limit = 10) {
+export function recentlyAdded(limit = 10, off?: Set<string>) {
   return issues
-    .filter((i) => i.addedAt)
+    .filter((i) => i.addedAt && !off?.has(i.ref))
     .sort((a, b) => {
       const cmp = (b.addedAt ?? "").localeCompare(a.addedAt ?? "")
       if (cmp !== 0) return cmp
@@ -158,9 +158,9 @@ export function searchIndex(
 }
 
 /** Published issues per book. */
-export function bookCounts(): Record<string, number> {
+export function bookCounts(off?: Set<string>): Record<string, number> {
   const c: Record<string, number> = {}
-  for (const issue of issues) c[issue.categoryId] = (c[issue.categoryId] ?? 0) + 1
+  for (const issue of issues) if (!off?.has(issue.ref)) c[issue.categoryId] = (c[issue.categoryId] ?? 0) + 1
   return c
 }
 

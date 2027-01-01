@@ -12,6 +12,8 @@ export interface User {
   prefs: Prefs
   saves: string[]
   unread: number
+  /** Somebody asked for a new password for this account. */
+  reset: boolean
 }
 export type NoteKind = "question" | "message" | "report"
 export interface Note {

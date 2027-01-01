@@ -47,6 +47,9 @@ export async function onRequestPost({ request, env }) {
   const school = SCHOOLS.includes(b.school) ? b.school : ""
   const ref = typeof b.ref === "string" && /^[FMA]\d{1,4}$/.test(b.ref) ? b.ref : null
   const miss = phrase(b.miss)
+  // The country alone, as Cloudflare reads it from the address. XX and T1 mean it does not know.
+  const at = request.cf?.country ?? request.headers.get("CF-IPCountry") ?? ""
+  const country = /^[A-Z]{2}$/.test(at) && at !== "XX" ? at : null
 
   try {
     const db = env.DB
@@ -67,11 +70,11 @@ export async function onRequestPost({ request, env }) {
     const jobs = [
       db
         .prepare(
-          `INSERT INTO visits (day, code, hour, lang, school) VALUES (?, ?, ?, ?, ?)
-           ON CONFLICT (day, code) DO UPDATE SET hits = hits + 1, lang = excluded.lang,
+          `INSERT INTO visits (day, code, hour, lang, school, country) VALUES (?, ?, ?, ?, ?, ?)
+           ON CONFLICT (day, code) DO UPDATE SET hits = hits + 1, lang = excluded.lang, country = COALESCE(excluded.country, country),
              school = CASE WHEN excluded.school = '' THEN school ELSE excluded.school END`,
         )
-        .bind(day, code, hourNow(), b.lang, school),
+        .bind(day, code, hourNow(), b.lang, school, country),
     ]
     if (!known) jobs.push(more("visitors"))
     if (miss && sent.phrases < MAX_PHRASES)

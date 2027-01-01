@@ -5,6 +5,7 @@ import Link from "next/link"
 import { Bookmark, ChevronDown, ChevronLeft, ChevronRight, Eye, EyeOff, Loader2, Mail, Plus, Settings2 } from "lucide-react"
 import { useAccount } from "@/components/account-context"
 import { errorText, text, type TextKey } from "@/components/account-text"
+import { useSite } from "@/components/site-state"
 import { useAppState } from "@/components/app-state"
 import { useBookmarks } from "@/hooks/use-bookmarks"
 import { api, ApiError, goodName, keyOf, MIN_PASSWORD, type Note, type NoteKind } from "@/lib/account"
@@ -64,6 +65,9 @@ function Entrance({ lang }: { lang: Lang }) {
   const t = text(lang)
   const { enter } = useAccount()
   const [join, setJoin] = useState(false)
+  const [forgot, setForgot] = useState(false)
+  const [proof, setProof] = useState("")
+  const [asked, setAsked] = useState(false)
   const [name, setName] = useState("")
   const [pass, setPass] = useState("")
   const [busy, setBusy] = useState(false)
@@ -73,10 +77,16 @@ function Entrance({ lang }: { lang: Lang }) {
     e.preventDefault()
     setError(null)
     if (!goodName(name.trim())) return setError("name")
-    if (join && [...pass].length < MIN_PASSWORD) return setError("short")
+    if ((join || forgot) && [...pass].length < MIN_PASSWORD) return setError("short")
     setBusy(true)
     try {
-      if ((await enter(name, pass, join)) === "admin") return window.location.assign("/admin")
+      if (forgot) {
+        const n = name.trim()
+        await api("/api/account", "POST", { action: "reset", name: n, key: await keyOf(n, pass), text: proof })
+        setAsked(true)
+        setForgot(false)
+        setPass("")
+      } else if ((await enter(name, pass, join)) === "admin") return window.location.assign("/admin")
     } catch (err) {
       setError(codeOf(err))
     }
@@ -90,8 +100,10 @@ function Entrance({ lang }: { lang: Lang }) {
   return (
     <div className="mx-auto grid max-w-4xl items-start gap-6 lg:grid-cols-2 lg:gap-12">
       <form onSubmit={submit} className={`${card} flex flex-col gap-4`}>
-        <h1 className="text-[27px] font-bold leading-tight">{t(join ? "titleJoin" : "title")}</h1>
-        <div role="group" aria-label={ui.accountSection[lang]} className="grid grid-cols-2 rounded-full bg-secondary p-0.5">
+        <h1 className="text-[27px] font-bold leading-tight">{t(forgot ? "resetTitle" : join ? "titleJoin" : "title")}</h1>
+        {asked ? <p role="status" className="rounded-xl bg-secondary p-3.5 text-base leading-relaxed">{t("resetSent")}</p> : null}
+        {forgot ? <p className="text-base leading-relaxed text-muted-foreground">{t("resetNote")}</p> : null}
+        <div role="group" hidden={forgot} aria-label={ui.accountSection[lang]} className="grid grid-cols-2 [&[hidden]]:hidden rounded-full bg-secondary p-0.5">
           {([false, true] as const).map((j) => (
             <button
               key={String(j)}
@@ -123,12 +135,33 @@ function Entrance({ lang }: { lang: Lang }) {
           />
           {join ? <span className="text-sm font-normal text-muted-foreground">{t("nameNote")}</span> : null}
         </label>
-        <Password lang={lang} label={t("password")} note={join ? t("passNote") : undefined} fresh={join} value={pass} onChange={setPass} />
+        <Password lang={lang} label={t(forgot ? "newPass" : "password")} note={join && !forgot ? t("passNote") : undefined} fresh={join || forgot} value={pass} onChange={setPass} />
+        {forgot ? (
+          <label className="flex flex-col gap-1.5 text-base font-semibold">
+            {t("resetProof")}
+            <textarea rows={3} dir="auto" maxLength={500} value={proof} onChange={(e) => setProof(e.target.value)} className={`${field} font-normal`} />
+            <span className="text-sm font-normal text-muted-foreground">{t("resetProofNote")}</span>
+          </label>
+        ) : null}
         {error ? <p role="alert" className={`text-base ${red}`}>{errorText(lang, error)}</p> : null}
-        <button type="submit" disabled={busy || !name.trim() || !pass} className={gold}>
+        <button type="submit" disabled={busy || !name.trim() || !pass || (forgot && !proof.trim())} className={gold}>
           {busy ? <Loader2 className="size-5 animate-spin" aria-hidden="true" /> : null}
-          {t(join ? "goJoin" : "goEnter")}
+          {t(forgot ? "resetSend" : join ? "goJoin" : "goEnter")}
         </button>
+        {join && !forgot ? null : (
+          <button
+            type="button"
+            onClick={() => {
+              setForgot(!forgot)
+              setAsked(false)
+              setError(null)
+              setPass("")
+            }}
+            className={`${quiet} self-start text-gold`}
+          >
+            {t(forgot ? "cancel" : "forgot")}
+          </button>
+        )}
         <p className="text-sm leading-relaxed text-muted-foreground">{t("privacy")}</p>
       </form>
       <div className="flex flex-col gap-4 lg:pt-5">
@@ -196,6 +229,7 @@ function Home({ lang, onLang, onAsk }: { lang: Lang; onLang: (l: Lang) => void; 
         </span>
         <h1 className="min-w-0 break-words text-[27px] font-bold leading-tight"><bdi>{user!.name}</bdi></h1>
       </div>
+      {user!.reset ? <ResetAlert lang={lang} /> : null}
       <div className="grid items-start gap-4 lg:grid-cols-2">
         <Notes lang={lang} onAsk={onAsk} />
         <Card title={t("saves")}>
@@ -213,6 +247,30 @@ function Home({ lang, onLang, onAsk }: { lang: Lang; onLang: (l: Lang) => void; 
         </Card>
         <Settings lang={lang} onLang={onLang} />
       </div>
+    </div>
+  )
+}
+/** The owner of the account hears of a request made in his name, and can stop it. */
+function ResetAlert({ lang }: { lang: Lang }) {
+  const t = text(lang)
+  const [gone, setGone] = useState(false)
+  const [error, setError] = useState<string | null>(null)
+  if (gone) return null
+  return (
+    <div role="alert" className="flex flex-col items-start gap-2 rounded-2xl border border-red-800/40 bg-red-500/10 p-4 text-base dark:border-red-300/40">
+      {t("resetAlert")}
+      {error ? <span className={red}>{errorText(lang, error)}</span> : null}
+      <button
+        type="button"
+        onClick={() =>
+          api("/api/account", "PUT", { reset: false })
+            .then(() => setGone(true))
+            .catch((e) => setError(codeOf(e)))
+        }
+        className={`${quiet} ${red}`}
+      >
+        {t("resetCancel")}
+      </button>
     </div>
   )
 }
@@ -402,6 +460,7 @@ function Settings({ lang, onLang }: { lang: Lang; onLang: (l: Lang) => void }) {
 
 function Ask({ lang, kind: first, about, onBack }: { lang: Lang; kind: NoteKind; about: string | null; onBack: () => void }) {
   const t = text(lang)
+  const { off } = useSite()
   const [kind, setKind] = useState<NoteKind>(first)
   const [body, setBody] = useState("")
   const [late, setLate] = useState("")
@@ -417,8 +476,8 @@ function Ask({ lang, kind: first, about, onBack }: { lang: Lang; kind: NoteKind;
     if (kind !== "question" || late.trim().length < 4) return []
     const strict = searchIndex(late)
     const found = strict.issues.length ? strict : searchIndex(late, undefined, true)
-    return found.issues.slice(0, 3)
-  }, [late, kind])
+    return found.issues.filter((i) => !off.has(i.ref)).slice(0, 3)
+  }, [late, kind, off])
   const Back = rtlLangs.includes(lang) ? ChevronRight : ChevronLeft
   const label: TextKey = kind === "question" ? "yourQuestion" : kind === "message" ? "yourMessage" : "yourReport"
   const ref = kind === "report" ? about : null

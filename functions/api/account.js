@@ -4,11 +4,15 @@ import { enter, foldName, goodName, hashKey, isReserved, leave, often, prepareUs
 
 const MAX_ENTER = 30
 const MAX_JOIN = 20
+const MAX_RESET = 5
+/** Waiting for one account at once. */
+const MAX_WAITING = 3
 const isKey = (k) => typeof k === "string" && /^[0-9a-f]{64}$/.test(k)
 
 async function publicUser(db, u) {
   const unread = await db.prepare("SELECT COUNT(*) AS n FROM notes WHERE user = ? AND replied IS NOT NULL AND seen = 0").bind(u.id).first("n")
-  return { name: u.name, created: u.created, prefs: JSON.parse(u.prefs), saves: JSON.parse(u.saves), unread }
+  const reset = await db.prepare("SELECT COUNT(*) AS n FROM resets WHERE user = ?").bind(u.id).first("n")
+  return { reset: reset > 0, name: u.name, created: u.created, prefs: JSON.parse(u.prefs), saves: JSON.parse(u.saves), unread }
 }
 
 function cleanPrefs(p) {
@@ -66,8 +70,26 @@ export async function onRequest({ request, env }) {
       if (n > MAX_ENTER) return json({ error: "locked" }, 429)
       user = await db.prepare("SELECT * FROM users WHERE fold = ?").bind(fold).first()
       const right = await same(await hashKey(user?.salt ?? "", b.key), user?.hash ?? "")
-      if (!user || !right) return json({ error: "wrong" }, 401)
+      if (!user) return json({ error: "wrong" }, 401)
+      if (!right) {
+        const { results } = await db.prepare("SELECT salt, hash FROM resets WHERE user = ?").bind(user.id).all()
+        for (const r of results) if (await same(await hashKey(r.salt, b.key), r.hash)) return json({ error: "pending" }, 401)
+        return json({ error: "wrong" }, 401)
+      }
       await forget()
+    } else if (b.action === "reset") {
+      if ((await often(env, request, "reset")).n > MAX_RESET) return json({ error: "locked" }, 429)
+      const text = typeof b.text === "string" ? b.text.trim().slice(0, 500) : ""
+      const owner = await db.prepare("SELECT id FROM users WHERE fold = ?").bind(fold).first("id")
+      if (!owner) return json({ error: "noname" }, 404)
+      const waiting = await db.prepare("SELECT COUNT(*) AS n FROM resets WHERE user = ?").bind(owner).first("n")
+      if (waiting >= MAX_WAITING) return json({ error: "waiting" }, 429)
+      const salt = random(16)
+      await db
+        .prepare("INSERT INTO resets (user, salt, hash, text, sent) VALUES (?, ?, ?, ?, ?)")
+        .bind(owner, salt, await hashKey(salt, b.key), text, new Date().toISOString())
+        .run()
+      return json({ ok: true })
     } else return json({ error: "body" }, 400)
     const res = json({ user: await publicUser(db, user) })
     res.headers.append("Set-Cookie", await enter(db, user.id))
@@ -76,6 +98,8 @@ export async function onRequest({ request, env }) {
 
   if (!me) return json({ error: "session" }, 401)
   if (method === "PUT") {
+    // Signed in, so the password was not forgotten: whoever asked is turned away.
+    if (b.reset === false) await db.prepare("DELETE FROM resets WHERE user = ?").bind(me.id).run()
     if (b.prefs) await db.prepare("UPDATE users SET prefs = ? WHERE id = ?").bind(JSON.stringify(cleanPrefs(b.prefs)), me.id).run()
     if (Array.isArray(b.saves)) {
       const saves = [...new Set(b.saves.filter((s) => typeof s === "string" && /^[\w-]{1,40}$/.test(s)))].slice(0, 1000)
@@ -96,13 +120,14 @@ export async function onRequest({ request, env }) {
     await db.batch([
       db.prepare("UPDATE users SET salt = ?, hash = ? WHERE id = ?").bind(salt, await hashKey(salt, b.next), me.id),
       db.prepare("DELETE FROM sessions WHERE user = ?").bind(me.id),
+      db.prepare("DELETE FROM resets WHERE user = ?").bind(me.id),
     ])
     const res = json({ ok: true })
     res.headers.append("Set-Cookie", await enter(db, me.id))
     return res
   }
   if (method === "DELETE") {
-    await db.batch(["notes WHERE user", "sessions WHERE user", "users WHERE id"].map((t) => db.prepare(`DELETE FROM ${t} = ?`).bind(me.id)))
+    await db.batch(["notes WHERE user", "resets WHERE user", "sessions WHERE user", "users WHERE id"].map((t) => db.prepare(`DELETE FROM ${t} = ?`).bind(me.id)))
     const res = json({ user: null })
     res.headers.append("Set-Cookie", await leave(db, request))
     return res

@@ -13,6 +13,7 @@ import { entryPath } from "@/lib/site"
 export type AdminNote = Note & { name: string }
 export interface InboxData {
   notes: AdminNote[]
+  resets: { id: number; name: string; text: string; sent: string; created: string; notes: number }[]
   users: { name: string; created: string; notes: number }[]
 }
 export const loadInbox = () => api<InboxData>("/api/inbox").catch((e) => Promise.reject(new Error(say(e))))
@@ -41,12 +42,49 @@ export function InboxView({ data, onData, onWrite }: { data: InboxData | null; o
           ))}
         </div>
       </div>
+      {data.resets.map((r) => (
+        <ResetCard key={r.id} r={r} onGone={(allowed) => onData({ ...data, resets: data.resets.filter((x) => (allowed ? x.name !== r.name : x.id !== r.id)) })} />
+      ))}
       {list.length ? (
         list.map((n) => <NoteCard key={n.id} note={n} onChange={put} onGone={() => onData({ ...data, notes: data.notes.filter((x) => x.id !== n.id) })} onWrite={onWrite} />)
       ) : (
-        <p className={`${card} text-base`}>{tab === "open" ? "لا جديد." : "ما وصل شيء بعد."}</p>
+        <p className={`${card} text-base`}>{tab === "open" ? "لا أسئلة جديدة." : "ما وصل شيء بعد."}</p>
       )}
     </>
+  )
+}
+
+/** A forgotten password. Whoever knows the name can ask, so the owner sees what he can check the claim against. */
+function ResetCard({ r, onGone }: { r: InboxData["resets"][number]; onGone: (allowed: boolean) => void }) {
+  const [busy, setBusy] = useState(false)
+  const [error, setError] = useState<string | null>(null)
+  const answer = async (allow: boolean) => {
+    setBusy(true)
+    setError(null)
+    try {
+      await api("/api/inbox", "PUT", { id: r.id, allow })
+      onGone(allow)
+    } catch (e) {
+      setError(say(e))
+      setBusy(false)
+    }
+  }
+  return (
+    <section className={`${card} flex flex-col gap-3 border border-primary`} aria-label={`طلب كلمة سر من ${r.name}`}>
+      <p className="text-sm text-muted-foreground">
+        <strong className="text-gold">طلب كلمة سر جديدة</strong> · {day(r.sent)}
+      </p>
+      <p className="text-lg font-semibold"><bdi>{r.name}</bdi></p>
+      <p dir="auto" className="whitespace-pre-wrap break-words text-base leading-relaxed">{r.text || "لم يكتب إثباتاً."}</p>
+      <p className="rounded-xl bg-secondary p-3.5 text-base leading-relaxed">
+        الصحيح عندنا: سجّل {day(r.created)}، وأرسل {r.notes ? `${r.notes} من الأسئلة والرسائل` : "لا شيء"}. إن لم يطابق كلامه فارفض، فقد يكون غير صاحب الحساب.
+      </p>
+      {error ? <p role="alert" className="text-base text-red-800 dark:text-red-300">{error}</p> : null}
+      <div className="flex flex-wrap gap-2">
+        <button type="button" disabled={busy} onClick={() => void answer(true)} className={btnGold}>وافق</button>
+        <button type="button" disabled={busy} onClick={() => void answer(false)} className={btn}>ارفض</button>
+      </div>
+    </section>
   )
 }
 

@@ -4,6 +4,7 @@ import { useEffect, useMemo, useRef, useState } from "react"
 import { Search, X } from "lucide-react"
 import { categories, glossaryAnchor, type Lang, type SearchResults, ui } from "@/lib/fiqh-data"
 import { count } from "@/lib/count"
+import { useSite } from "@/components/site-state"
 import { entryPath } from "@/lib/site"
 import type { Section } from "@/components/nav-modal"
 
@@ -88,6 +89,7 @@ export function GlobalSearch({ lang, open, onClose, onNavigate, onOpenEntry, ini
   // Exact first: every word (or a synonym of it) on the page. When that
   // finds nothing, the pages holding most of the words, labelled as such —
   // a reader who typed five words and got "no results" rarely tries again.
+  const { off } = useSite()
   const { hits, near } = useMemo<{ hits: Hit[]; near: boolean }>(() => {
     if (query.trim().length < 2 || !full) return { hits: [], near: false }
     let r = full(query)
@@ -97,7 +99,7 @@ export function GlobalSearch({ lang, open, onClose, onNavigate, onOpenEntry, ini
       near = true
     }
     const out: Hit[] = []
-    for (const i of r.issues.slice(0, 8)) {
+    for (const i of r.issues.filter((x) => !off.has(x.ref)).slice(0, 8)) {
       out.push({
         key: `issue-${i.id}`,
         section: "fiqh",
@@ -157,7 +159,7 @@ export function GlobalSearch({ lang, open, onClose, onNavigate, onOpenEntry, ini
       })
     }
     return { hits: out, near }
-  }, [query, lang, full])
+  }, [query, lang, full, off])
 
   // A search that settled on nothing is a question the site has not answered.
   // Only once the typing stops, and not again for the same words.

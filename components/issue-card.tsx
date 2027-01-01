@@ -53,7 +53,7 @@ export function IssueCard({
 }: IssueCardProps) {
   const shownSchools = visibleSchools ? schools.filter((s) => visibleSchools.includes(s.key)) : schools
   const simplified = viewMode === "simplified"
-  const { fresh, revised } = useIsRecent(issue.addedAt, issue.revisedAt)
+  const { fresh, revised } = useIsRecent(issue.ref, issue.addedAt, issue.revisedAt)
 
   const [copied, setCopied] = useState(false)
   const [speaking, setSpeaking] = useState(false)

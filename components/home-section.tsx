@@ -1,9 +1,11 @@
 "use client"
 
 import { useState, useEffect } from "react"
+import dynamic from "next/dynamic"
 import Link from "next/link"
 import { ArrowLeft, ArrowRight, BookMarked, BookOpen, FileText, GraduationCap, ListChecks, Search, Sparkles } from "lucide-react"
 import featuredJson from "@/data/featured.json"
+import { useSite } from "@/components/site-state"
 import type { Section } from "@/components/nav-modal"
 import {
   categories,
@@ -38,6 +40,8 @@ interface Featured {
   rulings: Record<SchoolKey, { grade: string; lead: Localized }>
 }
 
+const SiteNumbers = dynamic(() => import("@/components/site-numbers").then((m) => m.SiteNumbers), { ssr: false })
+
 const featured = (featuredJson as { featured: Featured | null }).featured
 
 /**
@@ -50,13 +54,14 @@ const featured = (featuredJson as { featured: Featured | null }).featured
  * are still here, at the end, where a reader who wants them will look.
  */
 export function HomeSection({ lang, onGo, onSearch }: HomeSectionProps) {
-  const counts = bookCounts()
+  const { off, badges, numbers } = useSite()
+  const counts = bookCounts(off)
   const [q, setQ] = useState("")
   // «الإسلام من منابعه — فقهاً وعقيدةً وسيرة»: the claim, then what it covers.
   const [claim, covers] = ui.appSubtitle[lang].split(/\s—\s|:\s/)
   const isRtl = rtlLangs.includes(lang)
   const Arrow = isRtl ? ArrowLeft : ArrowRight
-  const recent = recentlyAdded(5)
+  const recent = recentlyAdded(5, off)
   // Client-only: avoid hydration mismatch on "new" badges (React #418).
   // The static HTML renders no badges; they appear after mount.
   const [clientNow, setClientNow] = useState<Date | null>(null)
@@ -144,7 +149,7 @@ export function HomeSection({ lang, onGo, onSearch }: HomeSectionProps) {
       </section>
 
       {/* ── One real issue, the four schools side by side ──────────────── */}
-      {featured ? (
+      {featured && !off.has(featured.ref) ? (
         <section>
           <h2 className="text-[23px] font-bold leading-snug text-foreground">{ui.homeFeaturedTitle[lang]}</h2>
           <p className="mt-0.5 text-[15px] text-muted-foreground">{ui.homeFeaturedDesc[lang]}</p>
@@ -275,7 +280,7 @@ export function HomeSection({ lang, onGo, onSearch }: HomeSectionProps) {
                       <span className="block text-sm text-gold">{i.chapter[lang]}</span>
                     ) : null}
                   </span>
-                  {clientNow && isRecentlyAdded(i.addedAt, clientNow) ? (
+                  {(badges[i.ref] ? badges[i.ref] === "new" : clientNow && isRecentlyAdded(i.addedAt, clientNow)) ? (
                     <span className="shrink-0 rounded-md bg-emerald-700 px-2 py-0.5 text-[13px] font-bold text-white dark:bg-emerald-500 dark:text-emerald-950">
                       {ui.newTag[lang]}
                     </span>
@@ -306,6 +311,8 @@ export function HomeSection({ lang, onGo, onSearch }: HomeSectionProps) {
 
       </div>
       </div>
+
+      {numbers.length ? <SiteNumbers lang={lang} /> : null}
 
       {/* ── The rest of the site, and the two notes that used to lead ───── */}
       <section className="border-t border-white/10 pt-8">
