@@ -285,6 +285,8 @@ export interface GlossaryTerm {
    */
   definition: Localized
   briefDefinition?: Localized
+  /** The words and phrases that open this entry inside a text, per language. See lib/glossary-match.ts. */
+  forms?: Record<Lang, string[]>
   /**
    * The scholarly senses shown on the glossary page. Optional: a term
    * carries them once written. `technical` is per school — the same term
@@ -747,7 +749,7 @@ export function normalizeSearch(s: string): string {
     .replace(/\u0649/g, "\u064A") // ى → ي
     .replace(/\u0624/g, "\u0648") // ؤ → و
     .replace(/\u0626/g, "\u064A") // ئ → ي
-    .replace(/[.,;:!؟?()"'«»\[\]{}—–\-_/\\]/g, " ")
+    .replace(/[.,،;؛:…!¡؟?¿()"'«»\[\]{}—–\-_/\\]/g, " ")
     .replace(/\s+/g, " ")
     .trim()
 }

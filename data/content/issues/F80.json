@@ -63,20 +63,13 @@
       "grade": "fard",
       "nature": "shart",
       "text": {
-        "ar": "الموالاة فرض في الوضوء مع الذكر والقدرة، وحدّها ألّا يجفّ العضو المغسول قبله في زمن معتدل، فإن جفّت الأعضاء لطول الفصل وجبت إعادة الوضوء.",
-        "en": "Washing without interruption is an obligation in the ablution for one who remembers and is able; its measure is that the limb washed before does not dry in a moderate span. If the limbs dry through a long interval, the ablution must be repeated.",
-        "ru": "Непрерывность — обязанность в омовении для того, кто помнит и способен; её мера в том, чтобы ранее вымытый орган не высох за умеренное время. Если органы высохли из-за долгого перерыва, омовение надлежит повторить.",
-        "es": "La continuidad es obligación en la ablución para quien recuerda y puede; su medida es que el miembro lavado antes no se seque en un lapso moderado. Si los miembros se secan por un intervalo largo, debe repetirse la ablución.",
-        "uk": "Безперервність — обов'язок в омиванні для того, хто пам'ятає і здатний; її міра в тому, щоб раніше вимитий орган не висох за помірний час. Якщо органи висохли через довгу перерву, омивання належить повторити."
+        "ar": "الموالاة فرض في الوضوء مع الذكر والقدرة، ولا يضرّ التفريق اليسير. فمن فرّق عامداً بنى على ما غسله ما لم يطل الفصل، فإن طال وجب أن يبتدئ الوضوء، وحدّ الطول جفاف العضو في زمن معتدل. ومن فرّق ناسياً أتمّ وضوءه بنيّة جديدة وإن طال الفصل، وكذلك من عجز بلا تفريط كمن أُريق ماؤه، ولا يحتاج إلى تجديد النيّة.",
+        "en": "Washing without interruption is an obligation in the ablution for one who remembers and is able, and a slight separation does no harm. Whoever separates deliberately continues from what he has washed as long as the interval has not grown long; if it has, he must start the ablution anew, and the measure of a long interval is the drying of the limb in a moderate span. Whoever separates out of forgetfulness completes his ablution with a new intention even if the interval grows long; so too one who was unable through no negligence, such as one whose water was spilled, and he need not renew the intention.",
+        "ru": "Непрерывность — обязанность в омовении для того, кто помнит и способен, а малый перерыв не вредит. Кто прервал омовение намеренно, продолжает с того, что уже вымыл, пока перерыв не стал долгим; если же он стал долгим, омовение надлежит начать заново, а мера долгого — высыхание органа за умеренное время. Кто прервал его по забывчивости, завершает омовение с новым намерением, даже если перерыв был долгим; так же поступает и тот, кто оказался не в состоянии продолжить не по своей небрежности, например если его вода пролилась, но ему не нужно обновлять намерение.",
+        "es": "La continuidad es obligación en la ablución para quien recuerda y puede, y la separación leve no perjudica. Quien separa a propósito continúa a partir de lo que ya lavó mientras el intervalo no se alargue; si se alarga, debe empezar la ablución de nuevo, y el límite de lo largo es que el miembro se seque en un lapso moderado. Quien separa por olvido completa su ablución con una nueva intención aunque el intervalo se haya alargado; y lo mismo quien no pudo seguir sin negligencia por su parte, como aquel a quien se le derramó el agua, que no necesita renovar la intención.",
+        "uk": "Безперервність — обов'язок в омиванні для того, хто пам'ятає і здатний, а незначна перерва не шкодить. Хто перервав омивання навмисно, продовжує від того, що вже вимив, поки перерва не стала довгою; якщо ж вона стала довгою, омивання належить почати заново, а міра довгої — висихання органа за помірний час. Хто перервав його через забудькуватість, завершує омивання з новим наміром, навіть якщо перерва була довгою; так само чинить і той, хто не зміг продовжити не з власної недбалості, наприклад коли його вода розлилася, але поновлювати намір йому не потрібно."
       },
       "sources": [
-        {
-          "ar": "المدونة",
-          "en": "Al-Mudawwanah",
-          "ru": "«Аль-Мудаввана»",
-          "es": "Al-Mudawwanah",
-          "uk": "«Аль-Мудаввана»"
-        },
         {
           "ar": "الشرح الكبير",
           "en": "Al-Sharḥ al-Kabīr",
@@ -85,11 +78,18 @@
           "uk": "«Аш-Шарх аль-Кабір»"
         },
         {
-          "ar": "مواهب الجليل",
-          "en": "Mawāhib al-Jalīl",
-          "ru": "«Мавахиб аль-Джалиль»",
-          "es": "Mawāhib al-Jalīl",
-          "uk": "«Мавагіб аль-Джаліль»"
+          "ar": "حاشية الدسوقي",
+          "en": "Ḥāshiyat al-Dasūqī",
+          "ru": "«Хашият ад-Дасуки»",
+          "es": "Ḥāshiyat al-Dasūqī",
+          "uk": "«Хашіят ад-Дасукі»"
+        },
+        {
+          "ar": "الشرح الصغير",
+          "en": "Al-Sharḥ al-Ṣaghīr",
+          "ru": "«Аш-Шарх ас-Сагир»",
+          "es": "Al-Sharḥ al-Ṣaghīr",
+          "uk": "«Аш-Шарх ас-Сагір»"
         }
       ]
     },
@@ -161,12 +161,12 @@
       ]
     }
   },
-  "revisedAt": "2026-10-20",
+  "revisedAt": "2027-01-01",
   "revisionNote": {
-    "ar": "صُحّح قول الحنابلة: الموالاة فرض من فروض الوضوء لا تسقط سهواً ولا جهلاً.",
-    "en": "Corrected the Hanbali position: washing without interruption is an obligatory act of the ablution that does not lapse through forgetfulness or ignorance.",
-    "ru": "Исправлена позиция ханбалитов: непрерывность — обязательная часть омовения, не отпадающая по забывчивости или незнанию.",
-    "es": "Se corrigió la postura hanbalí: la continuidad es una obligación de la ablución que no decae por olvido ni por ignorancia.",
-    "uk": "Виправлено позицію ханбалітів: безперервність — обов'язкова частина омивання, що не відпадає через забудькуватість чи незнання."
+    "ar": "عند المالكية: من فرّق بين أعضاء الوضوء ناسياً أو عاجزاً بلا تفريط أتمّ وضوءه وإن طال الفصل، وإنما يعيد العامد إن طال الفصل.",
+    "en": "For the Mālikīs: whoever separates the washing of the limbs out of forgetfulness, or out of inability without negligence, completes his ablution even if the interval grows long; only one who does so deliberately repeats it, if the interval grows long.",
+    "ru": "У маликитов: кто прервал омовение между органами по забывчивости или по неспособности без своей небрежности, завершает его, даже если перерыв был долгим, а повторяет лишь прервавший намеренно, если перерыв был долгим.",
+    "es": "Para los malikíes: quien separa los miembros de la ablución por olvido, o por no poder seguir sin negligencia por su parte, completa su ablución aunque el intervalo se haya alargado; solo la repite quien lo hace a propósito, si el intervalo se alarga.",
+    "uk": "У малікітів: хто перервав омивання між органами через забудькуватість або неспроможність без власної недбалості, завершує його, навіть якщо перерва була довгою, а повторює лише той, хто перервав навмисно, якщо перерва була довгою."
   }
 }

@@ -372,6 +372,14 @@ def main():
         where = f"glossary[{g.get('id', n)}]"
         check_localized(g.get("term"), f"{where}.term")
 
+        # الألفاظ التي تُفتح عندها التلميحة (lib/glossary-match.ts): قائمة لكل لغة.
+        forms = g.get("forms")
+        if forms is not None and not (
+            isinstance(forms, dict) and set(forms) == set(LANGS)
+            and all(isinstance(v, list) and v and all(isinstance(x, str) and x.strip() for x in v) for v in forms.values())
+        ):
+            err(f"{where}.forms: must hold a non-empty list of words for each of the five languages")
+
         # البنية الجديدة (prompts/glossary-single.md): تعريف موجز + لغةً +
         # شرعاً + اصطلاحاً لكل مذهب بمراجعه. القديمة (تعريف واحد عام) ما
         # زالت مقبولة للمفردات الثمان الأولى لحين ترحيلها.
