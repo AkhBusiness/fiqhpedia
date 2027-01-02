@@ -1,0 +1,144 @@
+{
+  "ref": "F160",
+  "addedAt": "2027-01-02",
+  "id": "taharah-71",
+  "bookId": "taharah",
+  "seq": 5,
+  "chapter": {
+    "ar": "باب إزالة النجاسة",
+    "en": "Chapter of Removing Impurity",
+    "ru": "Раздел об удалении нечистоты",
+    "es": "Capítulo de la eliminación de la impureza",
+    "uk": "Розділ про усунення нечистоти"
+  },
+  "title": {
+    "ar": "طهارة المني والمذي والودي",
+    "en": "Whether Semen, Madhy and Wady Are Pure",
+    "ru": "Чисты ли семя, мазий и вадий",
+    "es": "Si son puros el semen, el madhy y el wady",
+    "uk": "Чи чисті сім'я, мазій і вадій"
+  },
+  "summary": {
+    "ar": "هل المني طاهر، وهل يكفي فركه إذا يبس، وما حكم المذي الذي يخرج عند المداعبة، والودي الذي يخرج عقب البول؟",
+    "en": "Is semen pure, is rubbing it off enough once it is dry, and what of madhy, the thin fluid released during foreplay, and wady, the thick fluid that follows urine?",
+    "ru": "Чисто ли семя, достаточно ли оттереть его, когда оно высохло, и каково постановление о мазии — жидкости, выходящей при ласках, — и вадии, выходящем после мочи?",
+    "es": "¿Es puro el semen, basta frotarlo cuando se seca, y qué hay del madhy, el líquido que sale con las caricias, y del wady, el que sale tras la orina?",
+    "uk": "Чи чисте сім'я, чи досить відтерти його, коли воно висохло, і яке рішення щодо мазію — рідини, що виходить під час пестощів, — і вадію, що виходить після сечі?"
+  },
+  "rulings": {
+    "hanafi": {
+      "text": {
+        "ar": "الثلاثة نجسة نجاسة مغلّظة. ويُغسل المني إن كان رطباً، ويكفي فركه إذا يبس، على الثوب أو البدن، إن كان رأس الذكر طاهراً حين خرج، كأن استنجى بالماء. أمّا المذي والودي فيُغسلان.",
+        "en": "All three are a heavy impurity. Semen is washed if it is wet, and once it is dry rubbing it off is enough, whether on clothing or the body, provided the tip of the penis was pure when it came out, as when one had cleaned it with water. Madhy and wady are washed.",
+        "ru": "Все три — тяжёлая нечистота. Влажное семя смывают, а высохшее достаточно оттереть, на одежде оно или на теле, если головка полового органа была чиста при его выходе, например после подмывания водой. Мазий и вадий смывают.",
+        "es": "Los tres son una impureza pesada. El semen se lava si está húmedo, y cuando se seca basta frotarlo, en la ropa o en el cuerpo, si la punta del pene estaba pura al salir, como cuando uno se había lavado con agua. El madhy y el wady se lavan.",
+        "uk": "Усі три — важка нечистота. Вологе сім'я змивають, а висохле досить відтерти, на одязі воно чи на тілі, якщо головка статевого органа була чиста під час його виходу, наприклад після підмивання водою. Мазій і вадій змивають."
+      },
+      "sources": [
+        {
+          "ar": "الدر المختار",
+          "en": "Al-Durr al-Mukhtār",
+          "ru": "«Ад-Дурр аль-Мухтар»",
+          "es": "Al-Durr al-Mukhtār",
+          "uk": "«Ад-Дурр аль-Мухтар»"
+        },
+        {
+          "ar": "الهداية",
+          "en": "Al-Hidāyah",
+          "ru": "«Аль-Хидая»",
+          "es": "Al-Hidāyah",
+          "uk": "«Аль-Хідая»"
+        },
+        {
+          "ar": "مراقي الفلاح",
+          "en": "Marāqī al-Falāḥ",
+          "ru": "«Мараки аль-Фалях»",
+          "es": "Marāqī al-Falāḥ",
+          "uk": "«Маракі аль-Фалях»"
+        }
+      ]
+    },
+    "maliki": {
+      "text": {
+        "ar": "الثلاثة نجسة، ولو من حيوان يباح أكله، فيُغسل ما أصاب الثوب والبدن منها بالماء.",
+        "en": "All three are impure, even from an animal permitted to eat, so what gets on clothing or the body is washed with water.",
+        "ru": "Все три нечисты, даже от животного, есть которое дозволено, поэтому попавшее на одежду и тело смывают водой.",
+        "es": "Los tres son impuros, aun de un animal permitido, por lo que se lava con agua lo que caiga en la ropa o en el cuerpo.",
+        "uk": "Усі три нечисті, навіть від тварини, їсти яку дозволено, тому те, що потрапило на одяг і тіло, змивають водою."
+      },
+      "sources": [
+        {
+          "ar": "الشرح الكبير",
+          "en": "Al-Sharḥ al-Kabīr",
+          "ru": "«Аш-Шарх аль-Кабир»",
+          "es": "Al-Sharḥ al-Kabīr",
+          "uk": "«Аш-Шарх аль-Кабір»"
+        },
+        {
+          "ar": "الشرح الصغير",
+          "en": "Al-Sharḥ al-Ṣaghīr",
+          "ru": "«Аш-Шарх ас-Сагир»",
+          "es": "Al-Sharḥ al-Ṣaghīr",
+          "uk": "«Аш-Шарх ас-Сагір»"
+        }
+      ]
+    },
+    "shafii": {
+      "text": {
+        "ar": "مني الآدمي طاهر ويُستحبّ غسله، وكذا مني سائر الحيوان غير الكلب والخنزير في الأصحّ؛ لكنه يتنجّس إن خرج من ذكر لم يُغسل من البول. أمّا المذي والودي فنجسان يجب غسلهما.",
+        "en": "Human semen is pure, though washing it is recommended, and so is the semen of other animals except the dog and the pig, according to the more correct view. It becomes contaminated, however, if it comes out of a penis that has not been washed of urine. Madhy and wady are impure and must be washed.",
+        "ru": "Семя человека чисто, хотя смывать его желательно; таково же, по более верному мнению, семя прочих животных, кроме собаки и свиньи. Но оно оскверняется, если вышло из полового органа, не омытого от мочи. Мазий и вадий нечисты, и их обязательно смывать.",
+        "es": "El semen humano es puro, aunque es recomendable lavarlo, y también el de los demás animales salvo el perro y el cerdo, según la opinión más correcta. Pero se contamina si sale de un pene que no se ha lavado de la orina. El madhy y el wady son impuros y es obligatorio lavarlos.",
+        "uk": "Сім'я людини чисте, хоча змивати його бажано; таким є, за правильнішою думкою, і сім'я інших тварин, окрім собаки й свині. Але воно оскверняється, якщо вийшло зі статевого органа, не омитого від сечі. Мазій і вадій нечисті, і їх обов'язково змивати."
+      },
+      "sources": [
+        {
+          "ar": "منهاج الطالبين",
+          "en": "Minhāj al-Ṭālibīn",
+          "ru": "«Минхадж ат-Талибин»",
+          "es": "Minhāj al-Ṭālibīn",
+          "uk": "«Мінхадж ат-Талібін»"
+        },
+        {
+          "ar": "مغني المحتاج",
+          "en": "Mughnī al-Muḥtāj",
+          "ru": "«Мугни аль-Мухтадж»",
+          "es": "Mughnī al-Muḥtāj",
+          "uk": "«Мугні аль-Мухтадж»"
+        }
+      ]
+    },
+    "hanbali": {
+      "text": {
+        "ar": "مني الآدمي طاهر ولو خرج بعد استجمار بالحجر، ولا يجب غسله ولا فركه بل يُستحبّ إن كان مني رجل؛ ومني ما يؤكل لحمه طاهر، ومني غيره من الحيوان نجس. أمّا المذي والودي فنجسان لا يُعفى عن يسيرهما.",
+        "en": "Human semen is pure, even if it comes out after one has cleaned oneself with stones. Washing or rubbing it off is not obligatory but is recommended if it is a man’s. The semen of animals whose meat is eaten is pure, and that of other animals is impure. Madhy and wady are impure, and not even a little of them is excused.",
+        "ru": "Семя человека чисто, даже если оно вышло после очищения камнями. Смывать или оттирать его не обязательно, но желательно, если это мужское семя. Семя животных, мясо которых едят, чисто, а прочих животных — нечисто. Мазий и вадий нечисты, и даже малое их количество не прощается.",
+        "es": "El semen humano es puro, aunque salga tras haberse limpiado con piedras. No es obligatorio lavarlo ni frotarlo, pero es recomendable si es de varón. El de los animales cuya carne se come es puro y el de los demás animales es impuro. El madhy y el wady son impuros y no se perdona ni una pequeña cantidad.",
+        "uk": "Сім'я людини чисте, навіть якщо воно вийшло після очищення камінням. Змивати чи відтирати його не обов'язково, але бажано, якщо це чоловіче сім'я. Сім'я тварин, м'ясо яких їдять, чисте, а інших тварин — нечисте. Мазій і вадій нечисті, і навіть мала їх кількість не прощається."
+      },
+      "sources": [
+        {
+          "ar": "كشاف القناع",
+          "en": "Kashshāf al-Qināʿ",
+          "ru": "«Кашшаф аль-Кина»",
+          "es": "Kashshāf al-Qināʿ",
+          "uk": "«Кашшаф аль-Кіна»"
+        },
+        {
+          "ar": "الإنصاف",
+          "en": "Al-Inṣāf",
+          "ru": "«Аль-Инсаф»",
+          "es": "Al-Inṣāf",
+          "uk": "«Аль-Інсаф»"
+        },
+        {
+          "ar": "زاد المستقنع",
+          "en": "Zād al-Mustaqniʿ",
+          "ru": "«Зад аль-Мустакни»",
+          "es": "Zād al-Mustaqniʿ",
+          "uk": "«Зад аль-Мустакні»"
+        }
+      ]
+    }
+  }
+}

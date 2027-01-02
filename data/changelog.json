@@ -5,6 +5,83 @@
       "added": [
         {
           "kind": "issue",
+          "ref": "F157",
+          "title": {
+            "ar": "الأعيان النجسة عند المذاهب الأربعة إجمالاً",
+            "en": "The Impure Substances in the Four Schools: an Overview",
+            "ru": "Нечистые вещества в четырёх мазхабах: общий обзор",
+            "es": "Las sustancias impuras en las cuatro escuelas: visión general",
+            "uk": "Нечисті речовини в чотирьох мазгабах: загальний огляд"
+          }
+        },
+        {
+          "kind": "issue",
+          "ref": "F158",
+          "title": {
+            "ar": "حكم بول ما يؤكل لحمه وروثه",
+            "en": "Urine and Dung of Animals Whose Meat Is Eaten",
+            "ru": "Моча и навоз животных, мясо которых едят",
+            "es": "La orina y el estiércol de los animales comestibles",
+            "uk": "Сеча й послід тварин, м'ясо яких їдять"
+          }
+        },
+        {
+          "kind": "issue",
+          "ref": "F159",
+          "title": {
+            "ar": "تطهير ما أصابه بول الغلام الرضيع والجارية",
+            "en": "Purifying What a Nursing Boy’s or Girl’s Urine Has Touched",
+            "ru": "Очищение от мочи грудного мальчика и девочки",
+            "es": "Purificar lo alcanzado por la orina de un niño o una niña lactantes",
+            "uk": "Очищення від сечі немовляти: хлопчика й дівчинки"
+          }
+        },
+        {
+          "kind": "issue",
+          "ref": "F160",
+          "title": {
+            "ar": "طهارة المني والمذي والودي",
+            "en": "Whether Semen, Madhy and Wady Are Pure",
+            "ru": "Чисты ли семя, мазий и вадий",
+            "es": "Si son puros el semen, el madhy y el wady",
+            "uk": "Чи чисті сім'я, мазій і вадій"
+          }
+        },
+        {
+          "kind": "issue",
+          "ref": "F161",
+          "title": {
+            "ar": "ما يُغسل من المذي في البدن والثوب",
+            "en": "What Must Be Washed of Madhy, on the Body and Clothing",
+            "ru": "Что смывают при выходе мазия: на теле и одежде",
+            "es": "Qué hay que lavar del madhy en el cuerpo y la ropa",
+            "uk": "Що змивають після виходу мазію: на тілі й одязі"
+          }
+        },
+        {
+          "kind": "issue",
+          "ref": "F162",
+          "title": {
+            "ar": "نجاسة الخمر والدم وما يُستثنى منهما",
+            "en": "The Impurity of Wine and Blood, and What Is Excepted",
+            "ru": "Нечистота вина и крови и исключения из неё",
+            "es": "La impureza del vino y la sangre, y sus excepciones",
+            "uk": "Нечистота вина й крові та винятки з неї"
+          }
+        },
+        {
+          "kind": "issue",
+          "ref": "F163",
+          "title": {
+            "ar": "نجاسة الميتة وما يُستثنى منها",
+            "en": "The Impurity of Carrion and What Is Excepted",
+            "ru": "Нечистота мертвечины и исключения из неё",
+            "es": "La impureza de la carroña y sus excepciones",
+            "uk": "Нечистота мертвечини та винятки з неї"
+          }
+        },
+        {
+          "kind": "issue",
           "ref": "F152",
           "title": {
             "ar": "حكم اللعب بالشطرنج بلا عوض",
@@ -82,6 +159,42 @@
         }
       ],
       "revised": [
+        {
+          "kind": "issue",
+          "ref": "F10",
+          "title": {
+            "ar": "حكم الاستجمار بالمنديل والأوراق الحديثة",
+            "en": "The ruling on cleansing with tissue and modern paper (istijmār)",
+            "ru": "Постановление об очищении салфеткой и современной бумагой",
+            "es": "La norma sobre la limpieza con pañuelos y papel modernos (istijmār)",
+            "uk": "Постанова про очищення серветками та сучасним папером (істіджмар)"
+          },
+          "note": {
+            "ar": "قُيّد قول المالكية: يتعيّن الماء في المذي إذا خرج بلذّة معتادة، فإن خرج بلا لذّة كفى فيه الحجر.",
+            "en": "The Mālikī position was qualified: water is required for madhy that comes out with ordinary pleasure; if it comes out without pleasure, stones are enough.",
+            "ru": "Уточнено мнение маликитов: вода обязательна при мазии, вышедшем с обычным наслаждением; если он вышел без наслаждения, достаточно камня.",
+            "es": "Se precisó la postura mālikí: el agua es necesaria para el madhy que sale con placer ordinario; si sale sin placer, basta la piedra.",
+            "uk": "Уточнено позицію малікітів: вода обов'язкова при мазії, що вийшов зі звичайною насолодою; якщо він вийшов без насолоди, досить каменя."
+          }
+        },
+        {
+          "kind": "issue",
+          "ref": "F46",
+          "title": {
+            "ar": "حكم الصلاة مع نجاسة يسيرة على الثوب أو البدن",
+            "en": "Ruling on praying with a small amount of impurity on the garment or the body",
+            "ru": "Постановление о молитве с незначительной нечистотой на одежде или теле",
+            "es": "Norma sobre orar con una pequeña cantidad de impureza en la ropa o el cuerpo",
+            "uk": "Постанова про молитву з незначною нечистотою на одязі чи тілі"
+          },
+          "note": {
+            "ar": "المالكية: يُعفى عن قدر الدرهم أيضاً على المعتمد، لا عمّا دونه فقط. والحنفية: يُقدَّر الربع بالثوب أو البدن كلّه على المختار.",
+            "en": "Mālikīs: an amount equal to a dirham is also pardoned on the relied-upon view, not only what is below it. Ḥanafīs: the quarter is measured by the whole garment or body, on the preferred view.",
+            "ru": "Маликиты: по принятому мнению прощается и размер в дирхам, а не только меньше его. Ханафиты: четверть считается от всей одежды или всего тела, по избранному мнению.",
+            "es": "Mālikíes: según la opinión en que se apoya la escuela, se perdona también el tamaño de un dírham, no solo lo inferior. Ḥanafíes: el cuarto se mide por toda la prenda o todo el cuerpo, según la opinión elegida.",
+            "uk": "Малікіти: за прийнятою думкою прощається й розмір з дірхам, а не лише менше за нього. Ханафіти: чверть рахують від усього одягу чи всього тіла, за обраною думкою."
+          }
+        },
         {
           "kind": "issue",
           "ref": "F111",
@@ -692,24 +805,6 @@
             "ru": "У маликитов: число молитв — по числу нечистых сосудов и ещё одна, при условии что время позволяет и нет достоверно очищающей воды. У ханафитов: добавлено, что вынужденный жаждой взвешивает признаки для питья, даже если чистых и нечистых поровну или нечистых больше.",
             "es": "Para los malikíes: el número es el de recipientes impuros más uno, siempre que el tiempo sea amplio y no tenga agua con certeza tahur. Para los hanafíes: se añadió que quien sufre sed sopesa los indicios para beber, aunque se igualen o predomine la impura.",
             "uk": "У малікітів: кількість молитов — за кількістю нечистих посудин і ще одна, за умови що час дозволяє і немає достовірно очищувальної води. У ханафітів: додано, що той, кого змушує спрага, шукає переважне припущення для пиття, навіть якщо чистих і нечистих порівну чи нечистих більше."
-          }
-        },
-        {
-          "kind": "issue",
-          "ref": "F10",
-          "title": {
-            "ar": "حكم الاستجمار بالمنديل والأوراق الحديثة",
-            "en": "The ruling on cleansing with tissue and modern paper (istijmār)",
-            "ru": "Постановление об очищении салфеткой и современной бумагой",
-            "es": "La norma sobre la limpieza con pañuelos y papel modernos (istijmār)",
-            "uk": "Постанова про очищення серветками та сучасним папером (істіджмар)"
-          },
-          "note": {
-            "ar": "الورق محترم عند الحنفية والاستنجاء به مكروه. أُضيف المذي إلى ما يتعيّن فيه الماء عند المالكية، مع غسل الذكر كله. أُضيفت شروط إجزاء الحجر عند الشافعية: ألّا يجفّ الخارج ولا ينتقل ولا يطرأ عليه أجنبي ولا يجاوز الصفحة والحشفة.",
-            "en": "For the Ḥanafīs paper is held in respect, and cleansing with it is disliked. For the Mālikīs, madhy was added to what requires water, with the whole penis washed. For the Shāfiʿīs, the conditions for wiping with stones to suffice were added: the discharge must not have dried, moved, or been reached by a foreign substance, and must not pass beyond the inner buttocks and the glans.",
-            "ru": "Бумага у ханафитов почитаема, и очищение ею нежелательно. У маликитов к случаям, когда обязательна вода, добавлена предсеменная жидкость (мазий) с омовением всего полового члена. У шафиитов добавлены условия достаточности камня: выделение не должно высохнуть, переместиться, смешаться с посторонним или выйти за пределы внутренней поверхности ягодиц и головки члена.",
-            "es": "El papel es objeto de respeto para los hanafíes, y limpiarse con él es reprobable. Se añadió el madhy (líquido preseminal) a los casos en que los malikíes exigen el agua, lavando todo el miembro viril. Se añadieron las condiciones shafiʿíes para que baste la piedra: que lo excretado no se haya secado ni desplazado, que no le haya llegado nada ajeno y que no rebase la cara interna de las nalgas ni el glande.",
-            "uk": "Папір у ханафітів шанований, і очищення ним небажане. У малікітів до випадків, коли обов'язкова вода, додано передсім'яну рідину (мазій) з обмиванням усього статевого члена. У шафіїтів додано умови достатності каменя: виділення не має висохнути, переміститися, змішатися зі стороннім чи вийти за межі внутрішньої поверхні сідниць і головки члена."
           }
         },
         {
@@ -1776,24 +1871,6 @@
             "ru": "Исправлены мнения маликитов и ханбалитов: у маликитов повторение в её время касается обнажения ягодиц, а не бедра, а у ханбалитов покрытие одного плеча обязательно лишь в обязательной молитве.",
             "es": "Se corrigieron las posiciones malikí y hanbalí: para los malikíes la repetición dentro del tiempo se debe a descubrir las nalgas, no el muslo, y para los hanbalíes cubrir un hombro es obligatorio solo en la oración obligatoria.",
             "uk": "Виправлено погляди малікітів і ханбалітів: у малікітів повторення в її час стосується оголення сідниць, а не стегна, а в ханбалітів покриття одного плеча обов'язкове лише в обов'язковій молитві."
-          }
-        },
-        {
-          "kind": "issue",
-          "ref": "F46",
-          "title": {
-            "ar": "حكم الصلاة مع نجاسة يسيرة على الثوب أو البدن",
-            "en": "Ruling on praying with a small amount of impurity on the garment or the body",
-            "ru": "Постановление о молитве с незначительной нечистотой на одежде или теле",
-            "es": "Norma sobre orar con una pequeña cantidad de impureza en la ropa o el cuerpo",
-            "uk": "Постанова про молитву з незначною нечистотою на одязі чи тілі"
-          },
-          "note": {
-            "ar": "صُحّح قول المالكية: إزالة النجاسة واجبة مع الذكر والقدرة أو سنة على خلاف مشهور، والإعادة في الوقت لمن صلى بها ناسياً أو عاجزاً لا فيما عُفي عنه.",
-            "en": "Corrected the Mālikī position: removing impurity is obligatory when one remembers and is able, or a sunnah on a well-known disagreement, and repetition within the time is for one who prayed with it forgetfully or unable, not for what is pardoned.",
-            "ru": "Исправлено мнение маликитов: удаление нечистоты обязательно при памяти и возможности или является сунной по известному разногласию, а повторение в срок — для помолившегося с ней по забывчивости или бессилию, а не для прощаемого.",
-            "es": "Se corrigió la postura mālikí: eliminar la impureza es obligatorio al recordar y poder, o sunna según una discrepancia conocida, y la repetición dentro del tiempo es para quien oró con ella por olvido o incapacidad, no para lo perdonado.",
-            "uk": "Виправлено позицію малікітів: усунення нечистоти обов'язкове за пам'яті й можливості або є сунною за відомою розбіжністю, а повторення в час — для того, хто помолився з нею через забудькуватість чи безсилля, а не для прощеного."
           }
         },
         {
@@ -3532,7 +3609,7 @@
     }
   ],
   "totals": {
-    "issues": 154,
+    "issues": 161,
     "articles": 13
   }
 }

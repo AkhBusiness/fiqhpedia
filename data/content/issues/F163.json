@@ -1,0 +1,151 @@
+{
+  "ref": "F163",
+  "addedAt": "2027-01-02",
+  "id": "taharah-74",
+  "bookId": "taharah",
+  "seq": 8,
+  "chapter": {
+    "ar": "باب إزالة النجاسة",
+    "en": "Chapter of Removing Impurity",
+    "ru": "Раздел об удалении нечистоты",
+    "es": "Capítulo de la eliminación de la impureza",
+    "uk": "Розділ про усунення нечистоти"
+  },
+  "title": {
+    "ar": "نجاسة الميتة وما يُستثنى منها",
+    "en": "The Impurity of Carrion and What Is Excepted",
+    "ru": "Нечистота мертвечины и исключения из неё",
+    "es": "La impureza de la carroña y sus excepciones",
+    "uk": "Нечистота мертвечини та винятки з неї"
+  },
+  "summary": {
+    "ar": "ما الذي ينجس بالموت من الحيوان، وما حكم السمك والجراد والحشرات والآدمي، وشعر الميتة وعظمها؟",
+    "en": "Which creatures become impure by dying, and what is the ruling on fish, locusts, insects and humans, and on the hair and bones of carrion?",
+    "ru": "Какие существа становятся нечистыми после смерти, и каково постановление о рыбе, саранче, насекомых и человеке, о шерсти и костях мертвечины?",
+    "es": "¿Qué seres se vuelven impuros al morir, y cuál es la norma sobre el pescado, la langosta, los insectos y el ser humano, y sobre el pelo y los huesos de la carroña?",
+    "uk": "Які істоти стають нечистими після смерті, і яке рішення щодо риби, сарани, комах і людини, щодо шерсті й кісток мертвечини?"
+  },
+  "rulings": {
+    "hanafi": {
+      "text": {
+        "ar": "ميتة ما له دم سائل نجسة، ولا ينجس السمك والجراد وما ليس له دم سائل كالذباب والعقرب. وما لا تحلّه الحياة من الميتة طاهر إذا خلا من الدسم، كالشعر والعظم والقرن والحافر، إلا من الخنزير. والآدمي ينجس بالموت عند عامّة المشايخ، ويطهر المسلم بالغسل.",
+        "en": "The carcass of an animal that has flowing blood is impure. Fish, locusts and what has no flowing blood, such as flies and scorpions, do not become impure. The parts of carrion in which there is no life, such as hair, bone, horn and hoof, are pure if free of fat, except those of the pig. A human becomes impure by death according to most of the school’s authorities, and a Muslim becomes pure by being washed.",
+        "ru": "Труп животного, имеющего текущую кровь, нечист. Не становятся нечистыми рыба, саранча и то, в чём нет текущей крови, например мухи и скорпионы. Части мертвечины, в которых нет жизни, — шерсть, кости, рога и копыта — чисты, если на них нет жира, кроме частей свиньи. Человек становится нечистым после смерти по мнению большинства шейхов мазхаба, а мусульманин очищается омовением.",
+        "es": "El cadáver del animal que tiene sangre que fluye es impuro. No se vuelven impuros el pescado, la langosta y lo que no tiene sangre que fluya, como las moscas y los escorpiones. Las partes de la carroña en las que no hay vida, como el pelo, el hueso, el cuerno y la pezuña, son puras si no tienen grasa, salvo las del cerdo. El ser humano se vuelve impuro al morir según la mayoría de los maestros de la escuela, y el musulmán se purifica al ser lavado.",
+        "uk": "Труп тварини, що має кров, яка тече, нечистий. Не стають нечистими риба, сарана й те, у чому немає крові, що тече, наприклад мухи й скорпіони. Частини мертвечини, у яких немає життя, — шерсть, кістки, роги й копита — чисті, якщо на них немає жиру, окрім частин свині. Людина стає нечистою після смерті на думку більшості шейхів мазгабу, а мусульманин очищується обмиванням."
+      },
+      "sources": [
+        {
+          "ar": "الدر المختار",
+          "en": "Al-Durr al-Mukhtār",
+          "ru": "«Ад-Дурр аль-Мухтар»",
+          "es": "Al-Durr al-Mukhtār",
+          "uk": "«Ад-Дурр аль-Мухтар»"
+        },
+        {
+          "ar": "رد المحتار",
+          "en": "Radd al-Muḥtār",
+          "ru": "«Радд аль-Мухтар»",
+          "es": "Radd al-Muḥtār",
+          "uk": "«Радд аль-Мухтар»"
+        },
+        {
+          "ar": "الهداية",
+          "en": "Al-Hidāyah",
+          "ru": "«Аль-Хидая»",
+          "es": "Al-Hidāyah",
+          "uk": "«Аль-Хідая»"
+        }
+      ]
+    },
+    "maliki": {
+      "text": {
+        "ar": "ميتة الحيوان البرّي ذي الدم نجسة، ومنها عظمها وقرنها وظفرها وجلدها ولو دُبغ. ويُستثنى الآدمي ولو كافراً على المعتمد، وحيوان البحر ولو طالت حياته في البرّ، وما ليس له دم من ذاته كالعقرب والذباب والجراد، والشعر والصوف والوبر إذا جُزّ.",
+        "en": "The carcass of a land animal that has blood is impure, and so are its bones, horns, claws and hide, even if tanned. Excepted are the human, even a non-Muslim, according to the relied-upon view; sea animals, even if they live long on land; what has no blood of its own, such as scorpions, flies and locusts; and hair, wool and fur if shorn.",
+        "ru": "Труп сухопутного животного, имеющего кровь, нечист, как и его кости, рога, когти и шкура, даже выдубленная. Исключение — человек, даже немусульманин, по принятому мнению; морские животные, даже если долго живут на суше; то, у чего нет собственной крови, например скорпионы, мухи и саранча; а также шерсть и волос, если они острижены.",
+        "es": "El cadáver del animal terrestre que tiene sangre es impuro, y también sus huesos, cuernos, garras y piel, aunque esté curtida. Se exceptúan el ser humano, aunque no sea musulmán, según la opinión en que se apoya la escuela; los animales marinos, aunque vivan mucho tiempo en tierra; lo que no tiene sangre propia, como escorpiones, moscas y langostas; y el pelo y la lana si se esquilan.",
+        "uk": "Труп сухопутної тварини, що має кров, нечистий, як і її кістки, роги, кігті й шкура, навіть видублена. Виняток — людина, навіть немусульманин, за прийнятою думкою; морські тварини, навіть якщо довго живуть на суходолі; те, що не має власної крові, наприклад скорпіони, мухи й сарана; а також шерсть і волос, якщо їх острижено."
+      },
+      "sources": [
+        {
+          "ar": "الشرح الكبير",
+          "en": "Al-Sharḥ al-Kabīr",
+          "ru": "«Аш-Шарх аль-Кабир»",
+          "es": "Al-Sharḥ al-Kabīr",
+          "uk": "«Аш-Шарх аль-Кабір»"
+        },
+        {
+          "ar": "حاشية الدسوقي",
+          "en": "Ḥāshiyat al-Dasūqī",
+          "ru": "«Хашият ад-Дасуки»",
+          "es": "Ḥāshiyat al-Dasūqī",
+          "uk": "«Хашіят ад-Дасукі»"
+        },
+        {
+          "ar": "الخرشي على خليل",
+          "en": "Al-Kharashī ʿalā Khalīl",
+          "ru": "«Аль-Хараши аля Халиль»",
+          "es": "Al-Kharashī ʿalā Khalīl",
+          "uk": "«Аль-Хараші аля Халіль»"
+        }
+      ]
+    },
+    "shafii": {
+      "text": {
+        "ar": "الميتة نجسة بجميع أجزائها، حتى الشعر والعظم، وإن لم يكن لها دم سائل؛ ويُستثنى الآدمي والسمك والجراد. لكن ميتة ما لا دم له سائل كالذباب لا تنجّس المائع إذا وقعت فيه على المشهور، ما لم تغيّره أو تُطرح فيه ميتةً قصداً.",
+        "en": "Carrion is impure in all its parts, even the hair and bones, and even if it has no flowing blood. Humans, fish and locusts are excepted. A dead creature with no flowing blood, such as a fly, does not make a liquid impure by falling into it, however, according to the well-known view, unless it alters the liquid or is deliberately thrown in dead.",
+        "ru": "Мертвечина нечиста во всех своих частях, даже шерсть и кости, и даже если в ней нет текущей крови. Исключение — человек, рыба и саранча. Но мёртвое существо без текущей крови, например муха, не оскверняет жидкость, попав в неё, по известному мнению, если не изменила её и не была намеренно брошена туда мёртвой.",
+        "es": "La carroña es impura en todas sus partes, incluso el pelo y los huesos, y aunque no tenga sangre que fluya. Se exceptúan el ser humano, el pescado y la langosta. Pero el ser muerto sin sangre que fluya, como la mosca, no vuelve impuro el líquido en el que cae, según la opinión conocida, salvo que lo altere o se la eche muerta a propósito.",
+        "uk": "Мертвечина нечиста в усіх своїх частинах, навіть шерсть і кістки, і навіть якщо в ній немає крові, що тече. Виняток — людина, риба й сарана. Але мертва істота без крові, що тече, наприклад муха, не оскверняє рідину, потрапивши в неї, за відомою думкою, якщо не змінила її й не була навмисно кинута туди мертвою."
+      },
+      "sources": [
+        {
+          "ar": "منهاج الطالبين",
+          "en": "Minhāj al-Ṭālibīn",
+          "ru": "«Минхадж ат-Талибин»",
+          "es": "Minhāj al-Ṭālibīn",
+          "uk": "«Мінхадж ат-Талібін»"
+        },
+        {
+          "ar": "تحفة المحتاج",
+          "en": "Tuḥfat al-Muḥtāj",
+          "ru": "«Тухфат аль-Мухтадж»",
+          "es": "Tuḥfat al-Muḥtāj",
+          "uk": "«Тухфат аль-Мухтадж»"
+        },
+        {
+          "ar": "مغني المحتاج",
+          "en": "Mughnī al-Muḥtāj",
+          "ru": "«Мугни аль-Мухтадж»",
+          "es": "Mughnī al-Muḥtāj",
+          "uk": "«Мугні аль-Мухтадж»"
+        }
+      ]
+    },
+    "hanbali": {
+      "text": {
+        "ar": "الميتة نجسة، ومنها عظمها وقرنها وظفرها وعصبها ولبنها. ويُستثنى الآدمي ولو كافراً، والسمك والجراد، وما لا دم له سائل كالذباب والعقرب إن لم يتولّد من نجاسة، وشعر ما كان طاهراً في حياته وصوفه ووبره وريشه، لا أصولها إذا نُتفت.",
+        "en": "Carrion is impure, and so are its bones, horns, claws, sinews and milk. Excepted are the human, even a non-Muslim; fish and locusts; what has no flowing blood, such as flies and scorpions, if it was not bred from filth; and the hair, wool, fur and feathers of an animal that was pure in life, but not their roots if plucked.",
+        "ru": "Мертвечина нечиста, как и её кости, рога, когти, сухожилия и молоко. Исключение — человек, даже немусульманин; рыба и саранча; то, в чём нет текущей крови, например мухи и скорпионы, если оно не зародилось в нечистотах; а также шерсть, волос и перья животного, чистого при жизни, но не их корни, если их выдернули.",
+        "es": "La carroña es impura, y también sus huesos, cuernos, garras, tendones y leche. Se exceptúan el ser humano, aunque no sea musulmán; el pescado y la langosta; lo que no tiene sangre que fluya, como moscas y escorpiones, si no se ha criado en la inmundicia; y el pelo, la lana y las plumas del animal que era puro en vida, pero no sus raíces si se arrancan.",
+        "uk": "Мертвечина нечиста, як і її кістки, роги, кігті, сухожилля й молоко. Виняток — людина, навіть немусульманин; риба й сарана; те, у чому немає крові, що тече, наприклад мухи й скорпіони, якщо воно не зародилося в нечистотах; а також шерсть, волос і пір'я тварини, чистої за життя, але не їхні корені, якщо їх висмикнули."
+      },
+      "sources": [
+        {
+          "ar": "كشاف القناع",
+          "en": "Kashshāf al-Qināʿ",
+          "ru": "«Кашшаф аль-Кина»",
+          "es": "Kashshāf al-Qināʿ",
+          "uk": "«Кашшаф аль-Кіна»"
+        },
+        {
+          "ar": "زاد المستقنع",
+          "en": "Zād al-Mustaqniʿ",
+          "ru": "«Зад аль-Мустакни»",
+          "es": "Zād al-Mustaqniʿ",
+          "uk": "«Зад аль-Мустакні»"
+        }
+      ]
+    }
+  }
+}

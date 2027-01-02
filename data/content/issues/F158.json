@@ -1,0 +1,144 @@
+{
+  "ref": "F158",
+  "addedAt": "2027-01-02",
+  "id": "taharah-69",
+  "bookId": "taharah",
+  "seq": 3,
+  "chapter": {
+    "ar": "باب إزالة النجاسة",
+    "en": "Chapter of Removing Impurity",
+    "ru": "Раздел об удалении нечистоты",
+    "es": "Capítulo de la eliminación de la impureza",
+    "uk": "Розділ про усунення нечистоти"
+  },
+  "title": {
+    "ar": "حكم بول ما يؤكل لحمه وروثه",
+    "en": "Urine and Dung of Animals Whose Meat Is Eaten",
+    "ru": "Моча и навоз животных, мясо которых едят",
+    "es": "La orina y el estiércol de los animales comestibles",
+    "uk": "Сеча й послід тварин, м'ясо яких їдять"
+  },
+  "summary": {
+    "ar": "هل بول الغنم والإبل والبقر ونحوها وروثها نجسان، فيجب غسل ما أصاب الثوب منهما؟",
+    "en": "Are the urine and dung of sheep, camels, cattle and the like impure, so that what gets on a garment must be washed?",
+    "ru": "Нечисты ли моча и навоз овец, верблюдов, коров и подобных животных, так что попавшее на одежду нужно смывать?",
+    "es": "¿Son impuros la orina y el estiércol de ovejas, camellos, vacas y similares, de modo que haya que lavar lo que caiga en la ropa?",
+    "uk": "Чи нечисті сеча й послід овець, верблюдів, корів тощо, так що те, що потрапило на одяг, треба змивати?"
+  },
+  "rulings": {
+    "hanafi": {
+      "text": {
+        "ar": "بول ما يؤكل لحمه نجس نجاسة مخفّفة، ومنه الفرس، فيُعفى عمّا دون ربع الثوب أو البدن، وهو طاهر عند محمد. وروثه نجس نجاسة مغلّظة عند أبي حنيفة، ومخفّفة عند أبي يوسف ومحمد. وخرء الطير المأكول الذي يذرق في الهواء كالحمام طاهر، أمّا خرء الدجاج والبطّ فنجاسته مغلّظة.",
+        "en": "The urine of animals whose meat is eaten, the horse included, is a light impurity, so less than a quarter of the garment or body is excused; according to Muḥammad it is pure. Their dung is a heavy impurity according to Abū Ḥanīfah and a light one according to Abū Yūsuf and Muḥammad. The droppings of edible birds that void in flight, such as pigeons, are pure, while those of chickens and ducks are a heavy impurity.",
+        "ru": "Моча животных, мясо которых едят, в том числе лошади, — лёгкая нечистота, поэтому прощается то, что меньше четверти одежды или тела; по мнению Мухаммада, она чиста. Их навоз — тяжёлая нечистота по мнению Абу Ханифы и лёгкая по мнению Абу Юсуфа и Мухаммада. Помёт съедобных птиц, испражняющихся на лету, например голубей, чист, а помёт кур и уток — тяжёлая нечистота.",
+        "es": "La orina de los animales cuya carne se come, incluido el caballo, es una impureza leve, por lo que se perdona lo que no llegue a un cuarto de la prenda o del cuerpo; según Muḥammad es pura. Su estiércol es una impureza pesada según Abū Ḥanīfah, y leve según Abū Yūsuf y Muḥammad. Los excrementos de las aves comestibles que defecan en vuelo, como las palomas, son puros, mientras que los de gallinas y patos son una impureza pesada.",
+        "uk": "Сеча тварин, м'ясо яких їдять, зокрема коня, — легка нечистота, тому прощається те, що менше за чверть одягу чи тіла; на думку Мухаммада, вона чиста. Їхній послід — важка нечистота на думку Абу Ханіфи й легка на думку Абу Юсуфа та Мухаммада. Послід їстівних птахів, що випорожнюються на льоту, наприклад голубів, чистий, а послід курей і качок — важка нечистота."
+      },
+      "sources": [
+        {
+          "ar": "الدر المختار",
+          "en": "Al-Durr al-Mukhtār",
+          "ru": "«Ад-Дурр аль-Мухтар»",
+          "es": "Al-Durr al-Mukhtār",
+          "uk": "«Ад-Дурр аль-Мухтар»"
+        },
+        {
+          "ar": "الهداية",
+          "en": "Al-Hidāyah",
+          "ru": "«Аль-Хидая»",
+          "es": "Al-Hidāyah",
+          "uk": "«Аль-Хідая»"
+        },
+        {
+          "ar": "رد المحتار",
+          "en": "Radd al-Muḥtār",
+          "ru": "«Радд аль-Мухтар»",
+          "es": "Radd al-Muḥtār",
+          "uk": "«Радд аль-Мухтар»"
+        }
+      ]
+    },
+    "maliki": {
+      "text": {
+        "ar": "بول ما يباح أكله وروثه طاهران، إلا أن يتغذّى بنجس، فينجسان ما دام يُظنّ بقاء النجاسة في جوفه؛ ويُستحبّ مع ذلك غسلهما من الثوب ونحوه.",
+        "en": "The urine and dung of animals permitted to eat are pure, unless the animal feeds on filth, in which case they are impure as long as the filth is thought to remain in its belly. Even so, washing them off a garment and the like is recommended.",
+        "ru": "Моча и навоз животных, есть которых дозволено, чисты, если только животное не питается нечистотами: тогда они нечисты, пока предполагается, что нечистота остаётся в его утробе. При этом смывать их с одежды и подобного желательно.",
+        "es": "La orina y el estiércol de los animales permitidos son puros, salvo que el animal se alimente de inmundicias; entonces son impuros mientras se suponga que la inmundicia sigue en su vientre. Aun así, es recomendable lavarlos de la ropa y similares.",
+        "uk": "Сеча й послід тварин, їсти яких дозволено, чисті, хіба що тварина живиться нечистотами: тоді вони нечисті, доки припускають, що нечистота лишається в її нутрі. Водночас змивати їх з одягу тощо бажано."
+      },
+      "sources": [
+        {
+          "ar": "الشرح الكبير",
+          "en": "Al-Sharḥ al-Kabīr",
+          "ru": "«Аш-Шарх аль-Кабир»",
+          "es": "Al-Sharḥ al-Kabīr",
+          "uk": "«Аш-Шарх аль-Кабір»"
+        },
+        {
+          "ar": "حاشية الدسوقي",
+          "en": "Ḥāshiyat al-Dasūqī",
+          "ru": "«Хашият ад-Дасуки»",
+          "es": "Ḥāshiyat al-Dasūqī",
+          "uk": "«Хашіят ад-Дасукі»"
+        },
+        {
+          "ar": "الخرشي على خليل",
+          "en": "Al-Kharashī ʿalā Khalīl",
+          "ru": "«Аль-Хараши аля Халиль»",
+          "es": "Al-Kharashī ʿalā Khalīl",
+          "uk": "«Аль-Хараші аля Халіль»"
+        }
+      ]
+    },
+    "shafii": {
+      "text": {
+        "ar": "بول ما يؤكل لحمه وروثه نجسان كبول غيره وروثه، فيجب غسل ما أصاب الثوب والبدن منهما.",
+        "en": "The urine and dung of animals whose meat is eaten are impure, just like those of other animals, so what gets on clothing or the body must be washed.",
+        "ru": "Моча и навоз животных, мясо которых едят, нечисты так же, как моча и навоз прочих, поэтому попавшее на одежду и тело обязательно смывать.",
+        "es": "La orina y el estiércol de los animales cuya carne se come son impuros igual que los de los demás, por lo que es obligatorio lavar lo que caiga en la ropa o en el cuerpo.",
+        "uk": "Сеча й послід тварин, м'ясо яких їдять, нечисті так само, як сеча й послід інших, тому те, що потрапило на одяг і тіло, обов'язково змивати."
+      },
+      "sources": [
+        {
+          "ar": "منهاج الطالبين",
+          "en": "Minhāj al-Ṭālibīn",
+          "ru": "«Минхадж ат-Талибин»",
+          "es": "Minhāj al-Ṭālibīn",
+          "uk": "«Мінхадж ат-Талібін»"
+        },
+        {
+          "ar": "مغني المحتاج",
+          "en": "Mughnī al-Muḥtāj",
+          "ru": "«Мугни аль-Мухтадж»",
+          "es": "Mughnī al-Muḥtāj",
+          "uk": "«Мугні аль-Мухтадж»"
+        }
+      ]
+    },
+    "hanbali": {
+      "text": {
+        "ar": "بول ما يؤكل لحمه وروثه طاهران، إلا الجلّالة، وهي التي أكثر علفها النجاسة، فهي نجسة حتى تُحبس ثلاثة أيام تُطعم فيها الطاهر.",
+        "en": "The urine and dung of animals whose meat is eaten are pure, except for the jallālah, an animal most of whose feed is filth; it is impure until it is confined for three days and fed what is pure.",
+        "ru": "Моча и навоз животных, мясо которых едят, чисты, кроме джалляли — животного, чей корм состоит в основном из нечистот: оно нечисто, пока его не продержат взаперти три дня, кормя чистым.",
+        "es": "La orina y el estiércol de los animales cuya carne se come son puros, salvo la jallālah, el animal cuyo alimento es en su mayor parte inmundicia: es impura hasta que se la encierra tres días y se la alimenta con lo puro.",
+        "uk": "Сеча й послід тварин, м'ясо яких їдять, чисті, окрім джалляли — тварини, чий корм складається переважно з нечистот: вона нечиста, доки її не протримають замкненою три дні, годуючи чистим."
+      },
+      "sources": [
+        {
+          "ar": "زاد المستقنع",
+          "en": "Zād al-Mustaqniʿ",
+          "ru": "«Зад аль-Мустакни»",
+          "es": "Zād al-Mustaqniʿ",
+          "uk": "«Зад аль-Мустакні»"
+        },
+        {
+          "ar": "كشاف القناع",
+          "en": "Kashshāf al-Qināʿ",
+          "ru": "«Кашшаф аль-Кина»",
+          "es": "Kashshāf al-Qināʿ",
+          "uk": "«Кашшаф аль-Кіна»"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "ref": "F157",
+  "addedAt": "2027-01-02",
+  "id": "taharah-68",
+  "bookId": "taharah",
+  "seq": 2,
+  "chapter": {
+    "ar": "باب إزالة النجاسة",
+    "en": "Chapter of Removing Impurity",
+    "ru": "Раздел об удалении нечистоты",
+    "es": "Capítulo de la eliminación de la impureza",
+    "uk": "Розділ про усунення нечистоти"
+  },
+  "title": {
+    "ar": "الأعيان النجسة عند المذاهب الأربعة إجمالاً",
+    "en": "The Impure Substances in the Four Schools: an Overview",
+    "ru": "Нечистые вещества в четырёх мазхабах: общий обзор",
+    "es": "Las sustancias impuras en las cuatro escuelas: visión general",
+    "uk": "Нечисті речовини в чотирьох мазгабах: загальний огляд"
+  },
+  "summary": {
+    "ar": "ما الأعيان التي تُعدّ نجسة في كل مذهب، وما الذي يُستثنى منها؟",
+    "en": "Which substances does each school count as impure, and what does it except?",
+    "ru": "Какие вещества каждый мазхаб считает нечистыми и что он из них исключает?",
+    "es": "¿Qué sustancias considera impuras cada escuela y qué exceptúa de ellas?",
+    "uk": "Які речовини кожен мазгаб вважає нечистими і що він із них виключає?"
+  },
+  "rulings": {
+    "hanafi": {
+      "text": {
+        "ar": "النجاسة قسمان بحسب القدر الذي يُعفى عنه. فالمغلّظة: الدم المسفوح (السائل)، والخمر، ولحم الميتة وجلدها قبل الدبغ، وبول ما لا يؤكل لحمه، وروث البهائم عند أبي حنيفة، وما يخرج من الإنسان ناقضاً للوضوء كالغائط والمني والمذي والودي والقيء ملء الفم. والمخفّفة: بول ما يؤكل لحمه، وخرء الطير الذي لا يؤكل. وليس الكلب نجس العين على المفتى به، لكن لعابه نجس.",
+        "en": "Impurity is of two kinds, according to how much of it is excused. The heavy kind is flowing blood, wine, the flesh of carrion and its hide before tanning, the urine of animals whose meat is not eaten, the dung of beasts according to Abū Ḥanīfah, and whatever leaves the human body and breaks the ablution, such as faeces, semen, madhy, wady and vomit that fills the mouth. The light kind is the urine of animals whose meat is eaten and the droppings of birds that are not eaten. The dog is not impure in itself, according to the view adopted for fatwa, but its saliva is impure.",
+        "ru": "Нечистота бывает двух видов — по тому, какое её количество прощается. Тяжёлая: текущая кровь, вино, мясо мертвечины и её шкура до дубления, моча животных, мясо которых не едят, навоз скота по мнению Абу Ханифы и всё, что выходит из человека и нарушает омовение: кал, семя, мазий, вадий, рвота полным ртом. Лёгкая: моча животных, мясо которых едят, и помёт птиц, которых не едят. Собака сама по себе не нечиста, по мнению, принятому для фетвы, но её слюна нечиста.",
+        "es": "La impureza es de dos clases, según la cantidad que se perdona. La pesada: la sangre que fluye, el vino, la carne de la carroña y su piel antes de curtirla, la orina de los animales cuya carne no se come, el estiércol de las bestias según Abū Ḥanīfah, y lo que sale del ser humano y anula la ablución, como las heces, el semen, el madhy, el wady y el vómito que llena la boca. La leve: la orina de los animales cuya carne se come y los excrementos de las aves que no se comen. El perro no es impuro en sí mismo según la opinión adoptada para la fetua, pero su saliva es impura.",
+        "uk": "Нечистота буває двох видів — за тим, яка її кількість прощається. Важка: кров, що тече, вино, м'ясо мертвечини та її шкура до дублення, сеча тварин, м'ясо яких не їдять, гній худоби на думку Абу Ханіфи й усе, що виходить із людини й порушує омивання: кал, сім'я, мазій, вадій, блювота повним ротом. Легка: сеча тварин, м'ясо яких їдять, і послід птахів, яких не їдять. Собака сам по собі не є нечистим, за думкою, прийнятою для фетви, але його слина нечиста."
+      },
+      "sources": [
+        {
+          "ar": "الدر المختار",
+          "en": "Al-Durr al-Mukhtār",
+          "ru": "«Ад-Дурр аль-Мухтар»",
+          "es": "Al-Durr al-Mukhtār",
+          "uk": "«Ад-Дурр аль-Мухтар»"
+        },
+        {
+          "ar": "رد المحتار",
+          "en": "Radd al-Muḥtār",
+          "ru": "«Радд аль-Мухтар»",
+          "es": "Radd al-Muḥtār",
+          "uk": "«Радд аль-Мухтар»"
+        },
+        {
+          "ar": "مراقي الفلاح",
+          "en": "Marāqī al-Falāḥ",
+          "ru": "«Мараки аль-Фалях»",
+          "es": "Marāqī al-Falāḥ",
+          "uk": "«Маракі аль-Фалях»"
+        }
+      ]
+    },
+    "maliki": {
+      "text": {
+        "ar": "كل حيّ طاهر ولو كلباً أو خنزيراً. والنجس: ميتة الحيوان البرّي ذي الدم غير الآدمي، والدم المسفوح (السائل)، والمسكر المائع، والقيح والصديد، والمني والمذي والودي، والقيء المتغيّر عن حال الطعام، وبول الآدمي وغائطه، وبول ما حرُم أكله أو كُره وروثه. أمّا بول ما يباح أكله وروثه فطاهران ما لم يتغذَّ بنجس.",
+        "en": "Every living creature is pure, even a dog or a pig. What is impure is: a dead land animal that has blood, other than a human; flowing blood; any liquid intoxicant; pus and serous matter; semen, madhy and wady; vomit that has changed from the state of food; human urine and faeces; and the urine and dung of animals that are forbidden or disliked to eat. The urine and dung of animals permitted to eat are pure unless they feed on filth.",
+        "ru": "Всякое живое существо чисто, даже собака и свинья. Нечисты: мёртвое сухопутное животное, имеющее кровь, кроме человека; текущая кровь; жидкое опьяняющее; гной и сукровица; семя, мазий и вадий; рвота, изменившаяся по сравнению с пищей; моча и кал человека; моча и навоз животных, есть которых запрещено или нежелательно. Моча и навоз животных, есть которых дозволено, чисты, если они не питаются нечистотами.",
+        "es": "Todo ser vivo es puro, incluso el perro y el cerdo. Son impuros: el animal terrestre muerto que tiene sangre, salvo el ser humano; la sangre que fluye; todo líquido embriagante; el pus y la materia serosa; el semen, el madhy y el wady; el vómito que ha cambiado respecto de la comida; la orina y las heces humanas; y la orina y el estiércol de los animales cuya carne está prohibida o es reprobable comer. La orina y el estiércol de los animales permitidos son puros si no se alimentan de inmundicias.",
+        "uk": "Кожна жива істота чиста, навіть собака й свиня. Нечисті: мертва сухопутна тварина, що має кров, окрім людини; кров, що тече; рідке п'янке; гній із ран і сукровиця; сім'я, мазій і вадій; блювота, що змінилася порівняно з їжею; сеча й кал людини; сеча й послід тварин, їсти яких заборонено чи небажано. Сеча й послід тварин, їсти яких дозволено, чисті, якщо вони не живляться нечистотами."
+      },
+      "sources": [
+        {
+          "ar": "الشرح الكبير",
+          "en": "Al-Sharḥ al-Kabīr",
+          "ru": "«Аш-Шарх аль-Кабир»",
+          "es": "Al-Sharḥ al-Kabīr",
+          "uk": "«Аш-Шарх аль-Кабір»"
+        },
+        {
+          "ar": "حاشية الدسوقي",
+          "en": "Ḥāshiyat al-Dasūqī",
+          "ru": "«Хашият ад-Дасуки»",
+          "es": "Ḥāshiyat al-Dasūqī",
+          "uk": "«Хашіят ад-Дасукі»"
+        },
+        {
+          "ar": "الخرشي على خليل",
+          "en": "Al-Kharashī ʿalā Khalīl",
+          "ru": "«Аль-Хараши аля Халиль»",
+          "es": "Al-Kharashī ʿalā Khalīl",
+          "uk": "«Аль-Хараші аля Халіль»"
+        }
+      ]
+    },
+    "shafii": {
+      "text": {
+        "ar": "النجس: كل مسكر مائع، والكلب والخنزير وما تولّد من أحدهما، والميتة إلا الآدمي والسمك والجراد، والدم والقيح والقيء، والبول والروث ولو ممّا يؤكل لحمه، والمذي والودي، ولبن ما لا يؤكل لحمه غير الآدمي، وما انفصل من حيّ ميتته نجسة، إلا شعر ما يؤكل لحمه.",
+        "en": "What is impure is: every liquid intoxicant; the dog, the pig and the offspring of either; carrion, except a human, fish and locusts; blood, pus and vomit; urine and dung, even from animals whose meat is eaten; madhy and wady; the milk of animals whose meat is not eaten, other than humans; and whatever is separated from a living animal whose carrion is impure, except the hair of animals whose meat is eaten.",
+        "ru": "Нечисты: всякое жидкое опьяняющее; собака, свинья и потомство любой из них; мертвечина, кроме человека, рыбы и саранчи; кровь, гной и рвота; моча и навоз, даже животных, мясо которых едят; мазий и вадий; молоко животных, мясо которых не едят, кроме человека; всё отделённое от живого животного, чья мертвечина нечиста, кроме шерсти животных, мясо которых едят.",
+        "es": "Son impuros: todo líquido embriagante; el perro, el cerdo y la cría de cualquiera de ellos; la carroña, salvo el ser humano, el pescado y la langosta; la sangre, el pus y el vómito; la orina y el estiércol, aun de animales cuya carne se come; el madhy y el wady; la leche de los animales cuya carne no se come, salvo la humana; y lo que se separa de un animal vivo cuya carroña es impura, salvo el pelo de los animales cuya carne se come.",
+        "uk": "Нечисті: усяке рідке п'янке; собака, свиня й потомство будь-кого з них; мертвечина, окрім людини, риби й сарани; кров, гній із ран і блювота; сеча й послід, навіть тварин, м'ясо яких їдять; мазій і вадій; молоко тварин, м'ясо яких не їдять, окрім людського; усе відокремлене від живої тварини, чия мертвечина нечиста, окрім шерсті тварин, м'ясо яких їдять."
+      },
+      "sources": [
+        {
+          "ar": "منهاج الطالبين",
+          "en": "Minhāj al-Ṭālibīn",
+          "ru": "«Минхадж ат-Талибин»",
+          "es": "Minhāj al-Ṭālibīn",
+          "uk": "«Мінхадж ат-Талібін»"
+        },
+        {
+          "ar": "تحفة المحتاج",
+          "en": "Tuḥfat al-Muḥtāj",
+          "ru": "«Тухфат аль-Мухтадж»",
+          "es": "Tuḥfat al-Muḥtāj",
+          "uk": "«Тухфат аль-Мухтадж»"
+        },
+        {
+          "ar": "مغني المحتاج",
+          "en": "Mughnī al-Muḥtāj",
+          "ru": "«Мугни аль-Мухтадж»",
+          "es": "Mughnī al-Muḥtāj",
+          "uk": "«Мугні аль-Мухтадж»"
+        }
+      ]
+    },
+    "hanbali": {
+      "text": {
+        "ar": "النجس: الكلب والخنزير، والحمار الأهلي والبغل منه، وسباع البهائم وجوارح الطير التي تكبر الهرّ خلقةً، والميتة إلا الآدمي والسمك والجراد وما لا دم له سائل، والدم والقيح، والخمر والنبيذ المحرّم، والقيء والمذي والودي، وبول الآدمي وغائطه، وبول ما لا يؤكل لحمه وروثه. أمّا بول ما يؤكل لحمه وروثه ومنيّه فطاهر، إلا الجلّالة (التي أكثر علفها النجاسة) قبل حبسها.",
+        "en": "What is impure is: the dog and the pig; the domestic donkey and the mule born of it; beasts of prey and birds of prey larger in build than a cat; carrion, except a human, fish, locusts and what has no flowing blood; blood and pus; wine and forbidden nabīdh; vomit, madhy and wady; human urine and faeces; and the urine and dung of animals whose meat is not eaten. The urine, dung and semen of animals whose meat is eaten are pure, except for the jallālah (an animal most of whose feed is filth) before it is confined.",
+        "ru": "Нечисты: собака и свинья; домашний осёл и мул от него; хищные звери и хищные птицы крупнее кошки; мертвечина, кроме человека, рыбы, саранчи и того, в чём нет текущей крови; кровь и гной; вино и запретный набиз; рвота, мазий и вадий; моча и кал человека; моча и навоз животных, мясо которых не едят. Моча, навоз и семя животных, мясо которых едят, чисты, кроме джалляли (животного, чей корм состоит в основном из нечистот), пока её не продержали взаперти.",
+        "es": "Son impuros: el perro y el cerdo; el asno doméstico y la mula nacida de él; las fieras y las aves rapaces mayores que un gato; la carroña, salvo el ser humano, el pescado, la langosta y lo que no tiene sangre que fluya; la sangre y el pus; el vino y el nabīdh prohibido; el vómito, el madhy y el wady; la orina y las heces humanas; y la orina y el estiércol de los animales cuya carne no se come. La orina, el estiércol y el semen de los animales cuya carne se come son puros, salvo los de la jallālah (el animal cuyo alimento es en su mayor parte inmundicia) antes de encerrarla.",
+        "uk": "Нечисті: собака й свиня; свійський осел і мул від нього; хижі звірі та хижі птахи, більші за кішку; мертвечина, окрім людини, риби, сарани й того, у чому немає крові, що тече; кров і гній із ран; вино й заборонений набіз; блювота, мазій і вадій; сеча й кал людини; сеча й послід тварин, м'ясо яких не їдять. Сеча, послід і сім'я тварин, м'ясо яких їдять, чисті, окрім джалляли (тварини, чий корм складається переважно з нечистот), доки її не протримали замкненою."
+      },
+      "sources": [
+        {
+          "ar": "زاد المستقنع",
+          "en": "Zād al-Mustaqniʿ",
+          "ru": "«Зад аль-Мустакни»",
+          "es": "Zād al-Mustaqniʿ",
+          "uk": "«Зад аль-Мустакні»"
+        },
+        {
+          "ar": "كشاف القناع",
+          "en": "Kashshāf al-Qināʿ",
+          "ru": "«Кашшаф аль-Кина»",
+          "es": "Kashshāf al-Qināʿ",
+          "uk": "«Кашшаф аль-Кіна»"
+        }
+      ]
+    }
+  }
+}

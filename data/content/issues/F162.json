@@ -1,0 +1,144 @@
+{
+  "ref": "F162",
+  "addedAt": "2027-01-02",
+  "id": "taharah-73",
+  "bookId": "taharah",
+  "seq": 7,
+  "chapter": {
+    "ar": "باب إزالة النجاسة",
+    "en": "Chapter of Removing Impurity",
+    "ru": "Раздел об удалении нечистоты",
+    "es": "Capítulo de la eliminación de la impureza",
+    "uk": "Розділ про усунення нечистоти"
+  },
+  "title": {
+    "ar": "نجاسة الخمر والدم وما يُستثنى منهما",
+    "en": "The Impurity of Wine and Blood, and What Is Excepted",
+    "ru": "Нечистота вина и крови и исключения из неё",
+    "es": "La impureza del vino y la sangre, y sus excepciones",
+    "uk": "Нечистота вина й крові та винятки з неї"
+  },
+  "summary": {
+    "ar": "هل الخمر والمسكرات نجسة في ذاتها، وهل تطهر إذا صارت خلّاً، وما الذي يُعدّ طاهراً من الدم؟",
+    "en": "Are wine and intoxicants impure in themselves, do they become pure on turning into vinegar, and which blood counts as pure?",
+    "ru": "Нечисты ли вино и опьяняющее сами по себе, становятся ли они чистыми, превратившись в уксус, и какая кровь считается чистой?",
+    "es": "¿Son impuros en sí mismos el vino y los embriagantes, se purifican al convertirse en vinagre, y qué sangre se considera pura?",
+    "uk": "Чи нечисті вино й п'янке самі по собі, чи стають вони чистими, перетворившись на оцет, і яка кров вважається чистою?"
+  },
+  "rulings": {
+    "hanafi": {
+      "text": {
+        "ar": "الخمر نجسة نجاسة مغلّظة، وفي غيرها من الأشربة المسكرة خلاف في المذهب، ورجّح ابن عابدين أنها مغلّظة كالخمر. والدم المسفوح (السائل) من كل حيوان نجس نجاسة مغلّظة، ولا ينجس ما بقي في اللحم والعروق والكبد والطحال بعد الذبح، ولا دم السمك والقمل والبراغيث، ولا دم الشهيد ما دام عليه. وتطهر الخمر إذا تخلّلت أو خُلّلت.",
+        "en": "Wine is a heavy impurity. The school differs over other intoxicating drinks, and Ibn ʿĀbidīn judged that they are a heavy impurity like wine. Flowing blood from any animal is a heavy impurity. What remains in the flesh, the veins, the liver and the spleen after slaughter is not impure, nor is the blood of fish, lice and fleas, nor that of a martyr while it is on him. Wine becomes pure if it turns into vinegar, by itself or by treatment.",
+        "ru": "Вино — тяжёлая нечистота. О прочих опьяняющих напитках в мазхабе есть разногласие, и Ибн Абидин предпочёл мнение, что они тяжёлая нечистота, как и вино. Текущая кровь любого животного — тяжёлая нечистота. Не нечисто оставшееся в мясе, жилах, печени и селезёнке после забоя, а также кровь рыбы, вшей и блох и кровь шахида, пока она на нём. Вино становится чистым, превратившись в уксус само или по воле человека.",
+        "es": "El vino es una impureza pesada. En la escuela hay discrepancia sobre las demás bebidas embriagantes, e Ibn ʿĀbidīn dio preferencia a la opinión de que son una impureza pesada como el vino. La sangre que fluye de cualquier animal es una impureza pesada. No es impuro lo que queda en la carne, las venas, el hígado y el bazo tras el sacrificio, ni la sangre del pescado, los piojos y las pulgas, ni la del mártir mientras está sobre él. El vino se vuelve puro si se convierte en vinagre, por sí solo o por intervención.",
+        "uk": "Вино — важка нечистота. Щодо інших п'янких напоїв у мазгабі є розбіжність, і Ібн Абідін віддав перевагу думці, що вони важка нечистота, як і вино. Кров будь-якої тварини, що тече, — важка нечистота. Не є нечистим те, що лишилося в м'ясі, жилах, печінці й селезінці після забою, а також кров риби, вошей і бліх та кров шагіда, доки вона на ньому. Вино стає чистим, перетворившись на оцет само або з волі людини."
+      },
+      "sources": [
+        {
+          "ar": "الدر المختار",
+          "en": "Al-Durr al-Mukhtār",
+          "ru": "«Ад-Дурр аль-Мухтар»",
+          "es": "Al-Durr al-Mukhtār",
+          "uk": "«Ад-Дурр аль-Мухтар»"
+        },
+        {
+          "ar": "رد المحتار",
+          "en": "Radd al-Muḥtār",
+          "ru": "«Радд аль-Мухтар»",
+          "es": "Radd al-Muḥtār",
+          "uk": "«Радд аль-Мухтар»"
+        },
+        {
+          "ar": "مراقي الفلاح",
+          "en": "Marāqī al-Falāḥ",
+          "ru": "«Мараки аль-Фалях»",
+          "es": "Marāqī al-Falāḥ",
+          "uk": "«Маракі аль-Фалях»"
+        }
+      ]
+    },
+    "maliki": {
+      "text": {
+        "ar": "كل مسكر مائع نجس، خمراً كان أو غيره، ويطهر إذا تخلّل أو خُلّل. أمّا المخدّر كالحشيشة فطاهر، ويحرم منه ما أثّر في العقل. والدم المسفوح (السائل) نجس ولو من سمك أو ذباب، وما لم يُسفح منه طاهر كالباقي في اللحم والعروق.",
+        "en": "Every liquid intoxicant is impure, whether wine or something else, and it becomes pure if it turns into vinegar, by itself or by treatment. A narcotic such as hashish is pure, though whatever amount of it affects the mind is forbidden. Flowing blood is impure, even from fish or flies, while blood that has not flowed, such as what remains in the flesh and veins, is pure.",
+        "ru": "Всякое жидкое опьяняющее нечисто, вино это или иное, и становится чистым, превратившись в уксус само или по воле человека. Дурманящее, например гашиш, чисто, но запретно то количество, что действует на разум. Текущая кровь нечиста, даже от рыбы или мух, а непролившаяся, например оставшаяся в мясе и жилах, чиста.",
+        "es": "Todo líquido embriagante es impuro, sea vino u otro, y se vuelve puro si se convierte en vinagre, por sí solo o por intervención. El narcótico, como el hachís, es puro, aunque está prohibida la cantidad que afecte a la mente. La sangre que fluye es impura, aun de peces o moscas, y la que no ha fluido, como la que queda en la carne y las venas, es pura.",
+        "uk": "Усяке рідке п'янке нечисте, вино це чи інше, і стає чистим, перетворившись на оцет само або з волі людини. Дурманне, наприклад гашиш, чисте, але заборонена та кількість, що діє на розум. Кров, що тече, нечиста, навіть від риби чи мух, а та, що не пролилася, наприклад залишена в м'ясі й жилах, чиста."
+      },
+      "sources": [
+        {
+          "ar": "الشرح الكبير",
+          "en": "Al-Sharḥ al-Kabīr",
+          "ru": "«Аш-Шарх аль-Кабир»",
+          "es": "Al-Sharḥ al-Kabīr",
+          "uk": "«Аш-Шарх аль-Кабір»"
+        },
+        {
+          "ar": "الخرشي على خليل",
+          "en": "Al-Kharashī ʿalā Khalīl",
+          "ru": "«Аль-Хараши аля Халиль»",
+          "es": "Al-Kharashī ʿalā Khalīl",
+          "uk": "«Аль-Хараші аля Халіль»"
+        }
+      ]
+    },
+    "shafii": {
+      "text": {
+        "ar": "كل مسكر مائع نجس، خمراً كان أو نبيذاً، وتطهر الخمر إذا تخلّلت بنفسها لا بطرح شيء فيها. أمّا الحشيشة ونحوها ممّا ليس بمائع فطاهرة وإن حرُمت. والدم نجس، حتى ما بقي منه على اللحم والعظم، لكن هذا معفوّ عنه؛ ويُستثنى الكبد والطحال.",
+        "en": "Every liquid intoxicant is impure, whether wine or nabīdh. Wine becomes pure if it turns into vinegar by itself, not if something is put into it. Hashish and the like, which are not liquid, are pure though forbidden. Blood is impure, even what remains on flesh and bone, though that is excused. The liver and the spleen are excepted.",
+        "ru": "Всякое жидкое опьяняющее нечисто, вино это или набиз. Вино становится чистым, если превратилось в уксус само, а не от добавления чего-либо. Гашиш и подобное, что не жидко, чисты, хотя и запретны. Кровь нечиста, даже оставшаяся на мясе и костях, но эта прощается; исключение — печень и селезёнка.",
+        "es": "Todo líquido embriagante es impuro, sea vino o nabīdh. El vino se vuelve puro si se convierte en vinagre por sí solo, no si se le echa algo. El hachís y similares, que no son líquidos, son puros aunque estén prohibidos. La sangre es impura, incluso la que queda en la carne y el hueso, aunque esta se perdona; se exceptúan el hígado y el bazo.",
+        "uk": "Усяке рідке п'янке нечисте, вино це чи набіз. Вино стає чистим, якщо перетворилося на оцет само, а не від додавання чогось. Гашиш і подібне, що не є рідким, чисті, хоча й заборонені. Кров нечиста, навіть та, що лишилася на м'ясі й кістках, але вона прощається; виняток — печінка й селезінка."
+      },
+      "sources": [
+        {
+          "ar": "منهاج الطالبين",
+          "en": "Minhāj al-Ṭālibīn",
+          "ru": "«Минхадж ат-Талибин»",
+          "es": "Minhāj al-Ṭālibīn",
+          "uk": "«Мінхадж ат-Талібін»"
+        },
+        {
+          "ar": "تحفة المحتاج",
+          "en": "Tuḥfat al-Muḥtāj",
+          "ru": "«Тухфат аль-Мухтадж»",
+          "es": "Tuḥfat al-Muḥtāj",
+          "uk": "«Тухфат аль-Мухтадж»"
+        },
+        {
+          "ar": "مغني المحتاج",
+          "en": "Mughnī al-Muḥtāj",
+          "ru": "«Мугни аль-Мухтадж»",
+          "es": "Mughnī al-Muḥtāj",
+          "uk": "«Мугні аль-Мухтадж»"
+        }
+      ]
+    },
+    "hanbali": {
+      "text": {
+        "ar": "الخمر والنبيذ المحرّم نجسان، ولا يُعفى عن يسيرهما؛ وتطهر الخمر إذا انقلبت خلّاً بنفسها، لا إن خُلّلت. والدم نجس، ويُعفى عن يسيره في الصلاة إن كان من حيوان طاهر ولم يخرج من السبيلين، إلا دم الحيض والنفاس والاستحاضة فيُعفى عن يسيره، ولا يُعفى عنه في مائع أو طعام. والطاهر منه: ما بقي في لحم المأكول وعروقه بعد ذبحه، والكبد والطحال، ودم السمك والبقّ والقمل، ودم الشهيد ما دام عليه.",
+        "en": "Wine and forbidden nabīdh are impure, and not even a little of them is excused. Wine becomes pure if it turns into vinegar by itself, not if it is made into vinegar. Blood is impure, but a little of it is excused in prayer if it is from a pure animal and did not come from the two passages, except menstrual, postnatal and istiḥāḍah (irregular) bleeding, a little of which is excused; it is not excused in a liquid or food. The blood that is pure is what remains in the flesh and veins of an edible animal after slaughter, the liver and the spleen, the blood of fish, bugs and lice, and that of a martyr while it is on him.",
+        "ru": "Вино и запретный набиз нечисты, и даже малое их количество не прощается. Вино становится чистым, если превратилось в уксус само, а не превращено в него намеренно. Кровь нечиста, но малое её количество прощается в молитве, если она от чистого животного и вышла не из двух путей (кроме крови месячных, послеродовой и истихады: малое её количество прощается); в жидкости и пище она не прощается. Чиста кровь, оставшаяся в мясе и жилах съедобного животного после забоя, печень и селезёнка, кровь рыбы, клопов и вшей и кровь шахида, пока она на нём.",
+        "es": "El vino y el nabīdh prohibido son impuros y no se perdona ni una pequeña cantidad. El vino se vuelve puro si se convierte en vinagre por sí solo, no si se lo avinagra. La sangre es impura, pero una pequeña cantidad se perdona en la oración si es de un animal puro y no ha salido de las dos vías (salvo la menstrual, la puerperal y la de istiḥāḍah, de la que se perdona una pequeña cantidad); no se perdona en un líquido o alimento. Es pura la que queda en la carne y las venas del animal comestible tras el sacrificio, el hígado y el bazo, la sangre del pescado, las chinches y los piojos, y la del mártir mientras está sobre él.",
+        "uk": "Вино й заборонений набіз нечисті, і навіть мала їх кількість не прощається. Вино стає чистим, якщо перетворилося на оцет само, а не перетворене на нього навмисно. Кров нечиста, але мала її кількість прощається в молитві, якщо вона від чистої тварини й вийшла не з двох шляхів (окрім крові місячних, післяпологової та істихади: мала її кількість прощається); у рідині та їжі вона не прощається. Чистою є кров, що лишилася в м'ясі й жилах їстівної тварини після забою, печінка й селезінка, кров риби, клопів і вошей та кров шагіда, доки вона на ньому."
+      },
+      "sources": [
+        {
+          "ar": "كشاف القناع",
+          "en": "Kashshāf al-Qināʿ",
+          "ru": "«Кашшаф аль-Кина»",
+          "es": "Kashshāf al-Qināʿ",
+          "uk": "«Кашшаф аль-Кіна»"
+        },
+        {
+          "ar": "زاد المستقنع",
+          "en": "Zād al-Mustaqniʿ",
+          "ru": "«Зад аль-Мустакни»",
+          "es": "Zād al-Mustaqniʿ",
+          "uk": "«Зад аль-Мустакні»"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "ref": "F159",
+  "addedAt": "2027-01-02",
+  "id": "taharah-70",
+  "bookId": "taharah",
+  "seq": 4,
+  "chapter": {
+    "ar": "باب إزالة النجاسة",
+    "en": "Chapter of Removing Impurity",
+    "ru": "Раздел об удалении нечистоты",
+    "es": "Capítulo de la eliminación de la impureza",
+    "uk": "Розділ про усунення нечистоти"
+  },
+  "title": {
+    "ar": "تطهير ما أصابه بول الغلام الرضيع والجارية",
+    "en": "Purifying What a Nursing Boy’s or Girl’s Urine Has Touched",
+    "ru": "Очищение от мочи грудного мальчика и девочки",
+    "es": "Purificar lo alcanzado por la orina de un niño o una niña lactantes",
+    "uk": "Очищення від сечі немовляти: хлопчика й дівчинки"
+  },
+  "summary": {
+    "ar": "هل يكفي رشّ الماء على بول الطفل الذي لم يأكل الطعام، أم يجب غسله، وهل يختلف الذكر عن الأنثى؟",
+    "en": "Is it enough to sprinkle water on the urine of a child who does not yet eat food, or must it be washed, and does a boy differ from a girl?",
+    "ru": "Достаточно ли обрызгать водой мочу ребёнка, ещё не едящего пищу, или её нужно смывать, и различаются ли мальчик и девочка?",
+    "es": "¿Basta rociar con agua la orina del niño que aún no come alimentos, o hay que lavarla, y se distingue el niño de la niña?",
+    "uk": "Чи досить окропити водою сечу дитини, яка ще не їсть їжі, чи її треба змивати, і чи різняться хлопчик і дівчинка?"
+  },
+  "rulings": {
+    "hanafi": {
+      "text": {
+        "ar": "بول الصغير نجس نجاسة مغلّظة كبول الكبير ولو لم يأكل الطعام، فلا بدّ من غسله، ولا يكفي فيه الرشّ.",
+        "en": "The urine of a child is a heavy impurity like that of an adult, even if the child does not yet eat food, so it must be washed, and sprinkling is not enough.",
+        "ru": "Моча ребёнка — тяжёлая нечистота, как и моча взрослого, даже если он ещё не ест пищу, поэтому её нужно смывать, а обрызгивания недостаточно.",
+        "es": "La orina del niño es una impureza pesada como la del adulto, aunque todavía no coma alimentos, por lo que hay que lavarla y no basta rociarla.",
+        "uk": "Сеча дитини — важка нечистота, як і сеча дорослого, навіть якщо дитина ще не їсть їжі, тому її треба змивати, а окроплення не досить."
+      },
+      "sources": [
+        {
+          "ar": "الدر المختار",
+          "en": "Al-Durr al-Mukhtār",
+          "ru": "«Ад-Дурр аль-Мухтар»",
+          "es": "Al-Durr al-Mukhtār",
+          "uk": "«Ад-Дурр аль-Мухтар»"
+        },
+        {
+          "ar": "رد المحتار",
+          "en": "Radd al-Muḥtār",
+          "ru": "«Радд аль-Мухтар»",
+          "es": "Radd al-Muḥtār",
+          "uk": "«Радд аль-Мухтар»"
+        }
+      ]
+    },
+    "maliki": {
+      "text": {
+        "ar": "بول الآدمي نجس يجب غسله، ذكراً كان أو أنثى، أكل الطعام أو لم يأكله. لكن يُعفى عمّا يصيب ثوب المرضع وبدنها منه إذا كانت تجتهد في التحفّظ، ويُستحبّ لها أن تُعدّ ثوباً للصلاة.",
+        "en": "Human urine is impure and must be washed, whether from a male or a female, and whether or not the child eats food. What gets on a nursing woman’s clothes and body is excused, however, if she does her best to guard against it, and it is recommended that she keep a garment for prayer.",
+        "ru": "Моча человека нечиста, и её обязательно смывать, мужского он пола или женского, ест ребёнок пищу или нет. Но кормящей женщине прощается то, что попало на её одежду и тело, если она старается уберечься, и ей желательно иметь отдельную одежду для молитвы.",
+        "es": "La orina humana es impura y es obligatorio lavarla, sea de varón o de mujer, coma ya alimentos el niño o no. Pero a la mujer que amamanta se le perdona la que caiga en su ropa y su cuerpo si procura evitarla, y es recomendable que reserve una prenda para la oración.",
+        "uk": "Сеча людини нечиста, і її обов'язково змивати, байдуже, чоловік це чи жінка, їсть дитина їжу чи ні. Але жінці, яка годує, прощається те, що потрапило на її одяг і тіло, якщо вона намагається вберегтися, і їй бажано мати окремий одяг для молитви."
+      },
+      "sources": [
+        {
+          "ar": "الشرح الكبير",
+          "en": "Al-Sharḥ al-Kabīr",
+          "ru": "«Аш-Шарх аль-Кабир»",
+          "es": "Al-Sharḥ al-Kabīr",
+          "uk": "«Аш-Шарх аль-Кабір»"
+        },
+        {
+          "ar": "حاشية الدسوقي",
+          "en": "Ḥāshiyat al-Dasūqī",
+          "ru": "«Хашият ад-Дасуки»",
+          "es": "Ḥāshiyat al-Dasūqī",
+          "uk": "«Хашіят ад-Дасукі»"
+        },
+        {
+          "ar": "الخرشي على خليل",
+          "en": "Al-Kharashī ʿalā Khalīl",
+          "ru": "«Аль-Хараши аля Халиль»",
+          "es": "Al-Kharashī ʿalā Khalīl",
+          "uk": "«Аль-Хараші аля Халіль»"
+        }
+      ]
+    },
+    "shafii": {
+      "text": {
+        "ar": "يكفي في بول الغلام الذي لم يجاوز سنتين ولم يأكل غير اللبن للتغذّي النضح، وهو رشّ الماء حتى يعمّ الموضع ويغلب البول وإن لم يسل، مع زوال أوصافه؛ ولا يضرّ ما ذاقه للتحنيك أو التداوي. أمّا بول الجارية فيجب غسله.",
+        "en": "For the urine of a boy who is no more than two years old and takes no nourishment other than milk, naḍḥ is enough: water is sprinkled until it covers the spot and overwhelms the urine, even if it does not run, and the traits of the urine are gone. What he tastes for taḥnīk (rubbing the newborn’s palate with a date) or as medicine makes no difference. A girl’s urine must be washed.",
+        "ru": "Для мочи мальчика, которому не больше двух лет и который не питается ничем, кроме молока, достаточно надха: водой обрызгивают так, чтобы она покрыла место и пересилила мочу, даже не стекая, и чтобы признаки мочи исчезли. То, что он попробовал при тахнике (натирании нёба новорождённого фиником) или как лекарство, не мешает. Мочу девочки обязательно смывать.",
+        "es": "Para la orina del niño varón que no pasa de dos años y no toma más alimento que leche basta el naḍḥ: rociar agua hasta que cubra el lugar y venza a la orina, aunque no corra, y que desaparezcan sus rasgos. No importa lo que pruebe por el taḥnīk (frotar con dátil el paladar del recién nacido) o como medicina. La orina de la niña es obligatorio lavarla.",
+        "uk": "Для сечі хлопчика, якому не більше двох років і який не живиться нічим, окрім молока, досить надху: водою окроплюють так, щоб вона покрила місце й пересилила сечу, навіть не стікаючи, і щоб ознаки сечі зникли. Те, що він скуштував під час тахніку (натирання піднебіння новонародженого фініком) чи як ліки, не заважає. Сечу дівчинки обов'язково змивати."
+      },
+      "sources": [
+        {
+          "ar": "منهاج الطالبين",
+          "en": "Minhāj al-Ṭālibīn",
+          "ru": "«Минхадж ат-Талибин»",
+          "es": "Minhāj al-Ṭālibīn",
+          "uk": "«Мінхадж ат-Талібін»"
+        },
+        {
+          "ar": "تحفة المحتاج",
+          "en": "Tuḥfat al-Muḥtāj",
+          "ru": "«Тухфат аль-Мухтадж»",
+          "es": "Tuḥfat al-Muḥtāj",
+          "uk": "«Тухфат аль-Мухтадж»"
+        },
+        {
+          "ar": "مغني المحتاج",
+          "en": "Mughnī al-Muḥtāj",
+          "ru": "«Мугни аль-Мухтадж»",
+          "es": "Mughnī al-Muḥtāj",
+          "uk": "«Мугні аль-Мухтадж»"
+        }
+      ]
+    },
+    "hanbali": {
+      "text": {
+        "ar": "بول الغلام الذي لم يأكل الطعام بشهوة نجس، لكن يكفي فيه النضح، وهو غمره بالماء وإن لم ينفصل عن موضعه، ومثله قيؤه؛ ولا يضرّ ما يُسقاه من دواء ونحوه. أمّا بول الجارية فيُغسل.",
+        "en": "The urine of a boy who does not yet eat food out of appetite is impure, but naḍḥ is enough for it: flooding it with water even if the water does not leave the spot. His vomit is treated the same, and medicine or the like that he is given makes no difference. A girl’s urine is washed.",
+        "ru": "Моча мальчика, который ещё не ест пищу по желанию, нечиста, но для неё достаточно надха — залить её водой, даже если вода не отделится от места. Так же и с его рвотой; лекарство и подобное, чем его поят, не мешает. Мочу девочки смывают.",
+        "es": "La orina del niño varón que aún no come por apetito es impura, pero basta para ella el naḍḥ: cubrirla de agua, aunque el agua no se separe del lugar. Lo mismo su vómito, y no importa la medicina o similares que se le den. La orina de la niña se lava.",
+        "uk": "Сеча хлопчика, який ще не їсть їжі за бажанням, нечиста, але для неї досить надху — залити її водою, навіть якщо вода не відокремиться від місця. Так само з його блювотою; ліки тощо, якими його напувають, не заважають. Сечу дівчинки змивають."
+      },
+      "sources": [
+        {
+          "ar": "زاد المستقنع",
+          "en": "Zād al-Mustaqniʿ",
+          "ru": "«Зад аль-Мустакни»",
+          "es": "Zād al-Mustaqniʿ",
+          "uk": "«Зад аль-Мустакні»"
+        },
+        {
+          "ar": "كشاف القناع",
+          "en": "Kashshāf al-Qināʿ",
+          "ru": "«Кашшаф аль-Кина»",
+          "es": "Kashshāf al-Qināʿ",
+          "uk": "«Кашшаф аль-Кіна»"
+        },
+        {
+          "ar": "الإنصاف",
+          "en": "Al-Inṣāf",
+          "ru": "«Аль-Инсаф»",
+          "es": "Al-Inṣāf",
+          "uk": "«Аль-Інсаф»"
+        }
+      ]
+    }
+  }
+}

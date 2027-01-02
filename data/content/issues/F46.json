@@ -27,11 +27,11 @@
   "rulings": {
     "hanafi": {
       "text": {
-        "ar": "يُعفى عن المغلّظة قدر الدرهم فما دونه، وعن المخفّفة ما دون ربع الثوب أو العضو، وتصحّ الصلاة.",
-        "en": "A heavy impurity up to the size of a dirham is pardoned, and a light one below a quarter of the garment or limb; the prayer is valid.",
-        "ru": "Тяжёлая нечистота размером в дирхам и меньше прощается, а лёгкая — менее четверти одежды или органа; молитва действительна.",
-        "es": "Se perdona la impureza pesada hasta el tamaño de un dírham, y la leve por debajo de un cuarto de la prenda o del miembro; la oración es válida.",
-        "uk": "Важка нечистота розміром з дірхам і менше прощається, а легка — менше чверті одягу чи органу; молитва дійсна."
+        "ar": "يُعفى عن المغلّظة قدر الدرهم فما دونه، وعن المخفّفة ما دون ربع الثوب أو البدن، وتصحّ الصلاة.",
+        "en": "A heavy impurity up to the size of a dirham is pardoned, and a light one below a quarter of the garment or body; the prayer is valid.",
+        "ru": "Тяжёлая нечистота размером в дирхам и меньше прощается, а лёгкая — менее четверти одежды или тела; молитва действительна.",
+        "es": "Se perdona la impureza pesada hasta el tamaño de un dírham, y la leve por debajo de un cuarto de la prenda o del cuerpo; la oración es válida.",
+        "uk": "Важка нечистота розміром з дірхам і менше прощається, а легка — менше чверті одягу чи тіла; молитва дійсна."
       },
       "sources": [
         {
@@ -59,11 +59,11 @@
     },
     "maliki": {
       "text": {
-        "ar": "في وجوب إزالة النجاسة مع الذكر والقدرة أو سنّيتها خلافٌ مشهَّر، وعلى القولين من صلى بها ناسياً أو عاجزاً أعاد في الوقت. ويُعفى عمّا دون الدرهم من الدم والقيح والصديد ولا إعادة.",
-        "en": "Whether removing impurity is obligatory when one remembers and is able, or a sunnah, is a disagreement in which each view has been declared the well-known one; on either view, whoever prays with it forgetfully or being unable repeats the prayer within its time. Blood, pus or serous matter below a dirham is pardoned, with no repetition.",
-        "ru": "Обязательно ли удаление нечистоты при памяти и возможности или это сунна — об этом есть разногласие, в котором оба мнения признаны известными (машхур); согласно обоим, кто помолился с ней по забывчивости или будучи не в силах её удалить, повторяет молитву в её время. Кровь, гной или сукровица менее дирхама прощаются, и повторения нет.",
-        "es": "Sobre si eliminar la impureza, al recordarla y poder hacerlo, es obligatorio o sunna hay una divergencia en la que ambas opiniones han sido declaradas predominantes; según cualquiera de las dos, quien ora con ella por olvido o por incapacidad repite la oración dentro de su tiempo. La sangre, el pus o el suero por debajo de un dírham se perdonan, sin repetición.",
-        "uk": "Чи обов'язкове усунення нечистоти за пам'яті й можливості, чи воно сунна, — щодо цього є розбіжність, у якій обидві думки визнано відомими (машгур); за обома думками, хто помолився з нею через забудькуватість чи не маючи змоги її усунути, повторює молитву в її час. Кров, гній чи сукровиця менше дірхама прощаються, і повторення немає."
+        "ar": "في وجوب إزالة النجاسة مع الذكر والقدرة أو سنّيتها خلافٌ مشهَّر، وعلى القولين من صلى بها ناسياً أو عاجزاً أعاد في الوقت. ويُعفى عن قدر الدرهم فما دونه من الدم والقيح والصديد ولا إعادة.",
+        "en": "Whether removing impurity is obligatory when one remembers and is able, or a sunnah, is a disagreement in which each view has been declared the well-known one; on either view, whoever prays with it forgetfully or being unable repeats the prayer within its time. Blood, pus or serous matter up to the size of a dirham is pardoned, with no repetition.",
+        "ru": "Обязательно ли удаление нечистоты при памяти и возможности или это сунна — об этом есть разногласие, в котором оба мнения признаны известными (машхур); согласно обоим, кто помолился с ней по забывчивости или будучи не в силах её удалить, повторяет молитву в её время. Кровь, гной или сукровица размером в дирхам и меньше прощаются, и повторения нет.",
+        "es": "Sobre si eliminar la impureza, al recordarla y poder hacerlo, es obligatorio o sunna hay una divergencia en la que ambas opiniones han sido declaradas predominantes; según cualquiera de las dos, quien ora con ella por olvido o por incapacidad repite la oración dentro de su tiempo. La sangre, el pus o el suero hasta el tamaño de un dírham se perdonan, sin repetición.",
+        "uk": "Чи обов'язкове усунення нечистоти за пам'яті й можливості, чи воно сунна, — щодо цього є розбіжність, у якій обидві думки визнано відомими (машгур); за обома думками, хто помолився з нею через забудькуватість чи не маючи змоги її усунути, повторює молитву в її час. Кров, гній чи сукровиця розміром з дірхам і менше прощаються, і повторення немає."
       },
       "sources": [
         {
@@ -154,12 +154,12 @@
       ]
     }
   },
-  "revisedAt": "2026-10-20",
+  "revisedAt": "2027-01-02",
   "revisionNote": {
-    "ar": "صُحّح قول المالكية: إزالة النجاسة واجبة مع الذكر والقدرة أو سنة على خلاف مشهور، والإعادة في الوقت لمن صلى بها ناسياً أو عاجزاً لا فيما عُفي عنه.",
-    "en": "Corrected the Mālikī position: removing impurity is obligatory when one remembers and is able, or a sunnah on a well-known disagreement, and repetition within the time is for one who prayed with it forgetfully or unable, not for what is pardoned.",
-    "ru": "Исправлено мнение маликитов: удаление нечистоты обязательно при памяти и возможности или является сунной по известному разногласию, а повторение в срок — для помолившегося с ней по забывчивости или бессилию, а не для прощаемого.",
-    "es": "Se corrigió la postura mālikí: eliminar la impureza es obligatorio al recordar y poder, o sunna según una discrepancia conocida, y la repetición dentro del tiempo es para quien oró con ella por olvido o incapacidad, no para lo perdonado.",
-    "uk": "Виправлено позицію малікітів: усунення нечистоти обов'язкове за пам'яті й можливості або є сунною за відомою розбіжністю, а повторення в час — для того, хто помолився з нею через забудькуватість чи безсилля, а не для прощеного."
+    "ar": "المالكية: يُعفى عن قدر الدرهم أيضاً على المعتمد، لا عمّا دونه فقط. والحنفية: يُقدَّر الربع بالثوب أو البدن كلّه على المختار.",
+    "en": "Mālikīs: an amount equal to a dirham is also pardoned on the relied-upon view, not only what is below it. Ḥanafīs: the quarter is measured by the whole garment or body, on the preferred view.",
+    "ru": "Маликиты: по принятому мнению прощается и размер в дирхам, а не только меньше его. Ханафиты: четверть считается от всей одежды или всего тела, по избранному мнению.",
+    "es": "Mālikíes: según la opinión en que se apoya la escuela, se perdona también el tamaño de un dírham, no solo lo inferior. Ḥanafíes: el cuarto se mide por toda la prenda o todo el cuerpo, según la opinión elegida.",
+    "uk": "Малікіти: за прийнятою думкою прощається й розмір з дірхам, а не лише менше за нього. Ханафіти: чверть рахують від усього одягу чи всього тіла, за обраною думкою."
   }
 }

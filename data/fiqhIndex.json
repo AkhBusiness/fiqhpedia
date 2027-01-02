@@ -864,13 +864,13 @@
         "es": "¿Basta la limpieza con pañuelos y papel en lugar del agua?",
         "uk": "Чи достатньо очищення серветками та папером замість води?"
       },
-      "revisedAt": "2026-12-21",
+      "revisedAt": "2027-01-02",
       "revisionNote": {
-        "ar": "الورق محترم عند الحنفية والاستنجاء به مكروه. أُضيف المذي إلى ما يتعيّن فيه الماء عند المالكية، مع غسل الذكر كله. أُضيفت شروط إجزاء الحجر عند الشافعية: ألّا يجفّ الخارج ولا ينتقل ولا يطرأ عليه أجنبي ولا يجاوز الصفحة والحشفة.",
-        "en": "For the Ḥanafīs paper is held in respect, and cleansing with it is disliked. For the Mālikīs, madhy was added to what requires water, with the whole penis washed. For the Shāfiʿīs, the conditions for wiping with stones to suffice were added: the discharge must not have dried, moved, or been reached by a foreign substance, and must not pass beyond the inner buttocks and the glans.",
-        "ru": "Бумага у ханафитов почитаема, и очищение ею нежелательно. У маликитов к случаям, когда обязательна вода, добавлена предсеменная жидкость (мазий) с омовением всего полового члена. У шафиитов добавлены условия достаточности камня: выделение не должно высохнуть, переместиться, смешаться с посторонним или выйти за пределы внутренней поверхности ягодиц и головки члена.",
-        "es": "El papel es objeto de respeto para los hanafíes, y limpiarse con él es reprobable. Se añadió el madhy (líquido preseminal) a los casos en que los malikíes exigen el agua, lavando todo el miembro viril. Se añadieron las condiciones shafiʿíes para que baste la piedra: que lo excretado no se haya secado ni desplazado, que no le haya llegado nada ajeno y que no rebase la cara interna de las nalgas ni el glande.",
-        "uk": "Папір у ханафітів шанований, і очищення ним небажане. У малікітів до випадків, коли обов'язкова вода, додано передсім'яну рідину (мазій) з обмиванням усього статевого члена. У шафіїтів додано умови достатності каменя: виділення не має висохнути, переміститися, змішатися зі стороннім чи вийти за межі внутрішньої поверхні сідниць і головки члена."
+        "ar": "قُيّد قول المالكية: يتعيّن الماء في المذي إذا خرج بلذّة معتادة، فإن خرج بلا لذّة كفى فيه الحجر.",
+        "en": "The Mālikī position was qualified: water is required for madhy that comes out with ordinary pleasure; if it comes out without pleasure, stones are enough.",
+        "ru": "Уточнено мнение маликитов: вода обязательна при мазии, вышедшем с обычным наслаждением; если он вышел без наслаждения, достаточно камня.",
+        "es": "Se precisó la postura mālikí: el agua es necesaria para el madhy que sale con placer ordinario; si sale sin placer, basta la piedra.",
+        "uk": "Уточнено позицію малікітів: вода обов'язкова при мазії, що вийшов зі звичайною насолодою; якщо він вийшов без насолоди, досить каменя."
       },
       "addedAt": "2026-09-01"
     },
@@ -2219,10 +2219,206 @@
       "addedAt": "2026-09-01"
     },
     {
+      "id": "taharah-68",
+      "ref": "F157",
+      "bookId": "taharah",
+      "number": 61,
+      "addedAt": "2027-01-02",
+      "chapter": {
+        "ar": "باب إزالة النجاسة",
+        "en": "Chapter of Removing Impurity",
+        "ru": "Раздел об удалении нечистоты",
+        "es": "Capítulo de la eliminación de la impureza",
+        "uk": "Розділ про усунення нечистоти"
+      },
+      "title": {
+        "ar": "الأعيان النجسة عند المذاهب الأربعة إجمالاً",
+        "en": "The Impure Substances in the Four Schools: an Overview",
+        "ru": "Нечистые вещества в четырёх мазхабах: общий обзор",
+        "es": "Las sustancias impuras en las cuatro escuelas: visión general",
+        "uk": "Нечисті речовини в чотирьох мазгабах: загальний огляд"
+      },
+      "summary": {
+        "ar": "ما الأعيان التي تُعدّ نجسة في كل مذهب، وما الذي يُستثنى منها؟",
+        "en": "Which substances does each school count as impure, and what does it except?",
+        "ru": "Какие вещества каждый мазхаб считает нечистыми и что он из них исключает?",
+        "es": "¿Qué sustancias considera impuras cada escuela y qué exceptúa de ellas?",
+        "uk": "Які речовини кожен мазгаб вважає нечистими і що він із них виключає?"
+      }
+    },
+    {
+      "id": "taharah-69",
+      "ref": "F158",
+      "bookId": "taharah",
+      "number": 62,
+      "addedAt": "2027-01-02",
+      "chapter": {
+        "ar": "باب إزالة النجاسة",
+        "en": "Chapter of Removing Impurity",
+        "ru": "Раздел об удалении нечистоты",
+        "es": "Capítulo de la eliminación de la impureza",
+        "uk": "Розділ про усунення нечистоти"
+      },
+      "title": {
+        "ar": "حكم بول ما يؤكل لحمه وروثه",
+        "en": "Urine and Dung of Animals Whose Meat Is Eaten",
+        "ru": "Моча и навоз животных, мясо которых едят",
+        "es": "La orina y el estiércol de los animales comestibles",
+        "uk": "Сеча й послід тварин, м'ясо яких їдять"
+      },
+      "summary": {
+        "ar": "هل بول الغنم والإبل والبقر ونحوها وروثها نجسان، فيجب غسل ما أصاب الثوب منهما؟",
+        "en": "Are the urine and dung of sheep, camels, cattle and the like impure, so that what gets on a garment must be washed?",
+        "ru": "Нечисты ли моча и навоз овец, верблюдов, коров и подобных животных, так что попавшее на одежду нужно смывать?",
+        "es": "¿Son impuros la orina y el estiércol de ovejas, camellos, vacas y similares, de modo que haya que lavar lo que caiga en la ropa?",
+        "uk": "Чи нечисті сеча й послід овець, верблюдів, корів тощо, так що те, що потрапило на одяг, треба змивати?"
+      }
+    },
+    {
+      "id": "taharah-70",
+      "ref": "F159",
+      "bookId": "taharah",
+      "number": 63,
+      "addedAt": "2027-01-02",
+      "chapter": {
+        "ar": "باب إزالة النجاسة",
+        "en": "Chapter of Removing Impurity",
+        "ru": "Раздел об удалении нечистоты",
+        "es": "Capítulo de la eliminación de la impureza",
+        "uk": "Розділ про усунення нечистоти"
+      },
+      "title": {
+        "ar": "تطهير ما أصابه بول الغلام الرضيع والجارية",
+        "en": "Purifying What a Nursing Boy’s or Girl’s Urine Has Touched",
+        "ru": "Очищение от мочи грудного мальчика и девочки",
+        "es": "Purificar lo alcanzado por la orina de un niño o una niña lactantes",
+        "uk": "Очищення від сечі немовляти: хлопчика й дівчинки"
+      },
+      "summary": {
+        "ar": "هل يكفي رشّ الماء على بول الطفل الذي لم يأكل الطعام، أم يجب غسله، وهل يختلف الذكر عن الأنثى؟",
+        "en": "Is it enough to sprinkle water on the urine of a child who does not yet eat food, or must it be washed, and does a boy differ from a girl?",
+        "ru": "Достаточно ли обрызгать водой мочу ребёнка, ещё не едящего пищу, или её нужно смывать, и различаются ли мальчик и девочка?",
+        "es": "¿Basta rociar con agua la orina del niño que aún no come alimentos, o hay que lavarla, y se distingue el niño de la niña?",
+        "uk": "Чи досить окропити водою сечу дитини, яка ще не їсть їжі, чи її треба змивати, і чи різняться хлопчик і дівчинка?"
+      }
+    },
+    {
+      "id": "taharah-71",
+      "ref": "F160",
+      "bookId": "taharah",
+      "number": 64,
+      "addedAt": "2027-01-02",
+      "chapter": {
+        "ar": "باب إزالة النجاسة",
+        "en": "Chapter of Removing Impurity",
+        "ru": "Раздел об удалении нечистоты",
+        "es": "Capítulo de la eliminación de la impureza",
+        "uk": "Розділ про усунення нечистоти"
+      },
+      "title": {
+        "ar": "طهارة المني والمذي والودي",
+        "en": "Whether Semen, Madhy and Wady Are Pure",
+        "ru": "Чисты ли семя, мазий и вадий",
+        "es": "Si son puros el semen, el madhy y el wady",
+        "uk": "Чи чисті сім'я, мазій і вадій"
+      },
+      "summary": {
+        "ar": "هل المني طاهر، وهل يكفي فركه إذا يبس، وما حكم المذي الذي يخرج عند المداعبة، والودي الذي يخرج عقب البول؟",
+        "en": "Is semen pure, is rubbing it off enough once it is dry, and what of madhy, the thin fluid released during foreplay, and wady, the thick fluid that follows urine?",
+        "ru": "Чисто ли семя, достаточно ли оттереть его, когда оно высохло, и каково постановление о мазии — жидкости, выходящей при ласках, — и вадии, выходящем после мочи?",
+        "es": "¿Es puro el semen, basta frotarlo cuando se seca, y qué hay del madhy, el líquido que sale con las caricias, y del wady, el que sale tras la orina?",
+        "uk": "Чи чисте сім'я, чи досить відтерти його, коли воно висохло, і яке рішення щодо мазію — рідини, що виходить під час пестощів, — і вадію, що виходить після сечі?"
+      }
+    },
+    {
+      "id": "taharah-72",
+      "ref": "F161",
+      "bookId": "taharah",
+      "number": 65,
+      "addedAt": "2027-01-02",
+      "chapter": {
+        "ar": "باب إزالة النجاسة",
+        "en": "Chapter of Removing Impurity",
+        "ru": "Раздел об удалении нечистоты",
+        "es": "Capítulo de la eliminación de la impureza",
+        "uk": "Розділ про усунення нечистоти"
+      },
+      "title": {
+        "ar": "ما يُغسل من المذي في البدن والثوب",
+        "en": "What Must Be Washed of Madhy, on the Body and Clothing",
+        "ru": "Что смывают при выходе мазия: на теле и одежде",
+        "es": "Qué hay que lavar del madhy en el cuerpo y la ropa",
+        "uk": "Що змивають після виходу мазію: на тілі й одязі"
+      },
+      "summary": {
+        "ar": "هل يكفي غسل موضع المذي وحده، أم يجب غسل الذكر كلّه أو معه الأنثيان، وهل يكفي فيه الحجر، وكيف يُطهَّر الثوب منه؟",
+        "en": "Is washing only the spot of madhy enough, or must the whole penis be washed, or the testicles too; do stones suffice; and how is clothing purified of it?",
+        "ru": "Достаточно ли омыть только место мазия, или нужно омыть весь половой орган либо вместе с яичками; достаточно ли камней; и как очищают от него одежду?",
+        "es": "¿Basta lavar solo el lugar del madhy, o hay que lavar todo el pene, o también los testículos; bastan las piedras; y cómo se purifica de él la ropa?",
+        "uk": "Чи досить омити лише місце мазію, чи треба омити весь статевий орган або разом із яєчками; чи досить каміння; і як очищують від нього одяг?"
+      }
+    },
+    {
+      "id": "taharah-73",
+      "ref": "F162",
+      "bookId": "taharah",
+      "number": 66,
+      "addedAt": "2027-01-02",
+      "chapter": {
+        "ar": "باب إزالة النجاسة",
+        "en": "Chapter of Removing Impurity",
+        "ru": "Раздел об удалении нечистоты",
+        "es": "Capítulo de la eliminación de la impureza",
+        "uk": "Розділ про усунення нечистоти"
+      },
+      "title": {
+        "ar": "نجاسة الخمر والدم وما يُستثنى منهما",
+        "en": "The Impurity of Wine and Blood, and What Is Excepted",
+        "ru": "Нечистота вина и крови и исключения из неё",
+        "es": "La impureza del vino y la sangre, y sus excepciones",
+        "uk": "Нечистота вина й крові та винятки з неї"
+      },
+      "summary": {
+        "ar": "هل الخمر والمسكرات نجسة في ذاتها، وهل تطهر إذا صارت خلّاً، وما الذي يُعدّ طاهراً من الدم؟",
+        "en": "Are wine and intoxicants impure in themselves, do they become pure on turning into vinegar, and which blood counts as pure?",
+        "ru": "Нечисты ли вино и опьяняющее сами по себе, становятся ли они чистыми, превратившись в уксус, и какая кровь считается чистой?",
+        "es": "¿Son impuros en sí mismos el vino y los embriagantes, se purifican al convertirse en vinagre, y qué sangre se considera pura?",
+        "uk": "Чи нечисті вино й п'янке самі по собі, чи стають вони чистими, перетворившись на оцет, і яка кров вважається чистою?"
+      }
+    },
+    {
+      "id": "taharah-74",
+      "ref": "F163",
+      "bookId": "taharah",
+      "number": 67,
+      "addedAt": "2027-01-02",
+      "chapter": {
+        "ar": "باب إزالة النجاسة",
+        "en": "Chapter of Removing Impurity",
+        "ru": "Раздел об удалении нечистоты",
+        "es": "Capítulo de la eliminación de la impureza",
+        "uk": "Розділ про усунення нечистоти"
+      },
+      "title": {
+        "ar": "نجاسة الميتة وما يُستثنى منها",
+        "en": "The Impurity of Carrion and What Is Excepted",
+        "ru": "Нечистота мертвечины и исключения из неё",
+        "es": "La impureza de la carroña y sus excepciones",
+        "uk": "Нечистота мертвечини та винятки з неї"
+      },
+      "summary": {
+        "ar": "ما الذي ينجس بالموت من الحيوان، وما حكم السمك والجراد والحشرات والآدمي، وشعر الميتة وعظمها؟",
+        "en": "Which creatures become impure by dying, and what is the ruling on fish, locusts, insects and humans, and on the hair and bones of carrion?",
+        "ru": "Какие существа становятся нечистыми после смерти, и каково постановление о рыбе, саранче, насекомых и человеке, о шерсти и костях мертвечины?",
+        "es": "¿Qué seres se vuelven impuros al morir, y cuál es la norma sobre el pescado, la langosta, los insectos y el ser humano, y sobre el pelo y los huesos de la carroña?",
+        "uk": "Які істоти стають нечистими після смерті, і яке рішення щодо риби, сарани, комах і людини, щодо шерсті й кісток мертвечини?"
+      }
+    },
+    {
       "id": "taharah-46",
       "ref": "F91",
       "bookId": "taharah",
-      "number": 61,
+      "number": 68,
       "addedAt": "2026-09-12",
       "chapter": {
         "ar": "باب الحيض والنفاس",
@@ -2250,7 +2446,7 @@
       "id": "taharah-51",
       "ref": "F96",
       "bookId": "taharah",
-      "number": 62,
+      "number": 69,
       "addedAt": "2026-09-13",
       "chapter": {
         "ar": "باب الحيض والنفاس",
@@ -2286,7 +2482,7 @@
       "id": "taharah-47",
       "ref": "F92",
       "bookId": "taharah",
-      "number": 63,
+      "number": 70,
       "addedAt": "2026-09-12",
       "chapter": {
         "ar": "باب الحيض والنفاس",
@@ -2328,7 +2524,7 @@
       "id": "taharah-48",
       "ref": "F93",
       "bookId": "taharah",
-      "number": 64,
+      "number": 71,
       "addedAt": "2026-09-12",
       "chapter": {
         "ar": "باب الحيض والنفاس",
@@ -2370,7 +2566,7 @@
       "id": "taharah-49",
       "ref": "F94",
       "bookId": "taharah",
-      "number": 65,
+      "number": 72,
       "addedAt": "2026-09-12",
       "chapter": {
         "ar": "باب الحيض والنفاس",
@@ -2412,7 +2608,7 @@
       "id": "taharah-50",
       "ref": "F95",
       "bookId": "taharah",
-      "number": 66,
+      "number": 73,
       "addedAt": "2026-09-12",
       "chapter": {
         "ar": "باب الحيض والنفاس",
@@ -2440,7 +2636,7 @@
       "id": "taharah-52",
       "ref": "F97",
       "bookId": "taharah",
-      "number": 67,
+      "number": 74,
       "addedAt": "2026-09-13",
       "chapter": {
         "ar": "باب الحيض والنفاس",
@@ -2883,13 +3079,13 @@
         "es": "¿Cuál es la norma sobre la oración de quien tiene una pequeña cantidad de impureza en el cuerpo, la ropa o el lugar de la oración?",
         "uk": "Яка постанова щодо молитви того, у кого незначна нечистота на тілі, одязі чи місці молитви?"
       },
-      "revisedAt": "2026-10-20",
+      "revisedAt": "2027-01-02",
       "revisionNote": {
-        "ar": "صُحّح قول المالكية: إزالة النجاسة واجبة مع الذكر والقدرة أو سنة على خلاف مشهور، والإعادة في الوقت لمن صلى بها ناسياً أو عاجزاً لا فيما عُفي عنه.",
-        "en": "Corrected the Mālikī position: removing impurity is obligatory when one remembers and is able, or a sunnah on a well-known disagreement, and repetition within the time is for one who prayed with it forgetfully or unable, not for what is pardoned.",
-        "ru": "Исправлено мнение маликитов: удаление нечистоты обязательно при памяти и возможности или является сунной по известному разногласию, а повторение в срок — для помолившегося с ней по забывчивости или бессилию, а не для прощаемого.",
-        "es": "Se corrigió la postura mālikí: eliminar la impureza es obligatorio al recordar y poder, o sunna según una discrepancia conocida, y la repetición dentro del tiempo es para quien oró con ella por olvido o incapacidad, no para lo perdonado.",
-        "uk": "Виправлено позицію малікітів: усунення нечистоти обов'язкове за пам'яті й можливості або є сунною за відомою розбіжністю, а повторення в час — для того, хто помолився з нею через забудькуватість чи безсилля, а не для прощеного."
+        "ar": "المالكية: يُعفى عن قدر الدرهم أيضاً على المعتمد، لا عمّا دونه فقط. والحنفية: يُقدَّر الربع بالثوب أو البدن كلّه على المختار.",
+        "en": "Mālikīs: an amount equal to a dirham is also pardoned on the relied-upon view, not only what is below it. Ḥanafīs: the quarter is measured by the whole garment or body, on the preferred view.",
+        "ru": "Маликиты: по принятому мнению прощается и размер в дирхам, а не только меньше его. Ханафиты: четверть считается от всей одежды или всего тела, по избранному мнению.",
+        "es": "Mālikíes: según la opinión en que se apoya la escuela, se perdona también el tamaño de un dírham, no solo lo inferior. Ḥanafíes: el cuarto se mide por toda la prenda o todo el cuerpo, según la opinión elegida.",
+        "uk": "Малікіти: за прийнятою думкою прощається й розмір з дірхам, а не лише менше за нього. Ханафіти: чверть рахують від усього одягу чи всього тіла, за обраною думкою."
       },
       "addedAt": "2026-09-03"
     },
