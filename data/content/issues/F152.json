@@ -1,0 +1,148 @@
+{
+  "ref": "F152",
+  "addedAt": "2027-01-02",
+  "id": "muamalat-1",
+  "bookId": "muamalat",
+  "seq": 1,
+  "chapter": {
+    "ar": "باب السبق",
+    "en": "Chapter of Competitions",
+    "ru": "Раздел о состязаниях",
+    "es": "Capítulo de las competiciones",
+    "uk": "Розділ про змагання"
+  },
+  "title": {
+    "ar": "حكم اللعب بالشطرنج بلا عوض",
+    "en": "Playing Chess Without a Stake",
+    "ru": "Игра в шахматы без ставки",
+    "es": "Jugar al ajedrez sin apuesta",
+    "uk": "Гра в шахи без ставки"
+  },
+  "summary": {
+    "ar": "ما حكم اللعب بالشطرنج إذا خلا من العوض، وما الذي يحرّمه عند من لا يرى تحريمه في أصله؟",
+    "en": "What is the ruling on playing chess when nothing is staked on it, and what makes it forbidden for those who do not hold it forbidden in itself?",
+    "ru": "Каково постановление об игре в шахматы, если на неё ничего не ставят, и что делает её запретной у тех, кто не считает её запретной саму по себе?",
+    "es": "¿Cuál es la norma sobre jugar al ajedrez cuando no se apuesta nada, y qué lo hace prohibido para quienes no lo consideran prohibido en sí mismo?",
+    "uk": "Яке рішення щодо гри в шахи, якщо на неї нічого не ставлять, і що робить її забороненою в тих, хто не вважає її забороненою самою по собі?"
+  },
+  "rulings": {
+    "hanafi": {
+      "grade": "makruh",
+      "text": {
+        "ar": "يُكره اللعب بالشطرنج كراهة تحريم ولو بلا عوض، وهو المذهب، وأباحه أبو يوسف في رواية؛ فإن كان على مال، أو داوم عليه، أو أخلّ بواجب، فهو حرام بالإجماع.",
+        "en": "Playing chess is prohibitively disliked (makrūh taḥrīman) even without a stake. This is the position of the school, though Abū Yūsuf permitted it in one narration. If it is played for money, or one persists in it, or it leads to neglecting an obligation, it is forbidden by consensus.",
+        "ru": "Играть в шахматы крайне нежелательно (макрух тахриман) даже без ставки. Таково мнение мазхаба, хотя Абу Юсуф в одной из передач дозволял это. Если же играют на деньги, или играют постоянно, или из-за игры упускают обязательное, это запрещено по единогласному мнению.",
+        "es": "Jugar al ajedrez es reprobable con carácter prohibitivo (makrūh taḥrīman) aunque no haya apuesta. Esta es la posición de la escuela, si bien Abū Yūsuf lo permitió en una transmisión. Si se juega por dinero, si se hace con asiduidad o si lleva a descuidar una obligación, está prohibido por consenso.",
+        "uk": "Грати в шахи вкрай небажано (макрух тахріман) навіть без ставки. Такою є позиція мазгабу, хоча Абу Юсуф в одній із передач дозволяв це. Якщо ж грають на гроші, або грають постійно, або через гру занедбують обов'язкове, це заборонено за одностайною думкою."
+      },
+      "sources": [
+        {
+          "ar": "الدر المختار",
+          "en": "Al-Durr al-Mukhtār",
+          "ru": "«Ад-Дурр аль-Мухтар»",
+          "es": "Al-Durr al-Mukhtār",
+          "uk": "«Ад-Дурр аль-Мухтар»"
+        },
+        {
+          "ar": "رد المحتار",
+          "en": "Radd al-Muḥtār",
+          "ru": "«Радд аль-Мухтар»",
+          "es": "Radd al-Muḥtār",
+          "uk": "«Радд аль-Мухтар»"
+        }
+      ]
+    },
+    "maliki": {
+      "grade": "haram",
+      "text": {
+        "ar": "يحرم اللعب بالشطرنج ولو بلا عوض، وهو المذهب، وقيل يُكره ولا يحرم، وصحّحه القرافي.",
+        "en": "Playing chess is forbidden even without a stake. This is the position of the school. It has also been said that it is disliked and not forbidden, a view al-Qarāfī judged correct.",
+        "ru": "Играть в шахматы запрещено даже без ставки. Таково мнение мазхаба. Есть и мнение, что это нежелательно, но не запрещено; его признал верным аль-Карафи.",
+        "es": "Jugar al ajedrez está prohibido aunque no haya apuesta. Esta es la posición de la escuela. También se ha dicho que es reprobable y no prohibido, opinión que al-Qarāfī dio por correcta.",
+        "uk": "Грати в шахи заборонено навіть без ставки. Такою є позиція мазгабу. Є й думка, що це небажано, але не заборонено; її визнав правильною аль-Карафі."
+      },
+      "sources": [
+        {
+          "ar": "حاشية الدسوقي",
+          "en": "Ḥāshiyat al-Dasūqī",
+          "ru": "«Хашият ад-Дасуки»",
+          "es": "Ḥāshiyat al-Dasūqī",
+          "uk": "«Хашіят ад-Дасукі»"
+        },
+        {
+          "ar": "الشرح الصغير",
+          "en": "Al-Sharḥ al-Ṣaghīr",
+          "ru": "«Аш-Шарх ас-Сагир»",
+          "es": "Al-Sharḥ al-Ṣaghīr",
+          "uk": "«Аш-Шарх ас-Сагір»"
+        }
+      ]
+    },
+    "shafii": {
+      "grade": "makruh",
+      "text": {
+        "ar": "يُكره اللعب بالشطرنج إن خلا من العوض؛ ويحرم إن جُعل فيه مال، فإن كان من الجانبين فهو قمار، وإن كان من أحدهما فعقد فاسد، ويحرم كذلك إن اقترن به فحش، أو أُخّرت بسببه فريضة عن وقتها عمداً، أو سهواً إن تكرّر، أو كان مع من يعتقد تحريمه.",
+        "en": "Playing chess is disliked when nothing is staked. It is forbidden if money is stipulated: from both sides it is gambling, and from one side it is an invalid contract. It is also forbidden if it is accompanied by obscene speech, if an obligatory prayer is delayed past its time because of it, deliberately or through repeated forgetfulness, or if it is played with someone who believes it forbidden.",
+        "ru": "Играть в шахматы нежелательно, если нет ставки. Это запрещено, если оговорены деньги: с обеих сторон это азартная игра, а с одной — недействительный договор. Запрещено это и тогда, когда игра сопровождается непристойной речью, когда из-за неё обязательную молитву откладывают за пределы её времени, намеренно или по забывчивости, если это повторяется, или когда играют с тем, кто считает её запретной.",
+        "es": "Jugar al ajedrez es reprobable si no hay apuesta. Está prohibido si se estipula dinero: si es de ambas partes, es juego de azar; si es de una sola, es un contrato inválido. También está prohibido si va acompañado de palabras obscenas, si por su causa se retrasa una oración obligatoria más allá de su tiempo, a propósito o por olvido repetido, o si se juega con quien lo considera prohibido.",
+        "uk": "Грати в шахи небажано, якщо немає ставки. Це заборонено, якщо обумовлено гроші: з обох сторін це азартна гра, а з однієї — недійсний договір. Заборонено це й тоді, коли гру супроводжує непристойна мова, коли через неї обов'язкову молитву відкладають за межі її часу, навмисно чи через забудькуватість, якщо це повторюється, або коли грають із тим, хто вважає її забороненою."
+      },
+      "sources": [
+        {
+          "ar": "منهاج الطالبين",
+          "en": "Minhāj al-Ṭālibīn",
+          "ru": "«Минхадж ат-Талибин»",
+          "es": "Minhāj al-Ṭālibīn",
+          "uk": "«Мінхадж ат-Талібін»"
+        },
+        {
+          "ar": "تحفة المحتاج",
+          "en": "Tuḥfat al-Muḥtāj",
+          "ru": "«Тухфат аль-Мухтадж»",
+          "es": "Tuḥfat al-Muḥtāj",
+          "uk": "«Тухфат аль-Мухтадж»"
+        },
+        {
+          "ar": "مغني المحتاج",
+          "en": "Mughnī al-Muḥtāj",
+          "ru": "«Мугни аль-Мухтадж»",
+          "es": "Mughnī al-Muḥtāj",
+          "uk": "«Мугні аль-Мухтадж»"
+        }
+      ]
+    },
+    "hanbali": {
+      "grade": "haram",
+      "text": {
+        "ar": "يحرم اللعب بالشطرنج وإن خلا من العوض على الصحيح من المذهب، وهو بالعوض أشدّ تحريماً؛ وقيل يُكره ولا يحرم إن خلا من العوض ومن ترك واجب أو فعل محرّم.",
+        "en": "Playing chess is forbidden even without a stake, according to the correct view of the school, and with a stake the prohibition is more severe. It has also been said that it is disliked and not forbidden when there is no stake, no neglect of an obligation and no forbidden act.",
+        "ru": "Играть в шахматы запрещено даже без ставки, согласно верному мнению мазхаба, а со ставкой запрет ещё строже. Есть и мнение, что это нежелательно, но не запрещено, если нет ни ставки, ни упущения обязательного, ни запретного действия.",
+        "es": "Jugar al ajedrez está prohibido aunque no haya apuesta, según la opinión correcta de la escuela, y con apuesta la prohibición es más grave. También se ha dicho que es reprobable y no prohibido cuando no hay apuesta, ni abandono de una obligación, ni acto prohibido.",
+        "uk": "Грати в шахи заборонено навіть без ставки, згідно з правильною думкою мазгабу, а зі ставкою заборона ще суворіша. Є й думка, що це небажано, але не заборонено, якщо немає ні ставки, ні занедбання обов'язкового, ні забороненої дії."
+      },
+      "sources": [
+        {
+          "ar": "الإنصاف",
+          "en": "Al-Inṣāf",
+          "ru": "«Аль-Инсаф»",
+          "es": "Al-Inṣāf",
+          "uk": "«Аль-Інсаф»"
+        },
+        {
+          "ar": "كشاف القناع",
+          "en": "Kashshāf al-Qināʿ",
+          "ru": "«Кашшаф аль-Кина»",
+          "es": "Kashshāf al-Qināʿ",
+          "uk": "«Кашшаф аль-Кіна»"
+        },
+        {
+          "ar": "شرح منتهى الإرادات",
+          "en": "Sharḥ Muntahā al-Irādāt",
+          "ru": "«Шарх Мунтаха аль-Ирадат»",
+          "es": "Sharḥ Muntahā al-Irādāt",
+          "uk": "«Шарх Мунтаха аль-Ірадат»"
+        }
+      ]
+    }
+  }
+}

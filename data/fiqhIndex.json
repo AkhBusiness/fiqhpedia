@@ -3378,14 +3378,14 @@
         "en": "Ruling on the Follower Reciting al-Fātiḥah Behind the imam in the Silent and the Audible Prayer",
         "ru": "Постановление о чтении аль-Фатихи тем, кто молится за имамом, в тихой и громкой молитве",
         "es": "La norma sobre la recitación de al-Fátiha por el seguidor detrás del imam en la oración silenciosa y en la audible",
-        "uk": "Постанова про читання аль-Фатіха тим, хто молиться за імамом, у тихій і голосній молитві"
+        "uk": "Постанова про читання аль-Фатіхи тим, хто молиться за імамом, у тихій і гучній молитві"
       },
       "summary": {
         "ar": "اختلفت المذاهب الأربعة في وجوب أو كراهة قراءة المأموم للفاتحة خلف الإمام بحسب نوع الصلاة (سرية أم جهرية).",
         "en": "The four schools differ over whether the follower's recitation of al-Fātiḥah behind the imam is obligatory or disliked, according to the type of prayer — silent or audible.",
         "ru": "Четыре мазхаба разошлись относительно обязательности или нежелательности чтения аль-Фатихи тем, кто молится за имамом, в зависимости от вида молитвы — тихой или громкой.",
         "es": "Las cuatro escuelas difieren sobre la obligatoriedad o el carácter reprobable de que el seguidor recite al-Fátiha detrás del imam según el tipo de oración (silenciosa o audible).",
-        "uk": "Чотири мазгаби розійшлися щодо обов'язковості чи небажаності читання аль-Фатіха за імамом залежно від виду молитви (тихої чи голосної)."
+        "uk": "Чотири мазгаби розійшлися щодо обов'язковості чи небажаності читання аль-Фатіхи за імамом залежно від виду молитви (тихої чи гучної)."
       },
       "revisedAt": "2026-12-21",
       "revisionNote": {
@@ -4773,6 +4773,176 @@
       }
     },
     {
+      "id": "muamalat-1",
+      "ref": "F152",
+      "bookId": "muamalat",
+      "number": 1,
+      "addedAt": "2027-01-02",
+      "chapter": {
+        "ar": "باب السبق",
+        "en": "Chapter of Competitions",
+        "ru": "Раздел о состязаниях",
+        "es": "Capítulo de las competiciones",
+        "uk": "Розділ про змагання"
+      },
+      "title": {
+        "ar": "حكم اللعب بالشطرنج بلا عوض",
+        "en": "Playing Chess Without a Stake",
+        "ru": "Игра в шахматы без ставки",
+        "es": "Jugar al ajedrez sin apuesta",
+        "uk": "Гра в шахи без ставки"
+      },
+      "summary": {
+        "ar": "ما حكم اللعب بالشطرنج إذا خلا من العوض، وما الذي يحرّمه عند من لا يرى تحريمه في أصله؟",
+        "en": "What is the ruling on playing chess when nothing is staked on it, and what makes it forbidden for those who do not hold it forbidden in itself?",
+        "ru": "Каково постановление об игре в шахматы, если на неё ничего не ставят, и что делает её запретной у тех, кто не считает её запретной саму по себе?",
+        "es": "¿Cuál es la norma sobre jugar al ajedrez cuando no se apuesta nada, y qué lo hace prohibido para quienes no lo consideran prohibido en sí mismo?",
+        "uk": "Яке рішення щодо гри в шахи, якщо на неї нічого не ставлять, і що робить її забороненою в тих, хто не вважає її забороненою самою по собі?"
+      },
+      "grades": {
+        "hanafi": "makruh",
+        "maliki": "haram",
+        "shafii": "makruh",
+        "hanbali": "haram"
+      }
+    },
+    {
+      "id": "muamalat-2",
+      "ref": "F153",
+      "bookId": "muamalat",
+      "number": 2,
+      "addedAt": "2027-01-02",
+      "chapter": {
+        "ar": "باب السبق",
+        "en": "Chapter of Competitions",
+        "ru": "Раздел о состязаниях",
+        "es": "Capítulo de las competiciones",
+        "uk": "Розділ про змагання"
+      },
+      "title": {
+        "ar": "حكم اللعب بالنرد (الطاولة) وبيعه",
+        "en": "Playing and Selling Backgammon (Nard)",
+        "ru": "Игра в нарды и их продажа",
+        "es": "Jugar al nard (backgammon) y venderlo",
+        "uk": "Гра в нарди та їх продаж"
+      },
+      "summary": {
+        "ar": "ما حكم اللعب بالنرد بلا عوض، وهل يصحّ بيعه؟",
+        "en": "What is the ruling on playing nard, a dice game like backgammon, without a stake, and is its sale valid?",
+        "ru": "Каково постановление об игре в нарды без ставки и действительна ли их продажа?",
+        "es": "¿Cuál es la norma sobre jugar al nard, un juego de dados como el backgammon, sin apuesta, y es válida su venta?",
+        "uk": "Яке рішення щодо гри в нарди без ставки і чи дійсний їх продаж?"
+      },
+      "grades": {
+        "hanafi": "makruh",
+        "maliki": "haram",
+        "shafii": "haram",
+        "hanbali": "haram"
+      }
+    },
+    {
+      "id": "muamalat-3",
+      "ref": "F154",
+      "bookId": "muamalat",
+      "number": 3,
+      "addedAt": "2027-01-02",
+      "chapter": {
+        "ar": "باب السبق",
+        "en": "Chapter of Competitions",
+        "ru": "Раздел о состязаниях",
+        "es": "Capítulo de las competiciones",
+        "uk": "Розділ про змагання"
+      },
+      "title": {
+        "ar": "حكم المسابقة والألعاب البدنية بلا عوض",
+        "en": "Races and Physical Games Without a Stake",
+        "ru": "Состязания и физические игры без ставки",
+        "es": "Carreras y juegos físicos sin premio apostado",
+        "uk": "Змагання та фізичні ігри без ставки"
+      },
+      "summary": {
+        "ar": "ما حكم المسابقة على الأقدام والمصارعة واللعب بالكرة ونحوها إذا لم يكن فيها عوض؟",
+        "en": "What is the ruling on foot races, wrestling, ball games and the like when nothing is staked on them?",
+        "ru": "Каково постановление о беге наперегонки, борьбе, игре в мяч и подобном, если на них ничего не ставят?",
+        "es": "¿Cuál es la norma sobre las carreras a pie, la lucha, los juegos de pelota y similares cuando no hay nada en juego?",
+        "uk": "Яке рішення щодо бігу наввипередки, боротьби, гри в м'яч тощо, якщо на них нічого не ставлять?"
+      },
+      "grades": {
+        "hanafi": "mubah",
+        "maliki": "mubah",
+        "shafii": "mubah",
+        "hanbali": "mubah"
+      }
+    },
+    {
+      "id": "muamalat-4",
+      "ref": "F155",
+      "bookId": "muamalat",
+      "number": 4,
+      "addedAt": "2027-01-02",
+      "chapter": {
+        "ar": "باب التصوير",
+        "en": "Chapter of Image-Making",
+        "ru": "Раздел об изображениях",
+        "es": "Capítulo de las imágenes",
+        "uk": "Розділ про зображення"
+      },
+      "title": {
+        "ar": "حكم صنع التماثيل المجسّمة لذوات الأرواح",
+        "en": "Making Three-Dimensional Figures of Living Beings",
+        "ru": "Изготовление объёмных фигур живых существ",
+        "es": "Hacer figuras tridimensionales de seres vivos",
+        "uk": "Виготовлення об'ємних фігур живих істот"
+      },
+      "summary": {
+        "ar": "ما حكم صنع تمثال لإنسان أو حيوان، وهل يختلف إن كان ناقصاً أو لعبةً للصغار؟",
+        "en": "What is the ruling on making a figure of a human or an animal, and does it differ if the figure is incomplete or is a toy for children?",
+        "ru": "Каково постановление об изготовлении фигуры человека или животного и меняется ли оно, если фигура неполная или это детская игрушка?",
+        "es": "¿Cuál es la norma sobre hacer la figura de una persona o un animal, y cambia si la figura está incompleta o es un juguete infantil?",
+        "uk": "Яке рішення щодо виготовлення фігури людини чи тварини і чи змінюється воно, якщо фігура неповна або це дитяча іграшка?"
+      },
+      "grades": {
+        "hanafi": "haram",
+        "maliki": "haram",
+        "shafii": "haram",
+        "hanbali": "haram"
+      }
+    },
+    {
+      "id": "muamalat-5",
+      "ref": "F156",
+      "bookId": "muamalat",
+      "number": 5,
+      "addedAt": "2027-01-02",
+      "chapter": {
+        "ar": "باب التصوير",
+        "en": "Chapter of Image-Making",
+        "ru": "Раздел об изображениях",
+        "es": "Capítulo de las imágenes",
+        "uk": "Розділ про зображення"
+      },
+      "title": {
+        "ar": "حكم رسم ذوات الأرواح على ورق أو جدار أو ثوب",
+        "en": "Drawing Living Beings on Paper, Walls or Cloth",
+        "ru": "Рисование живых существ на бумаге, стене или ткани",
+        "es": "Dibujar seres vivos en papel, paredes o telas",
+        "uk": "Малювання живих істот на папері, стіні чи тканині"
+      },
+      "summary": {
+        "ar": "ما حكم رسم إنسان أو حيوان رسماً مسطّحاً لا ظلّ له، وما حكم إبقاء ما كان منه على فراش ونحوه؟",
+        "en": "What is the ruling on a flat drawing of a human or an animal that casts no shadow, and on keeping such an image on bedding and the like?",
+        "ru": "Каково постановление о плоском рисунке человека или животного, не отбрасывающем тени, и о том, чтобы оставлять такой рисунок на подстилке и подобном?",
+        "es": "¿Cuál es la norma sobre el dibujo plano, sin sombra, de una persona o un animal, y sobre conservar el que esté en una alfombra o similar?",
+        "uk": "Яке рішення щодо плоского малюнка людини чи тварини, який не відкидає тіні, і щодо того, щоб залишати такий малюнок на підстилці тощо?"
+      },
+      "grades": {
+        "hanafi": "haram",
+        "maliki": "makruh",
+        "shafii": "haram",
+        "hanbali": "haram"
+      }
+    },
+    {
       "id": "nikah-4",
       "ref": "F111",
       "bookId": "nikah",
@@ -4798,13 +4968,13 @@
         "es": "¿Cuál es la norma sobre que el pretendiente mire a la mujer antes del contrato, y qué le es lícito mirar?",
         "uk": "Яка постанова про погляд свата на ту, до якої він сватається, до договору, і на що йому дозволено дивитися?"
       },
-      "revisedAt": "2026-12-31",
+      "revisedAt": "2027-01-02",
       "revisionNote": {
-        "ar": "المالكية: ندب النظر مقيّد بعدم قصد اللذّة.",
-        "en": "For the Mālikīs: the recommendation to look is restricted to when pleasure is not sought.",
-        "ru": "У маликитов: желательность взгляда ограничена условием, что он не ищет наслаждения.",
-        "es": "Para los malikíes: la recomendación de mirar se condiciona a que no se busque placer.",
-        "uk": "У малікітів: бажаність погляду обмежено умовою, що він не шукає насолоди."
+        "ar": "عند الشافعية: يُسنّ النظر لمن رجا الإجابة رجاءً ظاهراً.",
+        "en": "For the Shāfiʿīs: looking is a sunnah for one who has a clear hope of being accepted.",
+        "ru": "У шафиитов: взгляд — сунна для того, у кого есть явная надежда на согласие.",
+        "es": "Para los shafiʿíes: mirar es sunnah para quien tiene una esperanza manifiesta de ser aceptado.",
+        "uk": "У шафіїтів: погляд — сунна для того, у кого є явна надія на згоду."
       },
       "addedAt": "2026-09-17",
       "grades": {
@@ -4840,13 +5010,13 @@
         "es": "¿Cuándo está prohibido pedir en matrimonio sobre la petición de otro, y es válido el contrato si se celebra?",
         "uk": "Коли заборонено свататися поверх сватання іншого, і чи дійсний договір, якщо він відбувся?"
       },
-      "revisedAt": "2026-12-21",
+      "revisedAt": "2027-01-02",
       "revisionNote": {
-        "ar": "قُيّد تحريم الخطبة على الخطبة عند المالكية بأن يكون الخاطب الأوّل غير فاسق.",
-        "en": "For the Mālikīs, the prohibition of proposing over another's proposal was restricted to when the first suitor is not a sinner (fāsiq).",
-        "ru": "У маликитов запрет свататься поверх сватовства другого ограничен тем, что первый сват — не нечестивец.",
-        "es": "Para los malikíes, la prohibición de pedir en matrimonio sobre la petición de otro se condicionó a que el primer pretendiente no sea un impío (fāsiq).",
-        "uk": "У малікітів заборону свататися поверх сватання іншого обмежено тим, що перший сват не є нечестивцем."
+        "ar": "عند الشافعية: لا تحرم الخطبة على الخطبة إذا أذن الأوّل أو ترك.",
+        "en": "For the Shāfiʿīs: making an offer over another's is not forbidden if the first man gives leave or withdraws.",
+        "ru": "У шафиитов: свататься поверх сватовства другого не запрещено, если первый сват позволил или отказался от сватовства.",
+        "es": "Para los shafiʿíes: pedir sobre la petición de otro no está prohibido si el primero da permiso o desiste.",
+        "uk": "У шафіїтів: свататися поверх сватання іншого не заборонено, якщо перший сват дозволив або відмовився від сватання."
       },
       "addedAt": "2026-09-17",
       "grades": {
@@ -4882,13 +5052,13 @@
         "es": "¿Cuál es la norma sobre pedir en matrimonio abiertamente a la mujer en su período de espera, y sobre insinuarlo, según el tipo de período?",
         "uk": "Яка постанова про пряме сватання до жінки в період її очікування і про натяк на це залежно від виду періоду очікування?"
       },
-      "revisedAt": "2026-12-31",
+      "revisedAt": "2027-01-02",
       "revisionNote": {
-        "ar": "الحنابلة: يُستثنى من تحريم التصريح من أبانها بدون الثلاث.",
-        "en": "For the Ḥanbalīs: the one who divorced her irrevocably by fewer than three divorces is excepted from the prohibition of an open offer.",
-        "ru": "У ханбалитов: из запрета прямого сватовства исключён тот, кто развёлся с ней окончательно, но менее чем тремя разводами.",
-        "es": "Para los hanbalíes: de la prohibición de pedirla abiertamente se exceptúa quien se divorció de ella de modo irrevocable con menos de tres divorcios.",
-        "uk": "У ханбалітів: із заборони прямого сватання виключено того, хто розлучився з нею остаточно, але менш ніж трьома розлученнями."
+        "ar": "عند الشافعية: يُستثنى من تحريم التصريح صاحب العدّة الذي يحلّ له نكاحها فيها.",
+        "en": "For the Shāfiʿīs: the man whose waiting period it is, if it is lawful for him to marry her during it, is excepted from the prohibition of an open offer.",
+        "ru": "У шафиитов: из запрета прямого сватовства исключён тот, от кого женщина соблюдает период ожидания и кому дозволено жениться на ней в этот период.",
+        "es": "Para los shafiʿíes: de la prohibición de pedirla abiertamente se exceptúa aquel por cuya causa ella guarda la espera, si le es lícito casarse con ella durante esta.",
+        "uk": "У шафіїтів: із заборони прямого сватання виключено того, від кого жінка дотримується періоду очікування і кому дозволено одружитися з нею в цей період."
       },
       "addedAt": "2026-09-17",
       "grades": {
@@ -4968,13 +5138,13 @@
         "es": "Si se retira el compromiso, ¿puede el pretendiente recuperar lo que regaló? ¿Y cambia la norma según cuál de las partes se retiró?",
         "uk": "Якщо від сватання відмовилися, чи може сват забрати подароване? І чи змінюється рішення залежно від того, чия сторона відмовилася?"
       },
-      "revisedAt": "2026-10-20",
+      "revisedAt": "2027-01-02",
       "revisionNote": {
-        "ar": "صُحّح قول المالكية: لا رجوع للخاطب إلا بعرف أو شرط، وقول الحنابلة: يرجع إن لم يفوا بوعد العقد ولا يرجع إن امتنع هو.",
-        "en": "Corrected the Mālikī position (no recovery except by custom or stipulation) and the Ḥanbalī position (he recovers if they broke the promise of marriage, not if he himself refused).",
-        "ru": "Исправлено мнение маликитов (возврата нет, кроме как по обычаю или условию) и ханбалитов (он возвращает подарок, если не сдержали обещания брака, но не если отказался он сам).",
-        "es": "Se corrigió la posición mālikí (no hay devolución salvo por costumbre o estipulación) y la ḥanbalí (lo recupera si no cumplieron la promesa de contrato, no si él mismo se negó).",
-        "uk": "Виправлено позицію малікітів (повернення немає, окрім як за звичаєм чи умовою) і ханбалітів (він повертає подарунок, якщо не дотримали обіцянки шлюбу, але не якщо відмовився він сам)."
+        "ar": "عند الشافعية: يرجع الخاطب بما أهداه إن لم يقصد به التبرّع، سواء عدل هو أو عدلت هي.",
+        "en": "For the Shāfiʿīs: the suitor recovers what he gave if he did not intend it as a donation, whether he or she withdrew.",
+        "ru": "У шафиитов: сват возвращает себе подаренное, если не имел в виду безвозмездный дар, отказался ли он или она.",
+        "es": "Para los shafiʿíes: el pretendiente recupera lo que regaló si no lo dio con intención de liberalidad, tanto si se retiró él como si se retiró ella.",
+        "uk": "У шафіїтів: сват повертає собі подароване, якщо не мав на увазі безоплатного дару, чи відмовився він, чи вона."
       }
     },
     {
@@ -5004,13 +5174,13 @@
         "es": "¿Qué cualidades se consideran en la idoneidad entre los cónyuges, a quién pertenece ese derecho y qué efecto tiene su ausencia en el contrato?",
         "uk": "Які якості враховуються у відповідності подружжя, кому належить право на неї та як її відсутність впливає на шлюбний договір?"
       },
-      "revisedAt": "2027-01-01",
+      "revisedAt": "2027-01-02",
       "revisionNote": {
-        "ar": "الحنفية: عدم صحّة زواجها من غير كفء مقيّد بوجود وليّ عصبة لم يرضَ به قبل العقد.",
-        "en": "For the Ḥanafīs: the invalidity of her marriage to one who is not a suitable match is restricted to when she has an agnatic guardian who did not consent to him before the contract.",
-        "ru": "У ханафитов: недействительность её брака с несоответствующим ограничена случаем, когда есть опекун-агнат, не согласившийся на него до договора.",
-        "es": "Para los hanafíes: la invalidez de que se case con quien no es idóneo se condiciona a que haya un tutor agnado que no lo haya aceptado antes del contrato.",
-        "uk": "У ханафітів: недійсність її шлюбу з невідповідним обмежено випадком, коли є опікун-агнат, який не погодився на нього до договору."
+        "ar": "عند المالكية: الحرّية معتبرة في الكفاءة مع الدين والسلامة من العيوب، وللوليّ حقّ الفسخ ما لم يدخل الزوج بها.",
+        "en": "For the Mālikīs: freedom from slavery counts in suitability, along with religion and freedom from defects, and the guardian has the right to annul so long as the husband has not consummated the marriage.",
+        "ru": "У маликитов: свобода учитывается в соответствии наряду с религией и отсутствием пороков, а опекун вправе расторгнуть брак, пока муж не вступил с ней в близость.",
+        "es": "Para los malikíes: la libertad cuenta en la idoneidad, junto con la religión y estar libre de defectos, y el tutor tiene derecho a anular mientras el esposo no haya consumado el matrimonio.",
+        "uk": "У малікітів: свобода враховується у відповідності поряд із релігією та відсутністю вад, а опікун може розірвати шлюб, доки чоловік не вступив із нею в близькість."
       }
     },
     {
@@ -5040,13 +5210,13 @@
         "es": "¿Cuál es el criterio del impedimento prohibido, qué se sigue de que el tutor se niegue a casar a la mujer con un pretendiente idóneo y a quién pasa la tutela cuando la impide?",
         "uk": "Який критерій забороненого перешкоджання, що випливає з відмови опікуна видати жінку за відповідного жениха і до кого переходить опіка, коли він перешкоджає?"
       },
-      "revisedAt": "2026-10-20",
+      "revisedAt": "2027-01-02",
       "revisionNote": {
-        "ar": "صُحّح قول الشافعية: يزوّج السلطان عند العضل إلا إن تكرّر ثلاثاً ففسق الوليّ فتنتقل الولاية إلى الأبعد، وحُذف من قول الحنابلة مثالٌ مخالف لترتيب الأولياء.",
-        "en": "Corrected the Shafiʿi position (the ruler marries her off when the guardian withholds, unless he has done so three times and become a sinner, when guardianship passes to the next guardian) and removed from the Hanbali position an example that contradicted the order of guardians.",
-        "ru": "Исправлена позиция шафиитов (при воспрепятствовании её выдаёт правитель, если только опекун не препятствовал трижды и не стал нечестивцем — тогда опекунство переходит к следующему) и убран из позиции ханбалитов пример, противоречащий порядку опекунов.",
-        "es": "Se corrigió la postura shafiʿí (el gobernante la casa cuando el tutor la impide, salvo que lo haya hecho tres veces y se haya vuelto impío, en cuyo caso la tutela pasa al siguiente) y se eliminó de la postura hanbalí un ejemplo contrario al orden de los tutores.",
-        "uk": "Виправлено позицію шафіїтів (при перешкоджанні її видає правитель, хіба що опікун перешкоджав тричі й став нечестивцем — тоді опіка переходить до наступного) і прибрано з позиції ханбалітів приклад, що суперечив порядку опікунів."
+        "ar": "عند الشافعية: لا يفسق الوليّ بتكرار العضل إلا إن لم تغلب طاعاته على معاصيه، وللأب أو الجدّ أن يختار كفئاً غير من عيّنته المجبَرة.",
+        "en": "For the Shāfiʿīs: a guardian does not become a sinner (fāsiq) by repeated withholding unless his acts of obedience do not outweigh his sins; and the father or grandfather may choose a suitable match other than the one named by a woman subject to compulsion.",
+        "ru": "У шафиитов: повторное воспрепятствование делает опекуна нечестивцем, лишь если его благие дела не преобладают над грехами; отец или дед вправе выбрать другого соответствующего, а не того, на кого указала та, которую вправе принудить.",
+        "es": "Para los shafiʿíes: el tutor no se vuelve impío (fāsiq) por reiterar el impedimento, salvo que sus obediencias no superen sus faltas; y el padre o el abuelo puede elegir a un pretendiente idóneo distinto del que designó la mujer sujeta a la facultad de compeler.",
+        "uk": "У шафіїтів: повторне перешкоджання робить опікуна нечестивцем, лише якщо його добрі справи не переважають гріхів; батько чи дід має право вибрати іншого відповідного, а не того, на кого вказала та, яку мають право примусити."
       }
     },
     {
@@ -5076,13 +5246,13 @@
         "es": "¿Cuáles son los pilares sin los que no se sostiene el contrato matrimonial, cuántos son y qué se cuenta como pilar y no como condición de validez?",
         "uk": "Які стовпи, без яких шлюбний договір не постане, скільки їх і що вважається стовпом, а що умовою дійсності?"
       },
-      "revisedAt": "2026-12-21",
+      "revisedAt": "2027-01-02",
       "revisionNote": {
-        "ar": "الوليّ ليس شرطاً في نكاح الحرّة البالغة العاقلة عند الحنفية. أُضيف أن النكاح ينعقد عند الشافعية بشاهدين مستورَي العدالة.",
-        "en": "For the Ḥanafīs the guardian is not a condition in the marriage of a free, adult, sane woman. Added: for the Shāfiʿīs marriage is concluded with two witnesses whose uprightness is only outwardly known (mastūr).",
-        "ru": "У ханафитов опекун не является условием брака свободной совершеннолетней разумной женщины. Добавлено, что у шафиитов брак заключается при двух свидетелях с внешней праведностью.",
-        "es": "Para los hanafíes, el tutor no es condición en el matrimonio de la mujer libre, adulta y en su sano juicio. Se añadió que para los shafiʿíes el matrimonio se concluye con dos testigos de integridad aparente.",
-        "uk": "У ханафітів опікун не є умовою шлюбу вільної, повнолітньої та осудної жінки. Додано, що в шафіїтів шлюб укладається за двох свідків із зовнішньою праведністю."
+        "ar": "عند الشافعية: حُذفت عبارة أن الشهادة ليست شرطاً، فهي ركن وشرط لصحّة العقد.",
+        "en": "For the Shāfiʿīs: the statement that witnessing is not a condition was removed, for it is both a pillar and a condition of the contract's validity.",
+        "ru": "У шафиитов: убраны слова о том, что свидетельство не является условием: оно и столп, и условие действительности договора.",
+        "es": "Para los shafiʿíes: se eliminó la frase de que el testimonio no es una condición, pues es pilar y condición de la validez del contrato.",
+        "uk": "У шафіїтів: прибрано слова про те, що свідчення не є умовою: воно і стовп, і умова дійсності договору."
       }
     },
     {
@@ -5148,13 +5318,13 @@
         "es": "¿Ha de ser en árabe la fórmula de oferta y aceptación, y difiere la norma entre quien sabe árabe y quien no?",
         "uk": "Чи має формула пропозиції та прийняття бути арабською, і чи різниться рішення для того, хто володіє арабською, і того, хто нею не володіє?"
       },
-      "revisedAt": "2026-10-20",
+      "revisedAt": "2027-01-02",
       "revisionNote": {
-        "ar": "صُحّح قول الشافعية: يصحّ النكاح بالعجمية ولو أحسن العاقد العربية.",
-        "en": "The Shāfiʿī position was corrected: marriage is valid in a non-Arabic language even if the contracting party can speak Arabic.",
-        "ru": "Исправлено мнение шафиитов: брак действителен не на арабском языке, даже если заключающий владеет арабским.",
-        "es": "Se corrigió la posición shāfiʿí: el matrimonio es válido en lengua distinta del árabe aunque quien contrata sepa árabe.",
-        "uk": "Виправлено думку шафіїтів: шлюб дійсний мовою, іншою за арабську, навіть якщо той, хто укладає, володіє арабською."
+        "ar": "عند الشافعية: يُشترط أن يكون اللفظ غير العربي صريحاً في النكاح عند أهل لغته.",
+        "en": "For the Shāfiʿīs: words in a language other than Arabic must be explicit for marriage among the speakers of that language.",
+        "ru": "У шафиитов: выражение не на арабском языке должно прямо означать брак у носителей этого языка.",
+        "es": "Para los shafiʿíes: se exige que la expresión no árabe signifique explícitamente el matrimonio entre los hablantes de su lengua.",
+        "uk": "У шафіїтів: вислів мовою, іншою за арабську, має прямо означати шлюб у носіїв цієї мови."
       }
     },
     {
@@ -5256,13 +5426,13 @@
         "es": "¿Se requieren testigos para la validez del contrato y qué cualidades cuentan en ellos, como la rectitud y el ser varón?",
         "uk": "Чи потрібні свідки для дійсності договору та які якості в них враховуються — праведність, чоловіча стать?"
       },
-      "revisedAt": "2026-12-31",
+      "revisedAt": "2027-01-02",
       "revisionNote": {
-        "ar": "أُضيف سماع الشاهدين كلام العاقدَين وفهمه عند الحنفية، والسمع والنطق عند الحنابلة.",
-        "en": "Added for the Ḥanafīs: that the two witnesses hear and understand the words of the contracting parties; and for the Ḥanbalīs: hearing and speech.",
-        "ru": "Добавлено, что у ханафитов свидетели должны слышать и понимать слова обеих сторон договора, а у ханбалитов — обладать слухом и речью.",
-        "es": "Se añadió que los dos testigos oigan y entiendan las palabras de los contrayentes para los hanafíes, y que puedan oír y hablar para los hanbalíes.",
-        "uk": "Додано, що в ханафітів свідки мають чути й розуміти слова обох сторін договору, а в ханбалітів — мати слух і мовлення."
+        "ar": "عند الشافعية: أُتمّت شروط الشاهدين بالنطق والرشد والضبط، وألا يكون أحدهما الوليَّ المتعيّن للتزويج.",
+        "en": "For the Shāfiʿīs: the conditions for the two witnesses were completed with speech, prudence (rushd) and accurate retention (ḍabṭ), and with the condition that neither of them be the guardian to whom giving her in marriage specifically falls.",
+        "ru": "У шафиитов: условия для двух свидетелей дополнены способностью говорить, рассудительностью и надёжной памятью, а также тем, чтобы ни один из них не был опекуном, которому одному надлежит выдать её замуж.",
+        "es": "Para los shafiʿíes: se completaron las condiciones de los dos testigos con el habla, la capacidad de regirse a sí mismo (rushd) y la exactitud al retener lo oído (ḍabṭ), y con que ninguno de los dos sea el tutor a quien corresponde en exclusiva casarla.",
+        "uk": "У шафіїтів: умови для двох свідків доповнено здатністю говорити, розсудливістю й надійною пам'яттю, а також тим, щоб жоден із них не був опікуном, якому одному належить видати її заміж."
       }
     },
     {
@@ -5506,6 +5676,234 @@
         "es": 1160,
         "ru": 911,
         "uk": 898
+      }
+    },
+    {
+      "id": "video-games",
+      "ref": "M12",
+      "chapter": {
+        "ar": "مسائل معاصرة",
+        "en": "Contemporary Questions",
+        "ru": "Современные вопросы",
+        "es": "Cuestiones contemporáneas",
+        "uk": "Сучасні питання"
+      },
+      "seq": 1,
+      "title": {
+        "ar": "الألعاب الإلكترونية في الفقه: اللعب بها وصنعها وبيعها وصناديق الحظّ فيها",
+        "en": "Video Games in Islamic Law: Playing, Making and Selling Them, and Their Loot Boxes",
+        "ru": "Видеоигры в исламском праве: игра, создание, продажа и «коробки с добычей»",
+        "es": "Los videojuegos en el derecho islámico: jugarlos, crearlos, venderlos y sus cajas de botín",
+        "uk": "Відеоігри в ісламському праві: гра, створення, продаж і «скриньки зі здобиччю»"
+      },
+      "excerpt": {
+        "ar": "ما قاله فقهاء المذاهب في أصول اللعب والرهان، وما أفتت به جهات معاصرة في الألعاب الإلكترونية وصنعها وبيعها وصناديق الحظّ.",
+        "en": "What the jurists of the four schools said about play and betting in principle, and what contemporary bodies have ruled on video games, making and selling them, and loot boxes.",
+        "ru": "Что говорили правоведы четырёх мазхабов об основах игры и ставок и что постановили современные инстанции о видеоиграх, их создании, продаже и «коробках с добычей».",
+        "es": "Lo que dijeron los juristas de las cuatro escuelas sobre el juego y la apuesta en general, y lo que han dictaminado instancias contemporáneas sobre los videojuegos, su creación, su venta y las cajas de botín.",
+        "uk": "Що говорили правознавці чотирьох мазгабів про основи гри та ставок і що постановили сучасні інстанції про відеоігри, їх створення, продаж і «скриньки зі здобиччю»."
+      },
+      "relatedRefs": [],
+      "sources": [
+        {
+          "ar": "صحيح البخاري",
+          "en": "Ṣaḥīḥ al-Bukhārī",
+          "ru": "«Сахих аль-Бухари»",
+          "es": "Ṣaḥīḥ al-Bukhārī",
+          "uk": "«Сахіх аль-Бухарі»"
+        },
+        {
+          "ar": "صحيح مسلم",
+          "en": "Ṣaḥīḥ Muslim",
+          "ru": "«Сахих Муслим»",
+          "es": "Ṣaḥīḥ Muslim",
+          "uk": "«Сахіх Муслім»"
+        },
+        {
+          "ar": "سنن أبي داود",
+          "en": "Sunan Abī Dāwūd",
+          "ru": "«Сунан Абу Дауда»",
+          "es": "Sunan Abī Dāwūd",
+          "uk": "«Сунан Абу Дауда»"
+        },
+        {
+          "ar": "الدر المختار",
+          "en": "Al-Durr al-Mukhtār",
+          "ru": "«Ад-Дурр аль-Мухтар»",
+          "es": "Al-Durr al-Mukhtār",
+          "uk": "«Ад-Дурр аль-Мухтар»"
+        },
+        {
+          "ar": "رد المحتار",
+          "en": "Radd al-Muḥtār",
+          "ru": "«Радд аль-Мухтар»",
+          "es": "Radd al-Muḥtār",
+          "uk": "«Радд аль-Мухтар»"
+        },
+        {
+          "ar": "حاشية الدسوقي",
+          "en": "Ḥāshiyat al-Dasūqī",
+          "ru": "«Хашият ад-Дасуки»",
+          "es": "Ḥāshiyat al-Dasūqī",
+          "uk": "«Хашіят ад-Дасукі»"
+        },
+        {
+          "ar": "تحفة المحتاج",
+          "en": "Tuḥfat al-Muḥtāj",
+          "ru": "«Тухфат аль-Мухтадж»",
+          "es": "Tuḥfat al-Muḥtāj",
+          "uk": "«Тухфат аль-Мухтадж»"
+        },
+        {
+          "ar": "كشاف القناع",
+          "en": "Kashshāf al-Qināʿ",
+          "ru": "«Кашшаф аль-Кина»",
+          "es": "Kashshāf al-Qināʿ",
+          "uk": "«Кашшаф аль-Кіна»"
+        },
+        {
+          "ar": "قرارات مجمع الفقه الإسلامي الدولي",
+          "en": "Resolutions of the International Islamic Fiqh Academy",
+          "ru": "«Решения Международной академии исламского фикха»",
+          "es": "Resoluciones de la Academia Internacional de Fiqh Islámico",
+          "uk": "«Рішення Міжнародної академії ісламського фікгу»"
+        },
+        {
+          "ar": "فتاوى دار الإفتاء المصرية",
+          "en": "Fatwas of the Egyptian Dār al-Iftāʾ",
+          "ru": "«Фетвы Дар аль-Ифта Египта»",
+          "es": "Fetuas de la Dār al-Iftāʾ de Egipto",
+          "uk": "«Фетви Дар аль-Іфта Єгипту»"
+        },
+        {
+          "ar": "فتاوى موقع الإسلام سؤال وجواب",
+          "en": "Fatwas of the website Islam Question & Answer",
+          "ru": "«Фетвы сайта „Ислам: вопрос и ответ“»",
+          "es": "Fetuas del sitio Islam: Preguntas y Respuestas",
+          "uk": "«Фетви сайту „Іслам: питання і відповіді“»"
+        }
+      ],
+      "addedAt": "2027-01-02",
+      "words": {
+        "ar": 783,
+        "en": 1106,
+        "es": 1174,
+        "ru": 921,
+        "uk": 920
+      }
+    },
+    {
+      "id": "images-photography-digital",
+      "ref": "M13",
+      "chapter": {
+        "ar": "مسائل معاصرة",
+        "en": "Contemporary Questions",
+        "ru": "Современные вопросы",
+        "es": "Cuestiones contemporáneas",
+        "uk": "Сучасні питання"
+      },
+      "seq": 2,
+      "title": {
+        "ar": "التصوير بين اليد والكاميرا والشاشة: ما اتُّفق عليه وما اختُلف فيه",
+        "en": "Images by Hand, Camera and Screen: What Is Agreed Upon and What Is Disputed",
+        "ru": "Изображение рукой, камерой и на экране: в чём согласны и в чём расходятся",
+        "es": "La imagen hecha a mano, con cámara y en pantalla: lo acordado y lo discutido",
+        "uk": "Зображення рукою, камерою й на екрані: у чому згодні й у чому розходяться"
+      },
+      "excerpt": {
+        "ar": "أحاديث التصوير وعلّة النهي فيها، وما قالته المذاهب الأربعة في المجسّم والمرسوم، وخلاف المعاصرين في الصورة الفوتوغرافية والشخصيات الرقمية.",
+        "en": "The hadiths on image-making and the reason for the prohibition, what the four schools said of figures and drawings, and how contemporary scholars differ over photographs and digital characters.",
+        "ru": "Хадисы об изображениях и причина запрета, что говорили четыре мазхаба о фигурах и рисунках и как расходятся современные учёные о фотографии и цифровых персонажах.",
+        "es": "Los hadices sobre las imágenes y la causa de la prohibición, lo que dijeron las cuatro escuelas de figuras y dibujos, y la discrepancia contemporánea sobre la fotografía y los personajes digitales.",
+        "uk": "Хадиси про зображення і причина заборони, що казали чотири мазгаби про фігури й малюнки та як розходяться сучасні вчені щодо фотографії й цифрових персонажів."
+      },
+      "relatedRefs": [],
+      "sources": [
+        {
+          "ar": "صحيح البخاري",
+          "en": "Ṣaḥīḥ al-Bukhārī",
+          "ru": "«Сахих аль-Бухари»",
+          "es": "Ṣaḥīḥ al-Bukhārī",
+          "uk": "«Сахіх аль-Бухарі»"
+        },
+        {
+          "ar": "صحيح مسلم",
+          "en": "Ṣaḥīḥ Muslim",
+          "ru": "«Сахих Муслим»",
+          "es": "Ṣaḥīḥ Muslim",
+          "uk": "«Сахіх Муслім»"
+        },
+        {
+          "ar": "الدر المختار",
+          "en": "Al-Durr al-Mukhtār",
+          "ru": "«Ад-Дурр аль-Мухтар»",
+          "es": "Al-Durr al-Mukhtār",
+          "uk": "«Ад-Дурр аль-Мухтар»"
+        },
+        {
+          "ar": "رد المحتار",
+          "en": "Radd al-Muḥtār",
+          "ru": "«Радд аль-Мухтар»",
+          "es": "Radd al-Muḥtār",
+          "uk": "«Радд аль-Мухтар»"
+        },
+        {
+          "ar": "الشرح الكبير",
+          "en": "Al-Sharḥ al-Kabīr",
+          "ru": "«Аш-Шарх аль-Кабир»",
+          "es": "Al-Sharḥ al-Kabīr",
+          "uk": "«Аш-Шарх аль-Кабір»"
+        },
+        {
+          "ar": "حاشية الدسوقي",
+          "en": "Ḥāshiyat al-Dasūqī",
+          "ru": "«Хашият ад-Дасуки»",
+          "es": "Ḥāshiyat al-Dasūqī",
+          "uk": "«Хашіят ад-Дасукі»"
+        },
+        {
+          "ar": "تحفة المحتاج",
+          "en": "Tuḥfat al-Muḥtāj",
+          "ru": "«Тухфат аль-Мухтадж»",
+          "es": "Tuḥfat al-Muḥtāj",
+          "uk": "«Тухфат аль-Мухтадж»"
+        },
+        {
+          "ar": "كشاف القناع",
+          "en": "Kashshāf al-Qināʿ",
+          "ru": "«Кашшаф аль-Кина»",
+          "es": "Kashshāf al-Qināʿ",
+          "uk": "«Кашшаф аль-Кіна»"
+        },
+        {
+          "ar": "فتاوى دار الإفتاء المصرية",
+          "en": "Fatwas of the Egyptian Dār al-Iftāʾ",
+          "ru": "«Фетвы Дар аль-Ифта Египта»",
+          "es": "Fetuas de la Dār al-Iftāʾ de Egipto",
+          "uk": "«Фетви Дар аль-Іфта Єгипту»"
+        },
+        {
+          "ar": "فتاوى ابن باز",
+          "en": "Fatwas of Ibn Bāz",
+          "ru": "«Фетвы Ибн База»",
+          "es": "Fetuas de Ibn Bāz",
+          "uk": "«Фетви Ібн База»"
+        },
+        {
+          "ar": "فتاوى موقع الإسلام سؤال وجواب",
+          "en": "Fatwas of the website Islam Question & Answer",
+          "ru": "«Фетвы сайта „Ислам: вопрос и ответ“»",
+          "es": "Fetuas del sitio Islam: Preguntas y Respuestas",
+          "uk": "«Фетви сайту „Іслам: питання і відповіді“»"
+        }
+      ],
+      "addedAt": "2027-01-02",
+      "words": {
+        "ar": 583,
+        "en": 891,
+        "es": 916,
+        "ru": 712,
+        "uk": 728
       }
     },
     {
@@ -5986,11 +6384,11 @@
       ],
       "addedAt": "2026-11-09",
       "words": {
-        "ar": 745,
-        "en": 1253,
-        "es": 1219,
-        "ru": 1061,
-        "uk": 1063
+        "ar": 753,
+        "en": 1267,
+        "es": 1234,
+        "ru": 1073,
+        "uk": 1075
       }
     }
   ]

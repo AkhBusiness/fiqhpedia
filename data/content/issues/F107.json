@@ -94,11 +94,11 @@
     "shafii": {
       "grade": "haram",
       "text": {
-        "ar": "تحرم الخطبة على خطبة الغير إذا أُجيب الأوّل إجابةً صريحة، لقوله ﷺ: «لا يخطب أحدكم على خطبة أخيه»؛ فإن كانت الإجابة تعريضاً أو سكتت أو رُدّ الأوّل لم تحرم. ويصحّ العقد إن وقع مع الإثم.",
-        "en": "It is forbidden to make an offer over another's once the first man has had an explicit acceptance — on the strength of his saying ﷺ: “Let none of you make an offer over his brother's offer.” If the answer was only a hint, or she kept silent, or the first was turned down, it is not forbidden. And the contract holds if made, though the man has sinned.",
-        "ru": "Запрещено свататься поверх сватовства другого, если первому ответили явным согласием, — согласно его словам ﷺ: «Пусть никто из вас не сватается поверх сватовства своего брата». Если ответ был лишь намёком, или она промолчала, или первому отказали, это не запрещено. А договор действителен, если заключён, хотя человек согрешил.",
-        "es": "Está prohibido pedir sobre la petición de otro si el primero recibió una aceptación explícita, por su dicho ﷺ: «Que ninguno de vosotros pida sobre la petición de su hermano». Si la respuesta fue solo una insinuación, o ella calló, o el primero fue rechazado, no está prohibido. Y el contrato es válido si se celebra, aunque el hombre haya pecado.",
-        "uk": "Заборонено свататися поверх сватання іншого, якщо першому відповіли явною згодою, — згідно з його словами ﷺ: «Хай ніхто з вас не сватається поверх сватання свого брата». Якщо відповідь була лише натяком, або вона промовчала, або першому відмовили, це не заборонено. А договір дійсний, якщо укладений, хоча людина згрішила."
+        "ar": "تحرم الخطبة على خطبة الغير إذا أُجيب الأوّل إجابةً صريحة، إلا أن يأذن أو يترك، لقوله ﷺ: «لا يخطب أحدكم على خطبة أخيه»؛ فإن كانت الإجابة تعريضاً، أو لم يُجَب ولم يُردّ، أو رُدّ، لم تحرم. ويصحّ العقد إن وقع مع الإثم.",
+        "en": "It is forbidden to make an offer over another's once the first man has had an explicit acceptance, unless he gives leave or withdraws — on the strength of his saying ﷺ: “Let none of you make an offer over his brother's offer.” If the acceptance was only a hint, or he was neither accepted nor turned down, or he was turned down, it is not forbidden. And the contract is valid if made, though the man has sinned.",
+        "ru": "Запрещено свататься поверх сватовства другого, если первому ответили явным согласием, кроме случая, когда он сам позволит или откажется от сватовства, — согласно словам Пророка ﷺ: «Пусть никто из вас не сватается поверх сватовства своего брата». Если же согласие было выражено лишь намёком, или первому не ответили ни согласием, ни отказом, или ему отказали, это не запрещено. А договор, если он всё же заключён, действителен, хотя на человеке грех.",
+        "es": "Está prohibido pedir sobre la petición de otro si el primero recibió una aceptación explícita, salvo que dé permiso o desista, por su dicho ﷺ: «Que ninguno de vosotros pida sobre la petición de su hermano». Si la aceptación fue solo insinuada, si no se le aceptó ni se le rechazó, o si fue rechazado, no está prohibido. Y el contrato es válido si se celebra, aunque haya pecado.",
+        "uk": "Заборонено свататися поверх сватання іншого, якщо першому відповіли явною згодою, крім випадку, коли він сам дозволить або відмовиться від сватання, — згідно зі словами Пророка ﷺ: «Хай ніхто з вас не сватається поверх сватання свого брата». Якщо ж згоду висловлено лише натяком, або першому не відповіли ні згодою, ні відмовою, або йому відмовили, це не заборонено. А договір, якщо його все ж укладено, дійсний, хоча на людині гріх."
       },
       "sources": [
         {
@@ -116,11 +116,11 @@
           "uk": "«Мінхадж ат-Талібін»"
         },
         {
-          "ar": "المجموع",
-          "en": "Al-Majmūʿ",
-          "ru": "«Аль-Маджму»",
-          "es": "Al-Majmūʿ",
-          "uk": "«Аль-Маджму»"
+          "ar": "مغني المحتاج",
+          "en": "Mughnī al-Muḥtāj",
+          "ru": "«Мугни аль-Мухтадж»",
+          "es": "Mughnī al-Muḥtāj",
+          "uk": "«Мугні аль-Мухтадж»"
         }
       ]
     },
@@ -158,12 +158,12 @@
       ]
     }
   },
-  "revisedAt": "2026-12-21",
+  "revisedAt": "2027-01-02",
   "revisionNote": {
-    "ar": "قُيّد تحريم الخطبة على الخطبة عند المالكية بأن يكون الخاطب الأوّل غير فاسق.",
-    "en": "For the Mālikīs, the prohibition of proposing over another's proposal was restricted to when the first suitor is not a sinner (fāsiq).",
-    "ru": "У маликитов запрет свататься поверх сватовства другого ограничен тем, что первый сват — не нечестивец.",
-    "es": "Para los malikíes, la prohibición de pedir en matrimonio sobre la petición de otro se condicionó a que el primer pretendiente no sea un impío (fāsiq).",
-    "uk": "У малікітів заборону свататися поверх сватання іншого обмежено тим, що перший сват не є нечестивцем."
+    "ar": "عند الشافعية: لا تحرم الخطبة على الخطبة إذا أذن الأوّل أو ترك.",
+    "en": "For the Shāfiʿīs: making an offer over another's is not forbidden if the first man gives leave or withdraws.",
+    "ru": "У шафиитов: свататься поверх сватовства другого не запрещено, если первый сват позволил или отказался от сватовства.",
+    "es": "Para los shafiʿíes: pedir sobre la petición de otro no está prohibido si el primero da permiso o desiste.",
+    "uk": "У шафіїтів: свататися поверх сватання іншого не заборонено, якщо перший сват дозволив або відмовився від сватання."
   }
 }

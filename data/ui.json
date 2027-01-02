@@ -1274,14 +1274,14 @@
       "en": "Every ruling shows all four schools side by side. Pick your school to see its view alone.",
       "ru": "Каждое решение показано по всем четырём мазхабам. Выберите свой, чтобы видеть только его.",
       "es": "Cada norma muestra las cuatro escuelas a la vez. Elige la tuya para ver solo su opinión.",
-      "uk": "Кожне рішення показано за всіма чотирма мазхабами. Оберіть свій, щоб бачити лише його."
+      "uk": "Кожне рішення показано за всіма чотирма мазгабами. Оберіть свій, щоб бачити лише його."
     },
     "schoolHintAction": {
       "ar": "اختر مذهبك",
       "en": "Pick a school",
       "ru": "Выбрать мазхаб",
       "es": "Elegir escuela",
-      "uk": "Обрати мазхаб"
+      "uk": "Обрати мазгаб"
     },
     "reportError": {
       "ar": "أبلغ عن خطأ في هذه المسألة",
@@ -1302,7 +1302,7 @@
       "en": "What is wrong? (which school, which language)",
       "ru": "В чём ошибка? (какой мазхаб, какой язык)",
       "es": "¿Qué está mal? (qué escuela, qué idioma)",
-      "uk": "У чому помилка? (який мазхаб, яка мова)"
+      "uk": "У чому помилка? (який мазгаб, яка мова)"
     },
     "backToIndex": {
       "ar": "العودة إلى القائمة",
@@ -1344,7 +1344,7 @@
       "en": "Every issue is shown this way: the four schools side by side, each with its sources.",
       "ru": "Каждый вопрос показан так: четыре мазхаба рядом, каждый со своими источниками.",
       "es": "Cada cuestión se muestra así: las cuatro escuelas una junto a otra, cada una con sus fuentes.",
-      "uk": "Кожне питання показано так: чотири мазхаби поряд, кожен зі своїми джерелами."
+      "uk": "Кожне питання показано так: чотири мазгаби поряд, кожен зі своїми джерелами."
     },
     "homeReadFull": {
       "ar": "اقرأ المسألة كاملة",
@@ -2156,14 +2156,14 @@
       "en": "School",
       "ru": "Мазхаб",
       "es": "Escuela",
-      "uk": "Мазхаб"
+      "uk": "Мазгаб"
     },
     "allSchoolsShort": {
       "ar": "كل المذاهب",
       "en": "All schools",
       "ru": "Все мазхабы",
       "es": "Todas",
-      "uk": "Усі мазхаби"
+      "uk": "Усі мазгаби"
     },
     "themeLight": {
       "ar": "فاتح",
@@ -2749,9 +2749,9 @@
       "uk": "Мані (перешкода)"
     }
   },
-  "newShare": 0.0,
+  "newShare": 0.032,
   "counts": {
     "proofs": 11,
-    "terms": 70
+    "terms": 90
   }
 }

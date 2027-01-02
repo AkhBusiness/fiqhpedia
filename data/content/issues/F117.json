@@ -92,20 +92,13 @@
     },
     "shafii": {
       "text": {
-        "ar": "يصحّ النكاح بالعجمية وإن أحسن العاقد العربية، اعتباراً بالمعنى، بشرط أن يفهم كلٌّ من العاقدين والشاهدين كلام الآخر.",
-        "en": "Marriage is valid in a language other than Arabic even if the contracting party can speak Arabic, since the meaning is what counts, provided each of the two contracting parties and the witnesses understands the other's words.",
-        "ru": "Брак действителен не на арабском языке, даже если заключающий владеет арабским, поскольку значим смысл, при условии что каждый из двух заключающих и свидетели понимают слова друг друга.",
-        "es": "El matrimonio es válido en lengua distinta del árabe aunque quien contrata sepa árabe, pues lo que cuenta es el sentido, con tal de que cada uno de los contratantes y los testigos entienda las palabras del otro.",
-        "uk": "Шлюб дійсний мовою, іншою за арабську, навіть якщо той, хто укладає, володіє арабською, бо важить зміст, за умови що кожен із тих, хто укладає, і свідки розуміють слова одне одного."
+        "ar": "يصحّ النكاح بالعجمية وإن أحسن العاقد العربية، اعتباراً بالمعنى، بشرط أن يكون اللفظ صريحاً في النكاح عند أهل تلك اللغة، وأن يفهم كلٌّ من العاقدين كلام نفسه وكلام الآخر، ويفهمه الشاهدان.",
+        "en": "Marriage is valid in a language other than Arabic even if the contracting party can speak Arabic, since the meaning is what counts, provided that the words are explicit for marriage among the speakers of that language, that each of the two contracting parties understands his own words and the other's, and that the two witnesses understand them.",
+        "ru": "Брак действителен не на арабском языке, даже если заключающий хорошо владеет арабским, поскольку значим смысл, — при условии что выражение прямо означает брак у носителей этого языка, что каждый из двух заключающих понимает и свои слова, и слова другого и что их понимают оба свидетеля.",
+        "es": "El matrimonio es válido en lengua distinta del árabe aunque quien contrata sepa bien árabe, pues lo que cuenta es el sentido, con la condición de que la expresión signifique explícitamente el matrimonio entre los hablantes de esa lengua, de que cada uno de los contratantes entienda sus propias palabras y las del otro, y de que las entiendan los dos testigos.",
+        "uk": "Шлюб дійсний мовою, іншою за арабську, навіть якщо той, хто укладає, добре володіє арабською, бо важить зміст, — за умови що вислів прямо означає шлюб у носіїв цієї мови, що кожен із двох, хто укладає, розуміє і свої слова, і слова іншого та що їх розуміють обидва свідки."
       },
       "sources": [
-        {
-          "ar": "الأم",
-          "en": "Al-Umm",
-          "ru": "«Аль-Умм»",
-          "es": "Al-Umm",
-          "uk": "«Аль-Умм»"
-        },
         {
           "ar": "منهاج الطالبين",
           "en": "Minhāj al-Ṭālibīn",
@@ -114,11 +107,18 @@
           "uk": "«Мінхадж ат-Талібін»"
         },
         {
-          "ar": "المجموع",
-          "en": "Al-Majmūʿ",
-          "ru": "«Аль-Маджму»",
-          "es": "Al-Majmūʿ",
-          "uk": "«Аль-Маджму»"
+          "ar": "مغني المحتاج",
+          "en": "Mughnī al-Muḥtāj",
+          "ru": "«Мугни аль-Мухтадж»",
+          "es": "Mughnī al-Muḥtāj",
+          "uk": "«Мугні аль-Мухтадж»"
+        },
+        {
+          "ar": "تحفة المحتاج",
+          "en": "Tuḥfat al-Muḥtāj",
+          "ru": "«Тухфат аль-Мухтадж»",
+          "es": "Tuḥfat al-Muḥtāj",
+          "uk": "«Тухфат аль-Мухтадж»"
         }
       ]
     },
@@ -155,12 +155,12 @@
       ]
     }
   },
-  "revisedAt": "2026-10-20",
+  "revisedAt": "2027-01-02",
   "revisionNote": {
-    "ar": "صُحّح قول الشافعية: يصحّ النكاح بالعجمية ولو أحسن العاقد العربية.",
-    "en": "The Shāfiʿī position was corrected: marriage is valid in a non-Arabic language even if the contracting party can speak Arabic.",
-    "ru": "Исправлено мнение шафиитов: брак действителен не на арабском языке, даже если заключающий владеет арабским.",
-    "es": "Se corrigió la posición shāfiʿí: el matrimonio es válido en lengua distinta del árabe aunque quien contrata sepa árabe.",
-    "uk": "Виправлено думку шафіїтів: шлюб дійсний мовою, іншою за арабську, навіть якщо той, хто укладає, володіє арабською."
+    "ar": "عند الشافعية: يُشترط أن يكون اللفظ غير العربي صريحاً في النكاح عند أهل لغته.",
+    "en": "For the Shāfiʿīs: words in a language other than Arabic must be explicit for marriage among the speakers of that language.",
+    "ru": "У шафиитов: выражение не на арабском языке должно прямо означать брак у носителей этого языка.",
+    "es": "Para los shafiʿíes: se exige que la expresión no árabe signifique explícitamente el matrimonio entre los hablantes de su lengua.",
+    "uk": "У шафіїтів: вислів мовою, іншою за арабську, має прямо означати шлюб у носіїв цієї мови."
   }
 }

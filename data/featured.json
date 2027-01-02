@@ -1,7 +1,7 @@
 {
   "featured": {
-    "ref": "F24",
-    "id": "taharah-13",
+    "ref": "F25",
+    "id": "taharah-14",
     "bookId": "taharah",
     "chapter": {
       "ar": "باب المياه",
@@ -11,58 +11,58 @@
       "uk": "Розділ про води"
     },
     "title": {
-      "ar": "حكم الماء الطهور المتغيّر بمجاور لا يخالطه",
-      "en": "Ruling on tahur water altered by an adjacent substance that does not blend",
-      "ru": "Постановление о воде тахур, изменённой прилегающим веществом, не смешивающимся с ней",
-      "es": "Norma sobre el agua tahur alterada por una sustancia contigua que no se mezcla",
-      "uk": "Постанова про очищувальну воду, змінену сусідньою речовиною, що з нею не змішується"
+      "ar": "حكم الماء الطهور المسخّن بالطاقة أو الشمس أو بنجس",
+      "en": "Ruling on tahur water heated by energy, by the sun, or by something impure",
+      "ru": "Постановление о воде тахур, нагретой энергией, солнцем или нечистым",
+      "es": "Norma sobre el agua tahur calentada con energía, con el sol o con algo impuro",
+      "uk": "Постанова про очищувальну воду, нагріту енергією, сонцем або нечистим"
     },
     "summary": {
-      "ar": "هل يرفع الحدث بالماء المتغيّر بمجاور لا يخالطه كالدهن والزيت والشمع؟",
-      "en": "Does water altered by an adjacent substance that does not blend into it, such as fat, oil, or wax still remove hadath (ritual impurity)?",
-      "ru": "Устраняет ли хадас вода, изменённая прилегающим веществом, не смешивающимся с ней, — например, жиром, маслом или воском?",
-      "es": "¿Elimina el hadath (impureza ritual) el agua alterada por una sustancia contigua que no se mezcla con ella, como grasa, aceite o cera?",
-      "uk": "Чи знімає хадас вода, змінена сусідньою речовиною, що з нею не змішується, як жир, олія та віск?"
+      "ar": "هل يكره أو يبطل التطهير بالماء المسخّن بالطاقة أو الشمس أو بنجس؟",
+      "en": "Is purification with water heated by energy, the sun, or something impure disliked or invalid?",
+      "ru": "Нежелательно ли очищение водой, нагретой энергией, солнцем или нечистым, или недействительно?",
+      "es": "¿Es reprobable o inválida la purificación con agua calentada por energía, el sol o algo impuro?",
+      "uk": "Чи є небажаним або недійсним очищення водою, нагрітою енергією, сонцем або нечистим?"
     },
     "rulings": {
       "hanafi": {
-        "grade": "mubah",
+        "grade": "makruh",
         "lead": {
-          "ar": "يجوز التوضؤ بالماء المتغيّر بمجاور لا يخالطه كالدهن والزيت والشمع",
-          "en": "Ablution is valid with water altered by an adjacent substance that does not blend into it",
-          "ru": "Омовение действительно водой",
-          "es": "La ablución es válida con agua alterada por una sustancia contigua que no se mezcla con ella",
-          "uk": "Дозволено омивання водою"
+          "ar": "يجوز التوضّؤ بالماء المسخّن بالنار بلا كراهة",
+          "en": "Performing the ablution with water heated by fire is permitted without any dislike",
+          "ru": "Совершать омовение водой",
+          "es": "Hacer la ablución con agua calentada al fuego está permitido sin reprobación alguna",
+          "uk": "Здійснювати омивання водою"
         }
       },
       "maliki": {
-        "grade": "mubah",
+        "grade": "makruh",
         "lead": {
-          "ar": "يظلّ الماء طهوراً إذا تغيّر ريحه بمجاور لا يلاصقه",
-          "en": "Water stays tahur (pure and purifying) if its smell is altered by an adjacent thing not in contact with it",
-          "ru": "Вода остаётся тахур, если её запах изменился от соседнего вещества, не соприкасающегося с ней, — например, от падали или роз поблизости",
-          "es": "El agua sigue siendo tahur (pura y purificadora) si su olor se altera por algo contiguo que no la toca",
-          "uk": "Вода залишається очищувальною, якщо її запах змінився від сусідньої речовини, що її не торкається, як-от від падла чи троянд поблизу"
+          "ar": "يصح التطهير بالماء المسخّن بالنار أو بنجس بلا كراهة ما لم يتغيّر بدخان النجاسة",
+          "en": "Purification is valid without dislike using water heated by fire or by something impure",
+          "ru": "Очищение действительно без нежелательности водой, нагретой огнём или нечистым, если её не изменил дым нечистоты",
+          "es": "La purificación es válida sin reparo con agua calentada al fuego o con algo impuro, mientras el humo de la impureza no la haya alterado",
+          "uk": "Очищення дійсне без небажаності водою, нагрітою вогнем або нечистим, якщо тільки її не змінив дим нечистоти"
         }
       },
       "shafii": {
-        "grade": "mubah",
+        "grade": "makruh",
         "lead": {
-          "ar": "يصح رفع الحدث وإزالة النجاسة بالماء المتغيّر بمجاور لا يخالطه كالدهن والزيت",
-          "en": "Hadath and najasah (filth) may be removed with water altered by an adjacent substance that does not blend into it",
-          "ru": "Хадас и наджаса устраняются водой",
-          "es": "El hadath y la najasah (impureza material) se eliminan con agua alterada por una sustancia contigua que no se mezcla con ella",
-          "uk": "Зняття хадасу та усунення нечистоти дійсні водою"
+          "ar": "يصح التطهير بالماء المسخّن",
+          "en": "Purification with heated water is valid",
+          "ru": "Очищение нагретой водой действительно",
+          "es": "La purificación con agua calentada es válida",
+          "uk": "Очищення нагрітою водою дійсне"
         }
       },
       "hanbali": {
         "grade": "makruh",
         "lead": {
-          "ar": "يكره التطهير بالماء المتغيّر بمجاور لا يخالطه كالدهن والزيت والشمع",
-          "en": "Purifying with water altered by an adjacent substance that does not blend into it",
-          "ru": "Очищение водой",
-          "es": "Purificarse con agua alterada por una sustancia contigua que no se mezcla con ella",
-          "uk": "Небажане очищення водою"
+          "ar": "يكره التطهير بالماء المسخّن بنجس",
+          "en": "Purifying with water heated by something impure, or with very hot or very cold water, is disliked",
+          "ru": "Нежелательно очищение водой, нагретой нечистым, а также сильно горячей или холодной водой",
+          "es": "Purificarse con agua calentada por algo impuro, o con agua muy caliente o muy fría, es reprobable",
+          "uk": "Небажане очищення водою, нагрітою нечистим, а також дуже гарячою чи холодною водою"
         }
       }
     }

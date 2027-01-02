@@ -92,19 +92,19 @@
     },
     "shafii": {
       "text": {
-        "ar": "الأصل أنّ الواهب لا يرجع في هبته بعد القبض إلا الوالد فيما وهب لولده. وهدايا الخِطبة هبةٌ مشروطةٌ بتمام النكاح، فإذا لم يتمّ رجع الخاطب بعين الهدية إن كانت قائمة، وبقيمتها إن هلكت أو استُهلكت.",
-        "en": "The rule is that a donor does not take back his gift once delivered, except a father in what he gives his child. Betrothal gifts, however, are a donation conditional on the marriage being completed; if it is not, the suitor recovers the thing itself if it remains, or its value if it has perished or been consumed.",
-        "ru": "Правило таково, что даритель не забирает подаренное после передачи, кроме отца в том, что он подарил своему ребёнку. Подарки же при сватовстве суть дарение, обусловленное завершением брака: если брак не состоялся, сват возвращает саму вещь, если она цела, либо её стоимость, если она погибла или израсходована.",
-        "es": "La regla es que el donante no recupera su donación tras la entrega, salvo el padre en lo que dona a su hijo. Pero los regalos de compromiso son una donación condicionada a que el matrimonio se complete; si no se completa, el pretendiente recupera la cosa misma si subsiste, o su valor si pereció o se consumió.",
-        "uk": "Правило таке, що дарувальник не забирає подароване після передання, крім батька в тому, що він подарував своїй дитині. Подарунки ж при сватанні є даруванням, обумовленим завершенням шлюбу: якщо шлюб не відбувся, сват повертає саму річ, якщо вона ціла, або її вартість, якщо вона загинула чи витрачена."
+        "ar": "الأصل أنّ الواهب لا يرجع في هبته بعد القبض، إلا الأصل — كالأب والأمّ والجدّ — فيما وهب لفرعه. وما دفعه الخاطب إلى مخطوبته قبل العقد بناءً على تمام النكاح، ولم يقصد به التبرّع، فله أن يرجع به إذا لم يتمّ النكاح، سواء كان العدول منه أو منها: بعينه إن بقي، وببدله إن هلك.",
+        "en": "The rule is that a donor does not take back his gift once it has been received, except an ascendant — such as a father, mother or grandfather — in what he gives his descendant. But what a suitor gives the woman before the contract, on the basis that the marriage will be completed and not intending it as a donation, he may recover if the marriage is not completed, whether he or she withdrew: the thing itself if it remains, or its substitute if it has perished.",
+        "ru": "Правило таково, что даритель не забирает подаренное после передачи, кроме родителя и предков по восходящей линии — как отец, мать и дед — в том, что они подарили своему потомку. То, что сват передал невесте до договора в расчёте на завершение брака, не имея в виду безвозмездный дар, он вправе вернуть себе, если брак не состоялся, отказался ли он или она: саму вещь, если она цела, либо её замену, если она погибла.",
+        "es": "La regla es que el donante no recupera su donación tras la entrega, salvo el ascendiente —como el padre, la madre y el abuelo— en lo que donó a su descendiente. Pero lo que el pretendiente entregó a su prometida antes del contrato, contando con que el matrimonio se completaría y sin intención de liberalidad, puede reclamarlo si el matrimonio no se completa, tanto si se retiró él como si se retiró ella: la cosa misma si subsiste, o su equivalente si pereció.",
+        "uk": "Правило таке, що дарувальник не забирає подароване після передання, крім батьків і предків по висхідній лінії — як-от батько, мати й дід — у тому, що вони подарували своєму нащадкові. Те, що сват передав нареченій до договору, розраховуючи на завершення шлюбу й не маючи на увазі безоплатного дару, він має право повернути собі, якщо шлюб не відбувся, чи відмовився він, чи вона: саму річ, якщо вона ціла, або її заміну, якщо вона загинула."
       },
       "sources": [
         {
-          "ar": "الأم",
-          "en": "Al-Umm",
-          "ru": "«Аль-Умм»",
-          "es": "Al-Umm",
-          "uk": "«Аль-Умм»"
+          "ar": "تحفة المحتاج",
+          "en": "Tuḥfat al-Muḥtāj",
+          "ru": "«Тухфат аль-Мухтадж»",
+          "es": "Tuḥfat al-Muḥtāj",
+          "uk": "«Тухфат аль-Мухтадж»"
         },
         {
           "ar": "منهاج الطالبين",
@@ -114,11 +114,11 @@
           "uk": "«Мінхадж ат-Талібін»"
         },
         {
-          "ar": "المجموع",
-          "en": "Al-Majmūʿ",
-          "ru": "«Аль-Маджму»",
-          "es": "Al-Majmūʿ",
-          "uk": "«Аль-Маджму»"
+          "ar": "مغني المحتاج",
+          "en": "Mughnī al-Muḥtāj",
+          "ru": "«Мугни аль-Мухтадж»",
+          "es": "Mughnī al-Muḥtāj",
+          "uk": "«Мугні аль-Мухтадж»"
         }
       ]
     },
@@ -155,12 +155,12 @@
       ]
     }
   },
-  "revisedAt": "2026-10-20",
+  "revisedAt": "2027-01-02",
   "revisionNote": {
-    "ar": "صُحّح قول المالكية: لا رجوع للخاطب إلا بعرف أو شرط، وقول الحنابلة: يرجع إن لم يفوا بوعد العقد ولا يرجع إن امتنع هو.",
-    "en": "Corrected the Mālikī position (no recovery except by custom or stipulation) and the Ḥanbalī position (he recovers if they broke the promise of marriage, not if he himself refused).",
-    "ru": "Исправлено мнение маликитов (возврата нет, кроме как по обычаю или условию) и ханбалитов (он возвращает подарок, если не сдержали обещания брака, но не если отказался он сам).",
-    "es": "Se corrigió la posición mālikí (no hay devolución salvo por costumbre o estipulación) y la ḥanbalí (lo recupera si no cumplieron la promesa de contrato, no si él mismo se negó).",
-    "uk": "Виправлено позицію малікітів (повернення немає, окрім як за звичаєм чи умовою) і ханбалітів (він повертає подарунок, якщо не дотримали обіцянки шлюбу, але не якщо відмовився він сам)."
+    "ar": "عند الشافعية: يرجع الخاطب بما أهداه إن لم يقصد به التبرّع، سواء عدل هو أو عدلت هي.",
+    "en": "For the Shāfiʿīs: the suitor recovers what he gave if he did not intend it as a donation, whether he or she withdrew.",
+    "ru": "У шафиитов: сват возвращает себе подаренное, если не имел в виду безвозмездный дар, отказался ли он или она.",
+    "es": "Para los shafiʿíes: el pretendiente recupera lo que regaló si no lo dio con intención de liberalidad, tanto si se retiró él como si se retiró ella.",
+    "uk": "У шафіїтів: сват повертає собі подароване, якщо не мав на увазі безоплатного дару, чи відмовився він, чи вона."
   }
 }

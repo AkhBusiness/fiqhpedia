@@ -1,0 +1,228 @@
+{
+  "id": "video-games",
+  "ref": "M12",
+  "chapter": {
+    "ar": "مسائل معاصرة",
+    "en": "Contemporary Questions",
+    "ru": "Современные вопросы",
+    "es": "Cuestiones contemporáneas",
+    "uk": "Сучасні питання"
+  },
+  "seq": 1,
+  "title": {
+    "ar": "الألعاب الإلكترونية في الفقه: اللعب بها وصنعها وبيعها وصناديق الحظّ فيها",
+    "en": "Video Games in Islamic Law: Playing, Making and Selling Them, and Their Loot Boxes",
+    "ru": "Видеоигры в исламском праве: игра, создание, продажа и «коробки с добычей»",
+    "es": "Los videojuegos en el derecho islámico: jugarlos, crearlos, venderlos y sus cajas de botín",
+    "uk": "Відеоігри в ісламському праві: гра, створення, продаж і «скриньки зі здобиччю»"
+  },
+  "excerpt": {
+    "ar": "ما قاله فقهاء المذاهب في أصول اللعب والرهان، وما أفتت به جهات معاصرة في الألعاب الإلكترونية وصنعها وبيعها وصناديق الحظّ.",
+    "en": "What the jurists of the four schools said about play and betting in principle, and what contemporary bodies have ruled on video games, making and selling them, and loot boxes.",
+    "ru": "Что говорили правоведы четырёх мазхабов об основах игры и ставок и что постановили современные инстанции о видеоиграх, их создании, продаже и «коробках с добычей».",
+    "es": "Lo que dijeron los juristas de las cuatro escuelas sobre el juego y la apuesta en general, y lo que han dictaminado instancias contemporáneas sobre los videojuegos, su creación, su venta y las cajas de botín.",
+    "uk": "Що говорили правознавці чотирьох мазгабів про основи гри та ставок і що постановили сучасні інстанції про відеоігри, їх створення, продаж і «скриньки зі здобиччю»."
+  },
+  "relatedRefs": [],
+  "sections": [
+    {
+      "id": "intro",
+      "heading": {
+        "ar": "",
+        "en": "",
+        "ru": "",
+        "es": "",
+        "uk": ""
+      },
+      "body": {
+        "ar": "الألعاب الإلكترونية حادثة بعد تدوين كتب المذاهب الأربعة، فليس فيها نصّ عند المتقدّمين، ولا يصحّ أن يُنسب إلى مذهب منها حكم في لعبة بعينها.\n\nلكن الفقهاء تكلّموا في أصول ترجع إليها هذه الألعاب: اللعب بلا عوض، والقمار، وبيع ما يُستعان به على المعصية، والصور. وهذه المقالة تعرض تلك الأصول منسوبة إلى أهلها، ثم ما أفتت به جهات معاصرة، بأسمائها وأرقام فتاواها.",
+        "en": "Video games appeared after the books of the four schools were written. The early jurists left no text on them, and it would be wrong to attribute to any school a ruling on a particular game.\n\nThe jurists did, however, discuss principles to which these games go back: play without a stake, gambling, selling what may be used for sin, and images. This article presents those principles, each attributed to those who held it, and then what contemporary bodies have ruled, with their names and fatwa numbers.",
+        "ru": "Видеоигры появились после того, как были написаны книги четырёх мазхабов. У ранних правоведов о них нет текста, и неверно приписывать какому-либо мазхабу постановление о конкретной игре.\n\nОднако правоведы говорили об основах, к которым эти игры восходят: об игре без ставки, азартной игре, продаже того, что может послужить греху, и об изображениях. Статья излагает эти основы со ссылкой на тех, кто их высказал, а затем — решения современных инстанций с их названиями и номерами фетв.",
+        "es": "Los videojuegos aparecieron después de que se escribieran los libros de las cuatro escuelas. Los juristas antiguos no dejaron ningún texto sobre ellos, y no es correcto atribuir a una escuela una norma sobre un juego concreto.\n\nSí hablaron, en cambio, de principios a los que estos juegos remiten: el juego sin apuesta, el juego de azar, la venta de lo que puede servir para el pecado y las imágenes. Este artículo expone esos principios, atribuidos a quienes los sostuvieron, y después lo que han dictaminado instancias contemporáneas, con su nombre y número de fetua.",
+        "uk": "Відеоігри з'явилися після того, як були написані книги чотирьох мазгабів. У ранніх правознавців про них немає тексту, і неправильно приписувати якомусь мазгабу рішення щодо конкретної гри.\n\nПроте правознавці говорили про основи, до яких ці ігри зводяться: про гру без ставки, азартну гру, продаж того, що може послужити гріху, і про зображення. Стаття викладає ці основи з посиланням на тих, хто їх висловив, а потім — рішення сучасних інстанцій з їхніми назвами та номерами фетв."
+      }
+    },
+    {
+      "id": "play",
+      "heading": {
+        "ar": "أصل اللعب عند الفقهاء",
+        "en": "Play According to the Jurists",
+        "ru": "Игра у правоведов",
+        "es": "El juego según los juristas",
+        "uk": "Гра у правознавців"
+      },
+      "body": {
+        "ar": "في السنّة ما يدلّ على سعة في اللعب: سابق النبيّ ﷺ عائشة على الأقدام، كما رواه أبو داود، وكان يمازح صبيّاً له طائر يلعب به، والحديث في الصحيحين.\n\nثم اختلفت قيود المذاهب. فأجاز الحنفية المسابقة بلا عوض فيما يعين على الجهاد وكرهوا التلهّي، واشترط المالكية أن يُقصد بها التدرّب على القتال، وأباح الشافعية أنواعاً من اللعب بلا عوض، وعند الحنابلة يُكره ما لا يعين على القتال، وذكر البهوتي في موضع آخر من «كشاف القناع» أن الأصل إباحة اللعب إذا خلا من الضرر ولم يشغل عن واجب.\n\nواختلفوا كذلك في الشطرنج، واتفقوا على المنع من النرد. ونقل ابن حجر الهيتمي من الشافعية عن الرافعي التفريق بين ما يعتمد على الحساب والفكر فلا يحرم، وما يعتمد على التخمين فيحرم. وهذا ضابط في الألعاب المعروفة في زمانهما، ولم يتكلّما في الإلكترونية.",
+        "en": "The Sunnah shows that there is room for play. The Prophet ﷺ raced ʿĀʾishah on foot, as Abū Dāwūd reported, and he used to joke with a small boy who had a bird he played with; that hadith is in both Ṣaḥīḥ collections.\n\nThe schools then set different limits. The Hanafis permitted competing without a stake in what helps in jihad and disliked mere amusement. The Malikis required that training for combat be intended. The Shafiʿis permitted various kinds of play without a stake. For the Hanbalis, play that does not help in combat is disliked, though al-Buhūtī states elsewhere in Kashshāf al-Qināʿ that play is permitted in principle when it is harmless and does not distract from an obligation.\n\nThey also differed over chess, and agreed in rejecting nard, a dice game like backgammon. The Shafiʿi Ibn Ḥajar al-Haytamī reported from al-Rāfiʿī a distinction between games that rest on calculation and thought, which are not forbidden, and those that rest on guesswork, which are. This was a criterion for the games known to them; they did not speak of electronic ones.",
+        "ru": "Сунна показывает, что для игры есть простор. Пророк ﷺ состязался с Аишей в беге, как передал Абу Дауд, и шутил с мальчиком, у которого была птичка для игры; этот хадис есть в обоих «Сахихах».\n\nДалее мазхабы установили разные ограничения. Ханафиты дозволили состязаться без ставки в том, что помогает в джихаде, и считали нежелательной пустую забаву. Маликиты поставили условием намерение подготовиться к сражению. Шафииты дозволили разные виды игры без ставки. У ханбалитов нежелательно то, что не помогает в сражении, однако в другом месте «Кашшаф аль-Кина» аль-Бухути говорит, что игра в основе дозволена, если она безвредна и не отвлекает от обязательного.\n\nРазошлись они и в шахматах, но сошлись в неприятии нард. Шафиит Ибн Хаджар аль-Хайтами передал от ар-Рафии различие между играми, основанными на расчёте и мысли, — они не запрещены, — и основанными на угадывании, — они запрещены. Это мерило для известных им игр; об электронных они не говорили.",
+        "es": "La Sunna muestra que hay margen para el juego. El Profeta ﷺ corrió a pie con ʿĀʾishah, según transmitió Abū Dāwūd, y bromeaba con un niño que tenía un pajarito con el que jugaba; este hadiz está en los dos Ṣaḥīḥ.\n\nDespués, las escuelas fijaron límites distintos. Los hanafíes permitieron competir sin apuesta en lo que ayuda en el yihad y reprobaron la mera diversión. Los malikíes exigieron la intención de entrenarse para el combate. Los shafiʿíes permitieron diversos juegos sin apuesta. Para los hanbalíes es reprobable lo que no ayuda al combate, aunque al-Buhūtī dice en otro lugar de Kashshāf al-Qināʿ que el juego es, en principio, lícito si no causa daño ni distrae de una obligación.\n\nTambién discreparon sobre el ajedrez y coincidieron en rechazar el nard, un juego de dados como el backgammon. El shafiʿí Ibn Ḥajar al-Haytamī transmitió de al-Rāfiʿī la distinción entre los juegos que se basan en el cálculo y la reflexión, que no están prohibidos, y los que se basan en la conjetura, que sí lo están. Era un criterio para los juegos que conocían; no hablaron de los electrónicos.",
+        "uk": "Сунна показує, що для гри є простір. Пророк ﷺ змагався з Аїшею в бігу, як передав Абу Дауд, і жартував із хлопчиком, який мав пташку для гри; цей хадис є в обох «Сахіхах».\n\nДалі мазгаби встановили різні обмеження. Ханафіти дозволили змагатися без ставки в тому, що допомагає в джихаді, і вважали небажаною пусту забаву. Малікіти поставили умовою намір підготуватися до бою. Шафіїти дозволили різні види гри без ставки. У ханбалітів небажане те, що не допомагає в бою, однак в іншому місці «Кашшаф аль-Кіна» аль-Бухуті каже, що гра в основі дозволена, якщо вона нешкідлива й не відволікає від обов'язкового.\n\nРозійшлися вони і щодо шахів, але зійшлися в неприйнятті нард. Шафіїт Ібн Хаджар аль-Хайтамі передав від ар-Рафії розрізнення між іграми, заснованими на розрахунку й думці, — вони не заборонені, — і заснованими на вгадуванні, — вони заборонені. Це мірило для відомих їм ігор; про електронні вони не говорили."
+      }
+    },
+    {
+      "id": "contemporary-play",
+      "heading": {
+        "ar": "اللعب بها عند المعاصرين",
+        "en": "Playing Them: Contemporary Rulings",
+        "ru": "Игра в них: современные решения",
+        "es": "Jugarlos: dictámenes contemporáneos",
+        "uk": "Гра в них: сучасні рішення"
+      },
+      "body": {
+        "ar": "قرّر مجمع الفقه الإسلامي الدولي في قراره رقم ٢٦٠ عام ٢٠٢٥ أن الأصل في الألعاب الإلكترونية الإباحة، ما لم تشتمل على محرّم، أو تضرّ بالدين أو النفس أو العقل أو المال أو النسل، أو يكون فيها اعتداء على الغير، أو تؤدّ إلى ترك واجب.\n\nوأجازتها دار الإفتاء المصرية بشروط في فتواها رقم ٥٥٥٦ الصادرة عام ٢٠٢١: أن يكون فيها نفع للذهن، وأن تخلو من القمار والقتل والمشاهد الإباحية وسائر المحظورات، وألا تضرّ بالنفس والأخلاق، وألا تستغرق الوقت، وألا تكون ممنوعة قانوناً. واشترطت للأطفال أن تناسب أعمارهم وأن تكون تحت إشراف أهلهم.\n\nوزادت في فتواها رقم ٧٠٥٢ عام ٢٠٢٢ قيوداً، منها: ألا تتضمّن طقوساً تخالف عقيدة المسلمين، وألا تتضمّن عنفاً، وألا تثير الخصومة بين اللاعبين، وألا تشغل عن الصلاة وعن حقوق الأهل.\n\nفالحكم عند الجهتين لا يتعلّق بالشاشة نفسها، بل بما في اللعبة وما تؤدّي إليه. ولذلك قد تختلف لعبتان في الحكم، وقد يختلف حكم اللعبة الواحدة بين لاعب وآخر.",
+        "en": "The International Islamic Fiqh Academy decided in its resolution no. 260 of 2025 that video games are permitted in principle, unless they involve something forbidden, harm religion, life, mind, wealth or offspring, involve aggression against others, or lead to neglecting an obligation.\n\nThe Egyptian Dār al-Iftāʾ permitted them on certain conditions in its fatwa no. 5556 of 2021. They should benefit the mind, be free of gambling, killing, pornographic scenes and other prohibited things, cause no psychological or moral harm, not consume all of one’s time, and not be banned by law. For children it required that the game suit their age and that their family supervise it.\n\nIts fatwa no. 7052 of 2022 added further limits, among them that the game contain no rituals contrary to Muslim belief and no violence, stir up no hostility between players, and not distract from prayer or from what one owes one’s family.\n\nFor both bodies, then, the ruling depends on what the game contains and what it leads to, rather than on the screen itself. Two games may therefore differ in ruling, and the same game may be judged differently for two players.",
+        "ru": "Международная академия исламского фикха в решении № 260 за 2025 год постановила, что видеоигры в основе дозволены, если в них нет запретного, вреда религии, жизни, разуму, имуществу или потомству, посягательства на других и если они не ведут к упущению обязательного.\n\nДар аль-Ифта Египта дозволила их при определённых условиях в фетве № 5556 за 2021 год. Игра должна приносить пользу уму, не содержать азартной игры, убийств, порнографических сцен и прочего запретного, не вредить душе и нравам, не поглощать всё время и не быть запрещённой законом. Для детей поставлено условие, чтобы игра соответствовала возрасту и проходила под присмотром родных.\n\nФетва № 7052 за 2022 год добавила и другие ограничения: в игре не должно быть обрядов, противоречащих вероучению мусульман, и насилия, она не должна возбуждать вражду между игроками и отвлекать от молитвы и прав семьи.\n\nИтак, по мнению обеих инстанций, решение зависит от содержания игры и от того, к чему она ведёт, а сам по себе экран на него не влияет. Поэтому две игры могут различаться в постановлении, и одна и та же игра может оцениваться по-разному для двух игроков.",
+        "es": "La Academia Internacional de Fiqh Islámico decidió en su resolución n.º 260, de 2025, que los videojuegos son, en principio, lícitos, salvo que contengan algo prohibido, dañen la religión, la vida, la mente, los bienes o la descendencia, supongan una agresión a otros o lleven a descuidar una obligación.\n\nLa Dār al-Iftāʾ de Egipto los permitió con ciertas condiciones en su fetua n.º 5556, de 2021. Deben aportar un beneficio a la mente, estar libres de juego de azar, matanzas, escenas pornográficas y demás cosas prohibidas, no causar daño psicológico ni moral, no absorber todo el tiempo y no estar vetados por la ley. Para los niños exigió que el juego convenga a su edad y que la familia lo supervise.\n\nSu fetua n.º 7052, de 2022, añadió otros límites: que no contenga ritos contrarios a la creencia de los musulmanes ni violencia, que no suscite enemistad entre los jugadores y que no distraiga de la oración ni de los derechos de la familia.\n\nPara ambas instancias, pues, la norma depende de lo que el juego contiene y de aquello a lo que conduce, y no de la pantalla en sí. Por eso dos juegos pueden recibir normas distintas, y un mismo juego puede valorarse de manera diferente según quién juegue.",
+        "uk": "Міжнародна академія ісламського фікгу в рішенні № 260 за 2025 рік постановила, що відеоігри в основі дозволені, якщо в них немає забороненого, шкоди релігії, життю, розуму, майну чи потомству, зазіхання на інших і якщо вони не ведуть до занедбання обов'язкового.\n\nДар аль-Іфта Єгипту дозволила їх за певних умов у фетві № 5556 за 2021 рік. Гра має приносити користь розуму, не містити азартної гри, вбивств, порнографічних сцен та іншого забороненого, не шкодити душі та моралі, не поглинати весь час і не бути забороненою законом. Для дітей поставлено умову, щоб гра відповідала вікові й проходила під наглядом рідних.\n\nФетва № 7052 за 2022 рік додала й інші обмеження: у грі не повинно бути обрядів, що суперечать віровченню мусульман, і насильства, вона не повинна збуджувати ворожнечу між гравцями й відволікати від молитви та прав родини.\n\nОтже, на думку обох інстанцій, рішення залежить від змісту гри й від того, до чого вона веде, а сам по собі екран на нього не впливає. Тому дві гри можуть різнитися в рішенні, і та сама гра може оцінюватися по-різному для двох гравців."
+      }
+    },
+    {
+      "id": "gambling",
+      "heading": {
+        "ar": "القمار وصناديق الحظّ",
+        "en": "Gambling and Loot Boxes",
+        "ru": "Азартная игра и «коробки с добычей»",
+        "es": "El juego de azar y las cajas de botín",
+        "uk": "Азартна гра і «скриньки зі здобиччю»"
+      },
+      "body": {
+        "ar": "حرّم القرآن الميسر: ﴿إِنَّمَا الْخَمْرُ وَالْمَيْسِرُ وَالْأَنصَابُ وَالْأَزْلَامُ رِجْسٌ مِّنْ عَمَلِ الشَّيْطَانِ فَاجْتَنِبُوهُ﴾ سورة المائدة: ٩٠. وفي الصحيحين أن من قال لصاحبه: تعال أقامرك، فليتصدّق. والقمار المجمع على تحريمه أن يُشرط المال من الطرفين فيأخذه الغالب.\n\nوقرّر مجمع الفقه الإسلامي الدولي في قراره رقم ١٢٧ عام ٢٠٠٣ أن المسابقة بلا جائزة جائزة في كل ما لم يُمنع شرعاً ولم يترتّب عليه ترك واجب أو فعل محرّم، وأنها بجائزة جائزة بشروط، منها ألا تكون الجائزة من جميع المتسابقين.\n\nأما **صناديق الحظّ**، وهي أن يدفع اللاعب مالاً ليفتح صندوقاً لا يعلم ما فيه، فأقرب ما وُقف عليه فيها فتوى دار الإفتاء المصرية رقم ٨٣٥٠ عام ٢٠٢٤ في مسابقات بالاسم نفسه تنظّمها مواقع ومنصّات: يدفع المشترك ثمن كل محاولة، وقد يخرج له شيء وقد يخرج الصندوق فارغاً. حرّمتها الدار وعدّتها من الميسر، ولم تذكر صناديق الألعاب بعينها. ومن دفع مالاً فيما يجهل عينه دخل كذلك في مسألة الغرر، وفي صحيح مسلم أن النبيّ ﷺ نهى عن بيع الغرر.\n\nوالمحظور في هذه الفتوى هو دفع المال على الحظّ. أما من يلعب لعبة فيها صناديق ولا يشتريها فلم تتناوله الفتوى، ولم يدخل في المعنى الذي حُرّمت لأجله.",
+        "en": "The Qurʾān forbade gambling (maysir), naming it together with wine, stone altars and divining arrows and commanding believers to avoid them — Sūrat al-Māʾidah, verse 90. Both Ṣaḥīḥ collections report that whoever says to his companion, “Come, let me gamble with you,” should give charity. The gambling forbidden by consensus is when money is stipulated from both sides and the winner takes it.\n\nThe International Islamic Fiqh Academy decided in its resolution no. 127 of 2003 that a contest without a prize is permitted in whatever the Shariah does not forbid and does not lead to neglecting an obligation or doing something forbidden, and that one with a prize is permitted on conditions, among them that the prize not come from all the contestants.\n\nIn **loot boxes** the player pays money to open a box without knowing what is in it. The closest ruling found is fatwa no. 8350 of 2024 from the Egyptian Dār al-Iftāʾ, on “luck box” contests run by websites and platforms, in which the participant pays for each attempt and may receive something or find the box empty. It prohibited them as gambling, and did not mention boxes inside video games specifically. Paying for something whose identity is unknown also raises the question of gharar (uncertainty), and Ṣaḥīḥ Muslim reports that the Prophet ﷺ forbade sales of gharar.\n\nWhat this fatwa prohibits is paying money on chance. It does not address someone who plays a game containing such boxes without buying them, and the reason it gave does not apply to him.",
+        "ru": "Коран запретил азартную игру (майсир), назвав её рядом с вином, жертвенниками и гадальными стрелами и повелев сторониться их, — сура «аль-Маида», аят 90. В обоих «Сахихах» передано, что сказавший товарищу «давай сыграю с тобой на деньги» пусть подаст милостыню. Азартная игра, запрещённая единогласно, — это когда деньги оговорены с обеих сторон и их забирает победитель.\n\nМеждународная академия исламского фикха в решении № 127 за 2003 год постановила, что состязание без приза дозволено во всём, что не запрещено шариатом и не ведёт к упущению обязательного или к запретному, а с призом — при условиях, среди которых то, чтобы приз не складывался из взносов всех участников.\n\nВ **«коробках с добычей»** (лутбоксах) игрок платит деньги, чтобы открыть коробку, не зная её содержимого. Ближайшее из найденного — фетва Дар аль-Ифта Египта № 8350 за 2024 год о состязаниях с «коробками удачи», которые устраивают сайты и платформы: участник платит за каждую попытку и может что-то получить, а может найти коробку пустой. Она запретила их как азартную игру, но о коробках в самих видеоиграх не упомянула. Плата за неизвестное затрагивает и вопрос гарара (неопределённости), а в «Сахихе» Муслима передано, что Пророк ﷺ запретил продажу с гараром.\n\nЗапрещена в этой фетве плата в расчёте на удачу. О том, кто играет в игру с такими коробками, но не покупает их, в ней не говорится, и названная в ней причина к нему не относится.",
+        "es": "El Corán prohibió el juego de azar (maysir), nombrándolo junto con el vino, los altares de piedra y las flechas adivinatorias y ordenando evitarlos —sura al-Māʾidah, aleya 90—. En los dos Ṣaḥīḥ se transmite que quien diga a su compañero «ven, apuesto contigo» debe dar una limosna. El juego de azar prohibido por consenso es aquel en que se estipula dinero de ambas partes y se lo lleva el ganador.\n\nLa Academia Internacional de Fiqh Islámico decidió en su resolución n.º 127, de 2003, que la competición sin premio está permitida en todo lo que la ley islámica no prohíbe y no lleva a descuidar una obligación ni a cometer algo prohibido, y que con premio lo está bajo condiciones, entre ellas que el premio no proceda de todos los participantes.\n\nEn las **cajas de botín** el jugador paga para abrir una caja sin saber qué contiene. Lo más cercano que se ha encontrado es la fetua n.º 8350, de 2024, de la Dār al-Iftāʾ de Egipto, sobre concursos de «cajas de la suerte» organizados por sitios y plataformas: el participante paga por cada intento y puede obtener algo o encontrar la caja vacía. Los prohibió por ser juego de azar, sin mencionar en concreto las cajas de los videojuegos. Pagar por algo cuya naturaleza se desconoce plantea además la cuestión del gharar (incertidumbre), y en el Ṣaḥīḥ de Muslim se transmite que el Profeta ﷺ prohibió la venta con gharar.\n\nLo que esta fetua prohíbe es pagar dinero a la suerte. No trata de quien juega a un juego que tiene esas cajas sin comprarlas, y la causa que menciona no se da en él.",
+        "uk": "Коран заборонив азартну гру (майсір), назвавши її поруч із вином, жертовниками та ворожильними стрілами й повелівши уникати їх, — сура «аль-Маїда», аят 90. В обох «Сахіхах» передано, що той, хто сказав товаришеві «ходи, зіграю з тобою на гроші», хай подасть милостиню. Азартна гра, заборонена одностайно, — це коли гроші обумовлено з обох сторін і їх забирає переможець.\n\nМіжнародна академія ісламського фікгу в рішенні № 127 за 2003 рік постановила, що змагання без призу дозволене в усьому, що не заборонено шаріатом і не веде до занедбання обов'язкового чи до забороненого, а з призом — за умов, серед яких те, щоб приз не складався із внесків усіх учасників.\n\nУ **«скриньках зі здобиччю»** (лутбоксах) гравець платить гроші, щоб відкрити скриньку, не знаючи її вмісту. Найближче зі знайденого — фетва Дар аль-Іфта Єгипту № 8350 за 2024 рік про змагання зі «скриньками удачі», які влаштовують сайти й платформи: учасник платить за кожну спробу й може щось отримати, а може знайти скриньку порожньою. Вона заборонила їх як азартну гру, але про скриньки в самих відеоіграх не згадала. Плата за невідоме зачіпає й питання гарару (невизначеності), а в «Сахіху» Мусліма передано, що Пророк ﷺ заборонив продаж із гараром.\n\nЗаборонена в цій фетві плата в розрахунку на удачу. Про того, хто грає у гру з такими скриньками, але не купує їх, у ній не йдеться, і названа в ній причина його не стосується."
+      }
+    },
+    {
+      "id": "making",
+      "heading": {
+        "ar": "صنع الألعاب وبيعها",
+        "en": "Making and Selling Games",
+        "ru": "Создание и продажа игр",
+        "es": "Crear y vender juegos",
+        "uk": "Створення і продаж ігор"
+      },
+      "body": {
+        "ar": "من أصول هذا الباب ما ذكره ابن عابدين من الحنفية: أن ما تقوم المعصية بعينه يُكره بيعه كآلات المعازف، وما لا تقوم بعينه لا يُكره، كالخشب الذي تُتّخذ منه.\n\nوقرّر مجمع الفقه الإسلامي الدولي في قراره رقم ٢٦٠ جواز إنتاج الألعاب والتجارة فيها إذا خلت من المحظورات السابقة ورُوعيت حقوق الملكية الفكرية.\n\nوأجاز موقع «الإسلام سؤال وجواب»، بإشراف محمد صالح المنجّد، في جوابه رقم ٩٨٧٦٩ برمجة الألعاب وبيعها لمن التزم الضوابط: أن يخلو مضمونها من التعرّي والقمار والسحر والموسيقى وما يطعن في العقيدة، وألا تقوم على مجرّد القتل والسرقة والاعتداء، وأن تُنبّه إلى الأعمار المناسبة وضرر الإفراط.\n\nوأما الشخصيات المرسومة فيها فمسألة مستقلّة، اختلف فيها المعاصرون تبعاً لخلافهم في الصورة الرقمية، وتفصيلها في مقالة التصوير.",
+        "en": "One principle here is what Ibn ʿĀbidīn, a Hanafi, mentioned: it is disliked to sell a thing by which, in itself, the sin is carried out, such as musical instruments, and not disliked to sell a thing by which, in itself, it is not, such as the wood they are made from.\n\nThe International Islamic Fiqh Academy decided in its resolution no. 260 that producing and trading in games is permitted if they are free of the prohibited things mentioned above and intellectual property rights are respected.\n\nThe website Islam Question & Answer, supervised by Muḥammad Ṣāliḥ al-Munajjid, permitted programming and selling games in its answer no. 98769 for those who keep to certain limits. The content should be free of nudity, gambling, magic, music and attacks on the creed. It should not rest merely on killing, theft and aggression, and it should state the suitable ages and warn of the harm of excess.\n\nThe characters drawn in games are a separate question. Contemporary scholars differ over it, following their difference over digital images, and the details are in the article on images.",
+        "ru": "Одну из основ здесь привёл ханафит Ибн Абидин: нежелательно продавать то, самим предметом чего совершается грех, например музыкальные инструменты, и не нежелательно продавать то, самим предметом чего он не совершается, например древесину, из которой их делают.\n\nМеждународная академия исламского фикха в решении № 260 постановила, что создавать игры и торговать ими дозволено, если в них нет названного выше запретного и соблюдены права интеллектуальной собственности.\n\nСайт «Ислам: вопрос и ответ» под руководством Мухаммада Салиха аль-Мунаджжида в ответе № 98769 дозволил программировать и продавать игры тем, кто соблюдает ограничения. В содержании не должно быть наготы, азартной игры, колдовства, музыки и нападок на вероучение; игра не должна сводиться к убийству, воровству и нападению; следует указывать подходящий возраст и предупреждать о вреде чрезмерности.\n\nНарисованные в играх персонажи — отдельный вопрос. Современные учёные расходятся в нём вслед за расхождением о цифровом изображении; подробности — в статье об изображениях.",
+        "es": "Uno de los principios en esta materia es el que mencionó el hanafí Ibn ʿĀbidīn: es reprobable vender aquello con lo que, tal como es, se comete el pecado, como los instrumentos musicales, y no lo es vender aquello con lo que, tal como es, no se comete, como la madera de la que se hacen.\n\nLa Academia Internacional de Fiqh Islámico decidió en su resolución n.º 260 que producir juegos y comerciar con ellos es lícito si están libres de lo prohibido ya mencionado y se respetan los derechos de propiedad intelectual.\n\nEl sitio Islam: Preguntas y Respuestas, supervisado por Muḥammad Ṣāliḥ al-Munajjid, permitió en su respuesta n.º 98769 programar y vender juegos a quien respete ciertos límites. El contenido debe estar libre de desnudez, juego de azar, magia, música y ataques al credo; no debe reducirse a matar, robar y agredir; y conviene indicar las edades adecuadas y advertir del daño del exceso.\n\nLos personajes dibujados en los juegos son una cuestión aparte. Los contemporáneos discrepan sobre ella, siguiendo su discrepancia sobre la imagen digital, y los detalles están en el artículo sobre las imágenes.",
+        "uk": "Одну з основ тут навів ханафіт Ібн Абідін: небажано продавати те, самим предметом чого чиниться гріх, наприклад музичні інструменти, і не небажано продавати те, самим предметом чого він не чиниться, наприклад деревину, з якої їх роблять.\n\nМіжнародна академія ісламського фікгу в рішенні № 260 постановила, що створювати ігри й торгувати ними дозволено, якщо в них немає названого вище забороненого і дотримано прав інтелектуальної власності.\n\nСайт «Іслам: питання і відповіді» під керівництвом Мухаммада Саліха аль-Мунаджжида у відповіді № 98769 дозволив програмувати й продавати ігри тим, хто дотримується обмежень. У змісті не повинно бути наготи, азартної гри, чаклунства, музики й нападок на віровчення; гра не повинна зводитися до вбивства, крадіжки та нападу; слід зазначати відповідний вік і попереджати про шкоду надмірності.\n\nНамальовані в іграх персонажі — окреме питання. Сучасні вчені розходяться в ньому слідом за розходженням щодо цифрового зображення; подробиці — у статті про зображення."
+      }
+    },
+    {
+      "id": "accounts",
+      "heading": {
+        "ar": "بيع العملات والحسابات داخل اللعبة",
+        "en": "Selling In-Game Currency and Accounts",
+        "ru": "Продажа игровой валюты и аккаунтов",
+        "es": "Vender monedas y cuentas dentro del juego",
+        "uk": "Продаж ігрової валюти та акаунтів"
+      },
+      "body": {
+        "ar": "في بعض الألعاب يجمع اللاعب عملة خاصة بها أو يبلغ مرحلة متقدّمة، ثم يبيع ما جمعه أو يبيع حسابه بمال حقيقي.\n\nأجازت دار الإفتاء المصرية ذلك في فتواها رقم ٧٠٥٢ المذكورة، إذا كانت اللعبة نفسها مباحة، وجرى البيع وفق سياسة الاستخدام في اللعبة، ولم يبلغ الإنفاق حدّ الإسراف. ومن كان دون سنّ الرشد فبإذن أبيه أو من يقوم مقامه وتحت إشرافه.\n\nوكثير من الألعاب تمنع شروط استخدامها بيع الحسابات، فيدخل ذلك في القيد الذي ذكرته الفتوى.",
+        "en": "In some games a player collects a currency particular to the game or reaches an advanced level, and then sells what he has collected, or his account, for real money.\n\nThe Egyptian Dār al-Iftāʾ permitted this in the same fatwa, no. 7052, provided the game itself is permissible, the sale follows the game’s terms of use, and the spending does not become extravagant. Someone below the age of legal majority needs the permission and supervision of his father or whoever stands in his place.\n\nThe terms of use of many games prohibit selling accounts, and this falls under the condition stated in the fatwa.",
+        "ru": "В некоторых играх игрок копит особую валюту или достигает высокого уровня, а затем продаёт накопленное или свой аккаунт за настоящие деньги.\n\nДар аль-Ифта Египта дозволила это в той же фетве № 7052, если сама игра дозволена, продажа соответствует правилам пользования игрой и траты не доходят до расточительства. Несовершеннолетнему нужны разрешение и присмотр отца или того, кто его заменяет.\n\nПравила многих игр запрещают продавать аккаунты, и это подпадает под условие, названное в фетве.",
+        "es": "En algunos juegos el jugador acumula una moneda propia del juego o alcanza un nivel avanzado, y luego vende lo acumulado, o su cuenta, por dinero real.\n\nLa Dār al-Iftāʾ de Egipto lo permitió en la misma fetua, la n.º 7052, si el juego en sí es lícito, la venta se ajusta a las condiciones de uso del juego y el gasto no llega al derroche. Quien no ha alcanzado la mayoría de edad necesita el permiso y la supervisión de su padre o de quien haga sus veces.\n\nLas condiciones de uso de muchos juegos prohíben vender cuentas, y esto entra en la condición que menciona la fetua.",
+        "uk": "У деяких іграх гравець накопичує особливу валюту або досягає високого рівня, а потім продає накопичене чи свій акаунт за справжні гроші.\n\nДар аль-Іфта Єгипту дозволила це в тій самій фетві № 7052, якщо сама гра дозволена, продаж відповідає правилам користування грою й витрати не доходять до марнотратства. Неповнолітньому потрібні дозвіл і нагляд батька або того, хто його заміняє.\n\nПравила багатьох ігор забороняють продавати акаунти, і це підпадає під умову, названу у фетві."
+      }
+    },
+    {
+      "id": "close",
+      "heading": {
+        "ar": "خاتمة",
+        "en": "Conclusion",
+        "ru": "Заключение",
+        "es": "Conclusión",
+        "uk": "Висновок"
+      },
+      "body": {
+        "ar": "لا نصّ في المذاهب الأربعة على الألعاب الإلكترونية. والمنصوص عندهم أصول: تحريم القمار بالإجماع، والمنع من النرد، والخلاف في الشطرنج، واختلاف القيود في اللعب بلا عوض.\n\nوالقرارات والفتاوى المعاصرة المذكورة هنا تنظر إلى مضمون اللعبة وأثرها: فما خلا من القمار والمحرّمات ولم يشغل عن واجب أجازته بشروطه، وما دُفع فيه المال على الحظّ منعته. وهي أقوال جهات بعينها، وقد يفتي غيرها بخلافها، فمن احتاج إلى حكم في حاله سأل من يثق بعلمه.",
+        "en": "The four schools contain no text on video games. What they do contain is principles: gambling is forbidden by consensus, nard is rejected, chess is disputed, and the limits on play without a stake differ.\n\nThe contemporary resolutions and fatwas cited here look at a game’s content and effect. They permit, with conditions, what is free of gambling and forbidden things and does not distract from an obligation, and they prohibit paying money on chance. They are the rulings of particular bodies, and others may rule differently, so whoever needs a ruling for his own case should ask someone whose knowledge he trusts.",
+        "ru": "В четырёх мазхабах нет текста о видеоиграх. Есть основы: единогласный запрет азартной игры, неприятие нард, разногласие о шахматах и разные ограничения для игры без ставки.\n\nПриведённые здесь современные решения и фетвы смотрят на содержание игры и её последствия. Свободное от азарта и запретного и не отвлекающее от обязательного они дозволяют с условиями, а плату в расчёте на удачу запрещают. Это решения определённых инстанций, и другие могут решить иначе, поэтому тому, кому нужно решение для своего случая, следует спросить того, чьим знаниям он доверяет.",
+        "es": "En las cuatro escuelas no hay ningún texto sobre los videojuegos. Lo que hay son principios: el juego de azar está prohibido por consenso, el nard se rechaza, el ajedrez se discute y los límites del juego sin apuesta varían.\n\nLas resoluciones y fetuas contemporáneas citadas aquí atienden al contenido del juego y a su efecto. Permiten, con condiciones, lo que está libre de azar y de cosas prohibidas y no distrae de una obligación, y prohíben pagar dinero a la suerte. Son dictámenes de instancias concretas, y otras pueden dictaminar de otro modo; quien necesite una norma para su caso debe preguntar a alguien en cuyo saber confíe.",
+        "uk": "У чотирьох мазгабах немає тексту про відеоігри. Є основи: одностайна заборона азартної гри, неприйняття нард, розбіжність щодо шахів і різні обмеження для гри без ставки.\n\nНаведені тут сучасні рішення й фетви дивляться на зміст гри та її наслідки. Вільне від азарту й забороненого, що не відволікає від обов'язкового, вони дозволяють з умовами, а плату в розрахунку на удачу забороняють. Це рішення певних інстанцій, й інші можуть вирішити інакше, тому той, кому потрібне рішення для свого випадку, має запитати того, чиїм знанням він довіряє."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "ar": "صحيح البخاري",
+      "en": "Ṣaḥīḥ al-Bukhārī",
+      "ru": "«Сахих аль-Бухари»",
+      "es": "Ṣaḥīḥ al-Bukhārī",
+      "uk": "«Сахіх аль-Бухарі»"
+    },
+    {
+      "ar": "صحيح مسلم",
+      "en": "Ṣaḥīḥ Muslim",
+      "ru": "«Сахих Муслим»",
+      "es": "Ṣaḥīḥ Muslim",
+      "uk": "«Сахіх Муслім»"
+    },
+    {
+      "ar": "سنن أبي داود",
+      "en": "Sunan Abī Dāwūd",
+      "ru": "«Сунан Абу Дауда»",
+      "es": "Sunan Abī Dāwūd",
+      "uk": "«Сунан Абу Дауда»"
+    },
+    {
+      "ar": "الدر المختار",
+      "en": "Al-Durr al-Mukhtār",
+      "ru": "«Ад-Дурр аль-Мухтар»",
+      "es": "Al-Durr al-Mukhtār",
+      "uk": "«Ад-Дурр аль-Мухтар»"
+    },
+    {
+      "ar": "رد المحتار",
+      "en": "Radd al-Muḥtār",
+      "ru": "«Радд аль-Мухтар»",
+      "es": "Radd al-Muḥtār",
+      "uk": "«Радд аль-Мухтар»"
+    },
+    {
+      "ar": "حاشية الدسوقي",
+      "en": "Ḥāshiyat al-Dasūqī",
+      "ru": "«Хашият ад-Дасуки»",
+      "es": "Ḥāshiyat al-Dasūqī",
+      "uk": "«Хашіят ад-Дасукі»"
+    },
+    {
+      "ar": "تحفة المحتاج",
+      "en": "Tuḥfat al-Muḥtāj",
+      "ru": "«Тухфат аль-Мухтадж»",
+      "es": "Tuḥfat al-Muḥtāj",
+      "uk": "«Тухфат аль-Мухтадж»"
+    },
+    {
+      "ar": "كشاف القناع",
+      "en": "Kashshāf al-Qināʿ",
+      "ru": "«Кашшаф аль-Кина»",
+      "es": "Kashshāf al-Qināʿ",
+      "uk": "«Кашшаф аль-Кіна»"
+    },
+    {
+      "ar": "قرارات مجمع الفقه الإسلامي الدولي",
+      "en": "Resolutions of the International Islamic Fiqh Academy",
+      "ru": "«Решения Международной академии исламского фикха»",
+      "es": "Resoluciones de la Academia Internacional de Fiqh Islámico",
+      "uk": "«Рішення Міжнародної академії ісламського фікгу»"
+    },
+    {
+      "ar": "فتاوى دار الإفتاء المصرية",
+      "en": "Fatwas of the Egyptian Dār al-Iftāʾ",
+      "ru": "«Фетвы Дар аль-Ифта Египта»",
+      "es": "Fetuas de la Dār al-Iftāʾ de Egipto",
+      "uk": "«Фетви Дар аль-Іфта Єгипту»"
+    },
+    {
+      "ar": "فتاوى موقع الإسلام سؤال وجواب",
+      "en": "Fatwas of the website Islam Question & Answer",
+      "ru": "«Фетвы сайта „Ислам: вопрос и ответ“»",
+      "es": "Fetuas del sitio Islam: Preguntas y Respuestas",
+      "uk": "«Фетви сайту „Іслам: питання і відповіді“»"
+    }
+  ],
+  "addedAt": "2027-01-02"
+}

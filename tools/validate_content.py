@@ -146,7 +146,7 @@ def check_localized(obj, where, *, required=True, allow_pending_wording=False):
         if lang in ("ru", "uk"):
             # A Latin or Turkish look-alike inside a Cyrillic word (а/a, і/i, і/ı).
             # The eye cannot see it, but it silently breaks search and sorting.
-            for word in val.split():
+            for word in re.sub(r"[„“”]", " ", val).split():
                 if CYRILLIC.search(word) and LATIN_LOOKALIKE.search(word):
                     err(f"{where}.{lang}: Latin look-alike inside a Cyrillic word — {word}")
         if not allow_pending_wording and (PLACEHOLDERS.search(val) or PLACEHOLDER_TOKENS.search(val)):

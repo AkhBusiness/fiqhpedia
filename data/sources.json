@@ -3,7 +3,7 @@
     {
       "ar": "الشرح الكبير",
       "school": "maliki",
-      "cited": 144,
+      "cited": 148,
       "en": "Al-Sharḥ al-Kabīr",
       "ru": "«Аш-Шарх аль-Кабир»",
       "es": "Al-Sharḥ al-Kabīr",
@@ -12,7 +12,7 @@
     {
       "ar": "كشاف القناع",
       "school": "hanbali",
-      "cited": 143,
+      "cited": 148,
       "en": "Kashshāf al-Qināʿ",
       "ru": "«Кашшаф аль-Кина»",
       "es": "Kashshāf al-Qināʿ",
@@ -21,7 +21,7 @@
     {
       "ar": "رد المحتار",
       "school": "hanafi",
-      "cited": 138,
+      "cited": 143,
       "en": "Radd al-Muḥtār",
       "ru": "«Радд аль-Мухтар»",
       "es": "Radd al-Muḥtār",
@@ -30,7 +30,7 @@
     {
       "ar": "منهاج الطالبين",
       "school": "shafii",
-      "cited": 132,
+      "cited": 133,
       "en": "Minhāj al-Ṭālibīn",
       "ru": "«Минхадж ат-Талибин»",
       "es": "Minhāj al-Ṭālibīn",
@@ -48,47 +48,47 @@
     {
       "ar": "المجموع",
       "school": "shafii",
-      "cited": 108,
+      "cited": 95,
       "en": "Al-Majmūʿ",
       "ru": "«Аль-Маджму»",
       "es": "Al-Majmūʿ",
       "uk": "«Аль-Маджму»"
     },
     {
+      "ar": "مغني المحتاج",
+      "school": "shafii",
+      "cited": 81,
+      "en": "Mughnī al-Muḥtāj",
+      "ru": "«Мугни аль-Мухтадж»",
+      "es": "Mughnī al-Muḥtāj",
+      "uk": "«Мугні аль-Мухтадж»"
+    },
+    {
       "ar": "مواهب الجليل",
       "school": "maliki",
-      "cited": 79,
+      "cited": 80,
       "en": "Mawāhib al-Jalīl",
       "ru": "«Мавахиб аль-Джалиль»",
       "es": "Mawāhib al-Jalīl",
       "uk": "«Мавагіб аль-Джаліль»"
     },
     {
-      "ar": "الأم",
-      "school": "shafii",
-      "cited": 75,
-      "en": "Al-Umm",
-      "ru": "«Аль-Умм»",
-      "es": "Al-Umm",
-      "uk": "«Аль-Умм»"
-    },
-    {
-      "ar": "المدونة",
-      "school": "maliki",
-      "cited": 75,
-      "en": "Al-Mudawwanah",
-      "ru": "«Аль-Мудаввана»",
-      "es": "Al-Mudawwanah",
-      "uk": "«Аль-Мудаввана»"
-    },
-    {
       "ar": "المغني",
       "school": "hanbali",
-      "cited": 75,
+      "cited": 76,
       "en": "Al-Mughnī",
       "ru": "«Аль-Мугни»",
       "es": "Al-Mughnī",
       "uk": "«Аль-Мугні»"
+    },
+    {
+      "ar": "المدونة",
+      "school": "maliki",
+      "cited": 74,
+      "en": "Al-Mudawwanah",
+      "ru": "«Аль-Мудаввана»",
+      "es": "Al-Mudawwanah",
+      "uk": "«Аль-Мудаввана»"
     },
     {
       "ar": "الكافي",
@@ -109,18 +109,18 @@
       "uk": "«Табйін аль-Хакаїк»"
     },
     {
-      "ar": "مغني المحتاج",
+      "ar": "الأم",
       "school": "shafii",
-      "cited": 63,
-      "en": "Mughnī al-Muḥtāj",
-      "ru": "«Мугни аль-Мухтадж»",
-      "es": "Mughnī al-Muḥtāj",
-      "uk": "«Мугні аль-Мухтадж»"
+      "cited": 69,
+      "en": "Al-Umm",
+      "ru": "«Аль-Умм»",
+      "es": "Al-Umm",
+      "uk": "«Аль-Умм»"
     },
     {
       "ar": "حاشية الدسوقي",
       "school": "maliki",
-      "cited": 61,
+      "cited": 65,
       "en": "Ḥāshiyat al-Dasūqī",
       "ru": "«Хашият ад-Дасуки»",
       "es": "Ḥāshiyat al-Dasūqī",
@@ -145,27 +145,27 @@
       "uk": "«Маракі аль-Фалях»"
     },
     {
-      "ar": "شرح منتهى الإرادات",
-      "school": "hanbali",
-      "cited": 38,
-      "en": "Sharḥ Muntahā al-Irādāt",
-      "ru": "«Шарх Мунтаха аль-Ирадат»",
-      "es": "Sharḥ Muntahā al-Irādāt",
-      "uk": "«Шарх Мунтаха аль-Ірадат»"
-    },
-    {
       "ar": "تحفة المحتاج",
       "school": "shafii",
-      "cited": 36,
+      "cited": 46,
       "en": "Tuḥfat al-Muḥtāj",
       "ru": "«Тухфат аль-Мухтадж»",
       "es": "Tuḥfat al-Muḥtāj",
       "uk": "«Тухфат аль-Мухтадж»"
     },
     {
+      "ar": "شرح منتهى الإرادات",
+      "school": "hanbali",
+      "cited": 41,
+      "en": "Sharḥ Muntahā al-Irādāt",
+      "ru": "«Шарх Мунтаха аль-Ирадат»",
+      "es": "Sharḥ Muntahā al-Irādāt",
+      "uk": "«Шарх Мунтаха аль-Ірадат»"
+    },
+    {
       "ar": "الدر المختار",
       "school": "hanafi",
-      "cited": 33,
+      "cited": 36,
       "en": "Al-Durr al-Mukhtār",
       "ru": "«Ад-Дурр аль-Мухтар»",
       "es": "Al-Durr al-Mukhtār",
@@ -174,7 +174,7 @@
     {
       "ar": "الإنصاف",
       "school": "hanbali",
-      "cited": 31,
+      "cited": 35,
       "en": "Al-Inṣāf",
       "ru": "«Аль-Инсаф»",
       "es": "Al-Inṣāf",
@@ -192,7 +192,7 @@
     {
       "ar": "الخرشي على خليل",
       "school": "maliki",
-      "cited": 17,
+      "cited": 18,
       "en": "Al-Kharashī ʿalā Khalīl",
       "ru": "«Аль-Хараши аля Халиль»",
       "es": "Al-Kharashī ʿalā Khalīl",
@@ -201,11 +201,20 @@
     {
       "ar": "الشرح الصغير",
       "school": "maliki",
-      "cited": 10,
+      "cited": 15,
       "en": "Al-Sharḥ al-Ṣaghīr",
       "ru": "«Аш-Шарх ас-Сагир»",
       "es": "Al-Sharḥ al-Ṣaghīr",
       "uk": "«Аш-Шарх ас-Сагір»"
+    },
+    {
+      "ar": "روضة الطالبين",
+      "school": "shafii",
+      "cited": 5,
+      "en": "Rawḍat al-Ṭālibīn",
+      "ru": "«Равдат ат-Талибин»",
+      "es": "Rawḍat al-Ṭālibīn",
+      "uk": "«Равдат ат-Талібін»"
     },
     {
       "ar": "بدائع الصنائع",
@@ -217,6 +226,15 @@
       "uk": "«Бадаї ас-Санаї»"
     },
     {
+      "ar": "نهاية المحتاج",
+      "school": "shafii",
+      "cited": 4,
+      "en": "Nihāyat al-Muḥtāj",
+      "ru": "«Нихаят аль-Мухтадж»",
+      "es": "Nihāyat al-Muḥtāj",
+      "uk": "«Ніхаят аль-Мухтадж»"
+    },
+    {
       "ar": "التاج والإكليل",
       "school": "maliki",
       "cited": 3,
@@ -226,15 +244,6 @@
       "uk": "«Ат-Тадж ва-ль-Іклиль»"
     },
     {
-      "ar": "روضة الطالبين",
-      "school": "shafii",
-      "cited": 3,
-      "en": "Rawḍat al-Ṭālibīn",
-      "ru": "«Равдат ат-Талибин»",
-      "es": "Rawḍat al-Ṭālibīn",
-      "uk": "«Равдат ат-Талібін»"
-    },
-    {
       "ar": "مطالب أولي النهى",
       "school": "hanbali",
       "cited": 2,
@@ -242,15 +251,6 @@
       "ru": "«Маталиб ули ан-Нуха»",
       "es": "Maṭālib Ūlī al-Nuhā",
       "uk": "«Маталіб улі ан-Нуха»"
-    },
-    {
-      "ar": "نهاية المحتاج",
-      "school": "shafii",
-      "cited": 2,
-      "en": "Nihāyat al-Muḥtāj",
-      "ru": "«Нихаят аль-Мухтадж»",
-      "es": "Nihāyat al-Muḥtāj",
-      "uk": "«Ніхаят аль-Мухтадж»"
     },
     {
       "ar": "البناية",
@@ -435,6 +435,41 @@
       "ru": "«Закон о собственности замужних женщин» 1882 года",
       "es": "Ley de Propiedad de las Mujeres Casadas de 1882",
       "uk": "«Закон про власність заміжніх жінок» 1882 року"
+    },
+    {
+      "ar": "فتاوى دار الإفتاء المصرية",
+      "en": "Fatwas of the Egyptian Dār al-Iftāʾ",
+      "ru": "«Фетвы Дар аль-Ифта Египта»",
+      "es": "Fetuas de la Dār al-Iftāʾ de Egipto",
+      "uk": "«Фетви Дар аль-Іфта Єгипту»"
+    },
+    {
+      "ar": "قرارات مجمع الفقه الإسلامي الدولي",
+      "en": "Resolutions of the International Islamic Fiqh Academy",
+      "ru": "«Решения Международной академии исламского фикха»",
+      "es": "Resoluciones de la Academia Internacional de Fiqh Islámico",
+      "uk": "«Рішення Міжнародної академії ісламського фікгу»"
+    },
+    {
+      "ar": "فتاوى موقع الإسلام سؤال وجواب",
+      "en": "Fatwas of the website Islam Question & Answer",
+      "ru": "«Фетвы сайта „Ислам: вопрос и ответ“»",
+      "es": "Fetuas del sitio Islam: Preguntas y Respuestas",
+      "uk": "«Фетви сайту „Іслам: питання і відповіді“»"
+    },
+    {
+      "ar": "فتاوى ابن باز",
+      "en": "Fatwas of Ibn Bāz",
+      "ru": "«Фетвы Ибн База»",
+      "es": "Fetuas de Ibn Bāz",
+      "uk": "«Фетви Ібн База»"
+    },
+    {
+      "ar": "سنن أبي داود",
+      "en": "Sunan Abī Dāwūd",
+      "ru": "«Сунан Абу Дауда»",
+      "es": "Sunan Abī Dāwūd",
+      "uk": "«Сунан Абу Дауда»"
     }
   ]
 }

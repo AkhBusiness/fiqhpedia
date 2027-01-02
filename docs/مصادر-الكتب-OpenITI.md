@@ -18,6 +18,8 @@
 | المجموع | شافعي | https://raw.githubusercontent.com/OpenITI/0700AH/master/data/0676Nawawi/0676Nawawi.Majmuc/0676Nawawi.Majmuc.JK000913-ara1 |
 | روضة الطالبين | شافعي | https://raw.githubusercontent.com/OpenITI/0700AH/master/data/0676Nawawi/0676Nawawi.RawdatTalibin/0676Nawawi.RawdatTalibin.JK000192-ara1 |
 | تحفة المحتاج | شافعي | https://raw.githubusercontent.com/OpenITI/0975AH/master/data/0974IbnHajarHaytami/0974IbnHajarHaytami.TuhfatMuhtaj/0974IbnHajarHaytami.TuhfatMuhtaj.Shamela0009059BK1-ara1 |
+| الأم | شافعي | https://raw.githubusercontent.com/OpenITI/0225AH/master/data/0204Shafici/0204Shafici.Umm/0204Shafici.Umm.Shamela0001655-ara1 |
+| نهاية المحتاج | شافعي | https://raw.githubusercontent.com/OpenITI/1025AH/master/data/1004ShamsDinRamli/1004ShamsDinRamli.NihayatMuhtaj/1004ShamsDinRamli.NihayatMuhtaj.JK007135-ara1 |
 | مغني المحتاج | شافعي | https://raw.githubusercontent.com/OpenITI/1000AH/master/data/0977KhatibShirbini/0977KhatibShirbini.MughniMuhtaj/0977KhatibShirbini.MughniMuhtaj.Shamela0011444BK2-ara1 |
 | المغني | حنبلي | https://raw.githubusercontent.com/OpenITI/0625AH/master/data/0620IbnQudamaMaqdisi/0620IbnQudamaMaqdisi.Mughni/0620IbnQudamaMaqdisi.Mughni.JK000154-ara1 |
 | زاد المستقنع | حنبلي | https://raw.githubusercontent.com/OpenITI/0975AH/master/data/0968IbnAhmadAbuNajaHajjawi/0968IbnAhmadAbuNajaHajjawi.ZadMustaqnic/0968IbnAhmadAbuNajaHajjawi.ZadMustaqnic.Shamela0011230-ara1 |

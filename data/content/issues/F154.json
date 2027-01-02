@@ -1,0 +1,148 @@
+{
+  "ref": "F154",
+  "addedAt": "2027-01-02",
+  "id": "muamalat-3",
+  "bookId": "muamalat",
+  "seq": 3,
+  "chapter": {
+    "ar": "باب السبق",
+    "en": "Chapter of Competitions",
+    "ru": "Раздел о состязаниях",
+    "es": "Capítulo de las competiciones",
+    "uk": "Розділ про змагання"
+  },
+  "title": {
+    "ar": "حكم المسابقة والألعاب البدنية بلا عوض",
+    "en": "Races and Physical Games Without a Stake",
+    "ru": "Состязания и физические игры без ставки",
+    "es": "Carreras y juegos físicos sin premio apostado",
+    "uk": "Змагання та фізичні ігри без ставки"
+  },
+  "summary": {
+    "ar": "ما حكم المسابقة على الأقدام والمصارعة واللعب بالكرة ونحوها إذا لم يكن فيها عوض؟",
+    "en": "What is the ruling on foot races, wrestling, ball games and the like when nothing is staked on them?",
+    "ru": "Каково постановление о беге наперегонки, борьбе, игре в мяч и подобном, если на них ничего не ставят?",
+    "es": "¿Cuál es la norma sobre las carreras a pie, la lucha, los juegos de pelota y similares cuando no hay nada en juego?",
+    "uk": "Яке рішення щодо бігу наввипередки, боротьби, гри в м'яч тощо, якщо на них нічого не ставлять?"
+  },
+  "rulings": {
+    "hanafi": {
+      "grade": "mubah",
+      "text": {
+        "ar": "تجوز المسابقة بلا عوض في كل ما يعلّم الفروسية ويعين على الجهاد، كالسباق على الأقدام والمصارعة، ومنه اللعب بالكرة بالصولجان (عصا معقوفة الرأس) للتدرّب على الفروسية؛ وتُكره المصارعة إن كانت للتلهّي.",
+        "en": "Competing without a stake is permitted in everything that teaches horsemanship and helps in jihad, such as foot races and wrestling. This includes playing ball with the ṣawlajān (a stick with a hooked end) as training in horsemanship. Wrestling merely for amusement is disliked.",
+        "ru": "Состязаться без ставки дозволено во всём, что учит верховому искусству и помогает в джихаде, например в беге и борьбе. Сюда относится и игра в мяч с помощью савладжана (клюшки с загнутым концом) ради упражнения в верховом искусстве. Борьба ради одной забавы нежелательна.",
+        "es": "Se permite competir sin apuesta en todo lo que enseña la equitación y ayuda en el yihad, como las carreras a pie y la lucha. Ello incluye jugar a la pelota con el ṣawlajān (un bastón de punta curvada) para ejercitarse en la equitación. La lucha por mera diversión es reprobable.",
+        "uk": "Змагатися без ставки дозволено в усьому, що вчить верхового мистецтва й допомагає в джихаді, наприклад у бігу та боротьбі. Сюди належить і гра в м'яч за допомогою савладжана (ключки із загнутим кінцем) заради вправляння у верховому мистецтві. Боротьба заради самої лише забави небажана."
+      },
+      "sources": [
+        {
+          "ar": "الدر المختار",
+          "en": "Al-Durr al-Mukhtār",
+          "ru": "«Ад-Дурр аль-Мухтар»",
+          "es": "Al-Durr al-Mukhtār",
+          "uk": "«Ад-Дурр аль-Мухтар»"
+        },
+        {
+          "ar": "رد المحتار",
+          "en": "Radd al-Muḥtār",
+          "ru": "«Радд аль-Мухтар»",
+          "es": "Radd al-Muḥtār",
+          "uk": "«Радд аль-Мухтар»"
+        }
+      ]
+    },
+    "maliki": {
+      "grade": "mubah",
+      "text": {
+        "ar": "تجوز المسابقة بلا عوض بالجري على الأقدام والمصارعة والرمي بالأحجار ونحوها، بشرط أن يُقصد بها التدرّب على قتال العدوّ؛ فإن كانت لمجرّد اللهو والمغالبة لم تجز.",
+        "en": "Competing without a stake in running, wrestling, throwing stones and the like is permitted on condition that it is intended as training for fighting the enemy. If it is merely for amusement and for outdoing one another, it is not permitted.",
+        "ru": "Состязаться без ставки в беге, борьбе, метании камней и подобном дозволено при условии, что целью служит подготовка к сражению с врагом. Если же это делается ради одной забавы и превосходства друг над другом, это не дозволено.",
+        "es": "Se permite competir sin apuesta en carreras a pie, lucha, lanzamiento de piedras y similares, a condición de que la intención sea entrenarse para combatir al enemigo. Si es por mera diversión y por superarse unos a otros, no se permite.",
+        "uk": "Змагатися без ставки в бігу, боротьбі, метанні каміння тощо дозволено за умови, що метою є підготовка до бою з ворогом. Якщо ж це роблять заради самої забави та переваги одне над одним, це не дозволено."
+      },
+      "sources": [
+        {
+          "ar": "الشرح الكبير",
+          "en": "Al-Sharḥ al-Kabīr",
+          "ru": "«Аш-Шарх аль-Кабир»",
+          "es": "Al-Sharḥ al-Kabīr",
+          "uk": "«Аш-Шарх аль-Кабір»"
+        },
+        {
+          "ar": "حاشية الدسوقي",
+          "en": "Ḥāshiyat al-Dasūqī",
+          "ru": "«Хашият ад-Дасуки»",
+          "es": "Ḥāshiyat al-Dasūqī",
+          "uk": "«Хашіят ад-Дасукі»"
+        },
+        {
+          "ar": "الشرح الصغير",
+          "en": "Al-Sharḥ al-Ṣaghīr",
+          "ru": "«Аш-Шарх ас-Сагир»",
+          "es": "Al-Sharḥ al-Ṣaghīr",
+          "uk": "«Аш-Шарх ас-Сагір»"
+        }
+      ]
+    },
+    "shafii": {
+      "grade": "mubah",
+      "text": {
+        "ar": "تُباح المسابقة بلا عوض على الأقدام والسباحة وبالسفن، والمصارعة، واللعب بالكرة بالصولجان (عصا معقوفة الرأس) ونحو ذلك، ولا تصحّ في شيء منه بعوض.",
+        "en": "It is permitted to compete without a stake in running, swimming, boats and wrestling, and to play ball with the ṣawlajān (a stick with a hooked end), and the like. None of these is valid with a stake.",
+        "ru": "Дозволено состязаться без ставки в беге, плавании, на судах и в борьбе, играть в мяч с помощью савладжана (клюшки с загнутым концом) и тому подобное. Со ставкой ни одно из этих состязаний не действительно.",
+        "es": "Se permite competir sin apuesta en carreras a pie, natación, embarcaciones y lucha, jugar a la pelota con el ṣawlajān (un bastón de punta curvada) y cosas similares. Ninguna de ellas es válida con premio apostado.",
+        "uk": "Дозволено змагатися без ставки в бігу, плаванні, на суднах і в боротьбі, грати в м'яч за допомогою савладжана (ключки із загнутим кінцем) тощо. Зі ставкою жодне з цих змагань не є дійсним."
+      },
+      "sources": [
+        {
+          "ar": "منهاج الطالبين",
+          "en": "Minhāj al-Ṭālibīn",
+          "ru": "«Минхадж ат-Талибин»",
+          "es": "Minhāj al-Ṭālibīn",
+          "uk": "«Мінхадж ат-Талібін»"
+        },
+        {
+          "ar": "تحفة المحتاج",
+          "en": "Tuḥfat al-Muḥtāj",
+          "ru": "«Тухфат аль-Мухтадж»",
+          "es": "Tuḥfat al-Muḥtāj",
+          "uk": "«Тухфат аль-Мухтадж»"
+        },
+        {
+          "ar": "مغني المحتاج",
+          "en": "Mughnī al-Muḥtāj",
+          "ru": "«Мугни аль-Мухтадж»",
+          "es": "Mughnī al-Muḥtāj",
+          "uk": "«Мугні аль-Мухтадж»"
+        }
+      ]
+    },
+    "hanbali": {
+      "grade": "mubah",
+      "text": {
+        "ar": "تجوز المسابقة بلا عوض على الأقدام وبالسفن ونحوها، وتجوز المصارعة ورفع الأحجار لمعرفة الأشدّ؛ ويُكره ما يسمّى لعباً إلا ما أعان على قتال العدوّ، وذكر البهوتي في موضع آخر أن الأصل إباحة اللعب إذا خلا من الضرر ولم يشغل عن واجب.",
+        "en": "Competing without a stake on foot, by boat and the like is permitted, as are wrestling and lifting stones to see who is strongest. Whatever is called play is disliked unless it helps in fighting the enemy, though al-Buhūtī states elsewhere that play is permitted in principle when it is harmless and does not distract from an obligation.",
+        "ru": "Состязаться без ставки в беге, на судах и тому подобном дозволено; дозволены также борьба и поднятие камней, чтобы узнать, кто сильнее. Всё, что называется игрой, нежелательно, кроме помогающего в сражении с врагом; однако в другом месте аль-Бухути говорит, что игра в основе дозволена, если она безвредна и не отвлекает от обязательного.",
+        "es": "Se permite competir sin apuesta a pie, en embarcaciones y similares, así como la lucha y levantar piedras para saber quién es el más fuerte. Es reprobable todo lo que se llama juego, salvo lo que ayude a combatir al enemigo; no obstante, al-Buhūtī afirma en otro lugar que el juego es, en principio, lícito si no causa daño ni distrae de una obligación.",
+        "uk": "Змагатися без ставки в бігу, на суднах тощо дозволено; дозволено також боротьбу й піднімання каміння, щоб дізнатися, хто сильніший. Усе, що називають грою, небажане, крім того, що допомагає в бою з ворогом; однак в іншому місці аль-Бухуті каже, що гра в основі дозволена, якщо вона нешкідлива й не відволікає від обов'язкового."
+      },
+      "sources": [
+        {
+          "ar": "المغني",
+          "en": "Al-Mughnī",
+          "ru": "«Аль-Мугни»",
+          "es": "Al-Mughnī",
+          "uk": "«Аль-Мугні»"
+        },
+        {
+          "ar": "كشاف القناع",
+          "en": "Kashshāf al-Qināʿ",
+          "ru": "«Кашшаф аль-Кина»",
+          "es": "Kashshāf al-Qināʿ",
+          "uk": "«Кашшаф аль-Кіна»"
+        }
+      ]
+    }
+  }
+}

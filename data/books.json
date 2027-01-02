@@ -759,10 +759,21 @@
         },
         {
           "name": "السبق",
-          "status": "⬜",
+          "status": "✅",
           "planned": null,
-          "written": 0,
-          "refs": []
+          "written": 3,
+          "refs": [
+            "F152",
+            "F153",
+            "F154"
+          ],
+          "chapter": {
+            "ar": "باب السبق",
+            "en": "Chapter of Competitions",
+            "ru": "Раздел о состязаниях",
+            "es": "Capítulo de las competiciones",
+            "uk": "Розділ про змагання"
+          }
         },
         {
           "name": "العارية",
@@ -798,9 +809,26 @@
           "planned": null,
           "written": 0,
           "refs": []
+        },
+        {
+          "name": "التصوير",
+          "status": "✅",
+          "planned": null,
+          "written": 2,
+          "refs": [
+            "F155",
+            "F156"
+          ],
+          "chapter": {
+            "ar": "باب التصوير",
+            "en": "Chapter of Image-Making",
+            "ru": "Раздел об изображениях",
+            "es": "Capítulo de las imágenes",
+            "uk": "Розділ про зображення"
+          }
         }
       ],
-      "written": 0
+      "written": 5
     },
     {
       "id": "nikah",

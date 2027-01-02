@@ -92,20 +92,13 @@
     },
     "shafii": {
       "text": {
-        "ar": "الشهادة ركنٌ من أركان النكاح وشرطٌ لصحّته، فلا ينعقد إلا بحضور شاهدَين. ويُشترط فيهما: الحرّية، والذكورة، والعقل، والبلوغ، والإسلام، والعدالة ولو مستورة، والسمع، والبصر، وفهم لغة العقد.",
-        "en": "Witnessing is a pillar of marriage and a condition of its validity, so it is not concluded except in the presence of two witnesses. Required of them are: freedom, being male, sound mind, majority, Islam, uprightness even if only outwardly known (mastūr), hearing, sight, and understanding of the language of the contract.",
-        "ru": "Свидетельство есть столп брака и условие его действительности, и он не заключается иначе как в присутствии двух свидетелей. От них требуются: свобода, мужской пол, разум, совершеннолетие, ислам, праведность, хотя бы внешняя, слух, зрение и понимание языка договора.",
-        "es": "El testimonio es pilar del matrimonio y condición de su validez, de modo que no se concluye sino en presencia de dos testigos. Se les exige: libertad, ser varón, juicio, mayoría de edad, islam, rectitud aunque sea solo aparente, oído, vista y comprensión de la lengua del contrato.",
-        "uk": "Свідчення є стовпом шлюбу та умовою його дійсності, тож він не укладається інакше як у присутності двох свідків. Від них вимагаються: свобода, чоловіча стать, розум, повноліття, іслам, праведність, хоча б зовнішня, слух, зір і розуміння мови договору."
+        "ar": "الشهادة ركنٌ من أركان النكاح وشرطٌ لصحّته، فلا ينعقد إلا بحضور شاهدَين. ويُشترط فيهما: الحرّية، والذكورة، والعقل، والبلوغ، والإسلام، والعدالة ولو مستورة، والسمع، والبصر، والنطق، والرشد، والضبط، وفهم لغة العقد، وألا يكون أحدهما الوليَّ المتعيّن للتزويج ولو وكّل غيره.",
+        "en": "Witnessing is a pillar of marriage and a condition of its validity, so it is not concluded except in the presence of two witnesses. Required of them are: freedom, being male, sound mind, majority, Islam, uprightness even if only outwardly known (mastūr), hearing, sight, speech, prudence (rushd), accurate retention (ḍabṭ), and understanding of the language of the contract; and neither of them may be the guardian to whom giving her in marriage specifically falls, even if he appoints another as his agent.",
+        "ru": "Свидетельство есть столп брака и условие его действительности, и он не заключается иначе как в присутствии двух свидетелей. От них требуются: свобода, мужской пол, разум, совершеннолетие, ислам, праведность, хотя бы внешняя, слух, зрение, способность говорить, рассудительность, надёжная память и понимание языка договора, а также чтобы ни один из них не был тем опекуном, которому одному надлежит выдать её замуж, даже если он поручил это другому.",
+        "es": "El testimonio es pilar del matrimonio y condición de su validez, de modo que no se concluye sino en presencia de dos testigos. Se les exige: libertad, ser varón, juicio, mayoría de edad, islam, rectitud aunque sea solo aparente, oído, vista, habla, capacidad de regirse a sí mismo (rushd), exactitud al retener lo oído (ḍabṭ) y comprensión de la lengua del contrato; y que ninguno de los dos sea el tutor a quien corresponde en exclusiva casarla, aunque haya apoderado a otro.",
+        "uk": "Свідчення є стовпом шлюбу та умовою його дійсності, тож він не укладається інакше як у присутності двох свідків. Від них вимагаються: свобода, чоловіча стать, розум, повноліття, іслам, праведність, хоча б зовнішня, слух, зір, здатність говорити, розсудливість, надійна пам'ять і розуміння мови договору, а також щоб жоден із них не був тим опікуном, якому одному належить видати її заміж, навіть якщо він доручив це іншому."
       },
       "sources": [
-        {
-          "ar": "الأم",
-          "en": "Al-Umm",
-          "ru": "«Аль-Умм»",
-          "es": "Al-Umm",
-          "uk": "«Аль-Умм»"
-        },
         {
           "ar": "منهاج الطالبين",
           "en": "Minhāj al-Ṭālibīn",
@@ -114,11 +107,18 @@
           "uk": "«Мінхадж ат-Талібін»"
         },
         {
-          "ar": "المجموع",
-          "en": "Al-Majmūʿ",
-          "ru": "«Аль-Маджму»",
-          "es": "Al-Majmūʿ",
-          "uk": "«Аль-Маджму»"
+          "ar": "مغني المحتاج",
+          "en": "Mughnī al-Muḥtāj",
+          "ru": "«Мугни аль-Мухтадж»",
+          "es": "Mughnī al-Muḥtāj",
+          "uk": "«Мугні аль-Мухтадж»"
+        },
+        {
+          "ar": "تحفة المحتاج",
+          "en": "Tuḥfat al-Muḥtāj",
+          "ru": "«Тухфат аль-Мухтадж»",
+          "es": "Tuḥfat al-Muḥtāj",
+          "uk": "«Тухфат аль-Мухтадж»"
         }
       ]
     },
@@ -155,12 +155,12 @@
       ]
     }
   },
-  "revisedAt": "2026-12-31",
+  "revisedAt": "2027-01-02",
   "revisionNote": {
-    "ar": "أُضيف سماع الشاهدين كلام العاقدَين وفهمه عند الحنفية، والسمع والنطق عند الحنابلة.",
-    "en": "Added for the Ḥanafīs: that the two witnesses hear and understand the words of the contracting parties; and for the Ḥanbalīs: hearing and speech.",
-    "ru": "Добавлено, что у ханафитов свидетели должны слышать и понимать слова обеих сторон договора, а у ханбалитов — обладать слухом и речью.",
-    "es": "Se añadió que los dos testigos oigan y entiendan las palabras de los contrayentes para los hanafíes, y que puedan oír y hablar para los hanbalíes.",
-    "uk": "Додано, що в ханафітів свідки мають чути й розуміти слова обох сторін договору, а в ханбалітів — мати слух і мовлення."
+    "ar": "عند الشافعية: أُتمّت شروط الشاهدين بالنطق والرشد والضبط، وألا يكون أحدهما الوليَّ المتعيّن للتزويج.",
+    "en": "For the Shāfiʿīs: the conditions for the two witnesses were completed with speech, prudence (rushd) and accurate retention (ḍabṭ), and with the condition that neither of them be the guardian to whom giving her in marriage specifically falls.",
+    "ru": "У шафиитов: условия для двух свидетелей дополнены способностью говорить, рассудительностью и надёжной памятью, а также тем, чтобы ни один из них не был опекуном, которому одному надлежит выдать её замуж.",
+    "es": "Para los shafiʿíes: se completaron las condiciones de los dos testigos con el habla, la capacidad de regirse a sí mismo (rushd) y la exactitud al retener lo oído (ḍabṭ), y con que ninguno de los dos sea el tutor a quien corresponde en exclusiva casarla.",
+    "uk": "У шафіїтів: умови для двох свідків доповнено здатністю говорити, розсудливістю й надійною пам'яттю, а також тим, щоб жоден із них не був опікуном, якому одному належить видати її заміж."
   }
 }

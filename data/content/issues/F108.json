@@ -94,11 +94,11 @@
     "shafii": {
       "grade": "haram",
       "text": {
-        "ar": "يحرم التصريح بخطبة كلّ معتدّة. ويُباح التعريض لمعتدّة الوفاة والبائن، لأنه لا سبيل للزوج الأوّل إليها؛ بخلاف الرجعية فإنها في حكم الزوجة فيحرم التعريض لها.",
-        "en": "Offering marriage openly to any woman in her waiting period is forbidden. Hinting is permitted to a widow and to an irrevocably divorced woman, since her first husband has no way back to her — unlike the revocably divorced woman, who is still in the position of a wife, so hinting to her is forbidden.",
-        "ru": "Прямое сватовство к любой женщине в период ожидания запрещено. Намёк дозволен вдове и разведённой окончательно, ибо у первого мужа нет к ней пути, — в отличие от разведённой отзывным разводом, которая ещё в положении жены, так что намёк ей запрещён.",
-        "es": "Pedir abiertamente en matrimonio a cualquier mujer en su período de espera está prohibido. Insinuar se permite a la viuda y a la divorciada de modo irrevocable, pues su primer marido no tiene vía hacia ella — a diferencia de la divorciada de modo revocable, que sigue en la posición de esposa, por lo que insinuarle está prohibido.",
-        "uk": "Пряме сватання до будь-якої жінки в період очікування заборонене. Натяк дозволений вдові й розлученій остаточно, бо в першого чоловіка немає до неї шляху, — на відміну від розлученої відкличним розлученням, яка ще в становищі дружини, тож натяк їй заборонений."
+        "ar": "يحرم التصريح بخطبة كلّ معتدّة، إلا لصاحب العدّة الذي يحلّ له نكاحها فيها، فله التصريح والتعريض. ويُباح التعريض لمعتدّة الوفاة والبائن، لأنه لا سبيل للزوج الأوّل إليها؛ بخلاف الرجعية فإنها في حكم الزوجة فيحرم التعريض لها.",
+        "en": "Offering marriage openly to any woman in her waiting period is forbidden, except for the man whose waiting period it is, if it is lawful for him to marry her during it: he may offer openly or hint. Hinting is permitted to a widow and to an irrevocably divorced woman, since her first husband has no way back to her — unlike the revocably divorced woman, who is still in the position of a wife, so hinting to her is forbidden.",
+        "ru": "Прямое сватовство к любой женщине в период ожидания запрещено — кроме того, от кого она его соблюдает и кому дозволено жениться на ней в этот период: ему можно свататься и прямо, и намёком. Намёк дозволен по отношению к вдове и разведённой окончательно, ибо у первого мужа нет к ней пути, — в отличие от разведённой отзывным разводом: она в положении жены, поэтому намёк ей запрещён.",
+        "es": "Está prohibido pedir abiertamente en matrimonio a cualquier mujer en su período de espera, salvo para aquel por cuya causa ella guarda la espera, si le es lícito casarse con ella durante esta: él puede pedirla abiertamente o por insinuación. Insinuar se permite con la viuda en período de espera y con la divorciada de modo irrevocable, pues su primer marido no tiene vía hacia ella; a diferencia de la divorciada de modo revocable, que sigue en la posición de esposa, por lo que insinuarle está prohibido.",
+        "uk": "Пряме сватання до будь-якої жінки в період очікування заборонене — крім того, від кого вона його дотримується і кому дозволено одружитися з нею в цей період: йому можна свататися і прямо, і натяком. Натяк дозволений щодо вдови й розлученої остаточно, бо в першого чоловіка немає до неї шляху, — на відміну від розлученої відкличним розлученням: вона в становищі дружини, тому натяк їй заборонений."
       },
       "sources": [
         {
@@ -116,11 +116,11 @@
           "uk": "«Мінхадж ат-Талібін»"
         },
         {
-          "ar": "المجموع",
-          "en": "Al-Majmūʿ",
-          "ru": "«Аль-Маджму»",
-          "es": "Al-Majmūʿ",
-          "uk": "«Аль-Маджму»"
+          "ar": "مغني المحتاج",
+          "en": "Mughnī al-Muḥtāj",
+          "ru": "«Мугни аль-Мухтадж»",
+          "es": "Mughnī al-Muḥtāj",
+          "uk": "«Мугні аль-Мухтадж»"
         }
       ]
     },
@@ -158,12 +158,12 @@
       ]
     }
   },
-  "revisedAt": "2026-12-31",
+  "revisedAt": "2027-01-02",
   "revisionNote": {
-    "ar": "الحنابلة: يُستثنى من تحريم التصريح من أبانها بدون الثلاث.",
-    "en": "For the Ḥanbalīs: the one who divorced her irrevocably by fewer than three divorces is excepted from the prohibition of an open offer.",
-    "ru": "У ханбалитов: из запрета прямого сватовства исключён тот, кто развёлся с ней окончательно, но менее чем тремя разводами.",
-    "es": "Para los hanbalíes: de la prohibición de pedirla abiertamente se exceptúa quien se divorció de ella de modo irrevocable con menos de tres divorcios.",
-    "uk": "У ханбалітів: із заборони прямого сватання виключено того, хто розлучився з нею остаточно, але менш ніж трьома розлученнями."
+    "ar": "عند الشافعية: يُستثنى من تحريم التصريح صاحب العدّة الذي يحلّ له نكاحها فيها.",
+    "en": "For the Shāfiʿīs: the man whose waiting period it is, if it is lawful for him to marry her during it, is excepted from the prohibition of an open offer.",
+    "ru": "У шафиитов: из запрета прямого сватовства исключён тот, от кого женщина соблюдает период ожидания и кому дозволено жениться на ней в этот период.",
+    "es": "Para los shafiʿíes: de la prohibición de pedirla abiertamente se exceptúa aquel por cuya causa ella guarda la espera, si le es lícito casarse con ella durante esta.",
+    "uk": "У шафіїтів: із заборони прямого сватання виключено того, від кого жінка дотримується періоду очікування і кому дозволено одружитися з нею в цей період."
   }
 }

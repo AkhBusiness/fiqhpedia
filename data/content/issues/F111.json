@@ -94,20 +94,13 @@
     "shafii": {
       "grade": "sunnah",
       "text": {
-        "ar": "يُسنّ للخاطب النظر إلى المخطوبة قبل الخطبة ولو بغير إذنها، ويقتصر على الوجه والكفّين إلى الكوعين، لأنهما ليسا بعورة ويُستدلّ بهما على المحاسن.",
-        "en": "It is a sunnah for a suitor to look at the woman before making his offer, even without her leave, and the looking is confined to the face and the hands as far as the wrists, since these are not ʿawrah (what must be covered) and by them her good qualities are judged.",
-        "ru": "Свату сунна посмотреть на ту, к которой он сватается, до сватовства, даже без её позволения, и взгляд ограничивается лицом и кистями до запястий, ибо они не аурат и по ним судят о её достоинствах.",
-        "es": "Es sunnah que el pretendiente mire a la mujer antes de la petición, aun sin su permiso, y la mirada se limita al rostro y las manos hasta las muñecas, pues no son ʿawrah y por ellas se juzgan sus prendas.",
-        "uk": "Сватові сунна подивитися на ту, до якої він сватається, до сватання, навіть без її дозволу, і погляд обмежується обличчям та кистями до зап'ястків, бо вони не аврат і за ними судять про її принади."
+        "ar": "يُسنّ للخاطب إذا رجا الإجابة رجاءً ظاهراً أن ينظر إلى المخطوبة قبل الخطبة ولو بغير إذنها، ويقتصر على الوجه والكفّين إلى الكوعين، لأنهما ليسا بعورة ويُستدلّ بهما على المحاسن.",
+        "en": "It is a sunnah for a suitor who has a clear hope of being accepted to look at the woman before making his offer, even without her leave. The looking is confined to the face and the hands as far as the wrists, since these are not ʿawrah (what must be covered) and by them her good qualities are judged.",
+        "ru": "Свату, если у него есть явная надежда на согласие, сунна посмотреть на ту, к которой он сватается, до сватовства, даже без её позволения. Он ограничивается лицом и кистями до запястий, ибо они не аурат и по ним судят о её красоте.",
+        "es": "Es sunnah que el pretendiente, si tiene una esperanza manifiesta de ser aceptado, mire a la mujer antes de la petición, aun sin su permiso; la mirada se limita al rostro y las manos hasta las muñecas, pues no son ʿawrah y por ellas se juzgan sus prendas.",
+        "uk": "Сватові, якщо в нього є явна надія на згоду, сунна подивитися на ту, до якої він сватається, до сватання, навіть без її дозволу. Він обмежується обличчям і кистями до зап'ястків, бо вони не аврат і за ними судять про її вроду."
       },
       "sources": [
-        {
-          "ar": "الأم",
-          "en": "Al-Umm",
-          "ru": "«Аль-Умм»",
-          "es": "Al-Umm",
-          "uk": "«Аль-Умм»"
-        },
         {
           "ar": "منهاج الطالبين",
           "en": "Minhāj al-Ṭālibīn",
@@ -116,11 +109,18 @@
           "uk": "«Мінхадж ат-Талібін»"
         },
         {
-          "ar": "المجموع",
-          "en": "Al-Majmūʿ",
-          "ru": "«Аль-Маджму»",
-          "es": "Al-Majmūʿ",
-          "uk": "«Аль-Маджму»"
+          "ar": "مغني المحتاج",
+          "en": "Mughnī al-Muḥtāj",
+          "ru": "«Мугни аль-Мухтадж»",
+          "es": "Mughnī al-Muḥtāj",
+          "uk": "«Мугні аль-Мухтадж»"
+        },
+        {
+          "ar": "تحفة المحتاج",
+          "en": "Tuḥfat al-Muḥtāj",
+          "ru": "«Тухфат аль-Мухтадж»",
+          "es": "Tuḥfat al-Muḥtāj",
+          "uk": "«Тухфат аль-Мухтадж»"
         }
       ]
     },
@@ -158,12 +158,12 @@
       ]
     }
   },
-  "revisedAt": "2026-12-31",
+  "revisedAt": "2027-01-02",
   "revisionNote": {
-    "ar": "المالكية: ندب النظر مقيّد بعدم قصد اللذّة.",
-    "en": "For the Mālikīs: the recommendation to look is restricted to when pleasure is not sought.",
-    "ru": "У маликитов: желательность взгляда ограничена условием, что он не ищет наслаждения.",
-    "es": "Para los malikíes: la recomendación de mirar se condiciona a que no se busque placer.",
-    "uk": "У малікітів: бажаність погляду обмежено умовою, що він не шукає насолоди."
+    "ar": "عند الشافعية: يُسنّ النظر لمن رجا الإجابة رجاءً ظاهراً.",
+    "en": "For the Shāfiʿīs: looking is a sunnah for one who has a clear hope of being accepted.",
+    "ru": "У шафиитов: взгляд — сунна для того, у кого есть явная надежда на согласие.",
+    "es": "Para los shafiʿíes: mirar es sunnah para quien tiene una esperanza manifiesta de ser aceptado.",
+    "uk": "У шафіїтів: погляд — сунна для того, у кого є явна надія на згоду."
   }
 }

@@ -60,20 +60,13 @@
     },
     "maliki": {
       "text": {
-        "ar": "تُعتبر الكفاءة في أمرين اثنين: الديانة، والسلامة من العيوب الموجبة لخيار الفسخ. ولا يُعتبر النسب ولا الحِرفة ولا المال. وهي حقٌّ للزوجة ووليّها، فإن زُوّجت بغير كفء فلها الفسخ، وإن رضيت هي ووليّها صحّ العقد.",
-        "en": "Suitability is reckoned in two things: religion, and freedom from the defects that give rise to the option of annulment. Lineage, trade and wealth are not reckoned. It is a right of the wife and her guardian: if she is married to one who is unsuitable she may annul, and if she and her guardian both consent the contract stands.",
-        "ru": "Соответствие учитывается в двух вещах: религии и отсутствии пороков, дающих право на расторжение. Происхождение, ремесло и богатство не учитываются. Это право жены и её опекуна: если её выдали за несоответствующего, она вправе расторгнуть, а если согласны и она, и опекун, договор действителен.",
-        "es": "La idoneidad se considera en dos cosas: la religión y estar libre de los defectos que dan lugar a la opción de anulación. No se consideran el linaje, el oficio ni la riqueza. Es un derecho de la esposa y de su tutor: si se la casa con quien no es idóneo, ella puede anular, y si ambos consienten, el contrato se mantiene.",
-        "uk": "Відповідність враховується у двох речах: релігії та відсутності вад, що дають право на розірвання. Походження, ремесло й багатство не враховуються. Це право дружини та її опікуна: якщо її видали за невідповідного, вона може розірвати, а якщо згодні і вона, і опікун, договір лишається чинним."
+        "ar": "تُعتبر الكفاءة في ثلاثة أمور: الديانة، أي السلامة من الفسق؛ والسلامة من العيوب الموجبة لخيار الفسخ؛ والحرّية، فالعبد ليس كفئاً للحرّة. ولا يُعتبر النسب ولا الحِرفة ولا المال. وهي حقٌّ للزوجة ووليّها معاً، فإن رضيا بتركها صحّ العقد، وإن لم يرضَ به أحدهما فله الفسخ، ويسقط حقّ الوليّ فيه بدخول الزوج بها.",
+        "en": "Suitability is reckoned in three things: religion, that is, freedom from sinfulness (fisq); freedom from the defects that give rise to the option of annulment; and freedom from slavery, so a slave is not a suitable match for a free woman. Lineage, trade and wealth are not reckoned. It is a right of the wife and her guardian together: if both agree to waive it, the contract is valid; if either of them does not consent, that one may annul, and the guardian's right to do so lapses once the husband has consummated the marriage.",
+        "ru": "Соответствие учитывается в трёх вещах: религии, то есть отсутствии нечестия; отсутствии пороков, дающих право на расторжение; и свободе, поэтому раб не соответствует свободной. Происхождение, ремесло и богатство не учитываются. Это право жены и её опекуна вместе: если оба согласны обойтись без него, договор действителен, а если один из них не согласен, он вправе расторгнуть. Право опекуна на это отпадает, когда муж вступил с ней в близость.",
+        "es": "La idoneidad se considera en tres cosas: la religiosidad, esto es, estar libre de impiedad; estar libre de los defectos que dan lugar a la opción de anulación; y la libertad, pues el esclavo no es idóneo para la mujer libre. No se consideran el linaje, el oficio ni la riqueza. Es un derecho conjunto de la esposa y de su tutor: si ambos aceptan prescindir de ella, el contrato es válido, y si uno de los dos no lo acepta, puede anularlo; el derecho del tutor a ello decae cuando el esposo consuma el matrimonio.",
+        "uk": "Відповідність враховується в трьох речах: релігії, тобто відсутності нечестя; відсутності вад, що дають право на розірвання; і свободі, тому раб не є відповідним для вільної. Походження, ремесло й багатство не враховуються. Це право дружини та її опікуна разом: якщо обоє згодні обійтися без неї, договір дійсний, а якщо хтось один із них не згоден, він може його розірвати. Право опікуна на це відпадає, коли чоловік вступив із нею в близькість."
       },
       "sources": [
-        {
-          "ar": "المدونة",
-          "en": "Al-Mudawwanah",
-          "ru": "«Аль-Мудаввана»",
-          "es": "Al-Mudawwanah",
-          "uk": "«Аль-Мудаввана»"
-        },
         {
           "ar": "الشرح الكبير",
           "en": "Al-Sharḥ al-Kabīr",
@@ -82,11 +75,18 @@
           "uk": "«Аш-Шарх аль-Кабір»"
         },
         {
-          "ar": "مواهب الجليل",
-          "en": "Mawāhib al-Jalīl",
-          "ru": "«Мавахиб аль-Джалиль»",
-          "es": "Mawāhib al-Jalīl",
-          "uk": "«Мавагіб аль-Джаліль»"
+          "ar": "حاشية الدسوقي",
+          "en": "Ḥāshiyat al-Dasūqī",
+          "ru": "«Хашият ад-Дасуки»",
+          "es": "Ḥāshiyat al-Dasūqī",
+          "uk": "«Хашіят ад-Дасукі»"
+        },
+        {
+          "ar": "الشرح الصغير",
+          "en": "Al-Sharḥ al-Ṣaghīr",
+          "ru": "«Аш-Шарх ас-Сагир»",
+          "es": "Al-Sharḥ al-Ṣaghīr",
+          "uk": "«Аш-Шарх ас-Сагір»"
         }
       ]
     },
@@ -114,11 +114,11 @@
           "uk": "«Мінхадж ат-Талібін»"
         },
         {
-          "ar": "المجموع",
-          "en": "Al-Majmūʿ",
-          "ru": "«Аль-Маджму»",
-          "es": "Al-Majmūʿ",
-          "uk": "«Аль-Маджму»"
+          "ar": "مغني المحتاج",
+          "en": "Mughnī al-Muḥtāj",
+          "ru": "«Мугни аль-Мухтадж»",
+          "es": "Mughnī al-Muḥtāj",
+          "uk": "«Мугні аль-Мухтадж»"
         }
       ]
     },
@@ -155,12 +155,12 @@
       ]
     }
   },
-  "revisedAt": "2027-01-01",
+  "revisedAt": "2027-01-02",
   "revisionNote": {
-    "ar": "الحنفية: عدم صحّة زواجها من غير كفء مقيّد بوجود وليّ عصبة لم يرضَ به قبل العقد.",
-    "en": "For the Ḥanafīs: the invalidity of her marriage to one who is not a suitable match is restricted to when she has an agnatic guardian who did not consent to him before the contract.",
-    "ru": "У ханафитов: недействительность её брака с несоответствующим ограничена случаем, когда есть опекун-агнат, не согласившийся на него до договора.",
-    "es": "Para los hanafíes: la invalidez de que se case con quien no es idóneo se condiciona a que haya un tutor agnado que no lo haya aceptado antes del contrato.",
-    "uk": "У ханафітів: недійсність її шлюбу з невідповідним обмежено випадком, коли є опікун-агнат, який не погодився на нього до договору."
+    "ar": "عند المالكية: الحرّية معتبرة في الكفاءة مع الدين والسلامة من العيوب، وللوليّ حقّ الفسخ ما لم يدخل الزوج بها.",
+    "en": "For the Mālikīs: freedom from slavery counts in suitability, along with religion and freedom from defects, and the guardian has the right to annul so long as the husband has not consummated the marriage.",
+    "ru": "У маликитов: свобода учитывается в соответствии наряду с религией и отсутствием пороков, а опекун вправе расторгнуть брак, пока муж не вступил с ней в близость.",
+    "es": "Para los malikíes: la libertad cuenta en la idoneidad, junto con la religión y estar libre de defectos, y el tutor tiene derecho a anular mientras el esposo no haya consumado el matrimonio.",
+    "uk": "У малікітів: свобода враховується у відповідності поряд із релігією та відсутністю вад, а опікун може розірвати шлюб, доки чоловік не вступив із нею в близькість."
   }
 }

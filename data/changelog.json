@@ -1,6 +1,252 @@
 {
   "days": [
     {
+      "date": "2027-01-02",
+      "added": [
+        {
+          "kind": "issue",
+          "ref": "F152",
+          "title": {
+            "ar": "حكم اللعب بالشطرنج بلا عوض",
+            "en": "Playing Chess Without a Stake",
+            "ru": "Игра в шахматы без ставки",
+            "es": "Jugar al ajedrez sin apuesta",
+            "uk": "Гра в шахи без ставки"
+          }
+        },
+        {
+          "kind": "issue",
+          "ref": "F153",
+          "title": {
+            "ar": "حكم اللعب بالنرد (الطاولة) وبيعه",
+            "en": "Playing and Selling Backgammon (Nard)",
+            "ru": "Игра в нарды и их продажа",
+            "es": "Jugar al nard (backgammon) y venderlo",
+            "uk": "Гра в нарди та їх продаж"
+          }
+        },
+        {
+          "kind": "issue",
+          "ref": "F154",
+          "title": {
+            "ar": "حكم المسابقة والألعاب البدنية بلا عوض",
+            "en": "Races and Physical Games Without a Stake",
+            "ru": "Состязания и физические игры без ставки",
+            "es": "Carreras y juegos físicos sin premio apostado",
+            "uk": "Змагання та фізичні ігри без ставки"
+          }
+        },
+        {
+          "kind": "issue",
+          "ref": "F155",
+          "title": {
+            "ar": "حكم صنع التماثيل المجسّمة لذوات الأرواح",
+            "en": "Making Three-Dimensional Figures of Living Beings",
+            "ru": "Изготовление объёмных фигур живых существ",
+            "es": "Hacer figuras tridimensionales de seres vivos",
+            "uk": "Виготовлення об'ємних фігур живих істот"
+          }
+        },
+        {
+          "kind": "issue",
+          "ref": "F156",
+          "title": {
+            "ar": "حكم رسم ذوات الأرواح على ورق أو جدار أو ثوب",
+            "en": "Drawing Living Beings on Paper, Walls or Cloth",
+            "ru": "Рисование живых существ на бумаге, стене или ткани",
+            "es": "Dibujar seres vivos en papel, paredes o telas",
+            "uk": "Малювання живих істот на папері, стіні чи тканині"
+          }
+        },
+        {
+          "kind": "article",
+          "ref": "M12",
+          "title": {
+            "ar": "الألعاب الإلكترونية في الفقه: اللعب بها وصنعها وبيعها وصناديق الحظّ فيها",
+            "en": "Video Games in Islamic Law: Playing, Making and Selling Them, and Their Loot Boxes",
+            "ru": "Видеоигры в исламском праве: игра, создание, продажа и «коробки с добычей»",
+            "es": "Los videojuegos en el derecho islámico: jugarlos, crearlos, venderlos y sus cajas de botín",
+            "uk": "Відеоігри в ісламському праві: гра, створення, продаж і «скриньки зі здобиччю»"
+          }
+        },
+        {
+          "kind": "article",
+          "ref": "M13",
+          "title": {
+            "ar": "التصوير بين اليد والكاميرا والشاشة: ما اتُّفق عليه وما اختُلف فيه",
+            "en": "Images by Hand, Camera and Screen: What Is Agreed Upon and What Is Disputed",
+            "ru": "Изображение рукой, камерой и на экране: в чём согласны и в чём расходятся",
+            "es": "La imagen hecha a mano, con cámara y en pantalla: lo acordado y lo discutido",
+            "uk": "Зображення рукою, камерою й на екрані: у чому згодні й у чому розходяться"
+          }
+        }
+      ],
+      "revised": [
+        {
+          "kind": "issue",
+          "ref": "F111",
+          "title": {
+            "ar": "حكم النظر إلى المخطوبة وحدوده",
+            "en": "Looking at the Woman One Intends to Marry, and How Far It Extends",
+            "ru": "Взгляд на ту, к которой сватаются, и его пределы",
+            "es": "Mirar a la mujer con quien se pretende casar, y hasta dónde llega",
+            "uk": "Погляд на ту, до якої сватаються, та його межі"
+          },
+          "note": {
+            "ar": "عند الشافعية: يُسنّ النظر لمن رجا الإجابة رجاءً ظاهراً.",
+            "en": "For the Shāfiʿīs: looking is a sunnah for one who has a clear hope of being accepted.",
+            "ru": "У шафиитов: взгляд — сунна для того, у кого есть явная надежда на согласие.",
+            "es": "Para los shafiʿíes: mirar es sunnah para quien tiene una esperanza manifiesta de ser aceptado.",
+            "uk": "У шафіїтів: погляд — сунна для того, у кого є явна надія на згоду."
+          }
+        },
+        {
+          "kind": "issue",
+          "ref": "F107",
+          "title": {
+            "ar": "حكم الخطبة على خطبة الغير",
+            "en": "Making an Offer of Marriage over Another Man's Offer",
+            "ru": "Сватовство поверх сватовства другого",
+            "es": "Pedir en matrimonio sobre la petición de otro",
+            "uk": "Сватання поверх сватання іншого"
+          },
+          "note": {
+            "ar": "عند الشافعية: لا تحرم الخطبة على الخطبة إذا أذن الأوّل أو ترك.",
+            "en": "For the Shāfiʿīs: making an offer over another's is not forbidden if the first man gives leave or withdraws.",
+            "ru": "У шафиитов: свататься поверх сватовства другого не запрещено, если первый сват позволил или отказался от сватовства.",
+            "es": "Para los shafiʿíes: pedir sobre la petición de otro no está prohibido si el primero da permiso o desiste.",
+            "uk": "У шафіїтів: свататися поверх сватання іншого не заборонено, якщо перший сват дозволив або відмовився від сватання."
+          }
+        },
+        {
+          "kind": "issue",
+          "ref": "F108",
+          "title": {
+            "ar": "خِطبة المعتدّة صراحةً والتعريض بها",
+            "en": "Offering Marriage to a Woman in Her Waiting Period, Openly or by Hint",
+            "ru": "Сватовство к женщине в период ожидания — прямо и намёком",
+            "es": "Pedir en matrimonio a la mujer en su período de espera, de forma clara o por insinuación",
+            "uk": "Сватання до жінки в період очікування — прямо й натяком"
+          },
+          "note": {
+            "ar": "عند الشافعية: يُستثنى من تحريم التصريح صاحب العدّة الذي يحلّ له نكاحها فيها.",
+            "en": "For the Shāfiʿīs: the man whose waiting period it is, if it is lawful for him to marry her during it, is excepted from the prohibition of an open offer.",
+            "ru": "У шафиитов: из запрета прямого сватовства исключён тот, от кого женщина соблюдает период ожидания и кому дозволено жениться на ней в этот период.",
+            "es": "Para los shafiʿíes: de la prohibición de pedirla abiertamente se exceptúa aquel por cuya causa ella guarda la espera, si le es lícito casarse con ella durante esta.",
+            "uk": "У шафіїтів: із заборони прямого сватання виключено того, від кого жінка дотримується періоду очікування і кому дозволено одружитися з нею в цей період."
+          }
+        },
+        {
+          "kind": "issue",
+          "ref": "F114",
+          "title": {
+            "ar": "أثر العدول عن الخِطبة فيما دُفع من هدايا",
+            "en": "The Effect of Withdrawing from a Betrothal on Gifts Already Given",
+            "ru": "Последствия отказа от сватовства для уже подаренных подарков",
+            "es": "El efecto de retirarse del compromiso sobre los regalos ya entregados",
+            "uk": "Наслідки відмови від сватання для вже подарованих подарунків"
+          },
+          "note": {
+            "ar": "عند الشافعية: يرجع الخاطب بما أهداه إن لم يقصد به التبرّع، سواء عدل هو أو عدلت هي.",
+            "en": "For the Shāfiʿīs: the suitor recovers what he gave if he did not intend it as a donation, whether he or she withdrew.",
+            "ru": "У шафиитов: сват возвращает себе подаренное, если не имел в виду безвозмездный дар, отказался ли он или она.",
+            "es": "Para los shafiʿíes: el pretendiente recupera lo que regaló si no lo dio con intención de liberalidad, tanto si se retiró él como si se retiró ella.",
+            "uk": "У шафіїтів: сват повертає собі подароване, якщо не мав на увазі безоплатного дару, чи відмовився він, чи вона."
+          }
+        },
+        {
+          "kind": "issue",
+          "ref": "F115",
+          "title": {
+            "ar": "الكفاءة في النكاح: ما يُعتبر فيها وأثر فقدها",
+            "en": "Suitability in Marriage: What Counts in It and the Effect of Its Absence",
+            "ru": "Соответствие в браке: что в нём учитывается и последствия его отсутствия",
+            "es": "La idoneidad en el matrimonio: qué se considera en ella y el efecto de su ausencia",
+            "uk": "Відповідність у шлюбі: що в ній враховується та наслідки її відсутності"
+          },
+          "note": {
+            "ar": "عند المالكية: الحرّية معتبرة في الكفاءة مع الدين والسلامة من العيوب، وللوليّ حقّ الفسخ ما لم يدخل الزوج بها.",
+            "en": "For the Mālikīs: freedom from slavery counts in suitability, along with religion and freedom from defects, and the guardian has the right to annul so long as the husband has not consummated the marriage.",
+            "ru": "У маликитов: свобода учитывается в соответствии наряду с религией и отсутствием пороков, а опекун вправе расторгнуть брак, пока муж не вступил с ней в близость.",
+            "es": "Para los malikíes: la libertad cuenta en la idoneidad, junto con la religión y estar libre de defectos, y el tutor tiene derecho a anular mientras el esposo no haya consumado el matrimonio.",
+            "uk": "У малікітів: свобода враховується у відповідності поряд із релігією та відсутністю вад, а опікун може розірвати шлюб, доки чоловік не вступив із нею в близькість."
+          }
+        },
+        {
+          "kind": "issue",
+          "ref": "F116",
+          "title": {
+            "ar": "عَضْل الوليّ وحكم تزويج السلطان عند عضله",
+            "en": "A Guardian's Withholding of Marriage, and the Ruler Giving Her in Marriage Instead",
+            "ru": "Воспрепятствование опекуна браку и выдача замуж правителем",
+            "es": "El impedimento del tutor al matrimonio y el casamiento por la autoridad",
+            "uk": "Перешкоджання опікуна шлюбові та видання заміж правителем"
+          },
+          "note": {
+            "ar": "عند الشافعية: لا يفسق الوليّ بتكرار العضل إلا إن لم تغلب طاعاته على معاصيه، وللأب أو الجدّ أن يختار كفئاً غير من عيّنته المجبَرة.",
+            "en": "For the Shāfiʿīs: a guardian does not become a sinner (fāsiq) by repeated withholding unless his acts of obedience do not outweigh his sins; and the father or grandfather may choose a suitable match other than the one named by a woman subject to compulsion.",
+            "ru": "У шафиитов: повторное воспрепятствование делает опекуна нечестивцем, лишь если его благие дела не преобладают над грехами; отец или дед вправе выбрать другого соответствующего, а не того, на кого указала та, которую вправе принудить.",
+            "es": "Para los shafiʿíes: el tutor no se vuelve impío (fāsiq) por reiterar el impedimento, salvo que sus obediencias no superen sus faltas; y el padre o el abuelo puede elegir a un pretendiente idóneo distinto del que designó la mujer sujeta a la facultad de compeler.",
+            "uk": "У шафіїтів: повторне перешкоджання робить опікуна нечестивцем, лише якщо його добрі справи не переважають гріхів; батько чи дід має право вибрати іншого відповідного, а не того, на кого вказала та, яку мають право примусити."
+          }
+        },
+        {
+          "kind": "issue",
+          "ref": "F112",
+          "title": {
+            "ar": "أركان عقد النكاح وعددها عند الفقهاء",
+            "en": "The Pillars of the Marriage Contract and Their Number",
+            "ru": "Столпы брачного договора и их количество",
+            "es": "Los pilares del contrato de matrimonio y su número",
+            "uk": "Стовпи шлюбного договору та їхня кількість"
+          },
+          "note": {
+            "ar": "عند الشافعية: حُذفت عبارة أن الشهادة ليست شرطاً، فهي ركن وشرط لصحّة العقد.",
+            "en": "For the Shāfiʿīs: the statement that witnessing is not a condition was removed, for it is both a pillar and a condition of the contract's validity.",
+            "ru": "У шафиитов: убраны слова о том, что свидетельство не является условием: оно и столп, и условие действительности договора.",
+            "es": "Para los shafiʿíes: se eliminó la frase de que el testimonio no es una condición, pues es pilar y condición de la validez del contrato.",
+            "uk": "У шафіїтів: прибрано слова про те, що свідчення не є умовою: воно і стовп, і умова дійсності договору."
+          }
+        },
+        {
+          "kind": "issue",
+          "ref": "F117",
+          "title": {
+            "ar": "انعقاد النكاح بغير اللغة العربية",
+            "en": "Concluding a Marriage in a Language Other Than Arabic",
+            "ru": "Заключение брака не на арабском языке",
+            "es": "La conclusión del matrimonio en una lengua distinta del árabe",
+            "uk": "Укладення шлюбу мовою, іншою за арабську"
+          },
+          "note": {
+            "ar": "عند الشافعية: يُشترط أن يكون اللفظ غير العربي صريحاً في النكاح عند أهل لغته.",
+            "en": "For the Shāfiʿīs: words in a language other than Arabic must be explicit for marriage among the speakers of that language.",
+            "ru": "У шафиитов: выражение не на арабском языке должно прямо означать брак у носителей этого языка.",
+            "es": "Para los shafiʿíes: se exige que la expresión no árabe signifique explícitamente el matrimonio entre los hablantes de su lengua.",
+            "uk": "У шафіїтів: вислів мовою, іншою за арабську, має прямо означати шлюб у носіїв цієї мови."
+          }
+        },
+        {
+          "kind": "issue",
+          "ref": "F121",
+          "title": {
+            "ar": "اشتراط الشهود في النكاح وصفاتهم",
+            "en": "The Requirement of Witnesses in Marriage and Their Qualifications",
+            "ru": "Условие свидетелей при браке и их качества",
+            "es": "El requisito de los testigos en el matrimonio y sus cualidades",
+            "uk": "Умова свідків при шлюбі та їхні якості"
+          },
+          "note": {
+            "ar": "عند الشافعية: أُتمّت شروط الشاهدين بالنطق والرشد والضبط، وألا يكون أحدهما الوليَّ المتعيّن للتزويج.",
+            "en": "For the Shāfiʿīs: the conditions for the two witnesses were completed with speech, prudence (rushd) and accurate retention (ḍabṭ), and with the condition that neither of them be the guardian to whom giving her in marriage specifically falls.",
+            "ru": "У шафиитов: условия для двух свидетелей дополнены способностью говорить, рассудительностью и надёжной памятью, а также тем, чтобы ни один из них не был опекуном, которому одному надлежит выдать её замуж.",
+            "es": "Para los shafiʿíes: se completaron las condiciones de los dos testigos con el habla, la capacidad de regirse a sí mismo (rushd) y la exactitud al retener lo oído (ḍabṭ), y con que ninguno de los dos sea el tutor a quien corresponde en exclusiva casarla.",
+            "uk": "У шафіїтів: умови для двох свідків доповнено здатністю говорити, розсудливістю й надійною пам'яттю, а також тим, щоб жоден із них не був опікуном, якому одному належить видати її заміж."
+          }
+        }
+      ]
+    },
+    {
       "date": "2027-01-01",
       "added": [],
       "revised": [
@@ -38,24 +284,6 @@
             "ru": "У ханафитов: нежелательность начинается с наступления зари и охватывает обязательное в силу внешней причины. Добавлены исключения у маликитов, шафиитов и ханбалитов. У маликитов: исключение для ночной урочной молитвы (вирд) после зари ограничено тем, кто обычно откладывает её и кого одолел сон, если он не опасается пропустить общую молитву или наступления посветления.",
             "es": "Para los hanafíes: la reprobación comienza al despuntar el alba e incluye la oración obligatoria por causa externa (wājib li-ghayrihi). Se añadieron las excepciones malikíes, shafiʿíes y hanbalíes. Para los malikíes: la excepción de las oraciones nocturnas habituales (wird) tras el alba se limita a quien suele retrasarlas y fue vencido por el sueño, si no teme perder la oración en congregación ni que claree.",
             "uk": "У ханафітів: небажаність починається з настання зорі та охоплює обов'язкове через зовнішню причину. Додано винятки в малікітів, шафіїтів і ханбалітів. У малікітів: виняток для нічної урочної молитви (вірд) після зорі обмежено тим, хто зазвичай відкладає її і кого здолав сон, якщо він не побоюється пропустити спільну молитву чи настання посвітління."
-          }
-        },
-        {
-          "kind": "issue",
-          "ref": "F115",
-          "title": {
-            "ar": "الكفاءة في النكاح: ما يُعتبر فيها وأثر فقدها",
-            "en": "Suitability in Marriage: What Counts in It and the Effect of Its Absence",
-            "ru": "Соответствие в браке: что в нём учитывается и последствия его отсутствия",
-            "es": "La idoneidad en el matrimonio: qué se considera en ella y el efecto de su ausencia",
-            "uk": "Відповідність у шлюбі: що в ній враховується та наслідки її відсутності"
-          },
-          "note": {
-            "ar": "الحنفية: عدم صحّة زواجها من غير كفء مقيّد بوجود وليّ عصبة لم يرضَ به قبل العقد.",
-            "en": "For the Ḥanafīs: the invalidity of her marriage to one who is not a suitable match is restricted to when she has an agnatic guardian who did not consent to him before the contract.",
-            "ru": "У ханафитов: недействительность её брака с несоответствующим ограничена случаем, когда есть опекун-агнат, не согласившийся на него до договора.",
-            "es": "Para los hanafíes: la invalidez de que se case con quien no es idóneo se condiciona a que haya un tutor agnado que no lo haya aceptado antes del contrato.",
-            "uk": "У ханафітів: недійсність її шлюбу з невідповідним обмежено випадком, коли є опікун-агнат, який не погодився на нього до договору."
           }
         },
         {
@@ -336,42 +564,6 @@
         },
         {
           "kind": "issue",
-          "ref": "F111",
-          "title": {
-            "ar": "حكم النظر إلى المخطوبة وحدوده",
-            "en": "Looking at the Woman One Intends to Marry, and How Far It Extends",
-            "ru": "Взгляд на ту, к которой сватаются, и его пределы",
-            "es": "Mirar a la mujer con quien se pretende casar, y hasta dónde llega",
-            "uk": "Погляд на ту, до якої сватаються, та його межі"
-          },
-          "note": {
-            "ar": "المالكية: ندب النظر مقيّد بعدم قصد اللذّة.",
-            "en": "For the Mālikīs: the recommendation to look is restricted to when pleasure is not sought.",
-            "ru": "У маликитов: желательность взгляда ограничена условием, что он не ищет наслаждения.",
-            "es": "Para los malikíes: la recomendación de mirar se condiciona a que no se busque placer.",
-            "uk": "У малікітів: бажаність погляду обмежено умовою, що він не шукає насолоди."
-          }
-        },
-        {
-          "kind": "issue",
-          "ref": "F108",
-          "title": {
-            "ar": "خِطبة المعتدّة صراحةً والتعريض بها",
-            "en": "Offering Marriage to a Woman in Her Waiting Period, Openly or by Hint",
-            "ru": "Сватовство к женщине в период ожидания — прямо и намёком",
-            "es": "Pedir en matrimonio a la mujer en su período de espera, de forma clara o por insinuación",
-            "uk": "Сватання до жінки в період очікування — прямо й натяком"
-          },
-          "note": {
-            "ar": "الحنابلة: يُستثنى من تحريم التصريح من أبانها بدون الثلاث.",
-            "en": "For the Ḥanbalīs: the one who divorced her irrevocably by fewer than three divorces is excepted from the prohibition of an open offer.",
-            "ru": "У ханбалитов: из запрета прямого сватовства исключён тот, кто развёлся с ней окончательно, но менее чем тремя разводами.",
-            "es": "Para los hanbalíes: de la prohibición de pedirla abiertamente se exceptúa quien se divorció de ella de modo irrevocable con menos de tres divorcios.",
-            "uk": "У ханбалітів: із заборони прямого сватання виключено того, хто розлучився з нею остаточно, але менш ніж трьома розлученнями."
-          }
-        },
-        {
-          "kind": "issue",
           "ref": "F113",
           "title": {
             "ar": "صيغة الإيجاب والقبول والألفاظ التي ينعقد بها النكاح",
@@ -404,24 +596,6 @@
             "ru": "У ханафитов: недействительность её брака с несоответствующим ограничена случаем, когда есть опекун-агнат, не согласившийся на него.",
             "es": "Para los hanafíes: la invalidez de que se case con quien no es idóneo se condiciona a que haya un tutor agnado que no lo haya aceptado.",
             "uk": "У ханафітів: недійсність її шлюбу з невідповідним обмежено випадком, коли є опікун-агнат, який не погодився на нього."
-          }
-        },
-        {
-          "kind": "issue",
-          "ref": "F121",
-          "title": {
-            "ar": "اشتراط الشهود في النكاح وصفاتهم",
-            "en": "The Requirement of Witnesses in Marriage and Their Qualifications",
-            "ru": "Условие свидетелей при браке и их качества",
-            "es": "El requisito de los testigos en el matrimonio y sus cualidades",
-            "uk": "Умова свідків при шлюбі та їхні якості"
-          },
-          "note": {
-            "ar": "أُضيف سماع الشاهدين كلام العاقدَين وفهمه عند الحنفية، والسمع والنطق عند الحنابلة.",
-            "en": "Added for the Ḥanafīs: that the two witnesses hear and understand the words of the contracting parties; and for the Ḥanbalīs: hearing and speech.",
-            "ru": "Добавлено, что у ханафитов свидетели должны слышать и понимать слова обеих сторон договора, а у ханбалитов — обладать слухом и речью.",
-            "es": "Se añadió que los dos testigos oigan y entiendan las palabras de los contrayentes para los hanafíes, y que puedan oír y hablar para los hanbalíes.",
-            "uk": "Додано, що в ханафітів свідки мають чути й розуміти слова обох сторін договору, а в ханбалітів — мати слух і мовлення."
           }
         }
       ]
@@ -690,7 +864,7 @@
             "en": "Ruling on the Follower Reciting al-Fātiḥah Behind the imam in the Silent and the Audible Prayer",
             "ru": "Постановление о чтении аль-Фатихи тем, кто молится за имамом, в тихой и громкой молитве",
             "es": "La norma sobre la recitación de al-Fátiha por el seguidor detrás del imam en la oración silenciosa y en la audible",
-            "uk": "Постанова про читання аль-Фатіха тим, хто молиться за імамом, у тихій і голосній молитві"
+            "uk": "Постанова про читання аль-Фатіхи тим, хто молиться за імамом, у тихій і гучній молитві"
           },
           "note": {
             "ar": "استُثنيت ركعة المسبوق من وجوب الفاتحة على المأموم عند الشافعية. أُضيف أن القراءة تُسنّ لمن لا يسمع الإمام لبعده، وتُكره لمن يسمعه عند الحنابلة.",
@@ -806,42 +980,6 @@
             "ru": "У маликитов: искупление ограничено самим Рамаданом (а не его возмещением), а в прочих обязательных постах — лишь возмещение. У ханафитов: в искупление добавлено освобождение раба и пояснено, что оно соблюдается по порядку, а не на выбор.",
             "es": "Para los malikíes: la kaffarah se limitó al ayuno de Ramadán en su tiempo; en los demás ayunos obligatorios solo se debe el qadaʾ. Se añadió la liberación de un esclavo a la kaffarah y se aclaró que para los hanafíes es escalonada, no a elección.",
             "uk": "У малікітів: спокуту обмежено самим Рамаданом (а не його відшкодуванням), а в інших обов'язкових постах — лише відшкодування. У ханафітів: до спокути додано звільнення раба й пояснено, що вона виконується за порядком, а не на вибір."
-          }
-        },
-        {
-          "kind": "issue",
-          "ref": "F107",
-          "title": {
-            "ar": "حكم الخطبة على خطبة الغير",
-            "en": "Making an Offer of Marriage over Another Man's Offer",
-            "ru": "Сватовство поверх сватовства другого",
-            "es": "Pedir en matrimonio sobre la petición de otro",
-            "uk": "Сватання поверх сватання іншого"
-          },
-          "note": {
-            "ar": "قُيّد تحريم الخطبة على الخطبة عند المالكية بأن يكون الخاطب الأوّل غير فاسق.",
-            "en": "For the Mālikīs, the prohibition of proposing over another's proposal was restricted to when the first suitor is not a sinner (fāsiq).",
-            "ru": "У маликитов запрет свататься поверх сватовства другого ограничен тем, что первый сват — не нечестивец.",
-            "es": "Para los malikíes, la prohibición de pedir en matrimonio sobre la petición de otro se condicionó a que el primer pretendiente no sea un impío (fāsiq).",
-            "uk": "У малікітів заборону свататися поверх сватання іншого обмежено тим, що перший сват не є нечестивцем."
-          }
-        },
-        {
-          "kind": "issue",
-          "ref": "F112",
-          "title": {
-            "ar": "أركان عقد النكاح وعددها عند الفقهاء",
-            "en": "The Pillars of the Marriage Contract and Their Number",
-            "ru": "Столпы брачного договора и их количество",
-            "es": "Los pilares del contrato de matrimonio y su número",
-            "uk": "Стовпи шлюбного договору та їхня кількість"
-          },
-          "note": {
-            "ar": "الوليّ ليس شرطاً في نكاح الحرّة البالغة العاقلة عند الحنفية. أُضيف أن النكاح ينعقد عند الشافعية بشاهدين مستورَي العدالة.",
-            "en": "For the Ḥanafīs the guardian is not a condition in the marriage of a free, adult, sane woman. Added: for the Shāfiʿīs marriage is concluded with two witnesses whose uprightness is only outwardly known (mastūr).",
-            "ru": "У ханафитов опекун не является условием брака свободной совершеннолетней разумной женщины. Добавлено, что у шафиитов брак заключается при двух свидетелях с внешней праведностью.",
-            "es": "Para los hanafíes, el tutor no es condición en el matrimonio de la mujer libre, adulta y en su sano juicio. Se añadió que para los shafiʿíes el matrimonio se concluye con dos testigos de integridad aparente.",
-            "uk": "У ханафітів опікун не є умовою шлюбу вільної, повнолітньої та осудної жінки. Додано, що в шафіїтів шлюб укладається за двох свідків із зовнішньою праведністю."
           }
         },
         {
@@ -1872,60 +2010,6 @@
             "ru": "Исправлено мнение маликитов: ислам у них — лишь условие действительности поста, а не его обязательности.",
             "es": "Se corrigió la posición mālikí: para ellos el islam es solo condición de validez del ayuno, no de su obligación.",
             "uk": "Виправлено думку малікітів: іслам у них — лише умова дійсності посту, а не його обов'язковості."
-          }
-        },
-        {
-          "kind": "issue",
-          "ref": "F114",
-          "title": {
-            "ar": "أثر العدول عن الخِطبة فيما دُفع من هدايا",
-            "en": "The Effect of Withdrawing from a Betrothal on Gifts Already Given",
-            "ru": "Последствия отказа от сватовства для уже подаренных подарков",
-            "es": "El efecto de retirarse del compromiso sobre los regalos ya entregados",
-            "uk": "Наслідки відмови від сватання для вже подарованих подарунків"
-          },
-          "note": {
-            "ar": "صُحّح قول المالكية: لا رجوع للخاطب إلا بعرف أو شرط، وقول الحنابلة: يرجع إن لم يفوا بوعد العقد ولا يرجع إن امتنع هو.",
-            "en": "Corrected the Mālikī position (no recovery except by custom or stipulation) and the Ḥanbalī position (he recovers if they broke the promise of marriage, not if he himself refused).",
-            "ru": "Исправлено мнение маликитов (возврата нет, кроме как по обычаю или условию) и ханбалитов (он возвращает подарок, если не сдержали обещания брака, но не если отказался он сам).",
-            "es": "Se corrigió la posición mālikí (no hay devolución salvo por costumbre o estipulación) y la ḥanbalí (lo recupera si no cumplieron la promesa de contrato, no si él mismo se negó).",
-            "uk": "Виправлено позицію малікітів (повернення немає, окрім як за звичаєм чи умовою) і ханбалітів (він повертає подарунок, якщо не дотримали обіцянки шлюбу, але не якщо відмовився він сам)."
-          }
-        },
-        {
-          "kind": "issue",
-          "ref": "F116",
-          "title": {
-            "ar": "عَضْل الوليّ وحكم تزويج السلطان عند عضله",
-            "en": "A Guardian's Withholding of Marriage, and the Ruler Giving Her in Marriage Instead",
-            "ru": "Воспрепятствование опекуна браку и выдача замуж правителем",
-            "es": "El impedimento del tutor al matrimonio y el casamiento por la autoridad",
-            "uk": "Перешкоджання опікуна шлюбові та видання заміж правителем"
-          },
-          "note": {
-            "ar": "صُحّح قول الشافعية: يزوّج السلطان عند العضل إلا إن تكرّر ثلاثاً ففسق الوليّ فتنتقل الولاية إلى الأبعد، وحُذف من قول الحنابلة مثالٌ مخالف لترتيب الأولياء.",
-            "en": "Corrected the Shafiʿi position (the ruler marries her off when the guardian withholds, unless he has done so three times and become a sinner, when guardianship passes to the next guardian) and removed from the Hanbali position an example that contradicted the order of guardians.",
-            "ru": "Исправлена позиция шафиитов (при воспрепятствовании её выдаёт правитель, если только опекун не препятствовал трижды и не стал нечестивцем — тогда опекунство переходит к следующему) и убран из позиции ханбалитов пример, противоречащий порядку опекунов.",
-            "es": "Se corrigió la postura shafiʿí (el gobernante la casa cuando el tutor la impide, salvo que lo haya hecho tres veces y se haya vuelto impío, en cuyo caso la tutela pasa al siguiente) y se eliminó de la postura hanbalí un ejemplo contrario al orden de los tutores.",
-            "uk": "Виправлено позицію шафіїтів (при перешкоджанні її видає правитель, хіба що опікун перешкоджав тричі й став нечестивцем — тоді опіка переходить до наступного) і прибрано з позиції ханбалітів приклад, що суперечив порядку опікунів."
-          }
-        },
-        {
-          "kind": "issue",
-          "ref": "F117",
-          "title": {
-            "ar": "انعقاد النكاح بغير اللغة العربية",
-            "en": "Concluding a Marriage in a Language Other Than Arabic",
-            "ru": "Заключение брака не на арабском языке",
-            "es": "La conclusión del matrimonio en una lengua distinta del árabe",
-            "uk": "Укладення шлюбу мовою, іншою за арабську"
-          },
-          "note": {
-            "ar": "صُحّح قول الشافعية: يصحّ النكاح بالعجمية ولو أحسن العاقد العربية.",
-            "en": "The Shāfiʿī position was corrected: marriage is valid in a non-Arabic language even if the contracting party can speak Arabic.",
-            "ru": "Исправлено мнение шафиитов: брак действителен не на арабском языке, даже если заключающий владеет арабским.",
-            "es": "Se corrigió la posición shāfiʿí: el matrimonio es válido en lengua distinta del árabe aunque quien contrata sepa árabe.",
-            "uk": "Виправлено думку шафіїтів: шлюб дійсний мовою, іншою за арабську, навіть якщо той, хто укладає, володіє арабською."
           }
         }
       ]
@@ -3385,7 +3469,7 @@
             "en": "Ruling on the Follower Reciting al-Fātiḥah Behind the imam in the Silent and the Audible Prayer",
             "ru": "Постановление о чтении аль-Фатихи тем, кто молится за имамом, в тихой и громкой молитве",
             "es": "La norma sobre la recitación de al-Fátiha por el seguidor detrás del imam en la oración silenciosa y en la audible",
-            "uk": "Постанова про читання аль-Фатіха тим, хто молиться за імамом, у тихій і голосній молитві"
+            "uk": "Постанова про читання аль-Фатіхи тим, хто молиться за імамом, у тихій і гучній молитві"
           }
         },
         {
@@ -3448,7 +3532,7 @@
     }
   ],
   "totals": {
-    "issues": 149,
-    "articles": 11
+    "issues": 154,
+    "articles": 13
   }
 }

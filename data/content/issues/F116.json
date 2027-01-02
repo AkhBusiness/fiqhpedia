@@ -92,20 +92,13 @@
     },
     "shafii": {
       "text": {
-        "ar": "يحرم على الوليّ عَضْلها إذا دعت بالغةٌ عاقلةٌ إلى كفء. فإذا عضل الأقرب زوّجها السلطان دون الأبعد، إلا إن تكرّر عضله ثلاث مرات ففسق به فتنتقل الولاية إلى الأبعد بناءً على أن الفاسق لا يلي.",
-        "en": "It is forbidden for a guardian to withhold her when an adult woman of sound mind calls for a suitable match. If the nearest guardian withholds, the ruler gives her in marriage rather than the next guardian — unless he has withheld three times and so become a sinner (fāsiq), in which case guardianship passes to the next guardian, since a sinner cannot be a guardian.",
-        "ru": "Опекуну запретно препятствовать ей, когда совершеннолетняя разумная женщина просит соответствующего жениха. Если ближайший опекун препятствует, её выдаёт замуж правитель, а не следующий опекун, — если только он не препятствовал трижды и тем не стал нечестивцем: тогда опекунство переходит к следующему опекуну, поскольку нечестивец не может быть опекуном.",
-        "es": "Le está prohibido al tutor impedirla cuando una mujer adulta y cuerda pide un pretendiente idóneo. Si el tutor más cercano la impide, la casa el gobernante y no el tutor siguiente, salvo que la haya impedido tres veces y se haya vuelto con ello impío (fāsiq): entonces la tutela pasa al tutor siguiente, pues el impío no puede ejercer la tutela.",
-        "uk": "Опікунові заборонено перешкоджати їй, коли повнолітня розумна жінка просить відповідного жениха. Якщо найближчий опікун перешкоджає, її видає заміж правитель, а не наступний опікун, — хіба що він перешкоджав тричі й тим став нечестивцем: тоді опіка переходить до наступного опікуна, бо нечестивець не може бути опікуном."
+        "ar": "يحرم على الوليّ عَضْلها إذا دعت بالغةٌ عاقلةٌ إلى كفء؛ لكن لو عيّنت المجبَرة كفئاً وأراد الأب أو الجدّ كفئاً غيره فله ذلك. فإذا عضل الأقرب زوّجها السلطان دون الأبعد، إلا إن تكرّر عضله ثلاث مرات ولم تغلب طاعاته على معاصيه ففسق به، فتنتقل الولاية إلى الأبعد بناءً على أن الفاسق لا يلي.",
+        "en": "It is forbidden for a guardian to withhold her when an adult woman of sound mind calls for a suitable match. But if a woman subject to compulsion names one suitable match and the father or grandfather wants another suitable match, that is his right. If the nearest guardian withholds, the ruler gives her in marriage rather than the next guardian — unless he has withheld three times and his acts of obedience do not outweigh his sins, so that he has thereby become a sinner (fāsiq), in which case guardianship passes to the next guardian, on the basis that a sinner cannot be a guardian.",
+        "ru": "Опекуну запретно препятствовать ей, когда совершеннолетняя разумная женщина просит выдать её за соответствующего. Но если та, которую вправе принудить, указала на одного соответствующего, а отец или дед хочет другого соответствующего, он вправе так поступить. Если ближайший опекун препятствует, её выдаёт замуж правитель, а не более дальний опекун, — если только тот не препятствовал трижды, а его благие дела не преобладают над грехами, так что он стал из-за этого нечестивцем: тогда опекунство переходит к более дальнему, поскольку нечестивец не бывает опекуном.",
+        "es": "Le está prohibido al tutor impedirle el matrimonio cuando una mujer adulta y cuerda pide casarse con un pretendiente idóneo; pero si la mujer sujeta a la facultad de compeler designa a uno idóneo y el padre o el abuelo quiere a otro también idóneo, prevalece la elección de él. Si el tutor más cercano la impide, la casa el gobernante y no el tutor siguiente, salvo que la haya impedido tres veces sin que sus obediencias superen sus faltas, y se haya vuelto con ello impío (fāsiq): entonces la tutela pasa al tutor siguiente, sobre la base de que el impío no ejerce la tutela.",
+        "uk": "Опікунові заборонено перешкоджати їй, коли повнолітня розумна жінка просить видати її за відповідного. Але якщо та, яку мають право примусити, вказала на одного відповідного, а батько чи дід хоче іншого відповідного, він має право так учинити. Якщо найближчий опікун перешкоджає, її видає заміж правитель, а не дальший опікун, — хіба що той перешкоджав тричі, а його добрі справи не переважають гріхів, тож він став через це нечестивцем: тоді опіка переходить до дальшого, бо нечестивець не буває опікуном."
       },
       "sources": [
-        {
-          "ar": "الأم",
-          "en": "Al-Umm",
-          "ru": "«Аль-Умм»",
-          "es": "Al-Umm",
-          "uk": "«Аль-Умм»"
-        },
         {
           "ar": "منهاج الطالبين",
           "en": "Minhāj al-Ṭālibīn",
@@ -114,11 +107,18 @@
           "uk": "«Мінхадж ат-Талібін»"
         },
         {
-          "ar": "المجموع",
-          "en": "Al-Majmūʿ",
-          "ru": "«Аль-Маджму»",
-          "es": "Al-Majmūʿ",
-          "uk": "«Аль-Маджму»"
+          "ar": "مغني المحتاج",
+          "en": "Mughnī al-Muḥtāj",
+          "ru": "«Мугни аль-Мухтадж»",
+          "es": "Mughnī al-Muḥtāj",
+          "uk": "«Мугні аль-Мухтадж»"
+        },
+        {
+          "ar": "تحفة المحتاج",
+          "en": "Tuḥfat al-Muḥtāj",
+          "ru": "«Тухфат аль-Мухтадж»",
+          "es": "Tuḥfat al-Muḥtāj",
+          "uk": "«Тухфат аль-Мухтадж»"
         }
       ]
     },
@@ -155,12 +155,12 @@
       ]
     }
   },
-  "revisedAt": "2026-10-20",
+  "revisedAt": "2027-01-02",
   "revisionNote": {
-    "ar": "صُحّح قول الشافعية: يزوّج السلطان عند العضل إلا إن تكرّر ثلاثاً ففسق الوليّ فتنتقل الولاية إلى الأبعد، وحُذف من قول الحنابلة مثالٌ مخالف لترتيب الأولياء.",
-    "en": "Corrected the Shafiʿi position (the ruler marries her off when the guardian withholds, unless he has done so three times and become a sinner, when guardianship passes to the next guardian) and removed from the Hanbali position an example that contradicted the order of guardians.",
-    "ru": "Исправлена позиция шафиитов (при воспрепятствовании её выдаёт правитель, если только опекун не препятствовал трижды и не стал нечестивцем — тогда опекунство переходит к следующему) и убран из позиции ханбалитов пример, противоречащий порядку опекунов.",
-    "es": "Se corrigió la postura shafiʿí (el gobernante la casa cuando el tutor la impide, salvo que lo haya hecho tres veces y se haya vuelto impío, en cuyo caso la tutela pasa al siguiente) y se eliminó de la postura hanbalí un ejemplo contrario al orden de los tutores.",
-    "uk": "Виправлено позицію шафіїтів (при перешкоджанні її видає правитель, хіба що опікун перешкоджав тричі й став нечестивцем — тоді опіка переходить до наступного) і прибрано з позиції ханбалітів приклад, що суперечив порядку опікунів."
+    "ar": "عند الشافعية: لا يفسق الوليّ بتكرار العضل إلا إن لم تغلب طاعاته على معاصيه، وللأب أو الجدّ أن يختار كفئاً غير من عيّنته المجبَرة.",
+    "en": "For the Shāfiʿīs: a guardian does not become a sinner (fāsiq) by repeated withholding unless his acts of obedience do not outweigh his sins; and the father or grandfather may choose a suitable match other than the one named by a woman subject to compulsion.",
+    "ru": "У шафиитов: повторное воспрепятствование делает опекуна нечестивцем, лишь если его благие дела не преобладают над грехами; отец или дед вправе выбрать другого соответствующего, а не того, на кого указала та, которую вправе принудить.",
+    "es": "Para los shafiʿíes: el tutor no se vuelve impío (fāsiq) por reiterar el impedimento, salvo que sus obediencias no superen sus faltas; y el padre o el abuelo puede elegir a un pretendiente idóneo distinto del que designó la mujer sujeta a la facultad de compeler.",
+    "uk": "У шафіїтів: повторне перешкоджання робить опікуна нечестивцем, лише якщо його добрі справи не переважають гріхів; батько чи дід має право вибрати іншого відповідного, а не того, на кого вказала та, яку мають право примусити."
   }
 }

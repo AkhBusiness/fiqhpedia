@@ -92,33 +92,26 @@
     },
     "shafii": {
       "text": {
-        "ar": "أركان النكاح خمسة: الصيغة، والزوج، والزوجة، والوليّ، وشاهدا عدل. فالشهادة عندهم ركنٌ في العقد نفسه لا شرطٌ خارجَه، فلا ينعقد النكاح بحضرة فاسقين، وينعقد بمستورَي العدالة.",
-        "en": "The pillars of marriage are five: the formula, the husband, the wife, the guardian, and two upright witnesses. Witnessing here is a pillar within the contract itself rather than a condition outside it, so no marriage is concluded in the presence of two sinful (fāsiq) witnesses, but it is concluded with two whose uprightness is only outwardly known (mastūr).",
-        "ru": "Столпов брака пять: формула, муж, жена, опекун и двое праведных свидетелей. Свидетельствование здесь есть столп самого договора, а не внешнее условие, поэтому брак не заключается в присутствии двух нечестивцев, но заключается при двух свидетелях с внешней праведностью.",
-        "es": "Los pilares del matrimonio son cinco: la fórmula, el esposo, la esposa, el tutor y dos testigos íntegros. Aquí el testimonio es un pilar del contrato mismo y no una condición externa, de modo que el matrimonio no se concluye en presencia de dos testigos impíos (fāsiq), y sí con dos de integridad aparente (mastūr al-ʿadālah).",
-        "uk": "Стовпів шлюбу п'ять: формула, чоловік, дружина, опікун та двоє праведних свідків. Свідчення тут є стовпом самого договору, а не зовнішньою умовою, тож шлюб не укладається в присутності двох нечестивців, але укладається за двох свідків із зовнішньою праведністю."
+        "ar": "أركان النكاح خمسة: الصيغة، والزوج، والزوجة، والوليّ، وشاهدا عدل. فلا يصحّ النكاح بلا شاهدين، ولا ينعقد بحضرة فاسقين، وينعقد بمستورَي العدالة.",
+        "en": "The pillars of marriage are five: the formula, the husband, the wife, the guardian, and two upright witnesses. So marriage is not valid without two witnesses, and it is not concluded in the presence of two sinful (fāsiq) witnesses, but it is concluded with two whose uprightness is only outwardly known (mastūr).",
+        "ru": "Столпов брака пять: формула, муж, жена, опекун и двое праведных свидетелей. Брак недействителен без двух свидетелей и не заключается в присутствии двух нечестивцев, но заключается при двух свидетелях с внешней праведностью.",
+        "es": "Los pilares del matrimonio son cinco: la fórmula, el esposo, la esposa, el tutor y dos testigos íntegros. Así, el matrimonio no es válido sin dos testigos, ni se concluye en presencia de dos impíos (fāsiq), y sí se concluye con dos de integridad aparente (mastūr al-ʿadālah).",
+        "uk": "Стовпів шлюбу п'ять: формула, чоловік, дружина, опікун та двоє праведних свідків. Шлюб недійсний без двох свідків і не укладається в присутності двох нечестивців, але укладається за двох свідків із зовнішньою праведністю."
       },
       "sources": [
         {
-          "ar": "الأم",
-          "en": "Al-Umm",
-          "ru": "«Аль-Умм»",
-          "es": "Al-Umm",
-          "uk": "«Аль-Умм»"
+          "ar": "مغني المحتاج",
+          "en": "Mughnī al-Muḥtāj",
+          "ru": "«Мугни аль-Мухтадж»",
+          "es": "Mughnī al-Muḥtāj",
+          "uk": "«Мугні аль-Мухтадж»"
         },
         {
-          "ar": "منهاج الطالبين",
-          "en": "Minhāj al-Ṭālibīn",
-          "ru": "«Минхадж ат-Талибин»",
-          "es": "Minhāj al-Ṭālibīn",
-          "uk": "«Мінхадж ат-Талібін»"
-        },
-        {
-          "ar": "المجموع",
-          "en": "Al-Majmūʿ",
-          "ru": "«Аль-Маджму»",
-          "es": "Al-Majmūʿ",
-          "uk": "«Аль-Маджму»"
+          "ar": "نهاية المحتاج",
+          "en": "Nihāyat al-Muḥtāj",
+          "ru": "«Нихаят аль-Мухтадж»",
+          "es": "Nihāyat al-Muḥtāj",
+          "uk": "«Ніхаят аль-Мухтадж»"
         }
       ]
     },
@@ -155,12 +148,12 @@
       ]
     }
   },
-  "revisedAt": "2026-12-21",
+  "revisedAt": "2027-01-02",
   "revisionNote": {
-    "ar": "الوليّ ليس شرطاً في نكاح الحرّة البالغة العاقلة عند الحنفية. أُضيف أن النكاح ينعقد عند الشافعية بشاهدين مستورَي العدالة.",
-    "en": "For the Ḥanafīs the guardian is not a condition in the marriage of a free, adult, sane woman. Added: for the Shāfiʿīs marriage is concluded with two witnesses whose uprightness is only outwardly known (mastūr).",
-    "ru": "У ханафитов опекун не является условием брака свободной совершеннолетней разумной женщины. Добавлено, что у шафиитов брак заключается при двух свидетелях с внешней праведностью.",
-    "es": "Para los hanafíes, el tutor no es condición en el matrimonio de la mujer libre, adulta y en su sano juicio. Se añadió que para los shafiʿíes el matrimonio se concluye con dos testigos de integridad aparente.",
-    "uk": "У ханафітів опікун не є умовою шлюбу вільної, повнолітньої та осудної жінки. Додано, що в шафіїтів шлюб укладається за двох свідків із зовнішньою праведністю."
+    "ar": "عند الشافعية: حُذفت عبارة أن الشهادة ليست شرطاً، فهي ركن وشرط لصحّة العقد.",
+    "en": "For the Shāfiʿīs: the statement that witnessing is not a condition was removed, for it is both a pillar and a condition of the contract's validity.",
+    "ru": "У шафиитов: убраны слова о том, что свидетельство не является условием: оно и столп, и условие действительности договора.",
+    "es": "Para los shafiʿíes: se eliminó la frase de que el testimonio no es una condición, pues es pilar y condición de la validez del contrato.",
+    "uk": "У шафіїтів: прибрано слова про те, що свідчення не є умовою: воно і стовп, і умова дійсності договору."
   }
 }

@@ -1,0 +1,148 @@
+{
+  "ref": "F155",
+  "addedAt": "2027-01-02",
+  "id": "muamalat-4",
+  "bookId": "muamalat",
+  "seq": 4,
+  "chapter": {
+    "ar": "باب التصوير",
+    "en": "Chapter of Image-Making",
+    "ru": "Раздел об изображениях",
+    "es": "Capítulo de las imágenes",
+    "uk": "Розділ про зображення"
+  },
+  "title": {
+    "ar": "حكم صنع التماثيل المجسّمة لذوات الأرواح",
+    "en": "Making Three-Dimensional Figures of Living Beings",
+    "ru": "Изготовление объёмных фигур живых существ",
+    "es": "Hacer figuras tridimensionales de seres vivos",
+    "uk": "Виготовлення об'ємних фігур живих істот"
+  },
+  "summary": {
+    "ar": "ما حكم صنع تمثال لإنسان أو حيوان، وهل يختلف إن كان ناقصاً أو لعبةً للصغار؟",
+    "en": "What is the ruling on making a figure of a human or an animal, and does it differ if the figure is incomplete or is a toy for children?",
+    "ru": "Каково постановление об изготовлении фигуры человека или животного и меняется ли оно, если фигура неполная или это детская игрушка?",
+    "es": "¿Cuál es la norma sobre hacer la figura de una persona o un animal, y cambia si la figura está incompleta o es un juguete infantil?",
+    "uk": "Яке рішення щодо виготовлення фігури людини чи тварини і чи змінюється воно, якщо фігура неповна або це дитяча іграшка?"
+  },
+  "rulings": {
+    "hanafi": {
+      "grade": "haram",
+      "text": {
+        "ar": "يحرم تصوير ذي الروح مطلقاً، صغيرةً كانت الصورة أو كبيرة، لما فيه من مضاهاة خلق الله تعالى.",
+        "en": "Making an image of a living being is forbidden without exception, whether the image is small or large, because it imitates the creation of Allah.",
+        "ru": "Изготавливать изображение живого существа запрещено безусловно, маленькое оно или большое, поскольку в этом уподобление творению Аллаха.",
+        "es": "Hacer la imagen de un ser vivo está prohibido de manera absoluta, sea pequeña o grande, porque supone imitar la creación de Allah.",
+        "uk": "Виготовляти зображення живої істоти заборонено безумовно, маленьке воно чи велике, оскільки в цьому уподібнення творінню Аллаха."
+      },
+      "sources": [
+        {
+          "ar": "رد المحتار",
+          "en": "Radd al-Muḥtār",
+          "ru": "«Радд аль-Мухтар»",
+          "es": "Radd al-Muḥtār",
+          "uk": "«Радд аль-Мухтар»"
+        }
+      ]
+    },
+    "maliki": {
+      "grade": "haram",
+      "text": {
+        "ar": "يحرم تصوير الحيوان، عاقلاً أو غيره، إذا كان كامل الأعضاء له ظلّ، وإن كان ممّا لا يدوم على الراجح؛ ولا يحرم ناقص عضو لا يعيش بدونه، ولا تصوير غير الحيوان كالشجر والسفن، ويُستثنى تصوير لعبة على هيئة بنت صغيرة لتلعب بها البنات الصغار.",
+        "en": "It is forbidden to make the figure of a living creature, rational or not, if it has all its body parts and casts a shadow, even if it is of a material that does not last, according to the preponderant view. A figure lacking a body part without which it could not live is not forbidden, nor are images of things other than living creatures, such as trees and ships. A doll in the form of a little girl, for young girls to play with, is excepted.",
+        "ru": "Запрещено изготавливать фигуру живого существа, разумного или нет, если у неё есть все части тела и она отбрасывает тень, — даже из недолговечного материала, согласно предпочтительному мнению. Не запрещена фигура без такой части тела, без которой существо не живёт, и изображение неодушевлённого, например деревьев и судов. Исключение составляет кукла в виде маленькой девочки, которой играют маленькие девочки.",
+        "es": "Está prohibido hacer la figura de un ser vivo, racional o no, si tiene todas las partes del cuerpo y proyecta sombra, aunque sea de un material que no perdura, según la opinión preponderante. No está prohibida la figura a la que le falta una parte del cuerpo sin la cual no viviría, ni la imagen de lo que no es un ser animado, como árboles y barcos. Se exceptúa la muñeca con forma de niña con la que juegan las niñas pequeñas.",
+        "uk": "Заборонено виготовляти фігуру живої істоти, розумної чи ні, якщо вона має всі частини тіла й відкидає тінь, — навіть із недовговічного матеріалу, згідно з переважною думкою. Не заборонена фігура без такої частини тіла, без якої істота не живе, і зображення того, у чому немає душі, як-от дерев і суден. Виняток становить лялька у вигляді маленької дівчинки, якою граються маленькі дівчатка."
+      },
+      "sources": [
+        {
+          "ar": "الشرح الكبير",
+          "en": "Al-Sharḥ al-Kabīr",
+          "ru": "«Аш-Шарх аль-Кабир»",
+          "es": "Al-Sharḥ al-Kabīr",
+          "uk": "«Аш-Шарх аль-Кабір»"
+        },
+        {
+          "ar": "حاشية الدسوقي",
+          "en": "Ḥāshiyat al-Dasūqī",
+          "ru": "«Хашият ад-Дасуки»",
+          "es": "Ḥāshiyat al-Dasūqī",
+          "uk": "«Хашіят ад-Дасукі»"
+        },
+        {
+          "ar": "الشرح الصغير",
+          "en": "Al-Sharḥ al-Ṣaghīr",
+          "ru": "«Аш-Шарх ас-Сагир»",
+          "es": "Al-Sharḥ al-Ṣaghīr",
+          "uk": "«Аш-Шарх ас-Сагір»"
+        }
+      ]
+    },
+    "shafii": {
+      "grade": "haram",
+      "text": {
+        "ar": "يحرم تصوير الحيوان، وهو كبيرة، وإن لم يكن له نظير في الواقع؛ ويجوز تصوير لعب البنات وما لا روح له كالشجر، ويحلّ ما لا رأس له عند ابن حجر والخطيب الشربيني، ويحرم عند الرملي.",
+        "en": "Making the image of a living creature is forbidden and is a major sin, even if nothing like it exists in reality. Making dolls for girls and images of things without a soul, such as trees, is permitted. A figure without a head is permitted according to Ibn Ḥajar and al-Khaṭīb al-Shirbīnī, and forbidden according to al-Ramlī.",
+        "ru": "Изготавливать изображение живого существа запрещено, и это большой грех, даже если подобного ему не существует в действительности. Дозволено делать куклы для девочек и изображать неодушевлённое, например деревья. Фигура без головы дозволена по мнению Ибн Хаджара и аль-Хатиба аш-Ширбини и запрещена по мнению ар-Рамли.",
+        "es": "Hacer la imagen de un ser vivo está prohibido y es un pecado mayor, aunque no exista nada semejante en la realidad. Se permite hacer muñecas para las niñas e imágenes de lo que no tiene alma, como los árboles. La figura sin cabeza es lícita según Ibn Ḥajar y al-Khaṭīb al-Shirbīnī, y prohibida según al-Ramlī.",
+        "uk": "Виготовляти зображення живої істоти заборонено, і це великий гріх, навіть якщо подібної до неї насправді не існує. Дозволено робити ляльки для дівчаток і зображувати те, у чому немає душі, наприклад дерева. Фігура без голови дозволена на думку Ібн Хаджара та аль-Хатіба аш-Ширбіні й заборонена на думку ар-Рамлі."
+      },
+      "sources": [
+        {
+          "ar": "تحفة المحتاج",
+          "en": "Tuḥfat al-Muḥtāj",
+          "ru": "«Тухфат аль-Мухтадж»",
+          "es": "Tuḥfat al-Muḥtāj",
+          "uk": "«Тухфат аль-Мухтадж»"
+        },
+        {
+          "ar": "مغني المحتاج",
+          "en": "Mughnī al-Muḥtāj",
+          "ru": "«Мугни аль-Мухтадж»",
+          "es": "Mughnī al-Muḥtāj",
+          "uk": "«Мугні аль-Мухтадж»"
+        },
+        {
+          "ar": "نهاية المحتاج",
+          "en": "Nihāyat al-Muḥtāj",
+          "ru": "«Нихаят аль-Мухтадж»",
+          "es": "Nihāyat al-Muḥtāj",
+          "uk": "«Ніхаят аль-Мухтадж»"
+        }
+      ]
+    },
+    "hanbali": {
+      "grade": "haram",
+      "text": {
+        "ar": "يحرم تصوير ما فيه روح، وهو كبيرة، ولا يحرم تصوير الشجر ونحوه؛ فإن صُوّر بلا رأس، أو بلا ما لا تبقى الحياة بدونه، فلا كراهة، ولا بأس بلعب الصغيرة بما كان كذلك.",
+        "en": "Making an image of anything with a soul is forbidden and is a major sin, while images of trees and the like are not forbidden. If the image is made without a head, or without something life cannot continue without, it is not disliked, and there is no harm in a young girl playing with such dolls.",
+        "ru": "Изображать то, в чём есть душа, запрещено, и это большой грех, а изображать деревья и подобное не запрещено. Если же изображение сделано без головы или без того, без чего жизнь невозможна, нежелательности нет, и нет вреда в том, чтобы маленькая девочка играла с такими куклами.",
+        "es": "Hacer la imagen de lo que tiene alma está prohibido y es un pecado mayor, mientras que no lo está la de árboles y similares. Si se hace sin cabeza, o sin aquello sin lo cual no hay vida, no es reprobable, y no hay inconveniente en que la niña pequeña juegue con muñecas así.",
+        "uk": "Зображувати те, у чому є душа, заборонено, і це великий гріх, а зображувати дерева й подібне не заборонено. Якщо ж зображення зроблено без голови або без того, без чого життя неможливе, небажаності немає, і немає шкоди в тому, щоб маленька дівчинка гралася такими ляльками."
+      },
+      "sources": [
+        {
+          "ar": "كشاف القناع",
+          "en": "Kashshāf al-Qināʿ",
+          "ru": "«Кашшаф аль-Кина»",
+          "es": "Kashshāf al-Qināʿ",
+          "uk": "«Кашшаф аль-Кіна»"
+        },
+        {
+          "ar": "الإنصاف",
+          "en": "Al-Inṣāf",
+          "ru": "«Аль-Инсаф»",
+          "es": "Al-Inṣāf",
+          "uk": "«Аль-Інсаф»"
+        },
+        {
+          "ar": "شرح منتهى الإرادات",
+          "en": "Sharḥ Muntahā al-Irādāt",
+          "ru": "«Шарх Мунтаха аль-Ирадат»",
+          "es": "Sharḥ Muntahā al-Irādāt",
+          "uk": "«Шарх Мунтаха аль-Ірадат»"
+        }
+      ]
+    }
+  }
+}

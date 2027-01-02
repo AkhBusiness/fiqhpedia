@@ -1,0 +1,148 @@
+{
+  "ref": "F153",
+  "addedAt": "2027-01-02",
+  "id": "muamalat-2",
+  "bookId": "muamalat",
+  "seq": 2,
+  "chapter": {
+    "ar": "باب السبق",
+    "en": "Chapter of Competitions",
+    "ru": "Раздел о состязаниях",
+    "es": "Capítulo de las competiciones",
+    "uk": "Розділ про змагання"
+  },
+  "title": {
+    "ar": "حكم اللعب بالنرد (الطاولة) وبيعه",
+    "en": "Playing and Selling Backgammon (Nard)",
+    "ru": "Игра в нарды и их продажа",
+    "es": "Jugar al nard (backgammon) y venderlo",
+    "uk": "Гра в нарди та їх продаж"
+  },
+  "summary": {
+    "ar": "ما حكم اللعب بالنرد بلا عوض، وهل يصحّ بيعه؟",
+    "en": "What is the ruling on playing nard, a dice game like backgammon, without a stake, and is its sale valid?",
+    "ru": "Каково постановление об игре в нарды без ставки и действительна ли их продажа?",
+    "es": "¿Cuál es la norma sobre jugar al nard, un juego de dados como el backgammon, sin apuesta, y es válida su venta?",
+    "uk": "Яке рішення щодо гри в нарди без ставки і чи дійсний їх продаж?"
+  },
+  "rulings": {
+    "hanafi": {
+      "grade": "makruh",
+      "text": {
+        "ar": "يُكره اللعب بالنرد كراهة تحريم قامر به أو لم يقامر، ونُقل الإجماع على حرمته؛ وهو من آلات اللهو، ولا يصحّ بيعها على المفتى به، وهو قول أبي يوسف ومحمد، ويصحّ عند أبي حنيفة.",
+        "en": "Playing nard is prohibitively disliked (makrūh taḥrīman) whether or not one gambles on it, and consensus on its prohibition has been reported. It counts among the instruments of idle amusement, whose sale is invalid according to the view adopted for fatwa, that of Abū Yūsuf and Muḥammad, while Abū Ḥanīfah held it valid.",
+        "ru": "Играть в нарды крайне нежелательно (макрух тахриман), ставят ли на игру или нет; передано и единогласное мнение о её запретности. Нарды относятся к орудиям праздной забавы, продажа которых недействительна по мнению, принятому для фетвы, — это мнение Абу Юсуфа и Мухаммада, — а по мнению Абу Ханифы, действительна.",
+        "es": "Jugar al nard es reprobable con carácter prohibitivo (makrūh taḥrīman), se apueste o no, y se ha transmitido el consenso sobre su prohibición. Es uno de los instrumentos de diversión vana, cuya venta no es válida según la opinión adoptada para la fetua, la de Abū Yūsuf y Muḥammad, mientras que para Abū Ḥanīfah es válida.",
+        "uk": "Грати в нарди вкрай небажано (макрух тахріман), незалежно від того, чи роблять ставку; передано й одностайну думку про їх забороненість. Нарди належать до знарядь пустої розваги, продаж яких недійсний за думкою, прийнятою для фетви, — це думка Абу Юсуфа й Мухаммада, — а за думкою Абу Ханіфи, дійсний."
+      },
+      "sources": [
+        {
+          "ar": "الدر المختار",
+          "en": "Al-Durr al-Mukhtār",
+          "ru": "«Ад-Дурр аль-Мухтар»",
+          "es": "Al-Durr al-Mukhtār",
+          "uk": "«Ад-Дурр аль-Мухтар»"
+        },
+        {
+          "ar": "رد المحتار",
+          "en": "Radd al-Muḥtār",
+          "ru": "«Радд аль-Мухтар»",
+          "es": "Radd al-Muḥtār",
+          "uk": "«Радд аль-Мухтар»"
+        }
+      ]
+    },
+    "maliki": {
+      "grade": "haram",
+      "text": {
+        "ar": "يحرم اللعب بالنرد ولو بلا عوض؛ وبيعه مسقط للشهادة كبيع سائر آلات الملاهي، ومن اشترى شيئاً من آلات اللهو فُسخ بيعه.",
+        "en": "Playing nard is forbidden even without a stake. Selling it disqualifies one as a witness, as does selling the other instruments of amusement, and the sale of any such instrument is annulled.",
+        "ru": "Играть в нарды запрещено даже без ставки. Их продажа лишает человека права свидетельствовать, как и продажа прочих орудий забавы, а сделка по покупке таких орудий расторгается.",
+        "es": "Jugar al nard está prohibido aunque no haya apuesta. Venderlo invalida a la persona como testigo, igual que vender los demás instrumentos de diversión, y la compra de cualquiera de ellos se anula.",
+        "uk": "Грати в нарди заборонено навіть без ставки. Їх продаж позбавляє людину права свідчити, як і продаж інших знарядь розваги, а угода про купівлю таких знарядь розривається."
+      },
+      "sources": [
+        {
+          "ar": "الخرشي على خليل",
+          "en": "Al-Kharashī ʿalā Khalīl",
+          "ru": "«Аль-Хараши аля Халиль»",
+          "es": "Al-Kharashī ʿalā Khalīl",
+          "uk": "«Аль-Хараші аля Халіль»"
+        },
+        {
+          "ar": "الشرح الكبير",
+          "en": "Al-Sharḥ al-Kabīr",
+          "ru": "«Аш-Шарх аль-Кабир»",
+          "es": "Al-Sharḥ al-Kabīr",
+          "uk": "«Аш-Шарх аль-Кабір»"
+        },
+        {
+          "ar": "مواهب الجليل",
+          "en": "Mawāhib al-Jalīl",
+          "ru": "«Мавахиб аль-Джалиль»",
+          "es": "Mawāhib al-Jalīl",
+          "uk": "«Мавагіб аль-Джаліль»"
+        }
+      ]
+    },
+    "shafii": {
+      "grade": "haram",
+      "text": {
+        "ar": "يحرم اللعب بالنرد على الصحيح؛ ولا يصحّ بيعه، إلا إن صلح أن تُتّخذ قطعه بيادق للشطرنج بلا كلفة كبيرة، فيصحّ مع الكراهة.",
+        "en": "Playing nard is forbidden according to the correct view. Its sale is not valid, unless its pieces can serve as chess pawns without much expense, in which case the sale is valid but disliked.",
+        "ru": "Играть в нарды запрещено, согласно верному мнению. Их продажа недействительна, если только фишки не годятся в качестве шахматных пешек без больших затрат: тогда продажа действительна, но нежелательна.",
+        "es": "Jugar al nard está prohibido según la opinión correcta. Su venta no es válida, salvo que sus piezas puedan servir de peones de ajedrez sin gran gasto; entonces la venta es válida, aunque reprobable.",
+        "uk": "Грати в нарди заборонено, згідно з правильною думкою. Їх продаж недійсний, хіба що фішки придатні як шахові пішаки без великих витрат: тоді продаж дійсний, але небажаний."
+      },
+      "sources": [
+        {
+          "ar": "منهاج الطالبين",
+          "en": "Minhāj al-Ṭālibīn",
+          "ru": "«Минхадж ат-Талибин»",
+          "es": "Minhāj al-Ṭālibīn",
+          "uk": "«Мінхадж ат-Талібін»"
+        },
+        {
+          "ar": "تحفة المحتاج",
+          "en": "Tuḥfat al-Muḥtāj",
+          "ru": "«Тухфат аль-Мухтадж»",
+          "es": "Tuḥfat al-Muḥtāj",
+          "uk": "«Тухфат аль-Мухтадж»"
+        },
+        {
+          "ar": "مغني المحتاج",
+          "en": "Mughnī al-Muḥtāj",
+          "ru": "«Мугни аль-Мухтадж»",
+          "es": "Mughnī al-Muḥtāj",
+          "uk": "«Мугні аль-Мухтадж»"
+        }
+      ]
+    },
+    "hanbali": {
+      "grade": "haram",
+      "text": {
+        "ar": "يحرم اللعب بالنرد وإن خلا من العوض، بلا خلاف في المذهب، ولا يصحّ بيعه لأنه من آلات اللهو.",
+        "en": "Playing nard is forbidden even without a stake, with no disagreement in the school, and its sale is not valid because it is one of the instruments of idle amusement.",
+        "ru": "Играть в нарды запрещено даже без ставки, и в мазхабе об этом нет разногласий; их продажа недействительна, так как они относятся к орудиям праздной забавы.",
+        "es": "Jugar al nard está prohibido aunque no haya apuesta, sin discrepancia en la escuela, y su venta no es válida por ser uno de los instrumentos de diversión vana.",
+        "uk": "Грати в нарди заборонено навіть без ставки, і в мазгабі щодо цього немає розбіжностей; їх продаж недійсний, бо вони належать до знарядь пустої розваги."
+      },
+      "sources": [
+        {
+          "ar": "الإنصاف",
+          "en": "Al-Inṣāf",
+          "ru": "«Аль-Инсаф»",
+          "es": "Al-Inṣāf",
+          "uk": "«Аль-Інсаф»"
+        },
+        {
+          "ar": "كشاف القناع",
+          "en": "Kashshāf al-Qināʿ",
+          "ru": "«Кашшаф аль-Кина»",
+          "es": "Kashshāf al-Qināʿ",
+          "uk": "«Кашшаф аль-Кіна»"
+        }
+      ]
+    }
+  }
+}
